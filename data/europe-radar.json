@@ -1,7 +1,37 @@
 {
   "updated": "2026-11-28",
-  "note": "Alle All-America-Auswahlen der Saison 2025 aus NCAA Division II, Division III und NAIA, die sich mit mindestens zwei unabhängigen Quellen belegen lassen – ausgewertet wurden die Teams von Associated Press, AFCA und D3football.com sowie die Einzelauszeichnungen Harlon Hill Trophy, Gene Upshaw Award, Gagliardi Trophy und Cliff Harris Award. Europlayers- und Hudl-Links erscheinen nur, wenn dort wirklich ein Profil existiert und eindeutig diesem Spieler zugeordnet werden konnte.",
+  "note": "Zwei Zugänge in dieselbe Liste: alle All-America-Auswahlen der Saison 2025 aus NCAA Division II, Division III und NAIA, die sich mit mindestens zwei unabhängigen Quellen belegen lassen (ausgewertet wurden die Teams von Associated Press, AFCA und D3football.com sowie die Einzelauszeichnungen Harlon Hill Trophy, Gene Upshaw Award, Gagliardi Trophy und Cliff Harris Award) – dazu die Statistikführer der laufenden Saison 2026, die über Produktion statt über eine Auswahl auffallen. Europlayers- und Hudl-Links erscheinen nur, wenn dort wirklich ein Profil existiert und eindeutig diesem Spieler zugeordnet werden konnte. Körpermaße stammen, wo sie fehlten, aus den offiziellen College-Kadern; drei Hochschulen veröffentlichen keine. Spieler mit europäischem Pass sind als „Kein Importplatz\" markiert – sie brauchen nach § 68 BSO keine A-Kennzeichnung.",
   "players": [
+    {
+      "name": "Drew Nash",
+      "position": "QB",
+      "college": "Western Colorado",
+      "division": "NCAA Division II",
+      "class_year": "Redshirt Senior",
+      "height": "6'2\"",
+      "weight": "215 lbs",
+      "hometown": "Torrance, California",
+      "honors": [
+        "Harlon-Hill-Finalist 2025",
+        "AP Second Team All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2025/12/3/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": null,
+      "has_detail": true,
+      "pro_note": "2026 Assistant Coach (Tight Ends) bei Western Colorado; seit 09/2025 auf der CFL-Verhandlungsliste der Toronto Argonauts. Als Spieler frei.",
+      "passport": null
+    },
     {
       "name": "Gavin Sukup",
       "position": "QB",
@@ -33,7 +63,41 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "3.695 Passing-Yards, 41 Touchdowns, 72,3 Prozent Completions; Passeffizienz 195,6 – Bestwert der Division II 2025 und fünfthöchster Saisonwert der D2-Geschichte",
-      "stats_source": "football-austria.com"
+      "stats_source": "football-austria.com",
+      "passport": null
+    },
+    {
+      "name": "Gunnar Hensley",
+      "position": "QB",
+      "college": "Augustana (S.D.)",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "206 lbs",
+      "hometown": "Carlsbad, California",
+      "honors": [
+        "Harlon-Hill-Nominee 2026"
+      ],
+      "sources": {
+        "goaugie.com": "https://goaugie.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "Harlon-Hill-Nominee 2026: 4.095 Passing-Yards und 33 Touchdowns – meiste Passing-Yards der Division II, NSIC-Meister.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
     },
     {
       "name": "Jack Strand",
@@ -68,7 +132,41 @@
       "eligibility_note": null,
       "has_detail": false,
       "stats_2025": "303 Completions für 3.546 Yards und 42 Touchdowns – Vereinsrekord bei den Touchdown-Pässen; Karriere: 13.161 Yards und 126 Touchdowns, Platz 10 der D2-Geschichte",
-      "stats_source": "ncaa.com"
+      "stats_source": "ncaa.com",
+      "passport": null
+    },
+    {
+      "name": "Jordan Pachot",
+      "position": "QB",
+      "college": "Central Missouri",
+      "division": "NCAA Division II",
+      "class_year": "Fifth-Year Senior",
+      "height": "6'2\"",
+      "weight": "205 lbs",
+      "hometown": "Highland, California",
+      "honors": [
+        "Harlon-Hill-Nominee 2026"
+      ],
+      "sources": {
+        "ucmathletics.com": "https://ucmathletics.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/11"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "3.830 Passing-Yards und meiste Total-Offense-Yards der Division II 2026 – mit FCS-Erfahrung aus Missouri State.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
     },
     {
       "name": "Judd Novak",
@@ -76,9 +174,9 @@
       "college": "Kutztown",
       "division": "NCAA Division II",
       "class_year": "Junior",
-      "height": null,
-      "weight": null,
-      "hometown": "Manheim, Pa",
+      "height": "6'1\"",
+      "weight": "200 lbs",
+      "hometown": "Manheim, Pennsylvania",
       "honors": [
         "Harlon-Hill-Nominee 2026",
         "Harlon-Hill-Finalist 2025",
@@ -101,7 +199,8 @@
       "has_detail": false,
       "stats_2025": "215 von 328 Pässen für 3.070 Yards, 31 Touchdowns bei nur 1 Interception, dazu 547 Rushing-Yards (6,9 pro Lauf) und 7 Lauf-Touchdowns; führte Kutztown zu Vereinsrekorden von 14 Siegen und 645 Punkten",
       "stats_source": "kubears.com",
-      "stats_2026": "12 Spiele, 180/285 Pässe, 2.567 Yards, 28 TD, 7 INT, Rating 166,3; 59 Läufe, 360 Yards, 4 TD"
+      "stats_2026": "12 Spiele, 180/285 Pässe, 2.567 Yards, 28 TD, 7 INT, Rating 166,3; 59 Läufe, 360 Yards, 4 TD",
+      "passport": null
     },
     {
       "name": "Reed Charpia",
@@ -109,9 +208,9 @@
       "college": "Newberry",
       "division": "NCAA Division II",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
-      "hometown": null,
+      "height": "5'11\"",
+      "weight": "180 lbs",
+      "hometown": "Cayce, South Carolina",
       "honors": [
         "Harlon-Hill-Finalist 2025"
       ],
@@ -131,7 +230,8 @@
       "has_detail": false,
       "stats_2025": "3.978 Passing-Yards, 326 Completions und 30 Touchdown-Pässe – alle drei Vereinsrekorde; 284,1 Yards pro Spiel, in vier Playoff-Spielen 1.296 Yards. Sechster in der Harlon-Hill-Wahl, bestes Ergebnis der Newberry-Geschichte",
       "stats_source": "newberrywolves.com",
-      "pro_note": "2026 Graduate Assistant (QB-Coach) bei Newberry – College-Laufbahn beendet, als Spieler frei."
+      "pro_note": "2026 Graduate Assistant (QB-Coach) bei Newberry – College-Laufbahn beendet, als Spieler frei.",
+      "passport": null
     },
     {
       "name": "Andrew Miller",
@@ -169,7 +269,41 @@
       "has_detail": false,
       "stats_2025": "2.048 Rushing-Yards, 28 Touchdowns, 7,2 Yards pro Lauf; 14 Spiele mit 100+ Yards, drei mit 200+, Vereinsrekord von 298 Yards und 4 Touchdowns gegen Henderson State. Zweiter in der Harlon-Hill-Wahl",
       "stats_source": "hardingsports.com",
-      "stats_2026": "12 Spiele, 232 Läufe, 1.288 Yards, 23 TD"
+      "stats_2026": "12 Spiele, 232 Läufe, 1.288 Yards, 23 TD",
+      "passport": null
+    },
+    {
+      "name": "Cephus Harris",
+      "position": "RB",
+      "college": "Davenport",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'8\"",
+      "weight": "210 lbs",
+      "hometown": "Clinton Twp., Michigan",
+      "honors": [
+        "Harlon-Hill-Nominee 2026"
+      ],
+      "sources": {
+        "dupanthers.com": "https://dupanthers.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/469"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "2.074 Rushing-Yards und 27 Touchdowns in elf Spielen – meiste Rushing-Yards der Division II 2026.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
     },
     {
       "name": "Curtis Allen",
@@ -205,7 +339,106 @@
       "has_detail": true,
       "stats_2025": "2.409 Rushing-Yards, 30 Touchdowns, 8,1 Yards pro Lauf; 100+ Yards in allen 12 Spielen, Saisonbestleistung 369 Yards und 5 Touchdowns gegen Bluefield State",
       "stats_source": "theciaa.com",
-      "pro_note": "Kein Profivertrag belegt; NFL-Rookie-Minicamp-Einladungen von Seahawks und Falcons (April 2026)."
+      "pro_note": "Kein Profivertrag belegt; NFL-Rookie-Minicamp-Einladungen von Seahawks und Falcons (April 2026).",
+      "passport": null
+    },
+    {
+      "name": "Hank Kraft",
+      "position": "RB",
+      "college": "Northern State",
+      "division": "NCAA Division II",
+      "class_year": "Fifth-Year Senior",
+      "height": "5'9\"",
+      "weight": "215 lbs",
+      "hometown": "Timber Lake, South Dakota",
+      "honors": [
+        "Harlon-Hill-Nominee 2026"
+      ],
+      "sources": {
+        "nsuwolves.com": "https://nsuwolves.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "bvmsports.com": "https://bvmsports.com/2026/10/31/hank-kraft-sets-northern-state-rushing-record-in-loss-to-augustana/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "Später Durchbruch im fünften Jahr: 1.845 Rushing-Yards bei 8,3 Yards pro Lauf, dazu der Rushing-Rekord von Northern State für ein einzelnes Spiel.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
+    },
+    {
+      "name": "Hunter Patterson",
+      "position": "RB",
+      "college": "West Liberty",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "205 lbs",
+      "hometown": "Chester, West Virginia",
+      "honors": [
+        "Offensive Player of the Year der Mountain East Conference",
+        "Harlon-Hill-Nominee 2026"
+      ],
+      "sources": {
+        "hilltoppersports.com": "https://hilltoppersports.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/20"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "2.068 Rushing-Yards, 30 Touchdowns und 223 All-Purpose-Yards pro Spiel – Bestwert der Division II 2026.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
+    },
+    {
+      "name": "JayJay Jordan",
+      "position": "RB",
+      "college": "Slippery Rock",
+      "division": "NCAA Division II",
+      "class_year": "Junior",
+      "height": "5'11\"",
+      "weight": "180 lbs",
+      "hometown": "Reading, Pennsylvania",
+      "honors": [
+        "Harlon-Hill-Nominee 2026",
+        "AP First Team All-America",
+        "AFCA Coaches All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+      },
+      "europlayers_url": null,
+      "hudl_url": "https://www.hudl.com/profile/21801399/jayjay-jordan",
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Slippery Rock (Senior) – ab 2027 verfügbar.",
+      "has_detail": true,
+      "stats_2026": "12 Spiele, 216 Läufe, 1.579 Yards, 28 TD; 34 Receptions, 351 Yards, 2 TD; 14 Punt-Returns, 313 Yards, 3 TD",
+      "passport": null
     },
     {
       "name": "Jeffrey Jones",
@@ -234,7 +467,41 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "Nicht im Kader 2026 von New Mexico Highlands – Verbleib offen (Transfer oder Karriereende nicht belegt).",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
+    },
+    {
+      "name": "Christian Kretz",
+      "position": "WR",
+      "college": "Texas A&M-Kingsville",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "182 lbs",
+      "hometown": "Temecula, California",
+      "honors": [
+        "Harlon-Hill-Nominee 2026"
+      ],
+      "sources": {
+        "javelinaathletics.com": "https://javelinaathletics.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "bvmsports.com": "https://bvmsports.com/2026/10/13/christian-kretz-tabbed-d2football-player-of-the-week/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "1.401 Receiving-Yards in elf Spielen, darunter Programmrekorde von 17 Fängen und 305 Yards in einem Spiel.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
     },
     {
       "name": "DeAndre Proctor",
@@ -261,7 +528,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Gage Florence",
@@ -293,7 +561,8 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "105 Receptions für 1.002 Yards und 12 Touchdowns, Saisonhoch 17 Fänge; mit 402 Karriere-Receptions NCAA-Division-II-Rekord",
-      "stats_source": "msumdragons.com"
+      "stats_source": "msumdragons.com",
+      "passport": null
     },
     {
       "name": "Jaylen Himes",
@@ -322,7 +591,41 @@
       "transfer_note": "Zur Saison 2026 an Southern Miss (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Freshman – noch 3 Jahre College-Eligibility, frühestens 2029 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
+    },
+    {
+      "name": "Kellen Reed",
+      "position": "WR",
+      "college": "Grand Valley State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'10\"",
+      "weight": "175 lbs",
+      "hometown": "Holt, Michigan",
+      "honors": [
+        "Harlon-Hill-Nominee 2026"
+      ],
+      "sources": {
+        "gvsulakers.com": "https://gvsulakers.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/752"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "25 Touchdown-Fänge in zwölf Spielen – Bestwert der Division II 2026, dazu 1.422 Receiving-Yards.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
     },
     {
       "name": "Reggie Retzlaff",
@@ -352,7 +655,38 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
+    },
+    {
+      "name": "Shea Ruddy",
+      "position": "WR",
+      "college": "Hillsdale",
+      "division": "NCAA Division II",
+      "class_year": "Junior",
+      "height": "5'11\"",
+      "weight": "185 lbs",
+      "hometown": "Temperance, Michigan",
+      "honors": [
+        "Harlon-Hill-Nominee 2026",
+        "AP Second Team All-America",
+        "D2CCA First Team All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Hillsdale (Senior) – ab 2027 verfügbar.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 57 Receptions, 923 Yards, 8 TD; 42 Läufe, 213 Yards, 3 TD; 15 Kickoff-Returns, 544 Yards, 3 TD",
+      "passport": null
     },
     {
       "name": "TJ Chukwurah",
@@ -382,7 +716,8 @@
       "transfer_note": "Zur Saison 2026 an North Texas (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Redshirt Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Eddie Burgess",
@@ -409,7 +744,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Luke Dehnicke",
@@ -439,7 +775,8 @@
       "transfer_note": "Zur Saison 2026 an Northwestern (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Redshirt Freshman – noch 3 Jahre College-Eligibility, frühestens 2029 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Avery Swinton",
@@ -470,41 +807,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
-    },
-    {
-      "name": "Jake Mitchell",
-      "position": "OT",
-      "college": "Harding",
-      "division": "NCAA Division II",
-      "class_year": "Senior",
-      "height": "6'2\"",
-      "weight": "270 lbs",
-      "hometown": "Greenhill, Alabama",
-      "honors": [
-        "Gene-Upshaw-Finalist 2025",
-        "AP First Team All-America",
-        "D2CCA First Team All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
-        "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025",
-        "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/",
-        "hardingsports.com": "https://hardingsports.com/news/2025/12/12/football-mitchell-earns-runner-up-finish-for-gene-upshaw-award-sets-program-record.aspx"
-      },
-      "europlayers_url": null,
-      "hudl_url": null,
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": null,
-      "availability": "verfuegbar",
-      "eligibility_note": null,
       "has_detail": true,
-      "stats_2025": "Als Left Anchor der Offensive Line, die die Division II mit 450,6 Rushing-Yards pro Spiel anführte und national die wenigsten Sacks sowie die wenigsten Tackles for Loss zuließ; Harding 14-0 bis ins nationale Halbfinale",
-      "stats_source": "hardingsports.com"
+      "passport": null
     },
     {
       "name": "Joe Cooper",
@@ -537,7 +841,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Montriel Lee",
@@ -565,7 +870,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Ryan Buttz",
@@ -594,7 +900,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Ryan Scherecke",
@@ -626,7 +933,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Slade Edwards",
@@ -656,42 +964,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
-    },
-    {
-      "name": "Tim Anderson",
-      "position": "OT",
-      "college": "Ferris State",
-      "division": "NCAA Division II",
-      "class_year": "Senior",
-      "height": "6'6\"",
-      "weight": "305 lbs",
-      "hometown": "Rochester, Michigan",
-      "honors": [
-        "Gene-Upshaw-Award-Gewinner 2025 (bester D2-Lineman)",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
-        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
-        "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025",
-        "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/"
-      },
-      "europlayers_url": null,
-      "hudl_url": null,
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": null,
-      "availability": "verfuegbar",
-      "eligibility_note": null,
       "has_detail": true,
-      "stats_2025": "Als Right Tackle Anker einer Offensive Line, die in 14 Spielen nur 17 Sacks zuließ und die produktivste Offense der Division II blockte",
-      "stats_source": "lancastersportshalloffame.com"
+      "passport": null
     },
     {
       "name": "Will Hart",
@@ -699,9 +973,9 @@
       "college": "Wingate",
       "division": "NCAA Division II",
       "class_year": "Redshirt Junior",
-      "height": null,
-      "weight": null,
-      "hometown": "Indian Trail, N.C",
+      "height": "6'2\"",
+      "weight": "300 lbs",
+      "hometown": "Indian Trail, North Carolina",
       "honors": [
         "Gene-Upshaw-Finalist 2025",
         "AP Second Team All-America",
@@ -711,7 +985,8 @@
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
         "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025",
-        "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/"
+        "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/",
+        "wingatebulldogs.com": "https://wingatebulldogs.com/roster.aspx?rp_id=13901"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -721,7 +996,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Wingate (Graduate Student) – ab 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Clayton Power",
@@ -750,7 +1026,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Ean Rhea",
@@ -778,7 +1055,8 @@
       "transfer_note": "Zur Saison 2026 an Illinois (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Israel Nwokocha",
@@ -806,7 +1084,41 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
+    },
+    {
+      "name": "Jack Hawkinson",
+      "position": "DL",
+      "college": "Minnesota State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'5\"",
+      "weight": "260 lbs",
+      "hometown": "Frankfort, Illinois",
+      "honors": [
+        "Harlon-Hill-Nominee 2026"
+      ],
+      "sources": {
+        "msumavericks.com": "https://msumavericks.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/36"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "11 Sacks und 16 Tackles for Loss in zwölf Spielen, dazu zwei geblockte Kicks – Harlon-Hill-Nominee nach dem Wechsel aus der Big Ten.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
     },
     {
       "name": "Kenyon Garner",
@@ -837,7 +1149,66 @@
       "eligibility_note": "War 2025 Sophomore – noch 2 Jahre College-Eligibility, frühestens 2028 verfügbar.",
       "has_detail": false,
       "stats_2025": "28 Tackles for Loss und 15 Sacks (laut AFCA jeweils NCAA-Bestwert), 55 Tackles davon 39 solo, drei erzwungene Fumbles, zwei Fumble-Recoveries, ein Safety",
-      "stats_source": "afca.com"
+      "stats_source": "afca.com",
+      "passport": null
+    },
+    {
+      "name": "Ricky Freymond",
+      "position": "DL",
+      "college": "Western Colorado",
+      "division": "NCAA Division II",
+      "class_year": "Redshirt Senior",
+      "height": "6'5\"",
+      "weight": "265 lbs",
+      "hometown": "Chino, California",
+      "honors": [
+        "AP Second Team All-America",
+        "AFCA Coaches All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": null,
+      "has_detail": true,
+      "passport": null
+    },
+    {
+      "name": "Tyler King",
+      "position": "DL",
+      "college": "Central Washington",
+      "division": "NCAA Division II",
+      "class_year": "Sophomore",
+      "height": "6'5\"",
+      "weight": "250 lbs",
+      "hometown": "Happy Valley, Oregon",
+      "honors": [
+        "AP Second Team All-America",
+        "AFCA Coaches All-America",
+        "D2CCA Second Team All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
+        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": "Zur Saison 2026 an Montana (FCS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
+      "availability": "gebunden",
+      "eligibility_note": "War 2025 Sophomore – noch 2 Jahre College-Eligibility, frühestens 2028 verfügbar.",
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Michael Shimek",
@@ -873,63 +1244,8 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "17,5 Sacks, 18,5 Tackles for Loss, 55 Tackles (31 solo), drei erzwungene Fumbles, zwei geblockte Kicks; 6,5 Sacks allein in den ersten zwei Spielwochen",
-      "stats_source": "greatmidwestsports.com"
-    },
-    {
-      "name": "Ricky Freymond",
-      "position": "DL",
-      "college": "Western Colorado",
-      "division": "NCAA Division II",
-      "class_year": "Redshirt Senior",
-      "height": "6'5\"",
-      "weight": "265 lbs",
-      "hometown": "Chino, California",
-      "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      },
-      "europlayers_url": null,
-      "hudl_url": null,
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": null,
-      "availability": "verfuegbar",
-      "eligibility_note": null,
-      "has_detail": true
-    },
-    {
-      "name": "Tyler King",
-      "position": "DL",
-      "college": "Central Washington",
-      "division": "NCAA Division II",
-      "class_year": "Sophomore",
-      "height": "6'5\"",
-      "weight": "250 lbs",
-      "hometown": "Happy Valley, Oregon",
-      "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
-        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
-      },
-      "europlayers_url": null,
-      "hudl_url": null,
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": "Zur Saison 2026 an Montana (FCS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
-      "availability": "gebunden",
-      "eligibility_note": "War 2025 Sophomore – noch 2 Jahre College-Eligibility, frühestens 2028 verfügbar.",
-      "has_detail": false
+      "stats_source": "greatmidwestsports.com",
+      "passport": null
     },
     {
       "name": "Brandon Hile",
@@ -958,7 +1274,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Clark Griffin",
@@ -987,7 +1304,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Ja’Kobe Clinton",
@@ -1017,7 +1335,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Landon Boss",
@@ -1049,7 +1368,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Emporia State (Senior) – ab 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "10 Spiele, 85 Tackles, 18,5 TFL, 5,5 Sacks, 2 INT, 3 FF, 3 FR, 3 TD"
+      "stats_2026": "10 Spiele, 85 Tackles, 18,5 TFL, 5,5 Sacks, 2 INT, 3 FF, 3 FR, 3 TD",
+      "passport": null
     },
     {
       "name": "Tristan Exline",
@@ -1079,7 +1399,8 @@
       "transfer_note": "Zur Saison 2026 an Iowa State (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Darnell Stephens",
@@ -1107,7 +1428,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Jordan Rogers",
@@ -1137,7 +1459,124 @@
       "transfer_note": "Zur Saison 2026 an Texas Tech (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
+    },
+    {
+      "name": "Klayten Batten",
+      "position": "DB",
+      "college": "Shepherd (W. Va.)",
+      "division": "NCAA Division II",
+      "class_year": "Graduate",
+      "height": "5'10\"",
+      "weight": "185 lbs",
+      "hometown": "Waldorf, Maryland",
+      "honors": [
+        "AP Second Team All-America",
+        "AFCA Coaches All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": null,
+      "has_detail": true,
+      "passport": null
+    },
+    {
+      "name": "Marvelous Owens",
+      "position": "DB",
+      "college": "Northeastern State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "195 lbs",
+      "hometown": "Chico, California",
+      "honors": [
+        "AP First Team All-America",
+        "D2CCA First Team All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+      },
+      "europlayers_url": null,
+      "hudl_url": "https://www.hudl.com/profile/8257796/marvelous-owens",
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "gebunden",
+      "eligibility_note": "Spielt 2026 noch für Northeastern State (Senior) – frühestens 2027 verfügbar.",
+      "has_detail": true,
+      "stats_2026": "10 Spiele, 35 Tackles, 3 INT, 10 abgewehrte Pässe, 1 FF, 2 TD",
+      "passport": null
+    },
+    {
+      "name": "Rance Conner",
+      "position": "DB",
+      "college": "Valdosta State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "190 lbs",
+      "hometown": "Miami",
+      "honors": [
+        "AP Second Team All-America",
+        "AFCA Coaches All-America",
+        "D2CCA Second Team All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
+        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": null,
+      "has_detail": true,
+      "passport": null
+    },
+    {
+      "name": "Xavier Walton",
+      "position": "DB",
+      "college": "Angelo State",
+      "division": "NCAA Division II",
+      "class_year": "Junior",
+      "height": "5'10\"",
+      "weight": "200 lbs",
+      "hometown": "San Antonio",
+      "honors": [
+        "AP Second Team All-America",
+        "AFCA Coaches All-America"
+      ],
+      "sources": {
+        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
+        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": "Zur Saison 2026 an UTSA (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
+      "availability": "gebunden",
+      "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Justin Payoute",
@@ -1171,119 +1610,8 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "9 Interceptions – Bestwert aller College-Divisionen –, 72 Tackles (35 solo), 4 Tackles for Loss, zwei Defensiv-Touchdowns; in den Playoffs je zwei Interceptions gegen Minnesota State und Newberry",
-      "stats_source": "gliac.org"
-    },
-    {
-      "name": "Klayten Batten",
-      "position": "DB",
-      "college": "Shepherd (W. Va.)",
-      "division": "NCAA Division II",
-      "class_year": "Graduate",
-      "height": "5'10\"",
-      "weight": "185 lbs",
-      "hometown": "Waldorf, Maryland",
-      "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      },
-      "europlayers_url": null,
-      "hudl_url": null,
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": null,
-      "availability": "verfuegbar",
-      "eligibility_note": null,
-      "has_detail": true
-    },
-    {
-      "name": "Marvelous Owens",
-      "position": "DB",
-      "college": "Northeastern State",
-      "division": "NCAA Division II",
-      "class_year": "Senior",
-      "height": "5'11\"",
-      "weight": "195 lbs",
-      "hometown": "Chico, California",
-      "honors": [
-        "AP First Team All-America",
-        "D2CCA First Team All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
-      },
-      "europlayers_url": null,
-      "hudl_url": "https://www.hudl.com/profile/8257796/marvelous-owens",
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Northeastern State (Senior) – frühestens 2027 verfügbar.",
-      "has_detail": true,
-      "stats_2026": "10 Spiele, 35 Tackles, 3 INT, 10 abgewehrte Pässe, 1 FF, 2 TD"
-    },
-    {
-      "name": "Rance Conner",
-      "position": "DB",
-      "college": "Valdosta State",
-      "division": "NCAA Division II",
-      "class_year": "Senior",
-      "height": "5'11\"",
-      "weight": "190 lbs",
-      "hometown": "Miami",
-      "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
-        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
-      },
-      "europlayers_url": null,
-      "hudl_url": null,
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": null,
-      "availability": "verfuegbar",
-      "eligibility_note": null,
-      "has_detail": true
-    },
-    {
-      "name": "Xavier Walton",
-      "position": "DB",
-      "college": "Angelo State",
-      "division": "NCAA Division II",
-      "class_year": "Junior",
-      "height": "5'10\"",
-      "weight": "200 lbs",
-      "hometown": "San Antonio",
-      "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      },
-      "europlayers_url": null,
-      "hudl_url": null,
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": "Zur Saison 2026 an UTSA (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
-      "availability": "gebunden",
-      "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "stats_source": "gliac.org",
+      "passport": null
     },
     {
       "name": "Elijah Guyton",
@@ -1311,7 +1639,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei West Alabama (Redshirt Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, FG 7/13, PAT 24/28, längstes FG 44 Yards"
+      "stats_2026": "10 Spiele, FG 7/13, PAT 24/28, längstes FG 44 Yards",
+      "passport": null
     },
     {
       "name": "Manaki Watanabe",
@@ -1341,7 +1670,8 @@
       "transfer_note": "Zur Saison 2026 an Fresno State (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Redshirt Freshman – noch 3 Jahre College-Eligibility, frühestens 2029 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Brodie Eisenbraun",
@@ -1371,7 +1701,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Deontae Williams",
@@ -1400,7 +1731,8 @@
       "transfer_note": "Zur Saison 2026 an Delaware State (FCS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Sophomore – noch 2 Jahre College-Eligibility, frühestens 2028 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Tye Roberson",
@@ -1429,25 +1761,30 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 noch für Lenoir-Rhyne (Redshirt Senior) – frühestens 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "11 Spiele, 20 Kickoff-Returns für 495 Yards, 7 Punt-Returns für 71 Yards, 1 Receiving-TD"
+      "stats_2026": "11 Spiele, 20 Kickoff-Returns für 495 Yards, 7 Punt-Returns für 71 Yards, 1 Receiving-TD",
+      "passport": null
     },
     {
-      "name": "Drew Nash",
-      "position": "QB",
-      "college": "Western Colorado",
+      "name": "Jake Mitchell",
+      "position": "OT",
+      "college": "Harding",
       "division": "NCAA Division II",
-      "class_year": "Redshirt Senior",
+      "class_year": "Senior",
       "height": "6'2\"",
-      "weight": "215 lbs",
-      "hometown": "Torrance, California",
+      "weight": "270 lbs",
+      "hometown": "Greenhill, Alabama",
       "honors": [
-        "Harlon-Hill-Finalist 2025",
-        "AP Second Team All-America"
+        "Gene-Upshaw-Finalist 2025",
+        "AP First Team All-America",
+        "D2CCA First Team All-America"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "greatamericanconference.com": "https://greatamericanconference.com/news/2025/12/3/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
-        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025"
+        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025",
+        "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/",
+        "hardingsports.com": "https://hardingsports.com/news/2025/12/12/football-mitchell-earns-runner-up-finish-for-gene-upshaw-award-sets-program-record.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1458,55 +1795,32 @@
       "availability": "verfuegbar",
       "eligibility_note": null,
       "has_detail": true,
-      "pro_note": "2026 Assistant Coach (Tight Ends) bei Western Colorado; seit 09/2025 auf der CFL-Verhandlungsliste der Toronto Argonauts. Als Spieler frei."
+      "stats_2025": "Als Left Anchor der Offensive Line, die die Division II mit 450,6 Rushing-Yards pro Spiel anführte und national die wenigsten Sacks sowie die wenigsten Tackles for Loss zuließ; Harding 14-0 bis ins nationale Halbfinale",
+      "stats_source": "hardingsports.com",
+      "passport": null
     },
     {
-      "name": "JayJay Jordan",
-      "position": "RB",
-      "college": "Slippery Rock",
+      "name": "Tim Anderson",
+      "position": "OT",
+      "college": "Ferris State",
       "division": "NCAA Division II",
-      "class_year": "Junior",
-      "height": "5'11\"",
-      "weight": "180 lbs",
-      "hometown": "Reading, Pennsylvania",
+      "class_year": "Senior",
+      "height": "6'6\"",
+      "weight": "305 lbs",
+      "hometown": "Rochester, Michigan",
       "honors": [
-        "Harlon-Hill-Nominee 2026",
+        "Gene-Upshaw-Award-Gewinner 2025 (bester D2-Lineman)",
         "AP First Team All-America",
-        "AFCA Coaches All-America"
-      ],
-      "sources": {
-        "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
-      },
-      "europlayers_url": null,
-      "hudl_url": "https://www.hudl.com/profile/21801399/jayjay-jordan",
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": null,
-      "availability": "verfuegbar",
-      "eligibility_note": "Abschlusssaison 2026 bei Slippery Rock (Senior) – ab 2027 verfügbar.",
-      "has_detail": true,
-      "stats_2026": "12 Spiele, 216 Läufe, 1.579 Yards, 28 TD; 34 Receptions, 351 Yards, 2 TD; 14 Punt-Returns, 313 Yards, 3 TD"
-    },
-    {
-      "name": "Shea Ruddy",
-      "position": "WR",
-      "college": "Hillsdale",
-      "division": "NCAA Division II",
-      "class_year": "Junior",
-      "height": "5'11\"",
-      "weight": "185 lbs",
-      "hometown": "Temperance, Michigan",
-      "honors": [
-        "Harlon-Hill-Nominee 2026",
-        "AP Second Team All-America",
+        "AFCA Coaches All-America",
         "D2CCA First Team All-America"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
+        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
+        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025",
+        "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1515,9 +1829,11 @@
       "europe_note": null,
       "transfer_note": null,
       "availability": "verfuegbar",
-      "eligibility_note": "Abschlusssaison 2026 bei Hillsdale (Senior) – ab 2027 verfügbar.",
-      "has_detail": false,
-      "stats_2026": "11 Spiele, 57 Receptions, 923 Yards, 8 TD; 42 Läufe, 213 Yards, 3 TD; 15 Kickoff-Returns, 544 Yards, 3 TD"
+      "eligibility_note": null,
+      "has_detail": true,
+      "stats_2025": "Als Right Tackle Anker einer Offensive Line, die in 14 Spielen nur 17 Sacks zuließ und die produktivste Offense der Division II blockte",
+      "stats_source": "lancastersportshalloffame.com",
+      "passport": null
     },
     {
       "name": "Bay Harvey",
@@ -1525,8 +1841,8 @@
       "college": "Johns Hopkins",
       "division": "NCAA Division III",
       "class_year": "Graduate",
-      "height": null,
-      "weight": null,
+      "height": "6'2\"",
+      "weight": "215 lbs",
       "hometown": "Lenk, Switzerland",
       "honors": [
         "Gagliardi-Finalist 2025",
@@ -1538,7 +1854,8 @@
         "d3football.com": "https://www.d3football.com/notables/2026/01/blaha-wins-gagliardi-trophy",
         "gojohnnies.com": "https://gojohnnies.com/news/2025/12/18/the-gagliardi-trophy-2025-gagliardi-trophy-presented-by-stearns-bank-finalists-announced.aspx",
         "americanfootballinternational.com": "https://www.americanfootballinternational.com/quarterback-head-to-head-rocky-lombardi-vs-bay-harvey-in-the-2026-german-bowl/",
-        "gfl.info": "https://gfl.info/dresden-monarchs-gewinnen-gfl-bowl-2026/"
+        "gfl.info": "https://gfl.info/dresden-monarchs-gewinnen-gfl-bowl-2026/",
+        "hopkinssports.com": "https://hopkinssports.com/roster.aspx?rp_id=20331"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1550,7 +1867,13 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "3.304 Passing-Yards und 33 Touchdowns, dazu 696 Rushing-Yards und 14 Lauf-Touchdowns; Karriere 7.822 Yards, 81 Touchdowns bei 13 Interceptions, 26:3 als Starter",
-      "stats_source": "americanfootballinternational.com"
+      "stats_source": "americanfootballinternational.com",
+      "passport": {
+        "status": "europaeisch",
+        "label": "Schweizer Pass – keine A-Kennzeichnung",
+        "note": "Schweizer Staatsbürger (American Football International nennt ihn „Swiss quarterback“, er spielt außerdem für die Schweizer Flag-Football-Nationalmannschaft und gewann mit den Thun Tigers den U19-Titel). Die Schweiz ist ein mit der EU assoziierter Staat in Europa, Harvey ist nach § 68 BSO also kein Ausländer und belegt keinen der zehn A-Pässe.",
+        "source": "https://www.americanfootballinternational.com/potsdam-royals-sign-swiss-quarterback-bay-harvey-for-stretch-run/"
+      }
     },
     {
       "name": "Garret Wilson",
@@ -1558,8 +1881,8 @@
       "college": "North Central (Ill.)",
       "division": "NCAA Division III",
       "class_year": "Sophomore",
-      "height": null,
-      "weight": null,
+      "height": "6'3\"",
+      "weight": "219 lbs",
       "hometown": "Edmond, Oklahoma",
       "honors": [
         "AP Second Team All-America",
@@ -1567,7 +1890,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=18201"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1578,7 +1902,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Junior bei North Central (Ill.) – weiter gebunden, frühestens 2028 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 181/271 Pässe, 2.377 Yards, 21 TD, 6 INT; 286 Rushing-Yards"
+      "stats_2026": "10 Spiele, 181/271 Pässe, 2.377 Yards, 21 TD, 6 INT; 286 Rushing-Yards",
+      "passport": null
     },
     {
       "name": "Jack Curtis",
@@ -1587,7 +1912,7 @@
       "division": "NCAA Division III",
       "class_year": "Senior",
       "height": "6'4\"",
-      "weight": null,
+      "weight": "205 lbs",
       "hometown": "Charlotte, North Carolina",
       "honors": [
         "Gagliardi-Finalist 2025"
@@ -1595,7 +1920,8 @@
       "sources": {
         "gojohnnies.com": "https://gojohnnies.com/news/2025/12/18/the-gagliardi-trophy-2025-gagliardi-trophy-presented-by-stearns-bank-finalists-announced.aspx",
         "d3football.com": "https://www.d3football.com/notables/2026/01/blaha-wins-gagliardi-trophy",
-        "miacathletics.com": "https://miacathletics.com/news/2025/12/19/football-curtis-rundell-named-finalists-for-gagliardi-trophy.aspx"
+        "miacathletics.com": "https://miacathletics.com/news/2025/12/19/football-curtis-rundell-named-finalists-for-gagliardi-trophy.aspx",
+        "athletics.carleton.edu": "https://athletics.carleton.edu/roster.aspx?rp_id=3286"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1607,7 +1933,8 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "284 von 392 Pässen für 3.120 Yards und 29 Touchdowns, 72,45 Prozent Completions, 312 Yards pro Spiel; MIAC-Rekord mit 254 Completions",
-      "stats_source": "miacathletics.com"
+      "stats_source": "miacathletics.com",
+      "passport": null
     },
     {
       "name": "Kaleb Blaha",
@@ -1642,7 +1969,39 @@
       "has_detail": true,
       "stats_2025": "4.680 Passing-Yards (Division-III-Rekord) und 5.770 Offense-Yards in der Abschlusssaison; Karriere: 11.004 Passing-Yards und 92 Touchdowns",
       "stats_source": "d3football.com",
-      "pro_note": "Kein Profivertrag belegt. CFL-Verhandlungsliste Winnipeg Blue Bombers (12.02.2026), Tryout beim Rookie-Minicamp der New Orleans Saints (April 2026)."
+      "pro_note": "Kein Profivertrag belegt. CFL-Verhandlungsliste Winnipeg Blue Bombers (12.02.2026), Tryout beim Rookie-Minicamp der New Orleans Saints (April 2026).",
+      "passport": null
+    },
+    {
+      "name": "Trey Feeney",
+      "position": "QB",
+      "college": "Saint John's (Minn.)",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "205 lbs",
+      "hometown": "Moorhead, Minnesota",
+      "honors": [],
+      "sources": {
+        "gojohnnies.com": "https://gojohnnies.com/sports/football/stats/2026",
+        "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/453",
+        "d3football.com": "https://d3football.com/columns/features/2025/st-johns-settles-on-a-quarterback"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "4.054 Passing-Yards und 48 Touchdown-Pässe in zehn Spielen – Bestwerte der Division III 2026, bei 79,5 Prozent angekommenen Bällen.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
     },
     {
       "name": "Eddie Williams",
@@ -1671,7 +2030,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Isaiah Simmons",
@@ -1701,7 +2061,8 @@
       "transfer_note": "Zur Saison 2026 an Marist (FCS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Montie Quinn",
@@ -1735,7 +2096,8 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "2.446 Rushing-Yards und 27 Touchdowns bei 10,07 Yards pro Lauf; NCAA-Rekord von 522 Yards in einem Spiel, sieben Partien mit über 200 Yards",
-      "stats_source": "afca.com"
+      "stats_source": "afca.com",
+      "passport": null
     },
     {
       "name": "Nahjiir Seagraves",
@@ -1762,7 +2124,39 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
+    },
+    {
+      "name": "Nate Wrublik",
+      "position": "RB",
+      "college": "Monmouth (Ill.)",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'10\"",
+      "weight": "215 lbs",
+      "hometown": "Lemont, Illinois",
+      "honors": [],
+      "sources": {
+        "monmouthscots.com": "https://monmouthscots.com/sports/football/stats/2026",
+        "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/469",
+        "midwestconference.org": "https://midwestconference.org/awards.aspx?aow=2208"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2025": null,
+      "stats_source": null,
+      "stats_2026": "1.852 Rushing-Yards und 21 Touchdowns in elf Spielen – meiste Rushing-Yards der Division III 2026.",
+      "pro_note": null,
+      "passport": null,
+      "from_detail": true
     },
     {
       "name": "Albert Rundell",
@@ -1798,7 +2192,8 @@
       "has_detail": true,
       "stats_2025": "122 Fänge für 1.587 Yards und 22 Touchdowns – die meisten Receiving-Yards aller College-Ebenen 2025; MIAC-Rekord von 21 Receptions in einem Spiel",
       "stats_source": "athletics.bethel.edu",
-      "stats_2026": "8 Spiele, 68 Receptions, 599 Yards, 4 TD (2025: 122 / 1.587 / 22)"
+      "stats_2026": "8 Spiele, 68 Receptions, 599 Yards, 4 TD (2025: 122 / 1.587 / 22)",
+      "passport": null
     },
     {
       "name": "Cole Crotty",
@@ -1806,8 +2201,8 @@
       "college": "Johns Hopkins",
       "division": "NCAA Division III",
       "class_year": "Junior",
-      "height": null,
-      "weight": null,
+      "height": "6'1\"",
+      "weight": "185 lbs",
       "hometown": "Hermosa Beach, California",
       "honors": [
         "AP Third Team All-America",
@@ -1815,7 +2210,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "hopkinssports.com": "https://hopkinssports.com/roster.aspx?rp_id=20323"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19388566/cole-crotty",
@@ -1826,7 +2222,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Johns Hopkins (Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "nur 1 Spiel in der Statistik (5 Receptions, 101 Yards, 2 TD) – Ausfallgrund nicht belegt"
+      "stats_2026": "nur 1 Spiel in der Statistik (5 Receptions, 101 Yards, 2 TD) – Ausfallgrund nicht belegt",
+      "passport": null
     },
     {
       "name": "Dylan Wheeler",
@@ -1834,8 +2231,8 @@
       "college": "St. John’s",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "6'2\"",
+      "weight": "195 lbs",
       "hometown": "St. Paul, Minnesota",
       "honors": [
         "AP Third Team All-America",
@@ -1843,7 +2240,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "gojohnnies.com": "https://gojohnnies.com/roster.aspx?rp_id=16923"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1853,7 +2251,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Eli Aston",
@@ -1883,7 +2282,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Redshirt Junior bei Mount St. Joseph – weiter gebunden, frühestens 2028 verfügbar.",
       "has_detail": false,
-      "stats_2026": "11 Spiele, 58 Receptions, 1.400 Yards (24,1 Schnitt), 18 TD; je ein Punt- und Kickoff-Return-TD"
+      "stats_2026": "11 Spiele, 58 Receptions, 1.400 Yards (24,1 Schnitt), 18 TD; je ein Punt- und Kickoff-Return-TD",
+      "passport": null
     },
     {
       "name": "Gary Lewis",
@@ -1910,7 +2310,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Robby Ballentine",
@@ -1940,7 +2341,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Thomas Skokna",
@@ -1970,7 +2372,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Tyren Montgomery",
@@ -1999,7 +2402,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Joey Gendreau",
@@ -2018,7 +2422,8 @@
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "europlayers.com": "https://www.europlayers.com/Profile/103355/joey-gendreau"
       },
       "europlayers_url": "https://www.europlayers.com/Profile/103355/joey-gendreau",
       "hudl_url": null,
@@ -2028,7 +2433,13 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": {
+        "status": "a-kennzeichnung",
+        "label": "US-Pass – belegt einen A-Platz",
+        "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
+        "source": "https://www.europlayers.com/Profile/103355/joey-gendreau"
+      }
     },
     {
       "name": "Logan Frederick",
@@ -2045,7 +2456,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "uticapioneers.com": "https://uticapioneers.com/roster.aspx?rp_id=16899"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19234973/logan-frederick",
@@ -2056,7 +2468,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 noch für Utica (Graduate Student) – frühestens 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "10 Spiele, 70 Receptions, 731 Yards, 8 TD"
+      "stats_2026": "10 Spiele, 70 Receptions, 731 Yards, 8 TD",
+      "passport": null
     },
     {
       "name": "Reed Breckheimer",
@@ -2084,7 +2497,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Caleb Bayer",
@@ -2114,7 +2528,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Chris Clarke",
@@ -2141,7 +2556,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Cortez Jones",
@@ -2149,8 +2565,8 @@
       "college": "North Central (Ill.)",
       "division": "NCAA Division III",
       "class_year": "Junior",
-      "height": null,
-      "weight": null,
+      "height": "6'2\"",
+      "weight": "296 lbs",
       "hometown": "Lansing, Illinois",
       "honors": [
         "AP First Team All-America",
@@ -2159,7 +2575,8 @@
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=18117"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2169,7 +2586,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei North Central (Ill.) (Senior) – ab 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Dain Walter",
@@ -2198,7 +2616,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Dave Casas",
@@ -2225,7 +2644,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Giovanni Kennedy",
@@ -2255,7 +2675,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Hayden Philpot",
@@ -2284,7 +2705,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Luke Schumacher",
@@ -2311,7 +2733,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Michael Nwosu",
@@ -2339,7 +2762,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Quentin Lehman",
@@ -2367,7 +2791,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Ohio Northern (Senior) – ab 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Quinn Sholar",
@@ -2377,14 +2802,15 @@
       "class_year": "Senior",
       "height": null,
       "weight": null,
-      "hometown": "Indianapolis",
+      "hometown": "Indianapolis, Indiana",
       "honors": [
         "AP Second Team All-America",
         "D3football.com Fourth team All-America"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "sports.wabash.edu": "https://sports.wabash.edu/roster.aspx?rp_id=10088"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2394,7 +2820,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Reed Richards",
@@ -2421,7 +2848,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "Nicht im Kader 2026 von Berry – Verbleib offen (Transfer oder Karriereende nicht belegt).",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Dominick Williams",
@@ -2448,7 +2876,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Galen Limantour",
@@ -2456,8 +2885,8 @@
       "college": "Susquehanna",
       "division": "NCAA Division III",
       "class_year": "Junior",
-      "height": null,
-      "weight": null,
+      "height": "6'4\"",
+      "weight": "225 lbs",
       "hometown": "Durham, Pennsylvania",
       "honors": [
         "AP Second Team All-America",
@@ -2465,7 +2894,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "suriverhawks.com": "https://suriverhawks.com/roster.aspx?rp_id=12280"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19514260/galen-limantour",
@@ -2475,7 +2905,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "John Sullivan",
@@ -2507,7 +2938,8 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "22 Tackles for Loss (94 Yards), 8 Sacks, 73 Tackles, 21 Quarterback-Hurries und 8 abgewehrte Pässe; Vereinsrekord bei den Tackles for Loss",
-      "stats_source": "northcentralcardinals.com"
+      "stats_source": "northcentralcardinals.com",
+      "passport": null
     },
     {
       "name": "JP Chaney",
@@ -2535,7 +2967,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Aurora (Senior) – ab 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "11 Spiele, 56 Tackles, 23 TFL, 12,5 Sacks (NCAA-Statistik: 11,5), 5 FF, 5 FR, 2 TD"
+      "stats_2026": "11 Spiele, 56 Tackles, 23 TFL, 12,5 Sacks (NCAA-Statistik: 11,5), 5 FF, 5 FR, 2 TD",
+      "passport": null
     },
     {
       "name": "Kaleb Brown",
@@ -2563,7 +2996,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Liam Danitz",
@@ -2590,7 +3024,8 @@
       "transfer_note": "Zur Saison 2026 an Wisconsin (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Michael Clark",
@@ -2618,7 +3053,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Peter Johanik",
@@ -2647,7 +3083,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Phil Conant",
@@ -2655,16 +3092,17 @@
       "college": "Bethel (MN)",
       "division": "NCAA Division III",
       "class_year": "Junior",
-      "height": null,
-      "weight": null,
-      "hometown": "St. Francis, Minn",
+      "height": "6'1\"",
+      "weight": "230 lbs",
+      "hometown": "Saint Francis, Minnesota",
       "honors": [
         "AP Third Team All-America",
         "D3football.com Second team All-America"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "athletics.bethel.edu": "https://athletics.bethel.edu/roster.aspx?rp_id=16578"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19726423/phil-conant",
@@ -2675,7 +3113,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Bethel (MN) (Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 29 Tackles, 8 TFL, 1,5 Sacks"
+      "stats_2026": "10 Spiele, 29 Tackles, 8 TFL, 1,5 Sacks",
+      "passport": null
     },
     {
       "name": "Tyler Sordillo",
@@ -2703,7 +3142,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Springfield (Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 43 Tackles, 9 TFL, 6 Sacks, 8 QB-Hurries"
+      "stats_2026": "10 Spiele, 43 Tackles, 9 TFL, 6 Sacks, 8 QB-Hurries",
+      "passport": null
     },
     {
       "name": "Zach Frank",
@@ -2733,7 +3173,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Aden Wiser",
@@ -2763,7 +3204,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Brian Wall",
@@ -2791,7 +3233,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Junior bei Hanover – weiter gebunden, frühestens 2028 verfügbar.",
       "has_detail": false,
-      "stats_2026": "11 Spiele, 56 Tackles, 9 abgewehrte Pässe"
+      "stats_2026": "11 Spiele, 56 Tackles, 9 abgewehrte Pässe",
+      "passport": null
     },
     {
       "name": "Caleb Brubaker",
@@ -2808,7 +3251,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "athletics.gcc.edu": "https://athletics.gcc.edu/roster.aspx?rp_id=12635"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2818,7 +3262,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Daniel Eliasek",
@@ -2846,7 +3291,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Gage Timm",
@@ -2877,7 +3323,8 @@
       "availability": "verfuegbar",
       "eligibility_note": null,
       "has_detail": true,
-      "pro_note": "2026 Linebackers Coach bei UW-River Falls – College-Laufbahn beendet, als Spieler frei."
+      "pro_note": "2026 Linebackers Coach bei UW-River Falls – College-Laufbahn beendet, als Spieler frei.",
+      "passport": null
     },
     {
       "name": "Kaiden Roden",
@@ -2885,8 +3332,8 @@
       "college": "Hardin-Simmons",
       "division": "NCAA Division III",
       "class_year": "Junior",
-      "height": null,
-      "weight": null,
+      "height": "6'0\"",
+      "weight": "225 lbs",
       "hometown": "Quinlan, Texas",
       "honors": [
         "AP Second Team All-America",
@@ -2894,7 +3341,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=8443"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/8595224/kaiden-roden",
@@ -2905,7 +3353,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Hardin-Simmons (Graduate Student) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 83 Tackles, 12 TFL, 6,5 Sacks, 2 FF"
+      "stats_2026": "10 Spiele, 83 Tackles, 12 TFL, 6,5 Sacks, 2 FF",
+      "passport": null
     },
     {
       "name": "Keenan Tyler",
@@ -2935,34 +3384,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
-    },
-    {
-      "name": "Grant Henderson",
-      "position": "DB",
-      "college": "Maryville",
-      "division": "NCAA Division III",
-      "class_year": "Senior",
-      "height": "5'8\"",
-      "weight": "165 lbs",
-      "hometown": "Miami, Fla",
-      "honors": [
-        "AFCA Coaches All-America",
-        "D3football.com Fourth team All-America"
-      ],
-      "sources": {
-        "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      },
-      "europlayers_url": null,
-      "hudl_url": null,
-      "instagram": null,
-      "nfl_note": null,
-      "europe_note": null,
-      "transfer_note": null,
-      "availability": "verfuegbar",
-      "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Carson Bourdo",
@@ -2970,8 +3393,8 @@
       "college": "Johns Hopkins",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "5'11\"",
+      "weight": "195 lbs",
       "hometown": "Traverse City, Michigan",
       "honors": [
         "AP First Team All-America",
@@ -2980,7 +3403,8 @@
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "hopkinssports.com": "https://hopkinssports.com/roster.aspx?rp_id=20321"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2990,7 +3414,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Colin Kaufmann",
@@ -2998,8 +3423,8 @@
       "college": "Baldwin Wallace",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "5'10\"",
+      "weight": "180 lbs",
       "hometown": "Avon, Ohio",
       "honors": [
         "AP Third Team All-America",
@@ -3007,7 +3432,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "bwyellowjackets.com": "https://bwyellowjackets.com/roster.aspx?rp_id=11631"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3017,7 +3443,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Devin Williams",
@@ -3047,7 +3474,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Dylan Connors",
@@ -3075,7 +3503,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Ethan Burrows",
@@ -3107,7 +3536,8 @@
       "has_detail": true,
       "stats_2025": "8 Interceptions – 0,80 pro Spiel und damit Bestwert der Division III –, 46 Tackles (31 solo), 6,5 Tackles for Loss, fünf abgewehrte Pässe",
       "stats_source": "afca.com",
-      "stats_2026": "10 Spiele, 55 Tackles, 4 INT, 5 abgewehrte Pässe"
+      "stats_2026": "10 Spiele, 55 Tackles, 4 INT, 5 abgewehrte Pässe",
+      "passport": null
     },
     {
       "name": "Gavin Smith",
@@ -3135,7 +3565,36 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
+    },
+    {
+      "name": "Grant Henderson",
+      "position": "DB",
+      "college": "Maryville",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'8\"",
+      "weight": "165 lbs",
+      "hometown": "Miami, Fla",
+      "honors": [
+        "AFCA Coaches All-America",
+        "D3football.com Fourth team All-America"
+      ],
+      "sources": {
+        "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": null,
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Joe Spirra",
@@ -3143,8 +3602,8 @@
       "college": "Ithaca",
       "division": "NCAA Division III",
       "class_year": "Sophomore",
-      "height": null,
-      "weight": null,
+      "height": "6'2\"",
+      "weight": "225 lbs",
       "hometown": "Bridgewater, New Jersey",
       "honors": [
         "AP Second Team All-America",
@@ -3152,7 +3611,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "athletics.ithaca.edu": "https://athletics.ithaca.edu/roster.aspx?rp_id=24260"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/22502417/joe-spirra",
@@ -3163,7 +3623,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Junior bei Ithaca – weiter gebunden, frühestens 2028 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 78 Tackles, 3 TFL, 1 Sack"
+      "stats_2026": "10 Spiele, 78 Tackles, 3 TFL, 1 Sack",
+      "passport": null
     },
     {
       "name": "Kosta Thrasivoulou",
@@ -3171,8 +3632,8 @@
       "college": "Mount Union",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "5'9\"",
+      "weight": "155 lbs",
       "hometown": "North Ridgeville, Ohio",
       "honors": [
         "AP Second Team All-America",
@@ -3180,7 +3641,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "athletics.mountunion.edu": "https://athletics.mountunion.edu/roster.aspx?rp_id=13510"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/26065978/kosta-thrasivoulou",
@@ -3190,7 +3652,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Nazair Jean-Lubin",
@@ -3207,7 +3670,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "cortlandreddragons.com": "https://www.cortlandreddragons.com/roster.aspx?rp_id=15256"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19563632/nazair-jean-lubin",
@@ -3218,7 +3682,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Cortland (Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 23 Tackles, 3 INT, 7 abgewehrte Pässe, 1 TD"
+      "stats_2026": "10 Spiele, 23 Tackles, 3 INT, 7 abgewehrte Pässe, 1 TD",
+      "passport": null
     },
     {
       "name": "Rahmareon Roby",
@@ -3226,8 +3691,8 @@
       "college": "North Central (Ill.)",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "5'11\"",
+      "weight": "190 lbs",
       "hometown": "Lena, Illinois",
       "honors": [
         "AP First Team All-America",
@@ -3236,7 +3701,9 @@
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=18146",
+        "europlayers.com": "https://www.europlayers.com/Profile/104332/rahmareon-roby"
       },
       "europlayers_url": "https://www.europlayers.com/Profile/104332/rahmareon-roby",
       "hudl_url": null,
@@ -3246,7 +3713,13 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": {
+        "status": "a-kennzeichnung",
+        "label": "US-Pass – belegt einen A-Platz",
+        "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
+        "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby"
+      }
     },
     {
       "name": "Aidan Ellison",
@@ -3275,7 +3748,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Dominic Bourgeois",
@@ -3305,7 +3779,8 @@
       "transfer_note": "Zur Saison 2026 an Middle Tennessee (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Michael Stack",
@@ -3313,8 +3788,8 @@
       "college": "UW-La Crosse",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "6'3\"",
+      "weight": "195 lbs",
       "hometown": "Oshkosh, Wisconsin",
       "honors": [
         "AP Third Team All-America",
@@ -3322,7 +3797,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "uwlathletics.com": "https://uwlathletics.com/roster.aspx?rp_id=11466"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3332,7 +3808,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Chase Lanham",
@@ -3348,7 +3825,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "southwesternpirates.com": "https://southwesternpirates.com/roster.aspx?rp_id=7731"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3358,7 +3836,8 @@
       "transfer_note": "Zur Saison 2026 an Tennessee Tech (FCS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Freshman – noch 3 Jahre College-Eligibility, frühestens 2029 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Tanner Philpott",
@@ -3385,7 +3864,8 @@
       "transfer_note": "Zur Saison 2026 an Iowa (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Sophomore – noch 2 Jahre College-Eligibility, frühestens 2028 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Vicente Lyon",
@@ -3393,8 +3873,8 @@
       "college": "Hobart",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "6'4\"",
+      "weight": "210 lbs",
       "hometown": "Yorktown Heights, New York",
       "honors": [
         "AP Second Team All-America",
@@ -3402,7 +3882,8 @@
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "hwsathletics.com": "https://hwsathletics.com/roster.aspx?rp_id=23668"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17943363/vicente-lyon",
@@ -3413,7 +3894,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 noch für Hobart (Graduate Student) – frühestens 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "25 Punts, 41,2 Yards Schnitt, 11 innerhalb der 20"
+      "stats_2026": "25 Punts, 41,2 Yards Schnitt, 11 innerhalb der 20",
+      "passport": null
     },
     {
       "name": "PJ Pollock",
@@ -3421,15 +3903,16 @@
       "college": "Susquehanna",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "6'2\"",
+      "weight": "230 lbs",
       "hometown": "Holidaysburg, Pennsylvania",
       "honors": [
         "AP First Team All-America"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "suriverhawks.com": "https://suriverhawks.com/roster.aspx?rp_id=12305"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3439,7 +3922,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "B.J. Stewart",
@@ -3470,7 +3954,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 noch für Mary Hardin-Baylor (Senior (Kader schreibt BJ Stewart)) – frühestens 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "10 Spiele, 48 Receptions, 672 Yards, 10 TD; 12 Kickoff-Returns für 418 Yards (2 TD), 15 Punt-Returns für 192 Yards (1 TD)"
+      "stats_2026": "10 Spiele, 48 Receptions, 672 Yards, 10 TD; 12 Kickoff-Returns für 418 Yards (2 TD), 15 Punt-Returns für 192 Yards (1 TD)",
+      "passport": null
     },
     {
       "name": "Jackson Waring",
@@ -3497,7 +3982,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Zach Chevalier",
@@ -3525,7 +4011,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Davontaye Saunders",
@@ -3554,7 +4041,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Lindsey Wilson (Ky.) (Senior) – ab 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "11 Spiele, 185 Läufe, 1.566 Yards (8,5 Schnitt), 26 TD; 17 Receptions, 168 Yards, 3 TD"
+      "stats_2026": "11 Spiele, 185 Läufe, 1.566 Yards (8,5 Schnitt), 26 TD; 17 Receptions, 168 Yards, 3 TD",
+      "passport": null
     },
     {
       "name": "Destynd Loring",
@@ -3585,7 +4073,8 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "1.949 Rushing-Yards und 30 Touchdowns, beides NAIA-Bestwert und Vereinsrekord; mit 3.939 Karriere-Yards bester Läufer der Programmgeschichte",
-      "stats_source": "afca.com"
+      "stats_source": "afca.com",
+      "passport": null
     },
     {
       "name": "Keagan La Belle",
@@ -3612,7 +4101,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Drew Sellon",
@@ -3640,7 +4130,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Morningside (Iowa) (im Kader 2026) – ab 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Eli Nourse",
@@ -3668,7 +4159,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Montana Western (Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "9 Spiele, 71 Receptions, 1.060 Yards, 10 TD"
+      "stats_2026": "9 Spiele, 71 Receptions, 1.060 Yards, 10 TD",
+      "passport": null
     },
     {
       "name": "Isaac Smith",
@@ -3696,7 +4188,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Kyle Dixon",
@@ -3723,7 +4216,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": null,
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Matthew Holthusen",
@@ -3751,7 +4245,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Carson Ochoa",
@@ -3779,7 +4274,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Tanner Zimmerman",
@@ -3806,7 +4302,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Ashton Patterson",
@@ -3833,7 +4330,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Ethan Hansen",
@@ -3860,7 +4358,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Jacob Graves",
@@ -3886,7 +4385,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "James Wartick",
@@ -3914,7 +4414,8 @@
       "availability": "verfuegbar",
       "eligibility_note": null,
       "has_detail": true,
-      "pro_note": "2026 Graduate Assistant (Tight Ends) bei Grand View – College-Laufbahn beendet, als Spieler frei."
+      "pro_note": "2026 Graduate Assistant (Tight Ends) bei Grand View – College-Laufbahn beendet, als Spieler frei.",
+      "passport": null
     },
     {
       "name": "Kyree Watkins",
@@ -3942,7 +4443,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 noch für Friends (Kan.) (Senior) – frühestens 2027 verfügbar.",
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Logan Penhollow",
@@ -3970,7 +4472,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 noch für Indiana Wesleyan (Graduate Student) – frühestens 2027 verfügbar.",
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Rashad Beckham",
@@ -3998,7 +4501,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Reece Byerly",
@@ -4025,7 +4529,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Redshirt Junior für Marian – voraussichtlich noch ein College-Jahr 2027, frühestens 2028 verfügbar.",
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Tyler Carlson",
@@ -4053,7 +4558,8 @@
       "transfer_note": "Zur Saison 2026 an McNeese (FCS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "A.J. Knox",
@@ -4081,7 +4587,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Jackson Filer",
@@ -4108,7 +4615,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Tai Lologo",
@@ -4135,7 +4643,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Thomas Ibrahim",
@@ -4167,7 +4676,8 @@
       "eligibility_note": null,
       "has_detail": true,
       "stats_2025": "11 Sacks und 24 Tackles for Loss in 12 Spielen – beides NAIA-Bestwert –, dazu 68 Tackles (31 solo), sieben Quarterback-Hurries und zwei erzwungene Fumbles",
-      "stats_source": "fire.seu.edu"
+      "stats_source": "fire.seu.edu",
+      "passport": null
     },
     {
       "name": "Trystin Voss",
@@ -4194,7 +4704,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Tyler Walker",
@@ -4222,7 +4733,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Zach Myers",
@@ -4250,7 +4762,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Clarke Hamilton",
@@ -4277,7 +4790,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Hunter Zirkle",
@@ -4305,7 +4819,8 @@
       "transfer_note": "Zur Saison 2026 an Central Michigan (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Sophomore – noch 2 Jahre College-Eligibility, frühestens 2028 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "John Argo",
@@ -4333,7 +4848,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Terry Elias Jr.",
@@ -4360,7 +4876,8 @@
       "availability": "verfuegbar",
       "eligibility_note": null,
       "has_detail": true,
-      "pro_note": "2026 Student Linebackers Coach bei Saint Xavier – College-Laufbahn beendet, als Spieler frei."
+      "pro_note": "2026 Student Linebackers Coach bei Saint Xavier – College-Laufbahn beendet, als Spieler frei.",
+      "passport": null
     },
     {
       "name": "Braeden Orlandi",
@@ -4388,7 +4905,8 @@
       "transfer_note": "Zur Saison 2026 an Montana (FCS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
       "availability": "gebunden",
       "eligibility_note": "War 2025 Sophomore – noch 2 Jahre College-Eligibility, frühestens 2028 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Cannon Johnson",
@@ -4416,7 +4934,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Cumberland (Tenn.) (Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "11 Spiele, 48 Tackles, 7,5 TFL, 3 INT, 5 abgewehrte Pässe"
+      "stats_2026": "11 Spiele, 48 Tackles, 7,5 TFL, 3 INT, 5 abgewehrte Pässe",
+      "passport": null
     },
     {
       "name": "Isaiah Hasten",
@@ -4445,7 +4964,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Junior bei Benedictine (Kan.) – weiter gebunden, frühestens 2028 verfügbar.",
       "has_detail": false,
-      "stats_2026": "11 Spiele, 28 Tackles, 5 INT; 12 Receptions, 196 Yards, 3 TD"
+      "stats_2026": "11 Spiele, 28 Tackles, 5 INT; 12 Receptions, 196 Yards, 3 TD",
+      "passport": null
     },
     {
       "name": "Jaiden Jones",
@@ -4472,7 +4992,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "Nicht im Kader 2026 von Texas Wesleyan – Verbleib offen (Transfer oder Karriereende nicht belegt).",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Kylon Polk",
@@ -4498,7 +5019,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "War 2025 Freshman – noch 3 Jahre College-Eligibility, frühestens 2029 verfügbar.",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Logan Carrington",
@@ -4526,7 +5048,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Vincie Solano",
@@ -4552,7 +5075,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Truitt Bosher",
@@ -4580,7 +5104,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "Nicht im Kader 2026 von Friends – Verbleib offen (Transfer oder Karriereende nicht belegt).",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Drew Rader",
@@ -4608,7 +5133,8 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
-      "has_detail": true
+      "has_detail": true,
+      "passport": null
     },
     {
       "name": "Ethan Cutler",
@@ -4636,7 +5162,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 noch für Eastern Oregon (Redshirt Senior) – frühestens 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "38 Punts, 37,6 Yards Schnitt; zusätzlich Kicker: FG 4/7, PAT 20/22"
+      "stats_2026": "38 Punts, 37,6 Yards Schnitt; zusätzlich Kicker: FG 4/7, PAT 20/22",
+      "passport": null
     },
     {
       "name": "A.J. King",
@@ -4663,7 +5190,8 @@
       "transfer_note": null,
       "availability": "gebunden",
       "eligibility_note": "Nicht im Kader 2026 von Tabor – Verbleib offen (Transfer oder Karriereende nicht belegt).",
-      "has_detail": false
+      "has_detail": false,
+      "passport": null
     },
     {
       "name": "Levi Torgerson",
@@ -4692,7 +5220,8 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 noch für Montana Tech (Senior) – frühestens 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "11 Spiele, 88 Receptions, 937 Yards, 9 TD; 19 Punt-Returns für 292 Yards"
+      "stats_2026": "11 Spiele, 88 Receptions, 937 Yards, 9 TD; 19 Punt-Returns für 292 Yards",
+      "passport": null
     }
   ]
 }

@@ -21,7 +21,8 @@
         "espn.com": "https://www.espn.com/college-football/story/_/id/46647483/curry-college-rb-montie-quinn-rushes-ncaa-record-522-yards",
         "cbssports.com": "https://www.cbssports.com/college-football/news/division-iii-rb-rushes-for-522-yards-in-historic-performance-topping-samaje-perines-ncaa-record",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Kaleb Blaha",
@@ -44,7 +45,8 @@
         "startribune.com": "https://www.startribune.com/wisconsin-river-falls-quarterback-kaleb-blaha-wins-gagliardi-trophy-as-division-iiis-top-player/601556629",
         "3downnation.com": "https://3downnation.com/2026/02/12/winnipeg-blue-bombers-add-division-iii-award-winning-qb-kaleb-blaha-to-negotiation-list/",
         "arizonasportsfans.com": "https://www.arizonasportsfans.com/forum/threads/record-breaking-qb-kaleb-blaha-to-try-out-at-saints-rookie-minicamp.1270245/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Curtis Allen",
@@ -63,7 +65,8 @@
       "source_urls": {
         "theciaa.com": "https://theciaa.com/news/2025/12/19/about-the-ciaa-the-quiet-storm-breaks-through-curtis-allen-makes-history-as-harlon-hill-trophy-recipient.aspx",
         "hbcugameday.com": "https://hbcugameday.com/2026/04/27/hbcu-history-maker-gets-nfl-shot-after-draft/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Justin Payoute",
@@ -82,7 +85,8 @@
       "source_urls": {
         "gliac.org": "https://gliac.org/news/2026/1/22/ferris-state-footballs-justin-payoute-wins-cliff-harris-award-as-nations-top-defensive-player.aspx",
         "d2football.com": "https://www.d2football.com/ferris-states-justin-payoute-wins-cliff-harris-award/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Gage Florence",
@@ -101,7 +105,8 @@
       "source_urls": {
         "msumdragons.com": "https://www.msumdragons.com/sports/football/roster/gage-florence/10113",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Tim Anderson",
@@ -120,7 +125,8 @@
       "source_urls": {
         "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025",
         "d2football.com": "https://www.d2football.com/ferris-states-tim-anderson-named-upshaw-award-winner/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "John Sullivan",
@@ -139,7 +145,8 @@
       "source_urls": {
         "northcentralcardinals.com": "https://northcentralcardinals.com/news/2026/1/15/football-sullivan-becomes-first-cardinal-to-win-cliff-harris-award.aspx",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Albert Rundell",
@@ -158,7 +165,8 @@
       "source_urls": {
         "athletics.bethel.edu": "https://athletics.bethel.edu/news/2025/12/18/albert-rundell-named-one-of-five-finalists-for-2025-gagliardi-trophy-given-to-division-iiis-top-football-player.aspx",
         "gojohnnies.com": "https://gojohnnies.com/news/2025/12/18/the-gagliardi-trophy-2025-gagliardi-trophy-presented-by-stearns-bank-finalists-announced.aspx"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Jack Curtis",
@@ -167,7 +175,7 @@
       "division": "NCAA Division III",
       "class_year": "Senior",
       "height": "6'4\"",
-      "weight": null,
+      "weight": "205 lbs",
       "highlight": "3.120 Passing-Yards, 29 Touchdowns und 72,5 Prozent Completions – aufgestellt, während er sich alle zwei Wochen einer Chemotherapie unterzog.",
       "report_de": "Jack Curtis ist der erste Gagliardi-Trophy-Finalist der Carleton-Geschichte und wurde 2025 zum MIAC Offensive Player of the Year gewählt: 284 von 392 Pässen für 3.120 Yards und 29 Touchdowns, 72,45 Prozent Completions, 312 Passing-Yards pro Spiel (Platz neun der Division III) und 28,4 Completions pro Partie (Platz vier). Er brach Carletons Vereinsrekorde bei Completions, Completion-Quote und Passing-Yards und stellte mit 254 Completions eine MIAC-Bestmarke auf, dazu sieben 300-Yard-Spiele in der Conference. Dass er diese Saison spielte, während er sich wegen einer fortgeschrittenen Hodgkin-Lymphom-Erkrankung alle zwei Wochen einer Chemotherapie unterzog, hat seine Conference selbst öffentlich gemacht – es sagt mehr über seine Mentalität als jedes Scouting-Grade. Physikstudent, 6'4\", Rhythmus-Passer aus der Pocket: der Typ Quarterback, der eine europäische Offense sofort organisiert.",
       "sources": [
@@ -177,7 +185,8 @@
       "source_urls": {
         "athletics.carleton.edu": "https://athletics.carleton.edu/news/2025/12/18/football-jack-curtis-among-finalists-for-gagliardi-trophy.aspx",
         "miacathletics.com": "https://miacathletics.com/news/2025/12/19/football-curtis-rundell-named-finalists-for-gagliardi-trophy.aspx"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Bay Harvey",
@@ -186,7 +195,7 @@
       "division": "NCAA Division III",
       "class_year": "Graduate (Karriere abgeschlossen)",
       "height": "6'2\"",
-      "weight": null,
+      "weight": "215 lbs",
       "highlight": "Der Beweis für diese Liste: Als Mid-Season-Verpflichtung führte der Gagliardi-Finalist die Potsdam Royals bis in den GFL Bowl 2026 – 19 Touchdowns bei einer Interception in fünf Einsätzen.",
       "report_de": "Bay Harvey ist der Beleg dafür, dass dieses Spielerprofil in Europa sofort trägt. Die Potsdam Royals verpflichteten ihn im August 2026 mitten in der Saison, nachdem Quarterback Xaevier Bullock zu den Elecom Kobe Finies in die japanische X League gewechselt war. Harvey spielte in drei der letzten vier Hauptrundenspiele und führte den Titelverteidiger anschließend durch zwei Playoff-Siege bis in den GFL Bowl. Seine Bilanz aus fünf Einsätzen: 86 von 121 Pässen (71 Prozent) für 1.350 Yards, 19 Touchdowns bei nur einer Interception, ein Passer-Rating von 215, dazu 87 Rushing-Yards und ein Lauf-Touchdown mit einem 60-Yard-Lauf als längstem. Im Finale am 3. Oktober 2026 im Dresdner Rudolf-Harbig-Stadion verlor Potsdam 19:27 gegen die ungeschlagenen Dresden Monarchs. Für europäische Klubs ist bei ihm ein Detail entscheidend, das im College-Football niemanden interessiert: Harvey wurde in Providence, Rhode Island geboren, zog als Kind in die Schweiz, begann beim Thun Tigers mit Football und spielt für die Schweizer Flag-Football-Nationalmannschaft. Als Schweizer Staatsbürger belegt er keinen der knappen Import-Plätze. Aus dem College bringt er 46 Spiele für Johns Hopkins mit: 7.822 Passing-Yards, 81 Touchdowns bei 13 Interceptions, dazu 1.556 Rushing-Yards und 28 Lauf-Touchdowns, und eine Bilanz von 26:3 als Starter.",
       "sources": [
@@ -198,6 +207,12 @@
         "americanfootballinternational.com": "https://www.americanfootballinternational.com/quarterback-head-to-head-rocky-lombardi-vs-bay-harvey-in-the-2026-german-bowl/",
         "gfl.info": "https://gfl.info/dresden-monarchs-gewinnen-gfl-bowl-2026/",
         "hopkinssports.com": "https://hopkinssports.com/news/2025/12/18/football-harvey-named-one-of-five-finalists-for-gagliardi-trophy.aspx"
+      },
+      "passport": {
+        "status": "europaeisch",
+        "label": "Schweizer Pass – keine A-Kennzeichnung",
+        "note": "Schweizer Staatsbürger (American Football International nennt ihn „Swiss quarterback“, er spielt außerdem für die Schweizer Flag-Football-Nationalmannschaft und gewann mit den Thun Tigers den U19-Titel). Die Schweiz ist ein mit der EU assoziierter Staat in Europa, Harvey ist nach § 68 BSO also kein Ausländer und belegt keinen der zehn A-Pässe.",
+        "source": "https://www.americanfootballinternational.com/potsdam-royals-sign-swiss-quarterback-bay-harvey-for-stretch-run/"
       }
     },
     {
@@ -219,7 +234,8 @@
         "fire.seu.edu": "https://fire.seu.edu/news/2025/12/20/football-thomas-ibrahim-named-2025-cliff-harris-award-recipient.aspx",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "afca.com": "https://www.afca.com/william-penns-destynd-loring-and-southeasterns-thomas-ibrahim-headline-the-2025-afca-naia-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Michael Shimek",
@@ -238,7 +254,8 @@
       "source_urls": {
         "greatmidwestsports.com": "https://greatmidwestsports.com/news/2025/12/18/football-shimek-d2cca-defensive-player-of-the-year-he-watanabe-are-two-time-d-ii-first-team-all-americans.aspx",
         "goashlandeagles.com": "https://goashlandeagles.com/news/2026/1/16/football-shimek-announced-as-finalist-for-2025-cliff-harris-award.aspx"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Gavin Sukup",
@@ -257,7 +274,8 @@
       "source_urls": {
         "football-austria.com": "https://football-austria.com/harlon-hill-finalist-gavin-sukup-wird-neuer-quarterback-der-salzburg-ducks/",
         "athletics.uindy.edu": "https://athletics.uindy.edu/news/2025/12/3/football-sukup-dubbed-harlon-hill-trophy-finalist.aspx"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Destynd Loring",
@@ -276,7 +294,8 @@
       "source_urls": {
         "afca.com": "https://www.afca.com/william-penns-destynd-loring-and-southeasterns-thomas-ibrahim-headline-the-2025-afca-naia-coaches-all-america-teams/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Jake Mitchell",
@@ -295,7 +314,8 @@
       "source_urls": {
         "hardingsports.com": "https://hardingsports.com/news/2025/12/12/football-mitchell-earns-runner-up-finish-for-gene-upshaw-award-sets-program-record.aspx",
         "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Joe Cooper",
@@ -316,7 +336,8 @@
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Ryan Scherecke",
@@ -337,7 +358,8 @@
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Reggie Retzlaff",
@@ -356,7 +378,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Avery Swinton",
@@ -377,7 +400,8 @@
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Ryan Buttz",
@@ -396,7 +420,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Slade Edwards",
@@ -417,7 +442,8 @@
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Clayton Power",
@@ -436,7 +462,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Brandon Hile",
@@ -455,7 +482,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Clark Griffin",
@@ -474,7 +502,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Ja’Kobe Clinton",
@@ -497,7 +526,8 @@
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "3downnation.com": "https://3downnation.com/2026/05/05/winnipeg-blue-bombers-add-award-winning-defender-jakobe-clinton/",
         "oursportscentral.com": "https://www.oursportscentral.com/services/releases/blue-bombers-add-lb-clinton/n-6357604"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Jordan Rogers",
@@ -520,7 +550,8 @@
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "espn.com": "https://www.espn.com/college-football/player/_/id/5385735",
         "texastech.com": "https://texastech.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Rance Conner",
@@ -539,7 +570,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Brodie Eisenbraun",
@@ -558,7 +590,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Eddie Williams",
@@ -579,7 +612,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Robby Ballentine",
@@ -598,7 +632,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Thomas Skokna",
@@ -619,7 +654,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Tyren Montgomery",
@@ -646,7 +682,8 @@
         "tennesseetitans.com": "https://www.tennesseetitans.com/team/players-roster/tyren-montgomery/",
         "espn.com": "https://www.espn.com/nfl/player/_/id/5103197",
         "cleveland19.com": "https://www.cleveland19.com/2026/04/26/john-carroll-university-wide-receiver-tyren-montgomery-signs-with-tennessee-titans/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Joey Gendreau",
@@ -661,12 +698,20 @@
       "sources": [
         "apnews.com",
         "afca.com",
-        "d3football.com"
+        "d3football.com",
+        "europlayers.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "europlayers.com": "https://www.europlayers.com/Profile/103355/joey-gendreau"
+      },
+      "passport": {
+        "status": "a-kennzeichnung",
+        "label": "US-Pass – belegt einen A-Platz",
+        "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
+        "source": "https://www.europlayers.com/Profile/103355/joey-gendreau"
       }
     },
     {
@@ -688,7 +733,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Dain Walter",
@@ -709,7 +755,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Giovanni Kennedy",
@@ -730,7 +777,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Hayden Philpot",
@@ -751,7 +799,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Peter Johanik",
@@ -772,7 +821,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Zach Frank",
@@ -793,7 +843,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Aden Wiser",
@@ -814,7 +865,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Gage Timm",
@@ -837,7 +889,8 @@
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "uwrfsports.com": "https://uwrfsports.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Keenan Tyler",
@@ -858,7 +911,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Devin Williams",
@@ -879,7 +933,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Aidan Ellison",
@@ -900,7 +955,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "B.J. Stewart",
@@ -923,7 +979,8 @@
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "cruathletics.com": "https://cruathletics.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "DeAndre Proctor",
@@ -942,7 +999,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Eddie Burgess",
@@ -961,7 +1019,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Montriel Lee",
@@ -980,7 +1039,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Israel Nwokocha",
@@ -999,7 +1059,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Ricky Freymond",
@@ -1018,7 +1079,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Darnell Stephens",
@@ -1037,7 +1099,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Klayten Batten",
@@ -1056,7 +1119,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Marvelous Owens",
@@ -1077,7 +1141,8 @@
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
         "goriverhawksgo.com": "https://goriverhawksgo.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Tye Roberson",
@@ -1098,7 +1163,8 @@
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "lrbears.com": "https://lrbears.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Drew Nash",
@@ -1123,7 +1189,8 @@
         "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025",
         "3downnation.com": "https://3downnation.com/2025/09/26/toronto-argonauts-add-qb-drew-nash-to-negotiation-list/",
         "gomountaineers.com": "https://gomountaineers.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Dylan Wheeler",
@@ -1131,18 +1198,21 @@
       "college": "St. John’s",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "6'2\"",
+      "weight": "195 lbs",
       "highlight": "AP Third Team und D3football.com Second Team All-America Wide Receiver bei St. John's (Minnesota).",
       "report_de": "Dylan Wheeler war 2025 einer der produktivsten Receiver eines traditionsreichen St.-John's-Programms in Minnesota und wurde von D3football.com ins Second Team gewählt, die AP würdigte ihn zusätzlich im Third Team. Der Senior aus St. Paul, Minnesota, spielte seine gesamte Karriere in der MIAC, einer der wettbewerbsstärksten Passspiel-Conferences der Division III. Sein doppelter Auszeichnungskonsens über zwei unabhängige Gremien bestätigt seine Relevanz über eine reine Lokalgröße hinaus. Für europäische Passspiele, die konstante Ziel-Receiver mit landesweiter Anerkennung suchen, ist er mit dem Karriereende sofort verfügbar.",
       "sources": [
         "apnews.com",
-        "d3football.com"
+        "d3football.com",
+        "gojohnnies.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "gojohnnies.com": "https://gojohnnies.com/roster.aspx?rp_id=16923"
+      },
+      "passport": null
     },
     {
       "name": "Gary Lewis",
@@ -1161,7 +1231,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Logan Frederick",
@@ -1182,7 +1253,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "uticapioneers.com": "https://uticapioneers.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Reed Breckheimer",
@@ -1201,7 +1273,8 @@
       "source_urls": {
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Chris Clarke",
@@ -1220,7 +1293,8 @@
       "source_urls": {
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Dave Casas",
@@ -1239,7 +1313,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Luke Schumacher",
@@ -1258,7 +1333,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Michael Nwosu",
@@ -1277,7 +1353,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Quinn Sholar",
@@ -1291,12 +1368,15 @@
       "report_de": "Quinn Sholar war 2025 ein wichtiger Baustein der Offensive Line von Wabash und wurde von der AP ins Second Team gewählt, D3football.com würdigte ihn zusätzlich im Fourth Team. Der Senior aus Indianapolis spielte seine Karriere im North Coast Athletic Conference. Sein doppelter Auszeichnungskonsens über zwei Gremien bestätigt seine landesweite Relevanz. Mit dem Karriereende ist er sofort verfügbar für europäische Offensive Lines.",
       "sources": [
         "apnews.com",
-        "d3football.com"
+        "d3football.com",
+        "sports.wabash.edu"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "sports.wabash.edu": "https://sports.wabash.edu/roster.aspx?rp_id=10088"
+      },
+      "passport": null
     },
     {
       "name": "Dominick Williams",
@@ -1315,7 +1395,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Kaleb Brown",
@@ -1334,7 +1415,8 @@
       "source_urls": {
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Liam Danitz",
@@ -1357,7 +1439,8 @@
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "espn.com": "https://www.espn.com/college-football/player/_/id/5332257",
         "uwbadgers.com": "https://uwbadgers.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Michael Clark",
@@ -1376,7 +1459,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Caleb Brubaker",
@@ -1390,12 +1474,15 @@
       "report_de": "Caleb Brubaker war 2025 einer der besten Linebacker der gesamten Division III und wurde von D3football.com ins First Team gewählt, die AP würdigte ihn zusätzlich im Third Team. Der Senior aus Mechanicsburg, Pennsylvania, spielte seine Karriere im President's Athletic Conference. Sein First-Team-Status bei D3football.com, dem spezialisiertesten Gremium für die Division III, unterstreicht seine Ausnahmestellung zusätzlich. Mit dem Karriereende ist er sofort verfügbar für europäische Defenses, die einen produktiven Off-Ball-Linebacker suchen.",
       "sources": [
         "apnews.com",
-        "d3football.com"
+        "d3football.com",
+        "athletics.gcc.edu"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "athletics.gcc.edu": "https://athletics.gcc.edu/roster.aspx?rp_id=12635"
+      },
+      "passport": null
     },
     {
       "name": "Daniel Eliasek",
@@ -1414,7 +1501,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Carson Bourdo",
@@ -1422,18 +1510,21 @@
       "college": "Johns Hopkins",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "5'11\"",
+      "weight": "195 lbs",
       "highlight": "AP First Team und D3football.com First Team All-America Defensive Back bei Johns Hopkins.",
       "report_de": "Carson Bourdo erreichte 2025 einen doppelten Spitzenkonsens, den nur wenige Spieler dieser Liste schaffen: First Team bei AP UND D3football.com gleichzeitig. Der Senior aus Traverse City, Michigan, spielte seine Karriere im Centennial Conference gegen ein starkes Passspiel-Niveau. Diese doppelte First-Team-Nominierung macht ihn zu einem der am höchsten dekorierten Defensive Backs der gesamten Liste. Mit dem Karriereende ist er sofort verfügbar für europäische Secondaries.",
       "sources": [
         "apnews.com",
-        "d3football.com"
+        "d3football.com",
+        "hopkinssports.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "hopkinssports.com": "https://hopkinssports.com/roster.aspx?rp_id=20321"
+      },
+      "passport": null
     },
     {
       "name": "Colin Kaufmann",
@@ -1441,18 +1532,21 @@
       "college": "Baldwin Wallace",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "5'10\"",
+      "weight": "180 lbs",
       "highlight": "AP Third Team und D3football.com Second Team All-America Defensive Back bei Baldwin Wallace.",
       "report_de": "Colin Kaufmann war 2025 einer der besten Defensive Backs der Division III und wurde von D3football.com ins Second Team gewählt, die AP würdigte ihn zusätzlich im Third Team. Der Senior aus Avon, Ohio, spielte seine Karriere in der Ohio Athletic Conference gegen tief besetzte Passoffenses. Sein Konsens über zwei unabhängige Gremien bestätigt seine landesweite Relevanz. Mit dem Karriereende ist er sofort verfügbar für europäische Secondaries.",
       "sources": [
         "apnews.com",
-        "d3football.com"
+        "d3football.com",
+        "bwyellowjackets.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "bwyellowjackets.com": "https://bwyellowjackets.com/roster.aspx?rp_id=11631"
+      },
+      "passport": null
     },
     {
       "name": "Dylan Connors",
@@ -1471,7 +1565,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Gavin Smith",
@@ -1490,7 +1585,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Kosta Thrasivoulou",
@@ -1498,18 +1594,21 @@
       "college": "Mount Union",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "5'9\"",
+      "weight": "155 lbs",
       "highlight": "D3football.com First Team All-America Defensive Back bei Mount Union.",
       "report_de": "Kosta Thrasivoulou spielte 2025 für Mount Union, das erfolgreichste Programm der Division-III-Geschichte, und wurde dort von D3football.com ins First Team All-America gewählt, die AP würdigte ihn zusätzlich im Second Team. Der Senior aus North Ridgeville, Ohio, hat sich in einem der wettbewerbsintensivsten Umfelder der gesamten Division III individuell durchgesetzt. Sein First-Team-Status beim spezialisiertesten Division-III-Gremium unterstreicht seine Ausnahmestellung. Mit dem Karriereende ist er sofort verfügbar für europäische Secondaries.",
       "sources": [
         "apnews.com",
-        "d3football.com"
+        "d3football.com",
+        "athletics.mountunion.edu"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "athletics.mountunion.edu": "https://athletics.mountunion.edu/roster.aspx?rp_id=13510"
+      },
+      "passport": null
     },
     {
       "name": "Rahmareon Roby",
@@ -1517,17 +1616,27 @@
       "college": "North Central (Ill.)",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "5'11\"",
+      "weight": "190 lbs",
       "highlight": "AP First Team All-America Defensive Back bei North Central (Illinois) – bereits mit eigenem Europlayers-Profil.",
       "report_de": "Rahmareon Roby ist einer der wenigen Spieler dieser Liste, die bereits ein eigenes Europlayers-Profil führen – ein klares Zeichen, dass europäische Scouts längst auf ihn aufmerksam geworden sind. Die AP wählte ihn 2025 ins First Team All-America, D3football.com würdigte ihn zusätzlich im Third Team. Der Senior aus Lena, Illinois, spielte bei North Central, einem der Top-Programme der gesamten Division III mit mehreren nationalen Meisterschaften in den letzten Jahren. Mit dem Karriereende ist er ein sofort verfügbarer Defensive Back, dessen europäisches Interesse bereits dokumentiert ist.",
       "sources": [
         "apnews.com",
-        "d3football.com"
+        "d3football.com",
+        "northcentralcardinals.com",
+        "europlayers.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=18146",
+        "europlayers.com": "https://www.europlayers.com/Profile/104332/rahmareon-roby"
+      },
+      "passport": {
+        "status": "a-kennzeichnung",
+        "label": "US-Pass – belegt einen A-Platz",
+        "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
+        "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby"
       }
     },
     {
@@ -1536,18 +1645,21 @@
       "college": "UW-La Crosse",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "6'3\"",
+      "weight": "195 lbs",
       "highlight": "AP Third Team und D3football.com Fourth Team All-America Kicker bei UW-La Crosse.",
       "report_de": "Michael Stack war 2025 einer der verlässlichsten Kicker der Division III und wurde von der AP ins Third Team gewählt, D3football.com würdigte ihn zusätzlich. Der Senior aus Oshkosh, Wisconsin, spielte für UW-La Crosse in der WIAC, einer der physischsten Conferences der gesamten Division III. Für europäische Special-Teams-Einheiten, in denen ein verlässlicher Kicker oft über enge Spiele entscheidet, wäre er ein direkter Qualitätsgewinn. Mit dem Karriereende ist er sofort verfügbar.",
       "sources": [
         "apnews.com",
-        "d3football.com"
+        "d3football.com",
+        "uwlathletics.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "uwlathletics.com": "https://uwlathletics.com/roster.aspx?rp_id=11466"
+      },
+      "passport": null
     },
     {
       "name": "Vicente Lyon",
@@ -1555,8 +1667,8 @@
       "college": "Hobart",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "6'4\"",
+      "weight": "210 lbs",
       "highlight": "AP Second Team und D3football.com Third Team All-America Punter bei Hobart.",
       "report_de": "Vicente Lyon war 2025 einer der besten Punter der Division III und wurde von der AP ins Second Team gewählt, D3football.com würdigte ihn zusätzlich im Third Team. Der Senior aus Yorktown Heights, New York, spielte für Hobart im Liberty League. Sein doppelter Auszeichnungskonsens über zwei Gremien bestätigt seine landesweite Relevanz an einer oft unterschätzten Position. 2026 spielt er noch ein weiteres College-Jahr für Hobart (Graduate Student; 25 Punts, 41,2 Yards Schnitt, 11 innerhalb der 20). Verfügbar frühestens zur Saison 2027.",
       "sources": [
@@ -1568,7 +1680,8 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "hwsathletics.com": "https://hwsathletics.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "PJ Pollock",
@@ -1576,18 +1689,21 @@
       "college": "Susquehanna",
       "division": "NCAA Division III",
       "class_year": "Senior",
-      "height": null,
-      "weight": null,
+      "height": "6'2\"",
+      "weight": "230 lbs",
       "highlight": "AP First Team All-America Long Snapper bei Susquehanna.",
       "report_de": "PJ Pollock ist der seltene Fall eines Long Snappers, der es landesweit ins AP First Team All-America schafft – eine Position, die selbst innerhalb der Special Teams meist übersehen wird. Der Senior aus Holidaysburg, Pennsylvania, spielte für Susquehanna im Landmark Conference. Für europäische Special-Teams-Einheiten, die oft mit unerfahrenen Long Snappern arbeiten, wäre ein landesweit anerkannter Name an dieser Position ein direkter struktureller Vorteil. Mit dem Karriereende ist er sofort verfügbar.",
       "sources": [
         "apnews.com",
-        "en.wikipedia.org"
+        "en.wikipedia.org",
+        "suriverhawks.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
-      }
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "suriverhawks.com": "https://suriverhawks.com/roster.aspx?rp_id=12305"
+      },
+      "passport": null
     },
     {
       "name": "Jackson Waring",
@@ -1606,7 +1722,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Zach Chevalier",
@@ -1625,7 +1742,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Keagan La Belle",
@@ -1644,7 +1762,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Isaac Smith",
@@ -1663,7 +1782,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Matthew Holthusen",
@@ -1682,7 +1802,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Carson Ochoa",
@@ -1701,7 +1822,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Tanner Zimmerman",
@@ -1720,7 +1842,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Ashton Patterson",
@@ -1739,7 +1862,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Ethan Hansen",
@@ -1758,7 +1882,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Jacob Graves",
@@ -1777,7 +1902,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
-      }
+      },
+      "passport": null
     },
     {
       "name": "James Wartick",
@@ -1798,7 +1924,8 @@
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "gvvikings.com": "https://gvvikings.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Kyree Watkins",
@@ -1819,7 +1946,8 @@
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "friendsathletics.com": "https://friendsathletics.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Logan Penhollow",
@@ -1840,7 +1968,8 @@
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "iwuwildcats.com": "https://iwuwildcats.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Rashad Beckham",
@@ -1859,7 +1988,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Reece Byerly",
@@ -1869,8 +1999,8 @@
       "class_year": "Redshirt Junior",
       "height": "6'3\"",
       "weight": "285 lbs",
-      "highlight": "AP Second Team All-America Offensive Lineman bei Marian (Indiana), NAIA.",
-      "report_de": "Reece Byerly war 2025 ein verlässlicher Anker der Offensive Line von Marian und wurde von der AP ins Second Team All-America der NAIA gewählt, die AFCA würdigte ihn zusätzlich. Bei 6'3\" und 285 Pfund bringt der Senior aus Franklin, Indiana, einen ausgewogenen Rahmen mit. Mit dem Karriereende ist er sofort verfügbar für europäische Offensive Lines.",
+      "highlight": "AP Second Team All-America der NAIA in einer Offense, die 44,3 Punkte und 411 Yards pro Spiel produzierte – bei nur 15 abgegebenen Sacks in zwölf Spielen.",
+      "report_de": "Reece Byerly war 2025 Teil einer der produktivsten Offensive Lines der NAIA und wurde von der AP ins Second Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Die Zahlen hinter dieser Line sind der eigentliche Beleg: Marian kam in zwölf Spielen auf 44,25 Punkte und 411,1 Yards pro Spiel, lief 2.856 Yards bei 5,5 Yards pro Versuch und 46 Rushing-Touchdowns – und gab dabei nur 15 Sacks für 106 Yards ab, also 1,25 pro Spiel. Bei 6'3\" und 285 Pfund bringt der Guard aus Franklin, Indiana, einen Rahmen mit, der in europäischen Ligen sofort als Innenposten funktioniert. Wichtig vor jeder Kontaktaufnahme: Byerly steht auch im Kader 2026 von Marian und wird dort weiter als Redshirt Junior geführt – er ist also kein Kandidat für sofort, sondern erst nach seiner letzten College-Saison. Genau das sagt auch sein Eintrag im Scouting-Radar weiter unten.",
       "sources": [
         "apnews.com",
         "victorysportsnetwork.com",
@@ -1880,7 +2010,8 @@
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "muknights.com": "https://muknights.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "A.J. Knox",
@@ -1890,16 +2021,21 @@
       "class_year": "Senior",
       "height": "6'1\"",
       "weight": "230 lbs",
-      "highlight": "AP First Team All-America Defensive Lineman bei Siena Heights (Michigan), NAIA.",
-      "report_de": "A.J. Knox war 2025 einer der besten Defensive Linemen der gesamten NAIA und wurde von der AP ins First Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Bei 6'1\" und 230 Pfund ist der Senior aus Rochester, Michigan, ein kompakter, athletischer Pass-Rusher-Typ. Mit dem Karriereende ist er einer der am höchsten dekorierten verfügbaren Defensive Linemen dieser Liste.",
+      "highlight": "10,5 Sacks für 73 Yards und 17,5 Tackles for Loss in zehn Spielen – jeweils Bestwert der Mid-States Football Association 2025.",
+      "report_de": "A.J. Knox war 2025 der dominanteste Pass-Rusher seiner Conference: In zehn Spielen kam er auf 41 Tackles, 10,5 Sacks für 73 Yards und 17,5 Tackles for Loss für 112 Yards, dazu zwei erzwungene Fumbles. Bei Sacks, Sack-Yards, Tackles for Loss und TFL-Yards führte er laut der Statistik der Mid-States Football Association jeweils die gesamte Conference an; die AP wählte ihn ins First Team All-America der NAIA, die AFCA würdigte ihn zusätzlich. Bei 6'1\" und 230 Pfund ist er kein Raumfüller, sondern ein Edge-Rusher, der über den ersten Schritt und die Hebelarbeit gewinnt – ein Profil, das in europäischen Defenses als Impulsgeber in Nickel-Situationen funktioniert. Entscheidend für die Verfügbarkeit: Die Siena Heights University hat zum Ende des Studienjahres 2025/26 geschlossen. Es gibt kein Programm mehr, zu dem Knox zurückkehren könnte.",
       "sources": [
         "apnews.com",
-        "victorysportsnetwork.com"
+        "victorysportsnetwork.com",
+        "mid-statesfootball.org",
+        "highereddive.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
+        "mid-statesfootball.org": "https://www.mid-statesfootball.org/sports/fball/2025-26/teams/sienaheights",
+        "highereddive.com": "https://www.highereddive.com/news/siena-heights-university-closure/752126/"
+      },
+      "passport": null
     },
     {
       "name": "Jackson Filer",
@@ -1918,7 +2054,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Tai Lologo",
@@ -1937,7 +2074,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Trystin Voss",
@@ -1947,16 +2085,19 @@
       "class_year": "Senior",
       "height": "6'3\"",
       "weight": "265 lbs",
-      "highlight": "AP Second Team All-America Defensive Lineman bei Northwestern (Iowa), NAIA.",
-      "report_de": "Trystin Voss war 2025 einer der produktivsten Defensive Linemen der gesamten NAIA und wurde von der AP ins Second Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Bei 6'3\" und 265 Pfund bringt der Senior aus Rogersville, Missouri, einen ausgewogenen Rahmen mit. Mit dem Karriereende ist er sofort verfügbar für europäische Defensive Fronten.",
+      "highlight": "5 Sacks, 7,5 Tackles for Loss und 15 Quarterback-Hurries in zehn Spielen – ein Defensive Lineman, der konstant Druck erzeugt.",
+      "report_de": "Trystin Voss wurde 2025 von der AP ins Second Team All-America der NAIA gewählt, die AFCA würdigte ihn zusätzlich. Die Statistik von Northwestern (Iowa) erklärt, warum: In zehn Spielen kam er auf 25 Tackles, 7,5 Tackles for Loss für 40 Yards, 5 Sacks für 36 Yards und 15 Quarterback-Hurries. Die Zahl der Hurries ist dabei aussagekräftiger als die Sack-Zahl – sie zeigt einen Spieler, der die Pass-Protection fast jedes dritte Mal an sich bindet, ohne dass es in der Sack-Spalte landet. Bei 6'3\" und 265 Pfund bringt der Senior aus Rogersville, Missouri, den Rahmen für eine europäische Defensive Line mit, auf der er sowohl als Three-Technique als auch über die Kante spielen kann. Mit dem Karriereende ist er sofort verfügbar.",
       "sources": [
         "apnews.com",
-        "victorysportsnetwork.com"
+        "victorysportsnetwork.com",
+        "nwcraiders.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
+        "nwcraiders.com": "https://nwcraiders.com/sports/football/stats/2025"
+      },
+      "passport": null
     },
     {
       "name": "Tyler Walker",
@@ -1966,16 +2107,19 @@
       "class_year": "Senior",
       "height": "6'1\"",
       "weight": "250 lbs",
-      "highlight": "AP First Team All-America Defensive Lineman bei Montana Western, NAIA.",
-      "report_de": "Tyler Walker war 2025 einer der besten Defensive Linemen der gesamten NAIA und wurde von der AP ins First Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Bei 6'1\" und 250 Pfund ist der Senior aus Dillon, Montana, kompakt, aber kraftvoll gebaut. Mit dem Karriereende ist er einer der am höchsten dekorierten verfügbaren Defensive Linemen dieser Liste.",
+      "highlight": "21,5 Tackles for Loss, 8,5 Sacks und 70 Tackles in zehn Spielen – einer der produktivsten Defensive Linemen der gesamten NAIA 2025.",
+      "report_de": "Tyler Walker hat 2025 eine Saison gespielt, die für einen Innenverteidiger kaum zu übertreffen ist: 70 Tackles (33 davon ohne Hilfe) in zehn Spielen, dazu 21,5 Tackles for Loss für 81 Yards, 8,5 Sacks für 51 Yards, zwei Fumble-Eroberungen, ein erzwungener Fumble und drei abgewehrte Pässe. Dass ein Defensive Lineman 70 Tackles sammelt und gleichzeitig mehr als zwei Tackles for Loss pro Spiel verbucht, heißt: Er wird nicht umgangen, er wird nicht weggeschoben, und er wird in jedem zweiten Spielzug zum Problem. Die AP wählte ihn ins First Team All-America der NAIA, die AFCA würdigte ihn zusätzlich. Bei 6'1\" und 250 Pfund ist er für die Position kompakt, spielt aber genau daraus seinen Hebelvorteil. Der Senior aus Dillon, Montana, ist mit dem Karriereende sofort verfügbar. Hinweis: Auf Europlayers existiert ein zweiter Tyler Walker (Benedictine), der nicht dieser Spieler ist – deshalb steht hier kein Profil-Link.",
       "sources": [
         "apnews.com",
-        "victorysportsnetwork.com"
+        "victorysportsnetwork.com",
+        "umwbulldogs.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
+        "umwbulldogs.com": "https://umwbulldogs.com/sports/football/stats/2025"
+      },
+      "passport": null
     },
     {
       "name": "Zach Myers",
@@ -1994,7 +2138,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Clarke Hamilton",
@@ -2004,16 +2149,21 @@
       "class_year": "Redshirt Senior",
       "height": "5'11\"",
       "weight": "215 lbs",
-      "highlight": "AP Second Team All-America Linebacker bei Siena Heights (Michigan), NAIA.",
-      "report_de": "Clarke Hamilton war 2025 ein produktiver Linebacker bei Siena Heights und wurde von der AP ins Second Team All-America der NAIA gewählt, die AFCA würdigte ihn zusätzlich. Bei 5'11\" und 215 Pfund ist der Redshirt-Senior aus Jacksonville, Florida, kompakt, aber physisch präsent im Zweikampf. Mit dem Karriereende ist er sofort verfügbar für europäische Defenses.",
+      "highlight": "94 Tackles in zehn Spielen, dazu 14,5 Tackles for Loss und 8 Sacks – ein Linebacker, der nicht nur aufräumt, sondern selbst Druck erzeugt.",
+      "report_de": "Clarke Hamilton hat 2025 beides geliefert, was einen Linebacker in Europa wertvoll macht: Volumen und Durchschlagskraft. In zehn Spielen kam er auf 94 Tackles (55 davon ohne Hilfe), 9,4 pro Spiel, dazu 14,5 Tackles for Loss für 75 Yards, 8 Sacks für 60 Yards, zwei erzwungene Fumbles und eine Fumble-Eroberung. Die AP wählte ihn ins Second Team All-America der NAIA, die AFCA würdigte ihn zusätzlich. Bei 5'11\" und 215 Pfund ist er kompakt gebaut, spielt aber über Tempo und Aggressivität im Blitz – acht Sacks aus der zweiten Reihe sind in der NAIA ein Ausnahmewert. Zur Verfügbarkeit: Die Siena Heights University hat zum Ende des Studienjahres 2025/26 geschlossen, sein Programm existiert nicht mehr. Hamilton war in diesem letzten Jahr der Abwehrchef eines Teams, das 5:5 Spiele gewann.",
       "sources": [
         "apnews.com",
-        "victorysportsnetwork.com"
+        "victorysportsnetwork.com",
+        "mid-statesfootball.org",
+        "highereddive.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
+        "mid-statesfootball.org": "https://www.mid-statesfootball.org/sports/fball/2025-26/teams/sienaheights",
+        "highereddive.com": "https://www.highereddive.com/news/siena-heights-university-closure/752126/"
+      },
+      "passport": null
     },
     {
       "name": "John Argo",
@@ -2032,7 +2182,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Terry Elias Jr.",
@@ -2053,7 +2204,8 @@
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "sxucougars.com": "https://sxucougars.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Logan Carrington",
@@ -2063,16 +2215,19 @@
       "class_year": "Senior",
       "height": "6'0\"",
       "weight": "180 lbs",
-      "highlight": "AP First Team All-America Defensive Back bei Marian (Indiana), NAIA.",
-      "report_de": "Logan Carrington war 2025 einer der besten Defensive Backs der gesamten NAIA und wurde von der AP ins First Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Bei 6'0\" und 180 Pfund bringt der Senior aus Greencastle, Indiana, einen schlanken, athletischen Rahmen mit. Mit dem Karriereende ist er einer der am höchsten dekorierten verfügbaren Defensive Backs dieser Liste.",
+      "highlight": "8 Interceptions in zwölf Spielen – dazu 6 abgewehrte Pässe: ein Cornerback, den Quarterbacks 2025 konsequent gemieden haben sollten.",
+      "report_de": "Logan Carrington hat 2025 das geliefert, was einen Defensive Back in jeder Liga sofort wertvoll macht: Bälle. Acht Interceptions in zwölf Spielen, dazu sechs abgewehrte Pässe, 39 Tackles, ein Sack und ein erzwungener Fumble. Acht abgefangene Pässe in einer Saison sind selbst in der NAIA ein Ausnahmewert und der Grund, warum ihn die AP ins First Team All-America wählte und die AFCA zusätzlich würdigte. Dass er bei nur 39 Tackles bleibt, passt zum Bild eines Cornerbacks, der in seiner Zone selten angespielt wird. Marians Defense gab in diesen zwölf Spielen nur 19,1 Punkte pro Spiel ab, Carrington war ihr auffälligster Einzelspieler. Bei 6'0\" und 180 Pfund bringt der Senior aus Greencastle, Indiana, den schlanken, laufstarken Rahmen mit, den europäische Secondaries für Press-Coverage suchen. Mit dem Karriereende ist er sofort verfügbar.",
       "sources": [
         "apnews.com",
-        "victorysportsnetwork.com"
+        "victorysportsnetwork.com",
+        "muknights.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
+        "muknights.com": "https://muknights.com/sports/football/stats/2025"
+      },
+      "passport": null
     },
     {
       "name": "Vincie Solano",
@@ -2082,16 +2237,19 @@
       "class_year": "Senior",
       "height": "6'0\"",
       "weight": "188 lbs",
-      "highlight": "AP First Team All-America Defensive Back bei Indiana Wesleyan, NAIA.",
-      "report_de": "Vincie Solano war 2025 einer der besten Defensive Backs der gesamten NAIA und wurde von der AP ins First Team All-America gewählt. Bei 6'0\" und 188 Pfund bringt der Senior aus Batavia, Illinois, einen ausgewogenen Rahmen mit. Er spielte seine Karriere für Indiana Wesleyan, eines der Top-Programme der gesamten NAIA. Mit dem Karriereende ist er sofort verfügbar für europäische Secondaries.",
+      "highlight": "71 Tackles und 6 Interceptions in elf Spielen – ein Safety, der sowohl den Ball holt als auch im Lauf aufräumt.",
+      "report_de": "Vincie Solano verbindet zwei Dinge, die bei Defensive Backs selten zusammenfallen: Er sammelt Tackles wie ein Linebacker und fängt gleichzeitig Bälle. 2025 kam er in elf Spielen auf 71 Tackles (34 ohne Hilfe), sechs Interceptions, zwei abgewehrte Pässe und 1,5 Tackles for Loss. Die AP wählte ihn ins First Team All-America der NAIA, zusätzlich steht er im Little All-America Team. Dieses Profil – ein Safety, der in der Lauf-Unterstützung die erste Reihe ist und trotzdem sechs Pässe abfängt – ist genau das, was europäische Defenses an der Position suchen, weil dort oft nur ein Import-Platz für die Secondary bleibt. Indiana Wesleyan gehört zu den stärksten Programmen der gesamten NAIA, Solano spielte dort seine komplette Karriere. Bei 6'0\" und 188 Pfund ist er mit dem Karriereende sofort verfügbar.",
       "sources": [
         "apnews.com",
-        "en.wikipedia.org"
+        "en.wikipedia.org",
+        "iwuwildcats.com"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
-      }
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "iwuwildcats.com": "https://iwuwildcats.com/sports/football/stats/2025"
+      },
+      "passport": null
     },
     {
       "name": "Drew Rader",
@@ -2110,7 +2268,8 @@
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Ethan Cutler",
@@ -2131,7 +2290,8 @@
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "eousports.com": "https://eousports.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Levi Torgerson",
@@ -2152,7 +2312,8 @@
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "godiggers.com": "https://godiggers.com/sports/football/roster/2026"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Grant Henderson",
@@ -2171,7 +2332,8 @@
       "source_urls": {
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Trey Feeney",
@@ -2192,7 +2354,8 @@
         "gojohnnies.com": "https://gojohnnies.com/sports/football/stats/2026",
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/453",
         "d3football.com": "https://d3football.com/columns/features/2025/st-johns-settles-on-a-quarterback"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Gunnar Hensley",
@@ -2213,7 +2376,8 @@
         "goaugie.com": "https://goaugie.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Hunter Patterson",
@@ -2234,7 +2398,8 @@
         "hilltoppersports.com": "https://hilltoppersports.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/20"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Kellen Reed",
@@ -2255,7 +2420,8 @@
         "gvsulakers.com": "https://gvsulakers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/752"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Cephus Harris",
@@ -2276,7 +2442,8 @@
         "dupanthers.com": "https://dupanthers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/469"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Hank Kraft",
@@ -2297,7 +2464,8 @@
         "nsuwolves.com": "https://nsuwolves.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "bvmsports.com": "https://bvmsports.com/2026/10/31/hank-kraft-sets-northern-state-rushing-record-in-loss-to-augustana/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "JayJay Jordan",
@@ -2318,7 +2486,8 @@
         "rockathletics.com": "https://rockathletics.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Landon Boss",
@@ -2339,7 +2508,8 @@
         "esuhornets.com": "https://esuhornets.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/39"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Jack Hawkinson",
@@ -2360,7 +2530,8 @@
         "msumavericks.com": "https://msumavericks.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/36"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Christian Kretz",
@@ -2381,7 +2552,8 @@
         "javelinaathletics.com": "https://javelinaathletics.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "bvmsports.com": "https://bvmsports.com/2026/10/13/christian-kretz-tabbed-d2football-player-of-the-week/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Jordan Pachot",
@@ -2402,7 +2574,8 @@
         "ucmathletics.com": "https://ucmathletics.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/11"
-      }
+      },
+      "passport": null
     },
     {
       "name": "JP Chaney",
@@ -2423,7 +2596,8 @@
         "athletics.aurora.edu": "https://athletics.aurora.edu/sports/football/stats/2026",
         "naccsports.org": "https://naccsports.org/news/2025/12/19/football-auroras-chaney-named-ap-second-team-all-american.aspx",
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/39"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Ethan Burrows",
@@ -2442,7 +2616,8 @@
       "source_urls": {
         "adrianbulldogs.com": "https://adrianbulldogs.com/sports/football/stats/2026",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Nate Wrublik",
@@ -2463,7 +2638,8 @@
         "monmouthscots.com": "https://monmouthscots.com/sports/football/stats/2026",
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/469",
         "midwestconference.org": "https://midwestconference.org/awards.aspx?aow=2208"
-      }
+      },
+      "passport": null
     },
     {
       "name": "Davontaye Saunders",
@@ -2482,7 +2658,8 @@
       "source_urls": {
         "lindseyathletics.com": "https://lindseyathletics.com/sports/football/stats/2026",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
-      }
+      },
+      "passport": null
     }
   ]
 }

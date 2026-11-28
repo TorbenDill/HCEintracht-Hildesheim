@@ -7,6 +7,24 @@ import radarData from "@/data/europe-radar.json";
  * NICHT durch scripts/build_2027.py, hat keinen Draft-Rang und keine
  * NFL-Draft-Eligibility-Logik – bewusst kein Big Board.
  */
+/**
+ * Pass-Status nach § 68 der Bundesspielordnung des AFVD: Ausländer - und damit
+ * auf dem Spielerpass mit "A" zu kennzeichnen - ist, wer nicht Staatsbürger
+ * eines EU-Staates oder eines mit der EU assoziierten europäischen Staates
+ * (einschließlich Großbritannien, Israel, Russland) ist. § 69 begrenzt diese
+ * A-Spieler auf zehn Pässe je Mannschaft und Saison, sechs pro
+ * Spielberichtsbogen und zwei gleichzeitig auf dem Feld. Ein europäischer Pass
+ * ist für einen GFL-Klub deshalb der wertvollste Zusatz überhaupt: College-
+ * Produktion, ohne einen der knappen A-Plätze zu belegen. Steht hier nichts,
+ * ist der Status nicht belegt - und wird dann auch nicht behauptet.
+ */
+export type Passport = {
+  status: "europaeisch" | "a-kennzeichnung";
+  label: string;
+  note: string;
+  source: string;
+};
+
 export type EuropeTalent = {
   name: string;
   position: string;
@@ -19,6 +37,7 @@ export type EuropeTalent = {
   report_de: string;
   sources: string[];
   source_urls?: Record<string, string>;
+  passport?: Passport | null;
 };
 
 // unknown-Zwischenschritt: unterschiedlich geformte source_urls-Objekte je
@@ -80,6 +99,8 @@ export type EuropeRadarPlayer = {
   eligibility_note?: string | null;
   /** Spieler hat oben auf der Seite zusätzlich ein ausführliches Detailprofil. */
   has_detail?: boolean;
+  /** Belegter Pass-Status; entscheidet über die A-Kennzeichnung (§ 68 BSO). */
+  passport?: Passport | null;
 };
 
 const radar = radarData.players as unknown as EuropeRadarPlayer[];
@@ -91,7 +112,13 @@ export function getEuropeRadar(): EuropeRadarPlayer[] {
 export function getEuropeRadarMeta(): {
   updated: string;
   note: string;
-  counts: { total: number; europlayers: number; hudl: number; instagram: number };
+  counts: {
+    total: number;
+    europlayers: number;
+    hudl: number;
+    instagram: number;
+    euPass: number;
+  };
 } {
   return {
     updated: radarData.updated,
@@ -101,6 +128,7 @@ export function getEuropeRadarMeta(): {
       europlayers: radar.filter((p) => p.europlayers_url).length,
       hudl: radar.filter((p) => p.hudl_url).length,
       instagram: radar.filter((p) => p.instagram).length,
+      euPass: radar.filter((p) => p.passport?.status === "europaeisch").length,
     },
   };
 }

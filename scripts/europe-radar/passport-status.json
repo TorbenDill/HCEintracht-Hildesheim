@@ -1,0 +1,27 @@
+{
+  "_hinweis": "Pass-Status einzelner Spieler, jeder Eintrag mit Quelle. Grundlage ist die Bundesspielordnung des AFVD, § 68 Nr. 1 (Stand 08.12.2024): Ausländer im Sinne der Regelung - und damit mit 'A' zu kennzeichnen - ist, wer NICHT Staatsbürger eines EU-Mitgliedstaates oder eines mit der EU assoziierten Staates in Europa einschließlich Großbritannien, Israel oder Russland ist. § 69 begrenzt A-Spieler auf zehn Spielerpässe je Mannschaft und Saison, sechs auf dem Spielberichtsbogen und zwei gleichzeitig auf dem Feld. Ein europäischer Pass macht einen Spieler damit für GFL-Klubs deutlich wertvoller: Er bringt College-Produktion mit, ohne einen der knappen A-Plätze zu belegen. status: 'europaeisch' = keine A-Kennzeichnung; 'a-kennzeichnung' = belegt einen A-Platz; nicht eingetragen = nicht belegt, deshalb auf der Seite auch nicht behauptet.",
+  "_quelle_regel": "https://afvd.de/wp-content/uploads/2024/12/BSO-2025-Aenderungsansicht.pdf",
+  "spieler": {
+    "Bay Harvey|NCAA Division III": {
+      "status": "europaeisch",
+      "label": "Schweizer Pass – keine A-Kennzeichnung",
+      "note": "Schweizer Staatsbürger (American Football International nennt ihn „Swiss quarterback“, er spielt außerdem für die Schweizer Flag-Football-Nationalmannschaft und gewann mit den Thun Tigers den U19-Titel). Die Schweiz ist ein mit der EU assoziierter Staat in Europa, Harvey ist nach § 68 BSO also kein Ausländer und belegt keinen der zehn A-Pässe.",
+      "source": "https://www.americanfootballinternational.com/potsdam-royals-sign-swiss-quarterback-bay-harvey-for-stretch-run/",
+      "host": "americanfootballinternational.com"
+    },
+    "Joey Gendreau|NCAA Division III": {
+      "status": "a-kennzeichnung",
+      "label": "US-Pass – belegt einen A-Platz",
+      "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
+      "source": "https://www.europlayers.com/Profile/103355/joey-gendreau",
+      "host": "europlayers.com"
+    },
+    "Rahmareon Roby|NCAA Division III": {
+      "status": "a-kennzeichnung",
+      "label": "US-Pass – belegt einen A-Platz",
+      "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
+      "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby",
+      "host": "europlayers.com"
+    }
+  }
+}

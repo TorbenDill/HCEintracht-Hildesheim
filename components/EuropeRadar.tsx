@@ -33,20 +33,34 @@ function groupOf(position: string): string {
   return "ST";
 }
 
-/** Einzelauszeichnungen (Trophy/Award), nicht die All-America-Teams. */
+/**
+ * Einzelauszeichnungen, nicht die All-America-Teams. Vereinsnominierungen für
+ * die Harlon Hill Trophy und Conference-Ehrungen zählen mit: Sie sind schwächer
+ * als ein Finalistenplatz, aber sie sind der Grund, warum die Statistikführer
+ * der Saison 2026 überhaupt auf dieser Liste stehen – ohne sie fehlten die
+ * produktivsten Spieler der laufenden Saison in genau diesem Filter.
+ */
 const isAwarded = (p: EuropeRadarPlayer) =>
-  p.honors.some((h) => /Trophy|Award|Finalist/.test(h));
+  p.honors.some((h) => /Trophy|Award|Finalist|Nominee|Player of the Year/.test(h));
 
 export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] }) {
   const [division, setDivision] = useState("ALL");
   const [posGroup, setPosGroup] = useState("ALL");
   const [awardsOnly, setAwardsOnly] = useState(false);
   const [availableOnly, setAvailableOnly] = useState(false);
+  // Spieler mit europaeischem Pass sind fuer GFL-Klubs der wertvollste Fall:
+  // Sie brauchen nach § 68 BSO keine A-Kennzeichnung und belegen damit keinen
+  // der zehn Importplaetze, die § 69 je Mannschaft und Saison erlaubt.
+  const [euPassOnly, setEuPassOnly] = useState(false);
   const [query, setQuery] = useState("");
 
   const awardCount = useMemo(() => players.filter(isAwarded).length, [players]);
   const availableCount = useMemo(
     () => players.filter((p) => p.availability === "verfuegbar").length,
+    [players],
+  );
+  const euPassCount = useMemo(
+    () => players.filter((p) => p.passport?.status === "europaeisch").length,
     [players],
   );
 
@@ -57,6 +71,7 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
       if (posGroup !== "ALL" && groupOf(p.position) !== posGroup) return false;
       if (awardsOnly && !isAwarded(p)) return false;
       if (availableOnly && p.availability !== "verfuegbar") return false;
+      if (euPassOnly && p.passport?.status !== "europaeisch") return false;
       if (!q) return true;
       return (
         p.name.toLowerCase().includes(q) ||
@@ -64,7 +79,7 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
         (p.hometown ?? "").toLowerCase().includes(q)
       );
     });
-  }, [players, division, posGroup, awardsOnly, availableOnly, query]);
+  }, [players, division, posGroup, awardsOnly, availableOnly, euPassOnly, query]);
 
   const linkClass =
     "rounded-full border px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider transition-colors";
@@ -131,7 +146,7 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
                 : "border border-primary/40 bg-surface text-primary hover:bg-primary-glow",
             )}
           >
-            ★ Nur Auszeichnungen ({awardCount})
+            ★ Nur mit Auszeichnung ({awardCount})
           </button>
           <button
             onClick={() => setAvailableOnly((v) => !v)}
@@ -145,6 +160,21 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
           >
             Nur sofort verfügbar ({availableCount})
           </button>
+          {euPassCount > 0 && (
+            <button
+              onClick={() => setEuPassOnly((v) => !v)}
+              aria-pressed={euPassOnly}
+              title="Europäischer Pass: keine A-Kennzeichnung nach § 68 BSO, belegt keinen Importplatz"
+              className={cn(
+                "rounded-full px-3 py-1.5 text-xs font-bold uppercase tracking-wider transition-all",
+                euPassOnly
+                  ? "bg-foreground text-background"
+                  : "border border-foreground/30 bg-surface text-foreground hover:border-foreground",
+              )}
+            >
+              Ohne A-Kennzeichnung ({euPassCount})
+            </button>
+          )}
           <p className="text-xs text-muted" aria-live="polite">
             {filtered.length} von {players.length} Spielern
           </p>
@@ -174,6 +204,14 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
                   {p.has_detail && (
                     <span className="rounded-full border border-primary/30 bg-primary-glow px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-primary">
                       Detailprofil oben
+                    </span>
+                  )}
+                  {p.passport?.status === "europaeisch" && (
+                    <span
+                      title={p.passport.note}
+                      className="rounded-full border border-foreground/40 bg-foreground/10 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-foreground"
+                    >
+                      Kein Importplatz
                     </span>
                   )}
                 </div>
@@ -216,6 +254,20 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
                 {p.pro_note && (
                   <p className="mt-1.5 rounded border border-border bg-background px-2 py-1 text-[11px] font-semibold text-foreground/70">
                     {p.pro_note}
+                  </p>
+                )}
+
+                {p.passport && (
+                  <p
+                    className={cn(
+                      "mt-1.5 rounded border px-2 py-1 text-[11px] leading-relaxed",
+                      p.passport.status === "europaeisch"
+                        ? "border-foreground/30 bg-foreground/5 font-semibold text-foreground"
+                        : "border-border bg-background text-muted",
+                    )}
+                  >
+                    {p.passport.status === "europaeisch" ? "★ " : ""}
+                    <span className="font-bold">{p.passport.label}:</span> {p.passport.note}
                   </p>
                 )}
 

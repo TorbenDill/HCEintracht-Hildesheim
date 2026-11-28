@@ -49,6 +49,52 @@ node check-europe.mjs        # wer ist schon in Europa unter Vertrag -> europe-h
 node build-radar.mjs     # -> europe-radar.json  (nach data/ kopieren)
 ```
 
+## Pflege im laufenden Betrieb
+
+Die Schritte oben bauen die Datei neu. Im Alltag passiert das nicht mehr: Die
+Zwischenstände (`pool-2plus.json`, `hudl-matched.json`, …) liegen nicht im
+Repository, und `data/europe-radar.json` ist inzwischen der Bestand, nicht nur
+ein Artefakt. Gepflegt wird deshalb mit Patch-Skripten, die genau eine Sache
+tun und sich beliebig oft wiederholen lassen:
+
+```bash
+node audit.mjs              # misst die Qualität, Exitcode 1 bei Regelbruch
+node crawl-roster.mjs       # Maße, Hometown, Class aus den College-Kadern
+node apply-roster.mjs       # trägt das Ergebnis in beide Datendateien ein
+node crawl-stats.mjs <host> <saison> "<Nachname, Vorname>"   # Saisonzahlen
+node check-passport.mjs     # europäische Pässe (§ 68 BSO) suchen
+node apply-passport.mjs     # belegte Pass-Fälle eintragen
+node sync-radar.mjs         # jedes Detailprofil bekommt einen Radar-Eintrag
+```
+
+Der wöchentliche Ablauf steht in [WOECHENTLICH.md](WOECHENTLICH.md) und läuft
+sonntagnachts als Aufgabe `redaktion-nfldraft-europa`.
+
+Nicht jede Hochschule veröffentlicht Körpermaße (Utica, Wabash, Grove City
+tun es nicht), und Ohio Northern läuft auf PrestoSports ohne `rp_id`-Profile —
+dort greift `crawl-roster.mjs` nicht. Diese Lücken bleiben offen, statt
+geschätzt zu werden.
+
+## Der europäische Pass ist der wertvollste Treffer
+
+Nach § 68 der Bundesspielordnung des AFVD ist Ausländer — und damit auf
+Spielerpass, Spielberichtsbogen und Trikot mit „A" zu kennzeichnen — nur, wer
+nicht Staatsbürger eines EU-Staates oder eines mit der EU assoziierten Staates
+in Europa einschließlich Großbritannien, Israel oder Russland ist. § 69
+begrenzt diese A-Spieler auf zehn Spielerpässe je Mannschaft und Saison, sechs
+pro Spielberichtsbogen und zwei gleichzeitig auf dem Feld.
+
+Ein Spieler mit europäischem Pass bringt also College-Produktion mit, ohne
+einen dieser knappen Plätze zu belegen. Für einen GFL-Klub ist das der
+Unterschied zwischen „interessant" und „sofort anrufen". Belegte Fälle stehen
+in `passport-status.json`, die Suche läuft über `check-passport.mjs`
+(Europlayers-Feld „Citizenship", Hometown außerhalb der USA, Fachpresse).
+
+Stand 28.11.2026 ist genau ein Fall belegt: Bay Harvey, Schweizer Staatsbürger,
+seit 2026 bei den Potsdam Royals und im GFL Bowl 2026. Zwei weitere Spieler
+sind als US-Pass belegt, 169 Einträge haben keinen belegten Status — und das
+steht auf der Seite auch so, weil „nicht belegt" nicht „US-Pass" heißt.
+
 ## Drei Prüfungen, die man nicht vergessen darf
 
 **Ist der Spieler überhaupt schon frei?** Ein Drittel der Liste hatte 2025 noch

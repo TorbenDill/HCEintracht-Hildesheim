@@ -135,7 +135,22 @@ export default function EuropaTalentePage() {
                 <span className="rounded-full border border-accent/40 bg-accent-glow px-2.5 py-1 text-accent">
                   GFL-Star-Potenzial
                 </span>
+                {p.passport?.status === "europaeisch" && (
+                  <span
+                    title={p.passport.note}
+                    className="rounded-full border border-foreground/40 bg-foreground/10 px-2.5 py-1 text-foreground"
+                  >
+                    Kein Importplatz
+                  </span>
+                )}
               </div>
+
+              {p.passport && (
+                <p className="text-[11px] leading-relaxed text-foreground/70">
+                  <span className="font-bold text-foreground">{p.passport.label}:</span>{" "}
+                  {p.passport.note}
+                </p>
+              )}
 
               <p className="text-xs font-bold uppercase tracking-wide text-accent">
                 {p.highlight}
@@ -190,6 +205,11 @@ export default function EuropaTalentePage() {
             <span className="rounded-full border border-accent/40 bg-accent-glow px-2.5 py-1 text-accent">
               {radarMeta.counts.hudl} mit Hudl-Profil
             </span>
+            {radarMeta.counts.euPass > 0 && (
+              <span className="rounded-full border border-foreground/30 bg-foreground/10 px-2.5 py-1 text-foreground">
+                {radarMeta.counts.euPass} ohne A-Kennzeichnung
+              </span>
+            )}
           </div>
           <EuropeRadar players={radar} />
         </section>
@@ -223,6 +243,36 @@ export default function EuropaTalentePage() {
             wer an eine FBS- oder FCS-Hochschule gewechselt ist und wer in der NFL
             unter Vertrag steht. Diese Spieler bleiben bewusst sichtbar, weil sie
             zeigen, welche Profile sich am Markt tatsächlich durchsetzen.
+          </p>
+          <p>
+            <strong className="text-foreground/70">
+              Europäischer Pass: der doppelte Wert eines Imports.
+            </strong>{" "}
+            Nach § 68 der Bundesspielordnung des AFVD (Fassung Stand 08.12.2024) ist
+            Ausländer – und damit auf Spielerpass, Spielberichtsbogen und Trikot mit
+            einem „A“ zu kennzeichnen – nur, wer nicht Staatsbürger eines
+            EU-Mitgliedstaates oder eines mit der EU assoziierten Staates in Europa
+            einschließlich Großbritannien, Israel oder Russland ist. § 69 begrenzt diese
+            A-Spieler auf zehn Spielerpässe je Mannschaft und Saison, sechs pro
+            Spielberichtsbogen und zwei gleichzeitig auf dem Feld. Ein Spieler mit
+            europäischem Pass bringt also College-Produktion mit, ohne einen dieser
+            knappen Plätze zu belegen – für einen GFL-Klub der wertvollste Fall
+            überhaupt. Diese Spieler sind mit{" "}
+            <span className="font-bold text-foreground/70">Kein Importplatz</span>{" "}
+            markiert und im Radar filterbar. Markiert wird ausschließlich, wo die
+            Staatsangehörigkeit belegt ist – über die Fachpresse, über ein
+            Europlayers-Profil oder über die Hometown-Angabe des Colleges. Fehlt der
+            Hinweis, heißt das nicht „US-Pass“, sondern „nicht belegt“.{" "}
+            <a
+              href={safeExternalUrl(
+                "https://afvd.de/wp-content/uploads/2024/12/BSO-2025-Aenderungsansicht.pdf",
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-primary"
+            >
+              Bundesspielordnung (PDF)
+            </a>
           </p>
           <p>
             <strong className="text-foreground/70">Wichtig vor der Kontaktaufnahme:</strong>{" "}
