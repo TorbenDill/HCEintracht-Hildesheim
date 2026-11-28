@@ -143,12 +143,26 @@ export default function EuropaTalentePage() {
                     Kein Importplatz
                   </span>
                 )}
+                {(p.passport?.status === "abstammung" || p.passport?.status === "pruefen") && (
+                  <span
+                    title={p.passport.note}
+                    className="rounded-full border border-dashed border-foreground/40 px-2.5 py-1 text-foreground/80"
+                  >
+                    {p.passport.status === "abstammung" ? "EU-Pass möglich" : "Pass prüfen"}
+                  </span>
+                )}
               </div>
 
               {p.passport && (
                 <p className="text-[11px] leading-relaxed text-foreground/70">
                   <span className="font-bold text-foreground">{p.passport.label}:</span>{" "}
                   {p.passport.note}
+                  {p.passport.route && (
+                    <>
+                      {" "}
+                      <span className="font-bold text-foreground">Weg:</span> {p.passport.route}
+                    </>
+                  )}
                 </p>
               )}
 
@@ -230,9 +244,12 @@ export default function EuropaTalentePage() {
             zuordnen ließ – bei Hudl über den Abgleich der im Profil hinterlegten
             Hochschule, bei Europlayers über einen eindeutigen Namenstreffer im
             Spielerverzeichnis. Mehrdeutige Treffer werden verworfen statt geraten.
-            Instagram-Accounts werden nur angezeigt, wenn sie sich belegen lassen;
-            weder Hudl noch Europlayers noch die College-Bios geben sie öffentlich
-            preis, deshalb ist dieses Feld derzeit leer.
+            Instagram-Accounts werden nur angezeigt, wenn sie sich belegen lassen.
+            Hudl und Europlayers geben keine heraus – die ausführlichen Bios der
+            Hochschulen nennen sie dagegen im Personal-Block unter dem Namen des
+            Spielers, und nur von dort stammen die{" "}
+            {radarMeta.counts.instagram} Accounts auf dieser Seite. Geraten wird
+            keiner.
           </p>
           <p>
             <strong className="text-foreground/70">Wer ist überhaupt verfügbar?</strong>{" "}
@@ -273,6 +290,96 @@ export default function EuropaTalentePage() {
             >
               Bundesspielordnung (PDF)
             </a>
+          </p>
+          <p>
+            <strong className="text-foreground/70">
+              Und wenn der Pass noch fehlt? Die europäische Großmutter zählt.
+            </strong>{" "}
+            Mehrere europäische Staaten geben ihre Staatsbürgerschaft über die
+            Abstammung heraus – bis in die Großelterngeneration, ohne dass der Spieler
+            je in Europa gelebt haben muss. Aus einem A-Spieler kann damit binnen
+            eines Jahres ein Spieler ohne Kennzeichnung werden. Deshalb sind Spieler
+            mit belegter europäischer Abstammung hier mit{" "}
+            <span className="font-bold text-foreground/70">EU-Pass möglich</span> bzw.{" "}
+            <span className="font-bold text-foreground/70">Pass prüfen</span> markiert
+            und im Radar filterbar, jeweils mit dem konkreten Weg. Die wichtigsten
+            Routen, Stand {meta.updated}:
+          </p>
+          <ul className="ml-4 list-disc space-y-1">
+            <li>
+              <strong className="text-foreground/70">Irland</strong> – ein in Irland
+              geborener Großelternteil genügt für den Eintrag ins Foreign Births
+              Register; ein Wohnsitz in Irland ist nicht nötig. Die offizielle
+              Bearbeitungszeit liegt laut Citizens Information bei rund zwölf Monaten.
+              Wer selbst vor dem 1. Januar 2005 in Irland geboren wurde, ist ohnehin
+              irischer Staatsbürger.{" "}
+              <a
+                href={safeExternalUrl(
+                  "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/foreign-births-register/",
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-primary"
+              >
+                Citizens Information
+              </a>
+            </li>
+            <li>
+              <strong className="text-foreground/70">Deutschland</strong> – § 5 StAG:
+              Wer wegen der alten Mütter- und Väterregelungen nicht Deutscher wurde,
+              kann die Staatsangehörigkeit durch Erklärung erwerben, und zwar auch als
+              Abkömmling. Gebührenfrei, aber befristet: Die Erklärung muss bis zum
+              19. August 2031 eingegangen sein.{" "}
+              <a
+                href={safeExternalUrl("https://www.gesetze-im-internet.de/stag/__5.html")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-primary"
+              >
+                § 5 StAG
+              </a>
+            </li>
+            <li>
+              <strong className="text-foreground/70">Italien</strong> – seit dem Gesetz
+              74/2025 deutlich enger als früher: Der Anspruch reicht nur noch bis zu
+              Eltern oder Großeltern, und der Vorfahre muss zum maßgeblichen Zeitpunkt
+              ausschließlich italienischer Staatsbürger gewesen sein. Eine
+              Urgroßmutter genügt nicht mehr, und die Rechtslage ist weiter in
+              Bewegung.{" "}
+              <a
+                href={safeExternalUrl(
+                  "https://consadelaide.esteri.it/en/news/dal_consolato/2025/06/reform-of-citizenship-iure-sanguinis/",
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-primary"
+              >
+                Italienisches Konsulat
+              </a>
+            </li>
+            <li>
+              <strong className="text-foreground/70">
+                Polen, Ungarn, Litauen, Kroatien und weitere
+              </strong>{" "}
+              kennen ebenfalls Abstammungsrouten, teils ohne Generationsgrenze, teils
+              mit Sprachnachweis. Die Bedingungen unterscheiden sich stark und ändern
+              sich; sie gehören im Einzelfall beim zuständigen Konsulat geprüft, nicht
+              aus einer Liste übernommen.
+            </li>
+            <li>
+              <strong className="text-foreground/70">Kein Automatismus:</strong> Ein
+              Geburtsort in Europa allein verschafft keinen Pass. Kinder von
+              US-Soldaten kommen häufig in Deutschland oder Italien zur Welt – beide
+              Staaten kennen kein Geburtsortsrecht für Kinder ausländischer Eltern.
+              Solche Fälle sind hier als „Pass prüfen“ markiert, nicht als
+              Importplatz-frei.
+            </li>
+          </ul>
+          <p>
+            Das ist eine Recherchehilfe, keine Rechtsberatung – und sie ersetzt die
+            erste Frage im ersten Telefonat nicht, sondern begründet sie: Wo sind die
+            Großeltern geboren, und gibt es Papiere darüber? Auf dieser Liste ist die
+            Frage bei jedem Spieler offen, bei dem kein Pass-Status steht.
           </p>
           <p>
             <strong className="text-foreground/70">Wichtig vor der Kontaktaufnahme:</strong>{" "}

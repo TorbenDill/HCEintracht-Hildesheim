@@ -66,11 +66,14 @@ const bericht = {
     mit_stats_2026: radar.filter((p) => p.stats_2026).length,
     mit_europlayers: radar.filter((p) => p.europlayers_url).length,
     mit_hudl: radar.filter((p) => p.hudl_url).length,
+    mit_instagram: radar.filter((p) => p.instagram).length,
     in_europa: radar.filter((p) => p.europe_note).length,
     nfl_oder_transfer: radar.filter((p) => p.nfl_note || p.transfer_note).length,
   },
   pass: {
     europaeisch: radar.filter((p) => p.passport?.status === "europaeisch").map((p) => p.name),
+    abstammung: radar.filter((p) => p.passport?.status === "abstammung").map((p) => p.name),
+    pruefen: radar.filter((p) => p.passport?.status === "pruefen").map((p) => p.name),
     a_kennzeichnung: radar.filter((p) => p.passport?.status === "a-kennzeichnung").length,
     nicht_belegt: radar.filter((p) => !p.passport).length,
   },
@@ -119,13 +122,16 @@ console.log(
   `  Zahlen                 ${bericht.radar.mit_stats_2025} mit 2025, ${bericht.radar.mit_stats_2026} mit 2026`,
 );
 console.log(
-  `  Profile                ${bericht.radar.mit_europlayers} Europlayers, ${bericht.radar.mit_hudl} Hudl`,
+  `  Profile                ${bericht.radar.mit_europlayers} Europlayers, ${bericht.radar.mit_hudl} Hudl,` +
+    ` ${bericht.radar.mit_instagram} Instagram`,
 );
 console.log(
   `  Status                 ${bericht.radar.in_europa} in Europa, ${bericht.radar.nfl_oder_transfer} NFL/Transfer`,
 );
 console.log("\nPass-Status (§ 68 BSO)");
 console.log(`  europaeisch (kein Importplatz)  ${liste(bericht.pass.europaeisch)}`);
+console.log(`  EU-Pass ueber Abstammung moeglich  ${liste(bericht.pass.abstammung)}`);
+console.log(`  Pass pruefen (Hinweis)             ${liste(bericht.pass.pruefen)}`);
 console.log(`  A-Kennzeichnung belegt          ${bericht.pass.a_kennzeichnung}`);
 console.log(`  nicht belegt                    ${bericht.pass.nicht_belegt}`);
 console.log("\nMaengel gegen die Regeln im Seitenfuss:");

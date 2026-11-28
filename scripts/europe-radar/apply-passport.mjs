@@ -9,13 +9,17 @@ const paths = {
   radar: new URL("../../data/europe-radar.json", import.meta.url),
 };
 
-let gesetzt = 0, quellen = 0;
+let gesetzt = 0, quellen = 0, entfernt = 0;
 for (const [key, name] of [["talents", "Detailprofile"], ["radar", "Radar"]]) {
   const data = JSON.parse(fs.readFileSync(paths[key], "utf8"));
   for (const p of data.players) {
     const eintrag = src.spieler[`${p.name}|${p.division}`];
     if (!eintrag) {
-      if (p.passport === undefined) p.passport = null;
+      // passport-status.json ist die einzige Wahrheit: Wer dort nicht steht,
+      // hat hier auch keinen Status - sonst bliebe ein zurueckgezogener oder
+      // versehentlich gesetzter Eintrag unbemerkt in den Daten stehen.
+      if (p.passport) entfernt++;
+      p.passport = null;
       continue;
     }
     p.passport = {
@@ -23,6 +27,9 @@ for (const [key, name] of [["talents", "Detailprofile"], ["radar", "Radar"]]) {
       label: eintrag.label,
       note: eintrag.note,
       source: eintrag.source,
+      // Nur bei "abstammung"/"pruefen" gesetzt: der konkrete Weg zum Pass,
+      // damit auf der Seite nicht nur "moeglich" steht, sondern wie.
+      route: eintrag.route ?? null,
     };
     gesetzt++;
     // Der Beleg gehoert als Quelle an den Eintrag, sonst steht die Aussage
@@ -40,4 +47,4 @@ for (const [key, name] of [["talents", "Detailprofile"], ["radar", "Radar"]]) {
   fs.writeFileSync(paths[key], JSON.stringify(data, null, 2) + "\n");
   console.log(`${name}: geschrieben`);
 }
-console.log(`Pass-Status gesetzt: ${gesetzt}, Quellen ergaenzt: ${quellen}`);
+console.log(`Pass-Status gesetzt: ${gesetzt}, entfernt: ${entfernt}, Quellen ergaenzt: ${quellen}`);

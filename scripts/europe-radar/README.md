@@ -62,8 +62,12 @@ node audit.mjs              # misst die Qualität, Exitcode 1 bei Regelbruch
 node crawl-roster.mjs       # Maße, Hometown, Class aus den College-Kadern
 node apply-roster.mjs       # trägt das Ergebnis in beide Datendateien ein
 node crawl-stats.mjs <host> <saison> "<Nachname, Vorname>"   # Saisonzahlen
+node find-hosts.mjs         # Athletics-Domain einer Hochschule ermitteln
+node verify-hosts.mjs       # … und gegen den Kader prüfen, dann --schreiben
 node check-passport.mjs     # europäische Pässe (§ 68 BSO) suchen
+node check-abstammung.mjs   # Bios nach Abstammung und Instagram durchsuchen
 node apply-passport.mjs     # belegte Pass-Fälle eintragen
+node apply-bio.mjs          # belegte Instagram-Accounts eintragen
 node sync-radar.mjs         # jedes Detailprofil bekommt einen Radar-Eintrag
 ```
 
@@ -94,6 +98,17 @@ Stand 28.11.2026 ist genau ein Fall belegt: Bay Harvey, Schweizer Staatsbürger,
 seit 2026 bei den Potsdam Royals und im GFL Bowl 2026. Zwei weitere Spieler
 sind als US-Pass belegt, 169 Einträge haben keinen belegten Status — und das
 steht auf der Seite auch so, weil „nicht belegt" nicht „US-Pass" heißt.
+
+Der Pass muss aber nicht vorhanden sein, er muss erreichbar sein: Irland gibt
+die Staatsbürgerschaft über einen dort geborenen Großelternteil heraus (Foreign
+Births Register, offiziell rund zwölf Monate, kein Wohnsitz nötig), Deutschland
+über § 5 StAG bis zum 19.08.2031, Italien seit Gesetz 74/2025 nur noch über
+Eltern oder Großeltern. Deshalb gibt es vier Stufen: `europaeisch`,
+`abstammung` (Route belegt), `pruefen` (Rückfrage wert) und `a-kennzeichnung`.
+`check-abstammung.mjs` durchsucht dafür die College-Bios — ein Nachname ist
+dabei ausdrücklich kein Beleg, und ein Geburtsort in Europa ist kein Pass:
+Deutschland und Italien kennen kein Geburtsortsrecht für Kinder ausländischer
+Eltern, Irland (vor 2005) und Großbritannien (vor 1983) dagegen schon.
 
 ## Drei Prüfungen, die man nicht vergessen darf
 
@@ -177,9 +192,22 @@ Wahrheit zu erklären.
 
 ## Instagram
 
-Bewusst leer. Weder Hudl noch Europlayers noch die College-Bios geben persönliche
-Instagram-Accounts öffentlich preis; auf der Ferris-State-Bio verlinkt nur das
-STUNT-Team seinen Account. Handles zu raten würde die Regel „nur anzeigen, was
-belegt ist" brechen. Wenn eine belastbare Quelle auftaucht, ist das Feld
-`instagram` in `EuropeRadarPlayer` bereits vorhanden und wird von der UI
-gerendert.
+Lange bewusst leer – Hudl und Europlayers geben keine Accounts heraus, und ein
+Namenstreffer bei Instagram ist kein Beleg. Die Annahme, auch die College-Bios
+gäben nichts her, war allerdings falsch: Die **ausführliche** Bio auf der
+Spielerseite (`<section class="sidearm-roster-player-bio">`) enthält bei vielen
+Hochschulen einen PERSONAL-Block, und dort steht der Account unter dem Namen
+des Spielers – eine belegte Zuordnung aus erster Hand.
+
+`check-abstammung.mjs` liest diesen Block ohnehin und nimmt den Account mit,
+`apply-bio.mjs` trägt ihn samt Bio-URL als Quelle ein. Die frühere Formulierung
+im Seitenfuß („weder Hudl noch Europlayers noch die College-Bios geben sie
+preis") ist entsprechend korrigiert.
+
+Die Ausbeute bleibt klein, und das hat einen technischen Grund: Von 106
+gelesenen Bios steht der Text nur bei einem Teil der Hochschulen im
+ausgelieferten HTML. Die übrigen liefern einen leeren Bio-Block mit einem
+Knopf „Read Full Bio" und laden den Inhalt per JavaScript nach; der Endpunkt
+`/services/responsive-roster-bio.ashx` antwortet auf die naheliegenden
+Parameter mit einer leeren Antwort. Wo kein Text ausgeliefert wird, gibt es
+also auch nichts zu belegen — geraten wird deshalb nicht.

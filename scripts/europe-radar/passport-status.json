@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Pass-Status einzelner Spieler, jeder Eintrag mit Quelle. Grundlage ist die Bundesspielordnung des AFVD, § 68 Nr. 1 (Stand 08.12.2024): Ausländer im Sinne der Regelung - und damit mit 'A' zu kennzeichnen - ist, wer NICHT Staatsbürger eines EU-Mitgliedstaates oder eines mit der EU assoziierten Staates in Europa einschließlich Großbritannien, Israel oder Russland ist. § 69 begrenzt A-Spieler auf zehn Spielerpässe je Mannschaft und Saison, sechs auf dem Spielberichtsbogen und zwei gleichzeitig auf dem Feld. Ein europäischer Pass macht einen Spieler damit für GFL-Klubs deutlich wertvoller: Er bringt College-Produktion mit, ohne einen der knappen A-Plätze zu belegen. status: 'europaeisch' = keine A-Kennzeichnung; 'a-kennzeichnung' = belegt einen A-Platz; nicht eingetragen = nicht belegt, deshalb auf der Seite auch nicht behauptet.",
+  "_hinweis": "Pass-Status einzelner Spieler, jeder Eintrag mit Quelle. Grundlage ist die Bundesspielordnung des AFVD, § 68 Nr. 1 (Stand 08.12.2024): Ausländer im Sinne der Regelung - und damit mit \"A\" zu kennzeichnen - ist, wer NICHT Staatsbürger eines EU-Mitgliedstaates oder eines mit der EU assoziierten Staates in Europa einschließlich Großbritannien, Israel oder Russland ist. § 69 begrenzt A-Spieler auf zehn Spielerpässe je Mannschaft und Saison, sechs auf dem Spielberichtsbogen und zwei gleichzeitig auf dem Feld.",
   "_quelle_regel": "https://afvd.de/wp-content/uploads/2024/12/BSO-2025-Aenderungsansicht.pdf",
   "spieler": {
     "Bay Harvey|NCAA Division III": {
@@ -23,5 +23,18 @@
       "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby",
       "host": "europlayers.com"
     }
+  },
+  "_status": {
+    "europaeisch": "Pass belegt. Keine A-Kennzeichnung, belegt keinen Importplatz.",
+    "abstammung": "Pass (noch) nicht belegt, aber eine belegte europäische Abstammung eröffnet eine konkrete Route - Feld route nennt sie. Beispiel: in Irland geborener Großelternteil, Eintrag ins Foreign Births Register.",
+    "pruefen": "Hinweis, der eine Rückfrage wert ist, mehr nicht. Ein Geburtsort in Europa allein verschafft keinen Pass; Deutschland und Italien kennen kein Geburtsortsrecht für Kinder ausländischer Eltern.",
+    "a-kennzeichnung": "US-Pass belegt, belegt einen der zehn A-Plätze."
+  },
+  "_regel": "Nie behaupten. Ein Nachname ist kein Beleg. Eingetragen wird nur, was eine Quelle hergibt; fehlt der Eintrag, heißt das \"nicht belegt\" und nicht \"US-Pass\".",
+  "_routen": {
+    "Irland": "Großelternteil in Irland geboren -> Foreign Births Register, kein Wohnsitz nötig, offizielle Bearbeitungszeit rund 12 Monate. Geburt in Irland vor dem 01.01.2005 = Staatsbürgerschaft. https://www.citizensinformation.ie/en/moving-country/irish-citizenship/foreign-births-register/",
+    "Deutschland": "§ 5 StAG Erklärungserwerb für Betroffene der alten Mütter-/Väterregelungen und deren Abkömmlinge, gebührenfrei, Frist 19.08.2031. https://www.gesetze-im-internet.de/stag/__5.html",
+    "Italien": "Seit Gesetz 74/2025 nur noch Eltern oder Großeltern, Vorfahre muss ausschließlich italienischer Staatsbürger gewesen sein; Rechtslage in Bewegung. https://consadelaide.esteri.it/en/news/dal_consolato/2025/06/reform-of-citizenship-iure-sanguinis/",
+    "Weitere": "Polen, Ungarn, Litauen, Kroatien u. a. haben Abstammungsrouten mit sehr unterschiedlichen Bedingungen - im Einzelfall beim Konsulat prüfen, nicht aus einer Liste übernehmen."
   }
 }

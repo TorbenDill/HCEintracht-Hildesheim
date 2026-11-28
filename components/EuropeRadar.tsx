@@ -52,6 +52,7 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
   // Sie brauchen nach § 68 BSO keine A-Kennzeichnung und belegen damit keinen
   // der zehn Importplaetze, die § 69 je Mannschaft und Saison erlaubt.
   const [euPassOnly, setEuPassOnly] = useState(false);
+  const [euPassMoeglichOnly, setEuPassMoeglichOnly] = useState(false);
   const [query, setQuery] = useState("");
 
   const awardCount = useMemo(() => players.filter(isAwarded).length, [players]);
@@ -63,6 +64,17 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
     () => players.filter((p) => p.passport?.status === "europaeisch").length,
     [players],
   );
+  // Zweite Stufe: Pass noch nicht da, aber eine belegte europäische Abstammung
+  // öffnet eine Route (Irland etwa gibt den Pass über eine dort geborene
+  // Großmutter). Für die Kaderplanung ist das ein eigener Fall – der Spieler
+  // ist in dieser Saison A-Spieler, in der nächsten womöglich nicht mehr.
+  const euPassMoeglichCount = useMemo(
+    () =>
+      players.filter(
+        (p) => p.passport?.status === "abstammung" || p.passport?.status === "pruefen",
+      ).length,
+    [players],
+  );
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -72,6 +84,12 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
       if (awardsOnly && !isAwarded(p)) return false;
       if (availableOnly && p.availability !== "verfuegbar") return false;
       if (euPassOnly && p.passport?.status !== "europaeisch") return false;
+      if (
+        euPassMoeglichOnly &&
+        p.passport?.status !== "abstammung" &&
+        p.passport?.status !== "pruefen"
+      )
+        return false;
       if (!q) return true;
       return (
         p.name.toLowerCase().includes(q) ||
@@ -79,7 +97,7 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
         (p.hometown ?? "").toLowerCase().includes(q)
       );
     });
-  }, [players, division, posGroup, awardsOnly, availableOnly, euPassOnly, query]);
+  }, [players, division, posGroup, awardsOnly, availableOnly, euPassOnly, euPassMoeglichOnly, query]);
 
   const linkClass =
     "rounded-full border px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider transition-colors";
@@ -175,6 +193,21 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
               Ohne A-Kennzeichnung ({euPassCount})
             </button>
           )}
+          {euPassMoeglichCount > 0 && (
+            <button
+              onClick={() => setEuPassMoeglichOnly((v) => !v)}
+              aria-pressed={euPassMoeglichOnly}
+              title="Belegte europäische Abstammung: Pass über die Abstammung erreichbar, dann keine A-Kennzeichnung mehr"
+              className={cn(
+                "rounded-full px-3 py-1.5 text-xs font-bold uppercase tracking-wider transition-all",
+                euPassMoeglichOnly
+                  ? "bg-foreground/70 text-background"
+                  : "border border-dashed border-foreground/40 bg-surface text-foreground/80 hover:border-foreground",
+              )}
+            >
+              EU-Pass möglich ({euPassMoeglichCount})
+            </button>
+          )}
           <p className="text-xs text-muted" aria-live="polite">
             {filtered.length} von {players.length} Spielern
           </p>
@@ -212,6 +245,14 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
                       className="rounded-full border border-foreground/40 bg-foreground/10 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-foreground"
                     >
                       Kein Importplatz
+                    </span>
+                  )}
+                  {(p.passport?.status === "abstammung" || p.passport?.status === "pruefen") && (
+                    <span
+                      title={p.passport.note}
+                      className="rounded-full border border-dashed border-foreground/40 bg-transparent px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-foreground/80"
+                    >
+                      {p.passport.status === "abstammung" ? "EU-Pass möglich" : "Pass prüfen"}
                     </span>
                   )}
                 </div>
@@ -263,11 +304,19 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
                       "mt-1.5 rounded border px-2 py-1 text-[11px] leading-relaxed",
                       p.passport.status === "europaeisch"
                         ? "border-foreground/30 bg-foreground/5 font-semibold text-foreground"
-                        : "border-border bg-background text-muted",
+                        : p.passport.status === "a-kennzeichnung"
+                          ? "border-border bg-background text-muted"
+                          : "border-dashed border-foreground/30 bg-background text-foreground/80",
                     )}
                   >
                     {p.passport.status === "europaeisch" ? "★ " : ""}
                     <span className="font-bold">{p.passport.label}:</span> {p.passport.note}
+                    {p.passport.route && (
+                      <>
+                        {" "}
+                        <span className="font-bold">Weg:</span> {p.passport.route}
+                      </>
+                    )}
                   </p>
                 )}
 

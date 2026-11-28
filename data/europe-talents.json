@@ -212,7 +212,8 @@
         "status": "europaeisch",
         "label": "Schweizer Pass – keine A-Kennzeichnung",
         "note": "Schweizer Staatsbürger (American Football International nennt ihn „Swiss quarterback“, er spielt außerdem für die Schweizer Flag-Football-Nationalmannschaft und gewann mit den Thun Tigers den U19-Titel). Die Schweiz ist ein mit der EU assoziierter Staat in Europa, Harvey ist nach § 68 BSO also kein Ausländer und belegt keinen der zehn A-Pässe.",
-        "source": "https://www.americanfootballinternational.com/potsdam-royals-sign-swiss-quarterback-bay-harvey-for-stretch-run/"
+        "source": "https://www.americanfootballinternational.com/potsdam-royals-sign-swiss-quarterback-bay-harvey-for-stretch-run/",
+        "route": null
       }
     },
     {
@@ -711,7 +712,8 @@
         "status": "a-kennzeichnung",
         "label": "US-Pass – belegt einen A-Platz",
         "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
-        "source": "https://www.europlayers.com/Profile/103355/joey-gendreau"
+        "source": "https://www.europlayers.com/Profile/103355/joey-gendreau",
+        "route": null
       }
     },
     {
@@ -1636,7 +1638,8 @@
         "status": "a-kennzeichnung",
         "label": "US-Pass – belegt einen A-Platz",
         "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
-        "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby"
+        "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby",
+        "route": null
       }
     },
     {
@@ -2027,13 +2030,15 @@
         "apnews.com",
         "victorysportsnetwork.com",
         "mid-statesfootball.org",
-        "highereddive.com"
+        "highereddive.com",
+        "sienaheights.edu"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "mid-statesfootball.org": "https://www.mid-statesfootball.org/sports/fball/2025-26/teams/sienaheights",
-        "highereddive.com": "https://www.highereddive.com/news/siena-heights-university-closure/752126/"
+        "highereddive.com": "https://www.highereddive.com/news/siena-heights-university-closure/752126/",
+        "sienaheights.edu": "https://www.sienaheights.edu/siena-heights-university-announces-closure/"
       },
       "passport": null
     },
@@ -2155,13 +2160,15 @@
         "apnews.com",
         "victorysportsnetwork.com",
         "mid-statesfootball.org",
-        "highereddive.com"
+        "highereddive.com",
+        "sienaheights.edu"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "mid-statesfootball.org": "https://www.mid-statesfootball.org/sports/fball/2025-26/teams/sienaheights",
-        "highereddive.com": "https://www.highereddive.com/news/siena-heights-university-closure/752126/"
+        "highereddive.com": "https://www.highereddive.com/news/siena-heights-university-closure/752126/",
+        "sienaheights.edu": "https://www.sienaheights.edu/siena-heights-university-announces-closure/"
       },
       "passport": null
     },

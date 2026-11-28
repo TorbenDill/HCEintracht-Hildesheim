@@ -1872,7 +1872,8 @@
         "status": "europaeisch",
         "label": "Schweizer Pass – keine A-Kennzeichnung",
         "note": "Schweizer Staatsbürger (American Football International nennt ihn „Swiss quarterback“, er spielt außerdem für die Schweizer Flag-Football-Nationalmannschaft und gewann mit den Thun Tigers den U19-Titel). Die Schweiz ist ein mit der EU assoziierter Staat in Europa, Harvey ist nach § 68 BSO also kein Ausländer und belegt keinen der zehn A-Pässe.",
-        "source": "https://www.americanfootballinternational.com/potsdam-royals-sign-swiss-quarterback-bay-harvey-for-stretch-run/"
+        "source": "https://www.americanfootballinternational.com/potsdam-royals-sign-swiss-quarterback-bay-harvey-for-stretch-run/",
+        "route": null
       }
     },
     {
@@ -2438,7 +2439,8 @@
         "status": "a-kennzeichnung",
         "label": "US-Pass – belegt einen A-Platz",
         "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
-        "source": "https://www.europlayers.com/Profile/103355/joey-gendreau"
+        "source": "https://www.europlayers.com/Profile/103355/joey-gendreau",
+        "route": null
       }
     },
     {
@@ -3718,7 +3720,8 @@
         "status": "a-kennzeichnung",
         "label": "US-Pass – belegt einen A-Platz",
         "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
-        "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby"
+        "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby",
+        "route": null
       }
     },
     {
@@ -3830,7 +3833,7 @@
       },
       "europlayers_url": null,
       "hudl_url": null,
-      "instagram": null,
+      "instagram": "chase.lanham23",
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": "Zur Saison 2026 an Tennessee Tech (FCS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",

@@ -72,7 +72,43 @@ Drei Signale, in dieser Reihenfolge belastbar:
 3. **Hometown aus dem College-Kader** – liegt sie außerhalb der USA, ist der
    Spieler Kandidat; `crawl-roster.mjs` holt sie mit.
 
-Belegte Fälle gehören in `passport-status.json`, danach:
+### 3b. Die europäische Großmutter
+
+Der Pass muss nicht vorhanden sein – es reicht, wenn er schnell zu holen ist.
+Mehrere Staaten geben die Staatsbürgerschaft über die Abstammung heraus:
+
+| Route | Bedingung | Dauer / Frist |
+|---|---|---|
+| Irland | Großelternteil in Irland geboren → Foreign Births Register, kein Wohnsitz nötig. Eigene Geburt in Irland vor dem 01.01.2005 = Staatsbürgerschaft. | offiziell rund 12 Monate |
+| Deutschland | § 5 StAG: Erklärungserwerb für Betroffene der alten Mütter-/Väterregelungen **und deren Abkömmlinge** | gebührenfrei, Frist 19.08.2031 |
+| Italien | seit Gesetz 74/2025 nur Eltern oder Großeltern, Vorfahre muss ausschließlich italienischer Staatsbürger gewesen sein | Rechtslage in Bewegung |
+| Polen, Ungarn, Litauen, Kroatien u. a. | Abstammungsrouten mit sehr unterschiedlichen Bedingungen, teils Sprachnachweis | im Einzelfall beim Konsulat prüfen |
+
+```
+node scripts/europe-radar/check-abstammung.mjs
+```
+
+Liest die offiziellen College-Bios und meldet Sätze mit Hinweisen auf
+Staatsangehörigkeit, Geburtsort, Nationalmannschaft oder Großeltern. Jeder Fund
+wird von Hand bewertet.
+
+Dieselbe Bio beantwortet nebenbei die Instagram-Frage: Der PERSONAL-Block nennt
+bei vielen Hochschulen den Account unter dem Namen des Spielers. Das ist eine
+belegte Zuordnung, anders als ein Namenstreffer bei Instagram selbst.
+`apply-bio.mjs` trägt die gefundenen Accounts samt Bio-URL als Quelle ein.
+
+Zwei Fehler, die dabei nicht passieren dürfen:
+
+- **Ein Nachname ist kein Beleg.** Gelesen wird nur, was die Hochschule selbst
+  veröffentlicht hat.
+- **Ein Geburtsort in Europa ist kein Pass.** Kinder von US-Soldaten kommen
+  häufig in Deutschland oder Italien zur Welt; beide Staaten kennen kein
+  Geburtsortsrecht für Kinder ausländischer Eltern. Solche Funde bekommen
+  `pruefen`, nicht `abstammung`.
+
+Vier Stufen in `passport-status.json`: `europaeisch` (Pass belegt),
+`abstammung` (Route belegt, `route` nennt sie), `pruefen` (Rückfrage wert),
+`a-kennzeichnung` (US-Pass belegt). Danach:
 
 ```
 node scripts/europe-radar/apply-passport.mjs
@@ -114,9 +150,21 @@ node scripts/europe-radar/apply-roster.mjs
 node scripts/europe-radar/crawl-stats.mjs <host> <saison> "<Nachname, Vorname>"
 ```
 
-`crawl-roster.mjs` kennt die Athletics-Hosts der bisherigen Hochschulen; für
-eine neue Schule kommt der Host in die Tabelle `HOSTS` (Beleg: die
-Statistik-URL, die ohnehin schon als Quelle im Profil steht).
+`crawl-roster.mjs` kennt die Athletics-Hosts der bisherigen Hochschulen. Für
+neue Schulen:
+
+```
+node scripts/europe-radar/find-hosts.mjs      # über Wikipedia suchen
+node scripts/europe-radar/verify-hosts.mjs    # gegen den Kader prüfen
+node scripts/europe-radar/verify-hosts.mjs --schreiben
+```
+
+Die Prüfung ist nicht optional. `find-hosts.mjs` sucht ohne den Klammerzusatz
+der Auswahlteams, deshalb bekamen „Carroll (Mont.)“ und „Carroll (Wis.)“ im
+ersten Lauf denselben Host. `verify-hosts.mjs` verlangt, dass mindestens einer
+unserer Spieler dieser Hochschule dort wirklich im Kader steht, und verwarf
+genau diesen Treffer. Die Tabelle `HOSTS` in `crawl-roster.mjs` ist die einzige
+Pflegestelle – `check-abstammung.mjs` liest sie mit.
 
 Nicht alle Hochschulen veröffentlichen Körpermaße (Utica, Wabash, Grove City),
 und Ohio Northern läuft auf PrestoSports ohne `rp_id`-Profile. Diese Lücken sind

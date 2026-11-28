@@ -17,12 +17,22 @@ import radarData from "@/data/europe-radar.json";
  * ist für einen GFL-Klub deshalb der wertvollste Zusatz überhaupt: College-
  * Produktion, ohne einen der knappen A-Plätze zu belegen. Steht hier nichts,
  * ist der Status nicht belegt - und wird dann auch nicht behauptet.
+ *
+ * Drei Stufen, weil der Unterschied für einen Klub praktisch ist:
+ * "europaeisch" heißt, der Pass ist belegt – der Spieler belegt keinen
+ * Importplatz. "abstammung" heißt, eine belegte europäische Abstammung öffnet
+ * eine konkrete Route (etwa eine in Irland geborene Großmutter), der Pass ist
+ * also in überschaubarer Zeit zu holen. "pruefen" ist ein Hinweis, der eine
+ * Rückfrage wert ist, mehr nicht – ein Geburtsort in Europa allein verschafft
+ * keinen Pass. "a-kennzeichnung" heißt, der US-Pass ist belegt.
  */
 export type Passport = {
-  status: "europaeisch" | "a-kennzeichnung";
+  status: "europaeisch" | "abstammung" | "pruefen" | "a-kennzeichnung";
   label: string;
   note: string;
   source: string;
+  /** Benannter Weg zum Pass, nur bei status "abstammung" oder "pruefen". */
+  route?: string | null;
 };
 
 export type EuropeTalent = {
@@ -118,6 +128,7 @@ export function getEuropeRadarMeta(): {
     hudl: number;
     instagram: number;
     euPass: number;
+    euPassMoeglich: number;
   };
 } {
   return {
@@ -129,6 +140,9 @@ export function getEuropeRadarMeta(): {
       hudl: radar.filter((p) => p.hudl_url).length,
       instagram: radar.filter((p) => p.instagram).length,
       euPass: radar.filter((p) => p.passport?.status === "europaeisch").length,
+      euPassMoeglich: radar.filter(
+        (p) => p.passport?.status === "abstammung" || p.passport?.status === "pruefen",
+      ).length,
     },
   };
 }
