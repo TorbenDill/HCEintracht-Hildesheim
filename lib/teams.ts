@@ -60,6 +60,8 @@ const NEED_MAP: Record<string, string[]> = {
   LB: ["LB"],
   CB: ["CB"],
   S: ["S"],
+  P: ["P"],
+  K: ["P"],
 };
 
 export function teamSlug(abbr: string): string {

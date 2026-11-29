@@ -196,10 +196,10 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Kutztown (5th-Year Senior) – ab 2027 verfügbar.",
-      "has_detail": false,
+      "has_detail": true,
       "stats_2025": "215 von 328 Pässen für 3.070 Yards, 31 Touchdowns bei nur 1 Interception, dazu 547 Rushing-Yards (6,9 pro Lauf) und 7 Lauf-Touchdowns; führte Kutztown zu Vereinsrekorden von 14 Siegen und 645 Punkten",
       "stats_source": "kubears.com",
-      "stats_2026": "12 Spiele, 180/285 Pässe, 2.567 Yards, 28 TD, 7 INT, Rating 166,3; 59 Läufe, 360 Yards, 4 TD",
+      "stats_2026": "13 Spiele, 192/303 Pässe, 2.729 Yards, 29 TD, 7 INT; 70 Läufe, 391 Yards, 4 TD (Stand 28.11.)",
       "passport": null
     },
     {
@@ -266,10 +266,10 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Harding (Fifth Year) – ab 2027 verfügbar.",
-      "has_detail": false,
+      "has_detail": true,
       "stats_2025": "2.048 Rushing-Yards, 28 Touchdowns, 7,2 Yards pro Lauf; 14 Spiele mit 100+ Yards, drei mit 200+, Vereinsrekord von 298 Yards und 4 Touchdowns gegen Henderson State. Zweiter in der Harlon-Hill-Wahl",
       "stats_source": "hardingsports.com",
-      "stats_2026": "12 Spiele, 232 Läufe, 1.288 Yards, 23 TD",
+      "stats_2026": "13 Spiele, 262 Läufe, 1.464 Yards, 24 TD (Stand 28.11.)",
       "passport": null
     },
     {
@@ -684,7 +684,7 @@
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Hillsdale (Senior) – ab 2027 verfügbar.",
-      "has_detail": false,
+      "has_detail": true,
       "stats_2026": "11 Spiele, 57 Receptions, 923 Yards, 8 TD; 42 Läufe, 213 Yards, 3 TD; 15 Kickoff-Returns, 544 Yards, 3 TD",
       "passport": null
     },

@@ -24,6 +24,7 @@ export const POSITION_SEQUENCE = [
   "LB",
   "CB",
   "S",
+  "P",
 ];
 
 export function getPositionInfo(pos: string): PositionInfo | null {

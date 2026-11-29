@@ -10370,6 +10370,51 @@
     "podcast_stimmen": []
   },
   {
+    "name": "Markus Meincke",
+    "position": "P",
+    "college": "Toledo",
+    "height": "6'7\"",
+    "weight": "220 lbs",
+    "ranking_pos": 1,
+    "ranking_overall": 194,
+    "forstner_statement": null,
+    "piktogramme": [
+      "Spezialist",
+      "Konstanz",
+      "Developmental"
+    ],
+    "scouting_report_de": "Markus Meincke kam auf einem ungewöhnlichen Weg zum Punten. Der 2,01 Meter große Hamburger besuchte die International School of Hamburg, spielte Fußball und lief 2023 für das Soccer-Team der UAB Blazers auf, ehe er die Sportart wechselte. Die Saison 2025 verbrachte er laut footballschland bei Mercer in der FCS, ohne Einsatz. Nach dem Transfer nach Toledo hat er sich 2026 in der FBS als Stammpunter durchgesetzt: In allen zwölf Spielen kam er zum Einsatz und hat laut offizieller Toledo-Statistik 47 Punts für 2.003 Yards geschossen. Das entspricht 42,6 Yards im Schnitt. 21 Punts landeten innerhalb der gegnerischen 20-Yard-Linie, neun gingen über 50 Yards, der längste über 71 Yards, und keiner wurde geblockt. Dazu kommen sechs Kickoffs. Seine stärksten Spiele hatte er gegen Bowling Green (sechs Punts, 47,8 Yards im Schnitt) und Sacramento State (sechs Punts, 44,8 Yards). Für die NFL ist der Schnitt bislang Mittelmaß. Spannend machen ihn die Spanne nach oben, die Platzierung innerhalb der 20 und die Tatsache, dass er erst seit wenigen Jahren puntet. Da er bereits 2023 am College war, ist er für den Draft 2027 berechtigt. Realistisch ist der Weg über ein Rookie-Camp, eine weitere starke Saison würde seine Chancen spürbar verbessern.",
+    "kurzprofil": "Hamburger Punter, der erst über den Fußball zum Football kam und 2026 bei Toledo in allen zwölf Spielen gepuntet hat: 47 Punts, im Schnitt 42,6 Yards.",
+    "best_case_nfl": null,
+    "worst_case_nfl": null,
+    "class_year": "Junior",
+    "projection": "UDFA / Watchlist (Specialist)",
+    "sources": [
+      "utrockets.com",
+      "cfbstats.com",
+      "espn.com",
+      "footballschland.de"
+    ],
+    "source_urls": {
+      "utrockets.com": "https://utrockets.com/sports/football/roster/markus-meincke/10594",
+      "cfbstats.com": "https://cfbstats.com/2026/player/709/1273772/index.html",
+      "espn.com": "https://www.espn.com/college-football/player/_/id/5300311/markus-meincke",
+      "footballschland.de": "https://footballschland.de/blockblog/deutsche-talente-d1-2026/"
+    },
+    "quellen_anzahl": 4,
+    "qualitaet": "geprueft",
+    "deutsch": true,
+    "herkunft": "Hamburg",
+    "naechste_generation": false,
+    "update_de": "Meincke hat 2026 in allen zwölf Toledo-Spielen gepuntet: 47 Punts für 2.003 Yards (42,6 im Schnitt), 21 innerhalb der 20, Saisonbestwert 71 Yards (offizielle Toledo-Statistik, Stand 27.11.2026).",
+    "update_stand": "2026-11-28",
+    "update_sources": {
+      "utrockets.com": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utrockets.com/stats/football/2026/pdf/cume.pdf",
+      "cfbstats.com": "https://cfbstats.com/2026/player/709/1273772/index.html"
+    },
+    "podcast_stimmen": []
+  },
+  {
     "name": "Justin Hasenhuetl",
     "position": "IOL",
     "college": "California",

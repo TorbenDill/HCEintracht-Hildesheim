@@ -29,7 +29,7 @@ import { cn } from "@/lib/utils";
 
 // Positionsreihenfolge bewusst hier statt aus lib/positions (die zieht die
 // kompletten Positionstexte ins Client-Bundle).
-const POSITIONS = ["QB", "RB", "WR", "TE", "OT", "IOL", "EDGE", "DT", "LB", "CB", "S"];
+const POSITIONS = ["QB", "RB", "WR", "TE", "OT", "IOL", "EDGE", "DT", "LB", "CB", "S", "P"];
 const RANKED = getRankedMinPlayers();
 const HISTORY_LIMIT = 50;
 

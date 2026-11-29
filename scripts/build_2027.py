@@ -191,6 +191,8 @@ NFL_COMPS = {
           5: ("Camp-Body", "Practice Squad")},
 }
 
+PIKTOGRAMME["P"] = {1: ["Hangtime", "Directional Punting", "Konstanz"], 2: ["Hangtime", "Directional Punting", "Konstanz"], 3: ["Hangtime", "Inside-20", "Konstanz"], 4: ["Hangtime", "Inside-20", "Konstanz"], 5: ["Spezialist", "Konstanz", "Developmental"]}
+
 POSITION_STRENGTHS = {
     "QB": "Armstärke, Pocket-Präsenz und die Fähigkeit, Secondaries unter Druck zu lesen",
     "RB": "Vision, Contact Balance und ein gesunder Mix aus Power und Elusiveness",
@@ -203,6 +205,7 @@ POSITION_STRENGTHS = {
     "LB": "Instinkte, Sideline-to-Sideline-Range und klare Physikalität im Tackling",
     "CB": "Press-Coverage an der Line, Hüftbeweglichkeit in der Transition und ein Gefühl für den Ballpunkt",
     "S": "Range im Deep-Third, Ball Skills und eine saubere Tackling-Form im Open Field",
+    "P": "Hangtime, Richtungskontrolle und Punts, die den Gegner innerhalb der eigenen 20 festsetzen",
 }
 
 POSITION_QUESTIONS = {
@@ -217,6 +220,7 @@ POSITION_QUESTIONS = {
     "LB": "Coverage-Drops in der Matchup-Zone und das Verhalten im Stack gegen NFL-Guards",
     "CB": "Physikalität im Run-Support und die Körperkontrolle bei schnellen Routen",
     "S": "Man-Coverage gegen Slot-Receiver und die Winkel als letzte Verteidigungslinie",
+    "P": "die Operation Time unter NFL-Rush und die Konstanz bei Wind und Wetter",
 }
 
 def get_bucket(d, pos, rnd):

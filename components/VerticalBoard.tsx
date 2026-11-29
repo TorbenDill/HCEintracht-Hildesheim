@@ -6,7 +6,7 @@ import PlayerAvatar from "@/components/PlayerAvatar";
 import type { BoardRow } from "@/lib/board-rows";
 import { cn } from "@/lib/utils";
 
-export const POSITION_ORDER = ["QB", "RB", "WR", "TE", "OT", "IOL", "EDGE", "DT", "LB", "CB", "S"];
+export const POSITION_ORDER = ["QB", "RB", "WR", "TE", "OT", "IOL", "EDGE", "DT", "LB", "CB", "S", "P"];
 
 export default function VerticalBoard({ rows }: { rows: BoardRow[] }) {
   const [filter, setFilter] = useState<string>("TOP");

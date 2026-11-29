@@ -66,7 +66,13 @@ export function getSeasonSummary(player: Player): SeasonSummary | null {
   const line: string[] = [];
   const pos = player.position;
 
-  if (pos === "QB" && pass) {
+  const punt = s["punting"];
+  if (pos === "P" && punt) {
+    tiles.push({ label: "Punts", value: fmt(n(punt["punt"])) });
+    tiles.push({ label: "Yards", value: fmt(n(punt["punt-yard"])) });
+    tiles.push({ label: "Yds/Punt", value: fmt(n(punt["punt-avg"]), 1) });
+    line.push(`${n(punt["punt"])} Punts`, `${fmt(n(punt["punt-avg"]), 1)} Yds/Punt`);
+  } else if (pos === "QB" && pass) {
     tiles.push({ label: "Pass-Yards", value: fmt(n(pass["pass-yard"])) });
     tiles.push({ label: "Pass-TD", value: fmt(n(pass["pass-td"])) });
     tiles.push({ label: "INT", value: fmt(n(pass["pass-int"])) });

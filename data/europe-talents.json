@@ -2667,6 +2667,72 @@
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
       },
       "passport": null
+    },
+    {
+      "name": "Judd Novak",
+      "position": "QB",
+      "college": "Kutztown",
+      "division": "NCAA Division II",
+      "class_year": "Fifth-Year Senior",
+      "height": "6'1\"",
+      "weight": "200 lbs",
+      "highlight": "Harlon-Hill-Finalist 2025 und erneut Nominee 2026: 2.729 Passing-Yards und 29 Touchdowns in seiner Abschlusssaison, Kutztown 12-1.",
+      "report_de": "Judd Novak führte Kutztown 2025 zu Vereinsrekorden von 14 Siegen und 645 Punkten und kam dabei auf 3.070 Passing-Yards, 31 Touchdowns bei nur einer Interception sowie 547 Rushing-Yards; dafür stand er unter den acht Finalisten der Harlon Hill Trophy. In seinem fünften Jahr 2026 brachte er in 13 Spielen 192 von 303 Pässen für 2.729 Yards, 29 Touchdowns und sieben Interceptions an und lief für 391 Yards und vier Touchdowns (Stand 28.11.2026). Kutztown nominierte ihn erneut für die Harlon Hill Trophy. Der Quarterback aus Manheim, Pennsylvania, misst 6'1\" bei 200 Pfund und ist ein Dual-Threat-Quarterback mit zwei Jahren Starter-Erfahrung auf Harlon-Hill-Niveau.",
+      "sources": [
+        "kubears.com",
+        "d2football.com",
+        "ncaa.com"
+      ],
+      "source_urls": {
+        "kubears.com": "https://kubears.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025"
+      },
+      "passport": null
+    },
+    {
+      "name": "Andrew Miller",
+      "position": "RB",
+      "college": "Harding",
+      "division": "NCAA Division II",
+      "class_year": "Fifth Year",
+      "height": "6'1\"",
+      "weight": "225 lbs",
+      "highlight": "Zweiter der Harlon-Hill-Wahl 2025 mit 2.048 Rushing-Yards, 2026 erneut nominiert: 1.464 Yards und 24 Touchdowns im fünften Jahr.",
+      "report_de": "Andrew Miller war 2025 der Hauptgrund für Hardings Laufspiel: 2.048 Rushing-Yards, 28 Touchdowns und 7,2 Yards pro Lauf, 14 Spiele mit mehr als 100 Yards, dazu der Vereinsrekord von 298 Yards gegen Henderson State. In der Wahl zur Harlon Hill Trophy wurde er Zweiter, außerdem erhielt er den Darren McFadden Award. 2026 kam er in 13 Spielen auf 262 Läufe für 1.464 Yards und 24 Touchdowns (Stand 28.11.2026) und wurde erneut für die Harlon Hill Trophy nominiert. Mit 6'1\" und 225 Pfund ist der Fifth-Year-Spieler aus Searcy, Arkansas, ein großer, kraftvoller Back, der über zwei Jahre mehr als 450 Läufe getragen hat.",
+      "sources": [
+        "hardingsports.com",
+        "d2football.com",
+        "ncaa.com"
+      ],
+      "source_urls": {
+        "hardingsports.com": "https://hardingsports.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025"
+      },
+      "passport": null
+    },
+    {
+      "name": "Shea Ruddy",
+      "position": "WR",
+      "college": "Hillsdale",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "190 lbs",
+      "highlight": "14 Touchdowns auf drei Wegen – als Receiver, Läufer und mit drei Kickoff-Return-Touchdowns bei 36,3 Yards pro Return.",
+      "report_de": "Shea Ruddy ist der Typ Allzweckwaffe, den europäische Special Teams und Offenses gleichermaßen nutzen können: 2026 fing er 57 Pässe für 923 Yards und acht Touchdowns, lief 42-mal für 213 Yards und drei Touchdowns und brachte 15 Kickoffs für 544 Yards (36,3 pro Return) und drei Touchdowns zurück. Bei den All-Purpose-Yards gehört er laut NCAA zu den besten zehn der Division II. Schon 2025 stand er im AP Second Team All-America und im First Team des D2CCA, im November 2026 nominierte ihn Hillsdale für die Harlon Hill Trophy. Der Senior aus Temperance, Michigan, misst 5'11\" bei 190 Pfund.",
+      "sources": [
+        "hillsdalechargers.com",
+        "d2football.com",
+        "esuhornets.com"
+      ],
+      "source_urls": {
+        "hillsdalechargers.com": "https://hillsdalechargers.com/sports/football/stats/2026",
+        "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
+        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
+      },
+      "passport": null
     }
   ]
 }

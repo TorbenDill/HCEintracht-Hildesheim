@@ -960,9 +960,14 @@
     "secondary": "#ffffff"
   },
   "fabian-rogosch": {
-    "number": null,
+    "number": "85",
     "primary": "#862633",
     "secondary": "#b1b1b1"
+  },
+  "markus-meincke": {
+    "number": "47",
+    "primary": "#0b2240",
+    "secondary": "#ffcd00"
   },
   "justin-hasenhuetl": {
     "number": "65",
@@ -985,7 +990,7 @@
     "secondary": "#ffffff"
   },
   "wilson-zierer": {
-    "number": null,
+    "number": "77",
     "primary": "#002b5c",
     "secondary": "#f26522"
   },

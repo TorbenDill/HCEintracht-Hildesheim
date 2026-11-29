@@ -3,7 +3,7 @@
     "source": "cfbstats.com",
     "season": 2026,
     "through": "11/27/2026",
-    "generated": "2026-11-28"
+    "generated": "2026-11-29"
   },
   "board": {
     "jeremiah-smith": {
@@ -10468,6 +10468,106 @@
         }
       },
       "games": 11
+    },
+    "fabian-rogosch": {
+      "team": "troy",
+      "roster_name": "Fabian Rogosch",
+      "number": "85",
+      "pos": "TE",
+      "yr": "SR",
+      "ht": "6-5",
+      "wt": "243",
+      "hometown": "Hamburg, Germany",
+      "url": "https://cfbstats.com/2026/player/716/1180439/index.html",
+      "stats": {
+        "receiving": {
+          "g": 9,
+          "rec": 6,
+          "rec-yard": 54,
+          "rec-avg": 9,
+          "rec-td": 1,
+          "rec-g": 0.7,
+          "rec-yard-g": 6
+        },
+        "scoring": {
+          "g": 9,
+          "scoring-td": 1,
+          "scoring-fg": 0,
+          "scoring-one-pt": 0,
+          "scoring-two-pt": 0,
+          "scoring-safety": 0,
+          "scoring-pt": 6,
+          "scoring-pt-g": 0.7
+        },
+        "all-purpose running": {
+          "g": 9,
+          "all-purpose-rush": 0,
+          "all-purpose-recv": 54,
+          "all-purpose-punt-ret": 0,
+          "all-purpose-kick-ret": 0,
+          "all-purpose-int-ret": 0,
+          "all-purpose-plays": 6,
+          "all-purpose-total-yard": 54,
+          "all-purpose-yard-play": 9,
+          "all-purpose-yard-g": 6
+        },
+        "yards from scrimmage": {
+          "g": 9,
+          "yards-from-scrimmage-rush": 0,
+          "yards-from-scrimmage-recv": 54,
+          "yards-from-scrimmage-td": 1,
+          "yards-from-scrimmage-play": 6,
+          "yards-from-scrimmage-total-yard": 54,
+          "yards-from-scrimmage-yard-play": 9,
+          "yards-from-scrimmage-yard-g": 6
+        }
+      },
+      "games": 9
+    },
+    "wilson-zierer": {
+      "team": "auburn",
+      "roster_name": "Wilson Zierer",
+      "number": "77",
+      "pos": "OL",
+      "yr": "FR",
+      "ht": "6-6",
+      "wt": "315",
+      "hometown": "Munich, Germany",
+      "url": "https://cfbstats.com/2026/team/37/roster.html",
+      "stats": null,
+      "games": null
+    },
+    "markus-meincke": {
+      "team": "toledo",
+      "roster_name": "Markus Meincke",
+      "number": "47",
+      "pos": "P",
+      "yr": "JR",
+      "ht": "6-7",
+      "wt": "220",
+      "hometown": "Hamburg, Germany",
+      "url": "https://cfbstats.com/2026/player/709/1273772/index.html",
+      "stats": {
+        "punting": {
+          "g": 12,
+          "punt": 47,
+          "punt-yard": 2003,
+          "punt-avg": 42.62,
+          "punt-g": 3.9,
+          "punt-yard-g": 166.9
+        },
+        "kickoffs": {
+          "g": 12,
+          "kickoff-no": 6,
+          "kickoff-yard": 310,
+          "kickoff-avg": 51.67,
+          "kickoff-touchback": 1,
+          "kickoff-touchback-pct": 16.67,
+          "kickoff-out-of-bounds": 0,
+          "kickoff-onside": 0
+        }
+      },
+      "games": 12
     }
   },
   "extra": {}
