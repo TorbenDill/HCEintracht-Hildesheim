@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "intro": "Nicht jeder herausragende College-Football-Spieler geht in die NFL. In Division II und III (und teils NAIA) spielen jedes Jahr Athleten, deren Produktion und Physis für die GFL (German Football League) und die anderen europäischen Ligen sofortigen Star-Status bedeuten würde. Das Vorbild sind Karrieren wie die von AJ Wentland (McKendree, Division II), der als GFL-Rookie mit 206 Tackles einen Ligarekord aufstellte, Griffin Neal (Concordia-Moorhead, Division III), der bei den Hildesheim Invaders anfing und es bis ins NFL-Camp der Saints schaffte, oder Casey Therriault, der Braunschweig zu vier German Bowls und einem Eurobowl führte. Wie gut das funktioniert, zeigt der aktuellste Fall aus dieser Liste: Bay Harvey, im Dezember noch Gagliardi-Finalist in der Division III, führte die Potsdam Royals als Mid-Season-Verpflichtung bis in den GFL Bowl 2026. Diese Liste sammelt genau solche Talente. Sie ist bewusst KEIN Draft-Big-Board und folgt keiner NFL-Draft-Eligibility-Logik.",
   "players": [
     {
@@ -2350,8 +2350,8 @@
       "class_year": "Senior",
       "height": "6'3\"",
       "weight": "205 lbs",
-      "highlight": "4.054 Passing-Yards und 48 Touchdown-Pässe in zehn Spielen – Bestwerte der Division III 2026, bei 79,5 Prozent angekommenen Bällen.",
-      "report_de": "Trey Feeney hat 2026 die produktivste Passing-Saison der Division III gespielt: In zehn Spielen brachte er 352 von 443 Pässen an (79,5 Prozent) für 4.054 Yards, 48 Touchdowns und nur sieben Interceptions, was einem Passer-Rating von 188,9 entspricht. Bei beiden Kernwerten, Passing-Yards und Passing-Touchdowns, führt er laut NCAA-Statistik die gesamte Division an. Der Quarterback aus Moorhead, Minnesota, kam als Transfer von North Dakota (FCS) zu den Johnnies und teilte sich 2025 zunächst die Snaps, bevor er die Position übernahm. Mit 6'3\" und 205 Pfund bringt er das klassische Pocket-Profil mit, das europäische Offenses mit einem Import-Quarterback suchen. Die Zahlen sind ein Zwischenstand, solange Saint John's in den Playoffs spielt; 2026 ist seine Abschlusssaison.",
+      "highlight": "4.503 Passing-Yards und 53 Touchdown-Pässe in elf Spielen – Bestwerte der Division III 2026, bei 79,5 Prozent angekommenen Bällen (Stand 28.11.2026).",
+      "report_de": "Trey Feeney hat 2026 die produktivste Passing-Saison der Division III gespielt: In elf Spielen brachte er 385 von 484 Pässen an (79,5 Prozent) für 4.503 Yards, 53 Touchdowns und nur acht Interceptions, was laut NCAA einer Passing Efficiency von 190,5 entspricht (Stand 28.11.2026). Bei beiden Kernwerten, Passing-Yards und Passing-Touchdowns, führt er laut NCAA-Statistik die gesamte Division an. Der Quarterback aus Moorhead, Minnesota, kam als Transfer von North Dakota (FCS) zu den Johnnies und teilte sich 2025 zunächst die Snaps, bevor er die Position übernahm. Mit 6'3\" und 205 Pfund bringt er das klassische Pocket-Profil mit, das europäische Offenses mit einem Import-Quarterback suchen. Die Zahlen sind ein Zwischenstand, solange Saint John's in den Playoffs spielt; 2026 ist seine Abschlusssaison.",
       "sources": [
         "gojohnnies.com",
         "ncaa.com",
@@ -2634,8 +2634,8 @@
       "class_year": "Senior",
       "height": "5'10\"",
       "weight": "215 lbs",
-      "highlight": "1.852 Rushing-Yards und 21 Touchdowns in elf Spielen – meiste Rushing-Yards der Division III 2026.",
-      "report_de": "Nate Wrublik führt die Division III 2026 laut NCAA bei den Rushing-Yards an: 275 Läufe für 1.852 Yards (6,7 pro Lauf) und 21 Touchdowns in elf Spielen. Im September wurde er zweimal in Folge zum Offensive Performer of the Week der Midwest Conference gewählt, unter anderem nach 219 Yards gegen Ripon, von denen 192 in der ersten Halbzeit fielen, darunter ein 92-Yard-Touchdown. Schon 2025 hatte er mit fünf Rushing-Touchdowns gegen Cornell einen Schulrekord aufgestellt. Der Senior aus Lemont, Illinois, ist mit 5'10\" und 215 Pfund ein kräftiger Lastenträger. Sein Arbeitspensum von 25 Läufen pro Spiel ist für Klubs ein Pluspunkt, das Niveau der Midwest Conference sollte im Video eingeordnet werden.",
+      "highlight": "1.976 Rushing-Yards und 21 Touchdowns in zwölf Spielen – meiste Rushing-Yards der Division III 2026 (Stand 28.11.2026).",
+      "report_de": "Nate Wrublik führt die Division III 2026 laut NCAA bei den Rushing-Yards an: 310 Läufe für 1.976 Yards (6,4 pro Lauf) und 21 Touchdowns in zwölf Spielen (Stand 28.11.2026). Im September wurde er zweimal in Folge zum Offensive Performer of the Week der Midwest Conference gewählt, unter anderem nach 219 Yards gegen Ripon, von denen 192 in der ersten Halbzeit fielen, darunter ein 92-Yard-Touchdown. Schon 2025 hatte er mit fünf Rushing-Touchdowns gegen Cornell einen Schulrekord aufgestellt. Der Senior aus Lemont, Illinois, ist mit 5'10\" und 215 Pfund ein kräftiger Lastenträger. Sein Arbeitspensum von 25 Läufen pro Spiel ist für Klubs ein Pluspunkt, das Niveau der Midwest Conference sollte im Video eingeordnet werden.",
       "sources": [
         "monmouthscots.com",
         "ncaa.com",
@@ -2731,6 +2731,28 @@
         "hillsdalechargers.com": "https://hillsdalechargers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
+      },
+      "passport": null
+    },
+    {
+      "name": "Jake Adams",
+      "position": "LB",
+      "college": "Northern State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": null,
+      "highlight": "143 Tackles in elf Spielen, davon 83 solo – meiste Tackles der Division II 2026, dazu der Karriererekord der NSIC (Stand 28.11.2026).",
+      "report_de": "Jake Adams ist der produktivste Tackler der Division II: 2026 kam er laut NCAA in elf Spielen auf 143 Tackles, 83 davon solo, und führte damit die gesamte Division bei Tackles insgesamt, pro Spiel (13,0) und bei Solo-Tackles an. Dazu kamen vier Tackles for Loss, zwei abgewehrte Pässe und ein erzwungener Fumble. Im Saisonfinale gegen Jamestown stellte er mit 18 Stopps den Karriererekord der Northern Sun Intercollegiate Conference auf. Die NSIC wählte ihn zum dritten Mal ins First Team, 2025 stand er im Elite-100-Team von D2Football.com. Der Senior aus Pulaski, Wisconsin, misst laut Kader 6'0\"; ein Gewicht veröffentlicht Northern State nicht. Für einen GFL-Klub ist er der klassische Mike-Linebacker mit enormem Volumen, die Athletik gegen Spread-Offenses sollte im Video geprüft werden.",
+      "sources": [
+        "ncaa.com",
+        "sdsportscene.com",
+        "nsuwolves.com"
+      ],
+      "source_urls": {
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/34",
+        "sdsportscene.com": "https://www.sdsportscene.com/2026/11/nsu-football-team-lands-dozen-on-nsic-all-conference-squads",
+        "nsuwolves.com": "https://nsuwolves.com/news/2025/12/29/football-adams-honored-on-d2football-com-elite-100-team.aspx"
       },
       "passport": null
     }

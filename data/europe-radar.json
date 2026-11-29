@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "note": "Zwei Zugänge in dieselbe Liste: alle All-America-Auswahlen der Saison 2025 aus NCAA Division II, Division III und NAIA, die sich mit mindestens zwei unabhängigen Quellen belegen lassen (ausgewertet wurden die Teams von Associated Press, AFCA und D3football.com sowie die Einzelauszeichnungen Harlon Hill Trophy, Gene Upshaw Award, Gagliardi Trophy und Cliff Harris Award) – dazu die Statistikführer der laufenden Saison 2026, die über Produktion statt über eine Auswahl auffallen. Europlayers- und Hudl-Links erscheinen nur, wenn dort wirklich ein Profil existiert und eindeutig diesem Spieler zugeordnet werden konnte. Körpermaße stammen, wo sie fehlten, aus den offiziellen College-Kadern; drei Hochschulen veröffentlichen keine. Spieler mit europäischem Pass sind als „Kein Importplatz\" markiert – sie brauchen nach § 68 BSO keine A-Kennzeichnung.",
   "players": [
     {
@@ -1339,6 +1339,38 @@
       "passport": null
     },
     {
+      "name": "Jake Adams",
+      "position": "LB",
+      "college": "Northern State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": null,
+      "hometown": "Pulaski, Wisconsin",
+      "honors": [
+        "All-NSIC First Team 2026"
+      ],
+      "sources": {
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/34",
+        "sdsportscene.com": "https://www.sdsportscene.com/2026/11/nsu-football-team-lands-dozen-on-nsic-all-conference-squads",
+        "nsuwolves.com": "https://nsuwolves.com/news/2025/12/29/football-adams-honored-on-d2football-com-elite-100-team.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": true,
+      "stats_2026": "143 Tackles in elf Spielen, davon 83 solo – meiste Tackles der Division II 2026, dazu der Karriererekord der NSIC (Stand 28.11.2026)."
+    },
+    {
       "name": "Landon Boss",
       "position": "LB",
       "college": "Emporia State",
@@ -1999,7 +2031,7 @@
       "has_detail": true,
       "stats_2025": null,
       "stats_source": null,
-      "stats_2026": "4.054 Passing-Yards und 48 Touchdown-Pässe in zehn Spielen – Bestwerte der Division III 2026, bei 79,5 Prozent angekommenen Bällen.",
+      "stats_2026": "4.503 Passing-Yards und 53 Touchdown-Pässe in elf Spielen – Bestwerte der Division III 2026, bei 79,5 Prozent angekommenen Bällen (Stand 28.11.2026).",
       "pro_note": null,
       "passport": null,
       "from_detail": true
@@ -2154,7 +2186,7 @@
       "has_detail": true,
       "stats_2025": null,
       "stats_source": null,
-      "stats_2026": "1.852 Rushing-Yards und 21 Touchdowns in elf Spielen – meiste Rushing-Yards der Division III 2026.",
+      "stats_2026": "1.976 Rushing-Yards und 21 Touchdowns in zwölf Spielen – meiste Rushing-Yards der Division III 2026 (Stand 28.11.2026).",
       "pro_note": null,
       "passport": null,
       "from_detail": true
@@ -2225,6 +2257,36 @@
       "has_detail": false,
       "stats_2026": "nur 1 Spiel in der Statistik (5 Receptions, 101 Yards, 2 TD) – Ausfallgrund nicht belegt",
       "passport": null
+    },
+    {
+      "name": "Dom Esposito",
+      "position": "WR",
+      "college": "Lake Forest",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'9\"",
+      "weight": "175 lbs",
+      "hometown": "Queen Creek, Arizona",
+      "honors": [],
+      "sources": {
+        "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/455",
+        "midwestconference.org": "https://midwestconference.org/news/2026/10/12/lake-forest-football-cracks-afca-top-25-for-first-time-in-2026.aspx",
+        "goforesters.com": "https://goforesters.com/sports/football/roster/dom-esposito/8371"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 79 Receptions, 1.522 Yards, 19 TD (Stand 28.11.2026); Midwest-Conference-Rekord von 359 Yards gegen Knox"
     },
     {
       "name": "Dylan Wheeler",
@@ -3723,6 +3785,38 @@
         "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby",
         "route": null
       }
+    },
+    {
+      "name": "Zeshan Dixon",
+      "position": "DB",
+      "college": "Hobart",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "195 lbs",
+      "hometown": "Trenton, New Jersey",
+      "honors": [
+        "All-Liberty-League First Team 2026"
+      ],
+      "sources": {
+        "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/14",
+        "fingerlakes1.com": "https://www.fingerlakes1.com/2026/11/17/hobart-football-earns-three-major-liberty-league-awards-14-all-conference-selections/",
+        "hwsathletics.com": "https://hwsathletics.com/roster.aspx?rp_id=24457"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 9 Interceptions, 157 Return-Yards, 1 TD – meiste Interceptions der Division III (Stand 28.11.2026); drei INT und 13 Tackles gegen Brockport"
     },
     {
       "name": "Aidan Ellison",
