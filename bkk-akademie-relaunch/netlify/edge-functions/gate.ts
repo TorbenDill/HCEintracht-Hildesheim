@@ -43,7 +43,7 @@ function page(opts: { next: string; message?: string; kind?: 'error' | 'info'; s
 @font-face{font-family:'Source Sans 3';src:url(/_gate/source-sans.woff2) format('woff2');font-weight:200 900;font-display:swap}
 *{box-sizing:border-box}html,body{margin:0;height:100%}
 body{font:17px/1.55 'Source Sans 3',Arial,sans-serif;color:#141414;background:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh}
-.media{position:relative;background:#f4f4f2 url(/_gate/haus.webp) center/cover no-repeat;clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
+.media{position:relative;background:#f4f4f2 url(/_gate/haus.webp) 35% 100%/cover no-repeat;clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
 .band{position:absolute;right:6%;top:0;width:30%;height:34%;background:#ffcc00;clip-path:polygon(0 62%,62% 0,62% 38%,0 100%)}
 main{display:grid;align-content:center;padding:clamp(1.5rem,5vw,5rem);gap:1.5rem;max-width:34rem}
 .logo{justify-self:end;background:#fff;padding:14px}.logo img{width:168px;height:auto;display:block}
