@@ -121,15 +121,28 @@ const put = (rel, content) => { const parts = rel.split('/'); let o = files; for
 for (const f of fs.readdirSync(path.join(root, 'src/content/aktuelles'))) put(`src/content/aktuelles/${f}`, read(`src/content/aktuelles/${f}`));
 for (const f of fs.readdirSync(path.join(root, 'src/content/speiseplan'))) put(`src/content/speiseplan/${f}`, read(`src/content/speiseplan/${f}`));
 for (const f of ['team.json', 'faq.json', 'rooms.json', 'jobs.json']) { const v = json(`src/data/${f}`); put(`src/data/${f}`, JSON.stringify(Array.isArray(v) ? { items: v } : v, null, 1)); }
+// Decap test-repo: Ordner-Sammlungen werden über den vollständigen Ordnerpfad als Schlüssel gelesen
+for (const dir of ['src/content/aktuelles', 'src/content/speiseplan']) {
+  files[dir] = Object.fromEntries(fs.readdirSync(path.join(root, dir)).map((f) => [f, { content: read(`${dir}/${f}`) }]));
+}
 fs.mkdirSync(path.join(dist, 'admin'), { recursive: true });
 fs.writeFileSync(path.join(dist, 'admin/repo-files.js'), `window.repoFiles = ${JSON.stringify(files)};\n`);
 
+// ---------- 5b. Weiterleitungen (_redirects) ----------
+const redirects = json('src/data/redirects.json');
+const enc = (u) => u.replace(/ /g, '%20');
+fs.writeFileSync(path.join(dist, '_redirects'), redirects.map((r) => `${enc(r.from)}  ${r.to}  301!`).join('\n') + '\n');
+console.log(`[postbuild] Weiterleitungen: ${redirects.length}`);
+
 // ---------- 6. CSP-Hash prüfen ----------
-const index = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
-const inline = [...index.matchAll(/<script>([^<]*)<\/script>/g)].map((m) => m[1]);
 const toml = read('netlify.toml');
-for (const s of inline) {
-  const h = crypto.createHash('sha256').update(s).digest('base64');
-  if (!toml.includes(h)) { console.error(`[postbuild] FEHLER: Inline-Skript-Hash sha256-${h} fehlt in der CSP (netlify.toml).`); process.exit(1); }
+let inlineCount = 0;
+for (const f of walk(dist)) {
+  const html = fs.readFileSync(f, 'utf8');
+  for (const m of html.matchAll(/<script(?![^>]*\bsrc=)(?![^>]*application\/(?:ld\+)?json)[^>]*>([\s\S]*?)<\/script>/g)) {
+    inlineCount++;
+    const h = crypto.createHash('sha256').update(m[1]).digest('base64');
+    if (!toml.includes(h)) { console.error(`[postbuild] FEHLER: Inline-Skript in ${path.relative(dist, f)} (sha256-${h}) ist nicht in der CSP erlaubt.`); process.exit(1); }
+  }
 }
-console.log(`[postbuild] CSP-Hash geprüft (${inline.length} Inline-Skript)`);
+console.log(`[postbuild] CSP geprüft: ${inlineCount} Inline-Skripte, alle per Hash erlaubt`);

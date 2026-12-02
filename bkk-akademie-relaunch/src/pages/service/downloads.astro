@@ -30,6 +30,6 @@ const slug = (s: string) => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 
   .dl a::before { content: 'PDF'; grid-row: span 2; display: grid; place-items: center; height: 2.6rem; background: var(--papier-2); border-top: 3px solid var(--bkk-gelb); font-size: .7rem; font-weight: 700; }
   .dl-t { font-weight: 600; }
   .dl a:hover .dl-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
-  @media (max-width: 52rem) { .dl { grid-template-columns: 1fr; } }
+  @media (max-width: 52rem) { .dl { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <script>import '../../scripts/embeds';</script>

@@ -28,7 +28,7 @@ export function initSearchUI(input: HTMLInputElement, list: HTMLElement, status:
       const items = grouped ? [...hits].sort((a, b) => CAT_ORDER.indexOf(a.doc.c) - CAT_ORDER.indexOf(b.doc.c) || b.score - a.score) : hits;
       let lastCat = '';
       list.innerHTML = items.map(({ doc }) => {
-        const head = grouped && doc.c !== lastCat ? `<li class="result-group" role="presentation"><h2 class="h3">${doc.c}</h2></li>` : '';
+        const head = grouped && doc.c !== lastCat ? `<li class="result-group"><h2 class="h3">${doc.c}</h2></li>` : '';
         lastCat = doc.c;
         return `${head}<li class="result"><a href="${doc.u}"><span class="result-cat">${doc.c}${doc.d ? ` · ${doc.d}` : ''}</span><span class="result-title">${highlight(doc.t, q)}</span><span class="result-text">${highlight(snippet(doc.x, q), q)}</span></a></li>`;
       }).join('');

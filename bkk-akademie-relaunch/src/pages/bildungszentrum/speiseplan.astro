@@ -38,6 +38,7 @@ const dayDate = (i: number) => new Date(+plan.data.from + i * 86400000);
   .days-nav ul { display: flex; gap: .35rem; list-style: none; padding: 0; margin: 0; overflow-x: auto; }
   .days-nav a { display: inline-flex; gap: .25rem; align-items: baseline; padding: .55rem .8rem; border: 1.5px solid var(--ink-20); text-decoration: none; font-weight: 600; min-height: 2.75rem; }
   .days-nav a.is-today { background: var(--bkk-gelb); border-color: var(--bkk-gelb); }
+  .days-nav a.is-today .meta { color: #000; }
   .day { padding: 1.5rem 0; border-bottom: 1px solid var(--ink-20); scroll-margin-top: 4.5rem; }
   .day.is-today { border-left: 6px solid var(--bkk-gelb); padding-left: 1rem; background: linear-gradient(90deg, var(--gelb-hell), transparent 60%); }
   .day.is-today h2::after { content: ' – heute'; font-weight: 400; color: var(--ink-60); }
@@ -46,7 +47,7 @@ const dayDate = (i: number) => new Date(+plan.data.from + i * 86400000);
   .day dd { margin: 0; }
   .day dd p + p { margin-top: .5rem; }
   .note { margin-top: 2rem; padding: 1.25rem; background: var(--papier-2); border-top: 4px solid var(--bkk-gelb); display: grid; gap: .6rem; }
-  @media (max-width: 40rem) { .day dl { grid-template-columns: 1fr; } }
+  @media (max-width: 40rem) { .day dl { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <script>
   const box = document.querySelector<HTMLElement>('.days')!;

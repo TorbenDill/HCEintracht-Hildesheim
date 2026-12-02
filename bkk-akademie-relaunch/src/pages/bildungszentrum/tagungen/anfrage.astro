@@ -99,7 +99,7 @@ import { rooms, roomSlug, roomLabel, seatingLabels, optionalEquipment } from '..
   .iq-head h1 { font-size: var(--fs-3); }
   .iq-side { display: grid; gap: 1.5rem; position: sticky; top: 1rem; border-top: 4px solid var(--bkk-gelb); padding-top: 1rem; }
   .tech-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1.5rem; }
-  @media (max-width: 60rem) { .inquiry { grid-template-columns: 1fr; } .iq-side { position: static; } .tech-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 60rem) { .inquiry { grid-template-columns: minmax(0, 1fr); } .iq-side { position: static; } .tech-grid { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <script>
   import '../../../scripts/forms';

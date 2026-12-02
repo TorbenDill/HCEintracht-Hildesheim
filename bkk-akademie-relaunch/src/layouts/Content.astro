@@ -22,5 +22,5 @@ const hasAside = Astro.slots.has('aside');
   .content-grid.with-aside { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
   .content-aside { display: grid; gap: 2rem; position: sticky; top: 1.5rem; }
   .content-aside :global(.aside-box) { border-top: 4px solid var(--bkk-gelb); padding-top: 1rem; display: grid; gap: .6rem; }
-  @media (max-width: 60rem) { .content-grid.with-aside { grid-template-columns: 1fr; } .content-aside { position: static; } }
+  @media (max-width: 60rem) { .content-grid.with-aside { grid-template-columns: minmax(0, 1fr); } .content-aside { position: static; } }
 </style>

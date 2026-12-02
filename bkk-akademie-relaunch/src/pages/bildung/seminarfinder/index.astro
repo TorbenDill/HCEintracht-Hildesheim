@@ -41,7 +41,7 @@ const listSchema = {
         <span class="hint">Abkürzungen wie „KG“, „Reha“, „RSA“ werden erkannt.</span>
       </div>
 
-      <details class="more" open data-filters-details>
+      <details class="more" data-filters-details>
         <summary><span>Filter</span> <span class="active-count meta" data-active-count></span></summary>
         <div class="more-body">
           <div class="field">
@@ -180,7 +180,7 @@ const listSchema = {
   .finder-foot { margin-top: 2.5rem; }
   mark { background: var(--gelb-hell); color: inherit; box-shadow: inset 0 -0.15em 0 var(--bkk-gelb); }
   @media (max-width: 64rem) {
-    .finder { grid-template-columns: 1fr; gap: 1.5rem; }
+    .finder { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
     .filters { position: static; max-height: none; }
     .row { grid-template-columns: 1fr auto; }
     .row-facts { grid-column: 1 / 2; }

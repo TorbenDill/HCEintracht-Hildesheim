@@ -25,5 +25,5 @@ const venues = [
   .v-img :global(img) { width: 100%; height: 100%; object-fit: cover; }
   .v-t { font-size: var(--fs-2); }
   .venues a:hover .v-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); }
-  @media (max-width: 56rem) { .venues { grid-template-columns: 1fr; } }
+  @media (max-width: 56rem) { .venues { grid-template-columns: minmax(0, 1fr); } }
 </style>

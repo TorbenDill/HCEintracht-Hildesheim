@@ -53,62 +53,6 @@
     Cache-Control = "public, max-age=300"
 
 # --------------------------------------------------------------------------
-# Weiterleitungen alter TYPO3-URLs (301, ohne Ketten) – siehe docs/url-migration.md
-# Die meisten Bestands-URLs bleiben unverändert erhalten.
+# Weiterleitungen alter TYPO3-URLs: werden beim Build aus src/data/redirects.json
+# als dist/_redirects erzeugt (301, explizit, ohne Ketten). Siehe docs/url-migration.md
 # --------------------------------------------------------------------------
-[[redirects]]
-  from = "/bildung/webinare/voraussetzungen"
-  to = "/bildung/online-seminare#technik"
-  status = 301
-[[redirects]]
-  from = "/akademie/ueber-uns/team/*"
-  to = "/akademie/ueber-uns/team"
-  status = 301
-[[redirects]]
-  from = "/BKK_Panoramen/*"
-  to = "/bildungszentrum"
-  status = 301
-[[redirects]]
-  from = "/bildung/seminarfinder/"
-  to = "/bildung/seminarfinder"
-  status = 301
-[[redirects]]
-  from = "/kontakt/"
-  to = "/kontakt"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/downloads/*"
-  to = "/downloads/:splat"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/hausordnung/*"
-  to = "/downloads/:splat"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/agb/*"
-  to = "/downloads/:splat"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/praevention/*"
-  to = "/downloads/:splat"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/stellenangebote/*"
-  to = "/downloads/:splat"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/portale/*"
-  to = "/downloads/:splat"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/bildung/WB_Hessen_Zertifikat_BKK_Akademie_GmbH_20240618.pdf"
-  to = "/downloads/WB_Hessen_Zertifikat_BKK_Akademie_GmbH_20240618.pdf"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/team/Organigramm_leer.pdf"
-  to = "/downloads/Organigramm_leer.pdf"
-  status = 301
-[[redirects]]
-  from = "/fileadmin/user_upload/Speiseplan*"
-  to = "/bildungszentrum/speiseplan"
-  status = 301

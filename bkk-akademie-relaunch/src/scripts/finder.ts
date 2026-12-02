@@ -155,7 +155,10 @@ list.addEventListener('click', (e) => {
 onBookmarksChange(() => { syncBookmarks(); if (readForm().merkliste) apply(false); });
 
 // Mobil: Filter eingeklappt starten
-if (matchMedia('(max-width: 64rem)').matches) document.querySelector<HTMLDetailsElement>('[data-filters-details]')!.open = false;
+// Filter: mobil eingeklappt (Server-Zustand), ab Desktopbreite geöffnet
+const det = document.querySelector<HTMLDetailsElement>('[data-filters-details]')!;
+if (matchMedia('(min-width: 64.01rem)').matches) det.open = true;
+else if (location.search.length > 1) det.open = false;
 
 writeForm(new URLSearchParams(location.search));
 syncBookmarks();

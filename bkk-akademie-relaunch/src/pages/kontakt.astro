@@ -36,10 +36,10 @@ const schema = { '@type': 'ContactPage', about: { '@id': 'https://www.bkk-akadem
   </section>
   <Fragment slot="aside">
     <div class="aside-box"><p class="h4">{org.name}</p><p>{org.street}<br />{org.zip} {org.city}</p><p><a href={`tel:${org.phoneHref}`}>{org.phone}</a><br />Fax {org.fax}<br /><a href={`mailto:${org.email}`}>{org.email}</a></p><p><a href="/anreise">Anreise</a></p></div>
-    <div class="aside-box"><p class="h4">Direkte Durchwahlen</p><dl class="direct">{contacts.map(([a, t, m]) => <div><dt>{a}</dt><dd><a href={`tel:${t!.replace(/[^+\d]/g, '')}`}>{t}</a><br /><a href={`mailto:${m}`}>{m}</a></dd></div>)}</dl><p><a href="/akademie/ueber-uns/team">Alle Ansprechpersonen</a></p></div>
+    <div class="aside-box"><p class="h4">Direkte Durchwahlen</p><dl class="direct">{contacts.map(([a, t, m]) => <div><dt>{a}</dt><dd><a class="dl-link" href={`tel:${t!.replace(/[^+\d]/g, '')}`}>{t}</a><a class="dl-link" href={`mailto:${m}`}>{m}</a></dd></div>)}</dl><p><a href="/akademie/ueber-uns/team">Alle Ansprechpersonen</a></p></div>
   </Fragment>
 </Content>
-<style>.direct { display: grid; gap: .8rem; font-size: var(--fs--1); } .direct dt { font-weight: 600; } .direct dd { margin: 0; word-break: break-word; }</style>
+<style>.direct { display: grid; gap: .8rem; font-size: var(--fs--1); } .direct dt { font-weight: 600; } .direct dd { margin: 0; word-break: break-word; } .dl-link { display: block; padding: .3rem 0; min-height: 1.5rem; }</style>
 <script>
   import '../scripts/forms';
   const p = new URLSearchParams(location.search);

@@ -13,4 +13,6 @@ export default defineConfig({
   prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
   image: { responsiveStyles: false },
   devToolbar: { enabled: false },
+  // Keine Inline-Skripte: Voraussetzung für die strikte Content-Security-Policy
+  vite: { build: { assetsInlineLimit: 0 } },
 });

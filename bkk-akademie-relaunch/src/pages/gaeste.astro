@@ -87,7 +87,7 @@ const plan = plans[0];
   .hours div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--ink-20); }
   .hours dd { margin: 0; }
   .facts-list { margin-top: 1rem; padding-left: 1.2rem; display: grid; gap: .5rem; }
-  @media (max-width: 40rem) { .hours div { grid-template-columns: 1fr; gap: .1rem; } }
+  @media (max-width: 40rem) { .hours div { grid-template-columns: minmax(0, 1fr); gap: .1rem; } }
 </style>
 <script>
   const days = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];

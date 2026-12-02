@@ -46,6 +46,7 @@ const persons = team.filter((p) => p.name !== 'Empfang' && p.name !== 'Küchente
   </div>
 </Base>
 <style>
+  .team > * { min-width: 0; }
   .team { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 3rem; padding-bottom: 5rem; align-items: start; }
   .dept-nav { position: sticky; top: 1rem; display: grid; gap: .6rem; }
   .dept-nav ul { list-style: none; padding: 0; margin: .5rem 0; border-top: 1px solid var(--ink-20); }
@@ -57,7 +58,7 @@ const persons = team.filter((p) => p.name !== 'Empfang' && p.name !== 'Küchente
   .pimg { width: 96px; height: 146px; object-fit: cover; background: var(--papier-2); display: block; }
   .ph { background: repeating-linear-gradient(135deg, var(--papier-2) 0 10px, #ececea 10px 20px); }
   .people li[hidden], section[hidden] { display: none; }
-  @media (max-width: 56rem) { .team { grid-template-columns: 1fr; } .dept-nav { position: static; } .dept-nav ul { columns: 2; } }
+  @media (max-width: 56rem) { .team { grid-template-columns: minmax(0, 1fr); } .dept-nav { position: static; } .dept-nav ul { columns: 2; } }
 </style>
 <script>
   const input = document.getElementById('team-filter') as HTMLInputElement;

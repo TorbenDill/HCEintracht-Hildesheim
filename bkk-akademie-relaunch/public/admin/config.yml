@@ -38,6 +38,7 @@ collections:
     format: json
     create: true
     slug: "{{year}}-kw{{fields.week}}"
+    summary: "KW {{fields.week}}"
     fields:
       - { label: Kalenderwoche, name: week, widget: number, value_type: int }
       - { label: Von, name: from, widget: datetime, format: "YYYY-MM-DD", time_format: false }

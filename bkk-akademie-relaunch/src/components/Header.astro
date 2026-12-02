@@ -151,7 +151,7 @@ const { current } = Astro.props;
   @media (max-width: 70rem) {
     .primary { display: none; }
     .menu-btn { display: inline-flex; }
-    .search-label { display: none; }
+    .search-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .logo { padding: 10px 0 10px 10px; }
     .logo :global(img) { width: 128px; }
     :root { --header-h: 4.5rem; }

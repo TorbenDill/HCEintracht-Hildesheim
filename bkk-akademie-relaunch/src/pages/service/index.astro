@@ -19,5 +19,5 @@ const links = [
   .svc a { display: grid; gap: .25rem; padding: 1.2rem 0; border-bottom: 1px solid var(--ink-20); text-decoration: none; }
   .t { font-size: var(--fs-2); }
   .svc a:hover .t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .14em; }
-  @media (max-width: 48rem) { .svc { grid-template-columns: 1fr; } }
+  @media (max-width: 48rem) { .svc { grid-template-columns: minmax(0, 1fr); } }
 </style>

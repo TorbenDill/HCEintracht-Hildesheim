@@ -34,5 +34,5 @@ const { kicker, title, lead, image, imageAlt = '', position } = Astro.props;
   .ph-mark span:last-child { right: 0; top: -14%; }
   .page-head:not(.has-image) .ph-text { max-width: min(48rem, 72%); }
   @media (max-width: 40rem) { .ph-mark { width: 4.5rem; top: 1.25rem; translate: 0 0; } .page-head:not(.has-image) .ph-text { max-width: 100%; padding-right: 4.5rem; } }
-  @media (max-width: 56rem) { .page-head.has-image { grid-template-columns: 1fr; } .ph-media { aspect-ratio: 16 / 10; } .ph-band { left: -.5rem; } }
+  @media (max-width: 56rem) { .page-head.has-image { grid-template-columns: minmax(0, 1fr); } .ph-media { aspect-ratio: 16 / 10; } .ph-band { left: -.5rem; } }
 </style>

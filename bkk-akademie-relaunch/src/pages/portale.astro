@@ -23,5 +23,5 @@ import faq from '../data/faq.json';
   .portals h2 { font-size: var(--fs-2); }
   .cols { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; margin-top: 3rem; }
   .people { display: grid; gap: 1.25rem; align-content: start; }
-  @media (max-width: 56rem) { .portals, .cols { grid-template-columns: 1fr; } }
+  @media (max-width: 56rem) { .portals, .cols { grid-template-columns: minmax(0, 1fr); } }
 </style>

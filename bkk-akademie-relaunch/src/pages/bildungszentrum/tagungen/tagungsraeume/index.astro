@@ -40,9 +40,9 @@ import { rooms, roomSlug, seatingLabels, maxCap, standardEquipment, optionalEqui
     </form>
 
     <section aria-labelledby="rf-results">
-      <div class="rf-bar"><h2 id="rf-results" class="h3" role="status" aria-live="polite" data-rf-count>{rooms.length} Räume und Kombinationen</h2><a class="btn btn-small" href="/bildungszentrum/tagungen/anfrage" data-rf-inquiry>Tagung anfragen</a></div>
+      <div class="rf-bar"><h2 id="rf-results" class="h3"><span role="status" aria-live="polite" data-rf-count>{rooms.length} Räume und Kombinationen</span></h2><a class="btn btn-small" href="/bildungszentrum/tagungen/anfrage" data-rf-inquiry>Tagung anfragen</a></div>
       <p class="notice rf-note" data-rf-note hidden><span class="notice-icon" aria-hidden="true">i</span><span data-rf-note-text></span></p>
-      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="rf-results">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Raumtabelle (horizontal scrollbar)">
         <table class="table rf-table">
           <caption class="visually-hidden">Tagungsräume mit Fläche und Kapazität je Bestuhlung</caption>
           <thead><tr><th scope="col">Raum</th><th scope="col" class="num">Fläche</th>{Object.values(seatingLabels).map((l) => <th scope="col" class="num">{l}</th>)}<th scope="col"><span class="visually-hidden">Aktion</span></th></tr></thead>
@@ -67,6 +67,7 @@ import { rooms, roomSlug, seatingLabels, maxCap, standardEquipment, optionalEqui
   </div>
 </Base>
 <style>
+  .rf > * { min-width: 0; }
   .rf { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 3rem; padding-bottom: 5rem; align-items: start; }
   .rf-form { display: grid; gap: 1.1rem; background: var(--papier-2); padding: 1.25rem; border-top: 4px solid var(--bkk-gelb); position: sticky; top: 1rem; }
   .tech { display: grid; gap: .4rem; font-size: var(--fs--1); }
@@ -78,7 +79,7 @@ import { rooms, roomSlug, seatingLabels, maxCap, standardEquipment, optionalEqui
   .rf-table tr.best th a::after { content: ' · beste Passung'; font-weight: 400; color: var(--akzent-gruen); font-size: var(--fs--1); }
   .eq-h { margin-top: 2.5rem; }
   .rf-contact { margin-top: 2rem; }
-  @media (max-width: 60rem) { .rf { grid-template-columns: 1fr; } .rf-form { position: static; } }
+  @media (max-width: 60rem) { .rf { grid-template-columns: minmax(0, 1fr); } .rf-form { position: static; } }
 </style>
 <script>
   const form = document.getElementById('room-finder') as HTMLFormElement;

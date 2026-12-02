@@ -164,7 +164,7 @@ const upcoming = s.dates.filter((d) => d.end >= today);
   .rel-t { font-size: var(--fs-1); }
   .related li a:hover .rel-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
   .side-actions [aria-pressed='true'] { background: var(--bkk-gelb); border-color: var(--bkk-gelb); }
-  @media (max-width: 64rem) { .s-grid { grid-template-columns: 1fr; } .s-side { position: static; } .goals, .related ul { grid-template-columns: 1fr; } }
+  @media (max-width: 64rem) { .s-grid { grid-template-columns: minmax(0, 1fr); } .s-side { position: static; } .goals, .related ul { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <script>
   import { getBookmarks, toggleBookmark, onBookmarksChange } from '../../../scripts/bookmarks';

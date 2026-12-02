@@ -27,5 +27,5 @@ const plans = [
   .sh { margin: 3rem 0 1.5rem; border-bottom: 2px solid #000; padding-bottom: .5rem; }
   .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; align-items: start; }
   .gp { max-height: 34rem; width: auto; border: 1px solid var(--linie); }
-  @media (max-width: 48rem) { .grid { grid-template-columns: 1fr; } }
+  @media (max-width: 48rem) { .grid { grid-template-columns: minmax(0, 1fr); } }
 </style>
