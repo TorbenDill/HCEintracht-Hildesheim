@@ -1,3 +1,12 @@
+---
+title: "URL-Migrationstabelle"
+order: 6
+---
+
+# URL-Migrationstabelle
+
+Alle 107 Bestands-URLs (71 Seiten inkl. Parameter-Varianten, 36 PDFs) mit neuer URL und Teststatus. Vollständiges Inventar mit Meta-Angaben, H1, Canonical, Linkzahlen und Bildern: [CSV herunterladen](/projekt/url-inventar-und-migration.csv).
+
 | Alte URL | Neue URL | Weiterleitung | Status alt | SEO-Relevanz | Test |
 |---|---|---|---|---|---|
 | `/` | `/` | bleibt (200) | 200 | hoch | ✓ Ziel vorhanden |

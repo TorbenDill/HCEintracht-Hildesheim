@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import type { MarkdownInstance } from 'astro';
+type Doc = MarkdownInstance<{ title: string; order: number }>;
+export function getStaticPaths() {
+  const all = import.meta.glob<Doc>(['../../../docs/*.md', '../../../docs/daten/*.md'], { eager: true });
+  return Object.entries(all).map(([path, m]) => ({ params: { doc: path.split('/').pop()!.replace(/\.md$/, '') }, props: { m } }));
+}
+interface Props { m: Doc }
+const { m } = Astro.props;
+const Body = m.Content;
+---
+<Base title={m.frontmatter.title} description={`Projektdokumentation: ${m.frontmatter.title}`} crumbs={[{ label: 'Projektdokumentation', href: '/projekt' }, { label: m.frontmatter.title }]} noindex>
+  <article class="wrap doc prose-doc"><Body /></article>
+</Base>
+<style>
+  .doc { padding-block: 2rem 5rem; max-width: 72rem; }
+  .prose-doc :global(h1) { font-size: var(--fs-4); margin-bottom: 1.5rem; }
+  .prose-doc :global(h2) { font-size: var(--fs-2); margin: 3rem 0 1rem; border-top: 2px solid #000; padding-top: 1rem; }
+  .prose-doc :global(h3) { margin: 2rem 0 .75rem; }
+  .prose-doc :global(p), .prose-doc :global(ul), .prose-doc :global(ol) { max-width: var(--measure); margin-bottom: 1rem; }
+  .prose-doc :global(table) { width: 100%; font-size: var(--fs--1); margin: 1rem 0 2rem; display: block; overflow-x: auto; }
+  .prose-doc :global(th), .prose-doc :global(td) { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--linie); vertical-align: top; }
+  .prose-doc :global(thead th) { background: var(--papier-2); border-bottom: 2px solid #000; }
+  .prose-doc :global(pre) { background: var(--papier-2); padding: 1rem; overflow-x: auto; font-size: var(--fs--1); }
+  .prose-doc :global(code) { font-size: .9em; overflow-wrap: anywhere; }
+</style>

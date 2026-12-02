@@ -134,6 +134,10 @@ const enc = (u) => u.replace(/ /g, '%20');
 fs.writeFileSync(path.join(dist, '_redirects'), redirects.map((r) => `${enc(r.from)}  ${r.to}  301!`).join('\n') + '\n');
 console.log(`[postbuild] Weiterleitungen: ${redirects.length}`);
 
+// ---------- 5c. Projektdaten (nur in der Testumgebung, hinter dem Passwortschutz) ----------
+fs.mkdirSync(path.join(dist, 'projekt'), { recursive: true });
+fs.copyFileSync(path.join(root, 'docs/daten/url-inventar-und-migration.csv'), path.join(dist, 'projekt/url-inventar-und-migration.csv'));
+
 // ---------- 6. CSP-Hash prüfen ----------
 const toml = read('netlify.toml');
 let inlineCount = 0;

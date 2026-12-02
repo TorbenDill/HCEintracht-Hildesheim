@@ -1,6 +1,37 @@
 ---
-import Content from '../../layouts/Content.astro';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+const docs = Object.entries(import.meta.glob<{ frontmatter: { title: string; order: number } }>(['../../../docs/*.md', '../../../docs/daten/*.md'], { eager: true }))
+  .map(([path, m]) => ({ slug: path.split('/').pop()!.replace(/\.md$/, ''), ...m.frontmatter }))
+  .sort((a, b) => a.order - b.order);
+const links = [
+  ['/', 'Startseite'], ['/bildung/seminarfinder', 'Seminarfinder'], ['/bildung/seminarfinder/buchung?seminar=krankengeld-teil-1', 'Testbuchung'],
+  ['/bildungszentrum/tagungen/tagungsraeume', 'Raumfinder'], ['/bildungszentrum/tagungen/anfrage', 'Tagungsanfrage'], ['/gaeste', 'Gäste-Service (mobil)'],
+  ['/suche?q=krankengeld', 'Websuche'], ['/admin/', 'Redaktions-Demo (CMS)'], ['/?debug=analytics', 'Tracking-Debug'],
+];
 ---
-<Content title="Projektdokumentation" description="Projektdokumentation zum Relaunch." crumbs={[{ label: 'Projektdokumentation' }]} kicker="Relaunch BKK Akademie" lead="Platzhalter – wird mit den Berichten befüllt.">
-  <p>In Arbeit.</p>
-</Content>
+<Base title="Projektdokumentation" description="Projektdokumentation zum Relaunch der Website der BKK Akademie." crumbs={[{ label: 'Projektdokumentation' }]} noindex>
+  <PageHead kicker="Relaunch BKK Akademie · Stand 02.12.2026" title="Projektdokumentation" lead="Berichte, Messwerte, Migration und offene Freigaben – für die Abstimmung mit der BKK Akademie GmbH." />
+  <div class="wrap proj">
+    <section aria-labelledby="p-docs">
+      <h2 id="p-docs" class="h2">Berichte</h2>
+      <ol class="docs plain" role="list">{docs.map((d) => <li><a href={`/projekt/${d.slug}`}><span class="n" aria-hidden="true">{String(d.order).padStart(2, '0')}</span><span>{d.title}</span></a></li>)}</ol>
+      <p><a href="/projekt/url-inventar-und-migration.csv">URL-Inventar und Migration (CSV, 107 Zeilen)</a></p>
+    </section>
+    <section aria-labelledby="p-demo" class="demo">
+      <h2 id="p-demo" class="h2">Zum Ausprobieren</h2>
+      <ul role="list" class="plain">{links.map(([h, t]) => <li><a href={h}>{t}</a></li>)}</ul>
+      <p class="meta">Alle Buchungen, Anfragen und Anmeldungen sind simuliert. Es werden keine Daten gespeichert und keine E-Mails versendet.</p>
+    </section>
+  </div>
+</Base>
+<style>
+  .proj { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; padding-bottom: 5rem; }
+  .docs { list-style: none; padding: 0; margin: 1.25rem 0; border-top: 2px solid #000; }
+  .docs a { display: flex; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--ink-20); font-size: var(--fs-1); text-decoration: none; }
+  .docs a:hover span:last-child { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+  .n { color: var(--ink-60); font-variant-numeric: tabular-nums; }
+  .demo { background: var(--papier-2); border-top: 6px solid var(--bkk-gelb); padding: 1.5rem; align-self: start; display: grid; gap: 1rem; }
+  .demo ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }
+  @media (max-width: 56rem) { .proj { grid-template-columns: minmax(0, 1fr); } }
+</style>
