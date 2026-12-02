@@ -10,7 +10,7 @@ const aktuelles = defineCollection({
     teaser: z.string(),
     category: z.enum(['Neuigkeit', 'Weiterbildungsprogramm', 'Seminarhinweis', 'Veranstaltung', 'Organisatorisches', 'Speiseplan']),
     pdf: z.string().optional(),
-    externalUrl: z.string().url().optional(),
+    externalUrl: z.url().optional(),
     externalLabel: z.string().optional(),
   }),
 });
