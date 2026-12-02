@@ -1,0 +1,24 @@
+---
+import Content from '../layouts/Content.astro';
+import { org } from '../data/site';
+---
+<Content title="Impressum" description="Impressum der BKK Akademie GmbH, Rotenburg an der Fulda." crumbs={[{ label: 'Impressum' }]} kicker="Rechtliches">
+  <h2>Angaben gemäß § 5 DDG</h2>
+  <p>BKK Akademie GmbH<br />{org.street}<br />{org.zip} {org.city}</p>
+  <p>Telefon: <a href={`tel:${org.phoneHref}`}>{org.phone}</a><br />Telefax: {org.fax}<br />E-Mail: <a href={`mailto:${org.emailBildung}`}>{org.emailBildung}</a></p>
+  <h2>Vertretungsberechtigt</h2>
+  <p>{org.management}</p>
+  <h2>Inhaltlich verantwortlich</h2>
+  <p>{org.management}, Anschrift wie oben</p>
+  <h2>Registereintrag</h2>
+  <p>Sitz: Rotenburg an der Fulda<br />{org.register}<br />Vorsitzender des Aufsichtsrates: {org.supervisoryChair}</p>
+  <h2>Umsatzsteuer-Identifikationsnummer</h2>
+  <p>{org.vatId}</p>
+  <h2>Zuständige Aufsichtsbehörde</h2>
+  <p>{org.authority}</p>
+  <h2>Haftung für Inhalte und Links</h2>
+  <p>Alle kostenfreien Angebote sind unverbindlich. Für Aktualität, Vollständigkeit oder Qualität der Informationen wird keine Haftung übernommen. Links zu Seiten Dritter werden sorgfältig ausgewählt; für deren Inhalte ist ausschließlich der jeweilige Anbieter verantwortlich. Bei Kenntnis rechtswidriger Inhalte entfernen wir entsprechende Links unverzüglich.</p>
+  <h2>Konzeption und Umsetzung</h2>
+  <p>Relaunch 2026/2027 – Angaben zur umsetzenden Agentur werden vor dem Livegang ergänzt.</p>
+  <div class="notice"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Freigabe erforderlich:</strong> Die Angaben wurden aus dem bestehenden Impressum übernommen; die Rechtsgrundlage wurde von § 5 TMG/§ 55 RStV auf das Digitale-Dienste-Gesetz (DDG) bzw. § 18 MStV aktualisiert. Vor dem Livegang ist eine rechtliche Prüfung erforderlich.</p></div>
+</Content>

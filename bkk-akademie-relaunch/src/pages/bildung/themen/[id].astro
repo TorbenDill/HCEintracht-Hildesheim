@@ -1,0 +1,35 @@
+---
+import Content from '../../../layouts/Content.astro';
+import { topics, type Topic } from '../../../data/topics';
+import { seminars, formatRange } from '../../../lib/seminars';
+export function getStaticPaths() { return topics.map((t) => ({ params: { id: t.id }, props: { t } })); }
+interface Props { t: Topic }
+const { t } = Astro.props;
+const list = seminars.filter((s) => s.category === t.id);
+const byLevel = [...new Set(list.map((s) => s.level))].sort();
+const schema = { '@type': 'ItemList', name: `Seminare ${t.label}`, itemListElement: list.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://www.bkk-akademie.de/bildung/seminarfinder/${s.id}`, name: s.title })) };
+---
+<Content title={`Seminare ${t.label}`} description={`${list.length} Seminare der BKK Akademie im Bereich ${t.label}: ${t.keywords.slice(0, 4).join(', ')} – für Mitarbeitende der gesetzlichen Krankenversicherung.`} crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Themenbereiche', href: '/bildung/themen' }, { label: t.label }]} section="bildung" kicker="Themenbereich" lead={t.intro} jsonld={[schema]} wide>
+  <Fragment slot="head"><p><a class="btn" href={`/bildung/seminarfinder?thema=${t.id}`}>Im Seminarfinder filtern <span class="arrow" aria-hidden="true">→</span></a></p></Fragment>
+  {byLevel.map((lv) => (
+    <section class="lvl">
+      <h2 class="h2">{lv}</h2>
+      <ul role="list" class="plain">
+        {list.filter((s) => s.level === lv).map((s) => (
+          <li><a href={`/bildung/seminarfinder/${s.id}`}><span class="st">{s.title}</span><span class="meta">{s.durationLabel} · {s.feeLabel} · {s.dates[0] ? formatRange(s.dates[0]) : 'Termin auf Anfrage'}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <p class="meta src">Quelle: Weiterbildungsprogramm der BKK Akademie, Stand 12.11.2026.</p>
+</Content>
+<style>
+  .lvl + .lvl { margin-top: 3rem; }
+  .lvl h2 { border-bottom: 2px solid #000; padding-bottom: .5rem; font-size: var(--fs-2); }
+  .lvl ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; }
+  .lvl a { display: grid; gap: .2rem; padding: 1rem 0; border-bottom: 1px solid var(--ink-20); text-decoration: none; }
+  .st { font-size: var(--fs-1); }
+  .lvl a:hover .st { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+  .src { margin-top: 2rem; }
+  @media (max-width: 52rem) { .lvl ul { grid-template-columns: 1fr; } }
+</style>

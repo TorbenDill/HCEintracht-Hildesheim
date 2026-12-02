@@ -1,0 +1,192 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SandboxNotice from '../../../components/SandboxNotice.astro';
+import { seminars, levels, audienceTagList, formatRange, topicLabel } from '../../../lib/seminars';
+import { topics } from '../../../data/topics';
+import { external } from '../../../data/site';
+
+const docs = seminars.map((s) => ({
+  id: s.id, t: s.title, u: `/bildung/seminarfinder/${s.id}`, c: 'Seminar',
+  k: [topicLabel(s.category), s.level, ...s.audienceTags, ...s.trainers].join(' '),
+  x: [s.teaser, s.audience, ...s.goals.map((g) => g.t), ...s.contents.map((c) => c.t)].join(' '),
+}));
+const quarters = [
+  { v: 'q1-2027', l: 'Januar – März 2027' }, { v: 'q2-2027', l: 'April – Juni 2027' },
+  { v: 'q3-2027', l: 'Juli – September 2027' }, { v: 'q4-2027', l: 'Oktober – Dezember 2027' },
+];
+const listSchema = {
+  '@type': 'ItemList', name: 'Seminare der BKK Akademie', numberOfItems: seminars.length,
+  itemListElement: seminars.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://www.bkk-akademie.de/bildung/seminarfinder/${s.id}`, name: s.title })),
+};
+---
+<Base
+  title="Seminarfinder – Weiterbildung für Krankenkassen"
+  description={`Alle ${seminars.length} Seminare des Weiterbildungsprogramms der BKK Akademie: filtern nach Themenbereich, Zeitraum, Seminarart und Zielgruppe – mit Terminen, Gebühren und Inhalten.`}
+  crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Seminarfinder' }]}
+  section="bildung"
+  jsonld={[listSchema]}
+>
+  <div class="wrap finder-head">
+    <p class="kicker">Weiterbildungsprogramm 2027</p>
+    <h1>Seminarfinder</h1>
+    <p class="lead">{seminars.length} Seminare für Mitarbeitende und Führungskräfte der gesetzlichen Krankenversicherung – durchsuchbar nach Thema, Zeitraum, Seminarart und Zielgruppe.</p>
+  </div>
+
+  <div class="wrap finder" data-finder>
+    <form class="filters" id="filters" action="/bildung/seminarfinder" method="get" role="search" aria-label="Seminare filtern">
+      <div class="field">
+        <label for="f-q">Suchbegriff</label>
+        <input id="f-q" name="q" type="search" class="input" list="f-titles" autocomplete="off" placeholder="Titel, Thema, Paragraph …" />
+        <datalist id="f-titles">{seminars.map((s) => <option value={s.title} />)}</datalist>
+        <span class="hint">Abkürzungen wie „KG“, „Reha“, „RSA“ werden erkannt.</span>
+      </div>
+
+      <details class="more" open data-filters-details>
+        <summary><span>Filter</span> <span class="active-count meta" data-active-count></span></summary>
+        <div class="more-body">
+          <div class="field">
+            <label for="f-thema">Themenbereich</label>
+            <select id="f-thema" name="thema" class="select">
+              <option value="">Alle Themenbereiche</option>
+              {topics.map((t) => <option value={t.id}>{t.label}</option>)}
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-zeitraum">Zeitraum</label>
+            <select id="f-zeitraum" name="zeitraum" class="select">
+              <option value="">Beliebig</option>
+              <option value="termin">Nur mit festem Termin</option>
+              {quarters.map((q) => <option value={q.v}>{q.l}</option>)}
+              <option value="offen">Termin auf Anfrage</option>
+            </select>
+          </div>
+          <fieldset class="choice-group">
+            <legend>Veranstaltungsform</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="format" value="" checked /><span>Alle</span></label>
+              <label class="chip"><input type="radio" name="format" value="praesenz" /><span>Präsenz</span></label>
+              <label class="chip"><input type="radio" name="format" value="online" /><span>Online</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="choice-group">
+            <legend>Seminarart</legend>
+            <div class="chips">
+              {levels.map((l) => <label class="chip"><input type="checkbox" name="art" value={l} /><span>{l}</span></label>)}
+            </div>
+          </fieldset>
+          <fieldset class="choice-group">
+            <legend>Zielgruppe</legend>
+            <div class="chips">
+              {audienceTagList.map((l) => <label class="chip"><input type="checkbox" name="zielgruppe" value={l} /><span>{l}</span></label>)}
+            </div>
+            <p class="hint meta">Automatisch aus der Zielgruppenbeschreibung des Programms abgeleitet.</p>
+          </fieldset>
+          <label class="check"><input type="checkbox" name="merkliste" value="1" /> <span>Nur meine Merkliste (<span data-bookmark-count>0</span>)</span></label>
+        </div>
+      </details>
+      <div class="cluster filter-actions">
+        <button type="submit" class="btn btn-dark nojs-only">Filter anwenden</button>
+        <a href="/bildung/seminarfinder" class="btn btn-ghost btn-small" data-reset>Alle Filter zurücksetzen</a>
+      </div>
+    </form>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-bar">
+        <h2 id="results-title" class="h3"><span data-count aria-live="polite" role="status">{seminars.length} Seminare</span></h2>
+        <div class="cluster">
+          <label for="f-sort" class="meta">Sortieren</label>
+          <select id="f-sort" name="sort" form="filters" class="select sort">
+            <option value="">Relevanz</option>
+            <option value="datum">Nächster Termin</option>
+            <option value="titel">Titel A–Z</option>
+            <option value="gebuehr">Gebühr aufsteigend</option>
+            <option value="dauer">Dauer aufsteigend</option>
+          </select>
+          <button type="button" class="btn btn-ghost btn-small" data-share>Suche teilen</button>
+        </div>
+      </div>
+      <p class="meta share-msg" data-share-msg role="status" aria-live="polite"></p>
+
+      <ol class="list plain" role="list" data-list>
+        {seminars.map((s) => {
+          const next = s.dates[0];
+          return (
+            <li class="row" data-id={s.id} data-topic={s.category} data-level={s.level} data-format={s.format}
+              data-aud={s.audienceTags.join('|')} data-dates={s.dates.map((d) => d.start).join(',')}
+              data-fee={s.fee ?? ''} data-days={s.durationDays ?? ''}>
+              <div class="row-main">
+                <p class="meta row-kicker">{topicLabel(s.category)} · {s.level}</p>
+                <h3 class="row-title"><a href={`/bildung/seminarfinder/${s.id}`}>{s.title}</a></h3>
+                {s.teaser && <p class="row-teaser">{s.teaser.length > 220 ? `${s.teaser.slice(0, 220).replace(/\s\S*$/, '')} …` : s.teaser}</p>}
+              </div>
+              <dl class="row-facts">
+                <div><dt>Termin</dt><dd>{next ? <>{formatRange(next)}{s.dates.length > 1 && <span class="meta"> +{s.dates.length - 1} weitere</span>}</> : <span class="open">auf Anfrage</span>}</dd></div>
+                <div><dt>Dauer</dt><dd>{s.durationLabel}</dd></div>
+                <div><dt>Gebühr</dt><dd>{s.feeLabel}</dd></div>
+              </dl>
+              <button type="button" class="bm" aria-pressed="false" data-bookmark={s.id}>
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18"><path d="M4 1.5h10v15l-5-3.6-5 3.6z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                <span class="visually-hidden">„{s.title}“ </span><span class="bm-label">Merken</span>
+              </button>
+            </li>
+          );
+        })}
+      </ol>
+
+      <div class="empty" data-empty hidden>
+        <h3>Keine passenden Seminare gefunden.</h3>
+        <p data-empty-online hidden>Live-Online-Seminare werden kurzfristig zu aktuellen Themen angeboten und sind nicht Teil des Jahresprogramms. Informationen und Ansprechpartnerin: <a href="/bildung/online-seminare">Online-Seminare</a>. Für ganze Teams eignen sich unsere <a href="/bildung/online-schulungen">Online-Schulungen (E-Learning)</a>.</p>
+        <p>Versuchen Sie einen allgemeineren Suchbegriff, entfernen Sie einzelne Filter oder <a href="/bildung/seminarfinder" data-reset>setzen Sie alle Filter zurück</a>. Gerne beraten wir Sie persönlich: <a href="/kontakt">Kontakt</a>.</p>
+      </div>
+
+      <div class="finder-foot">
+        <SandboxNotice title="Datenquelle">Seminardaten aus dem veröffentlichten Weiterbildungsprogramm (Stand 12.11.2026). Freie Plätze werden in der Projektvorschau nicht abgefragt – produktiv kommen Termine und Verfügbarkeiten aus Antrago Cloud. Verbindliche Buchung heute: <a href={external.antragoKatalog} rel="noopener">Seminarportal (Antrago)</a>.</SandboxNotice>
+      </div>
+    </section>
+  </div>
+  <script type="application/json" id="seminar-docs" set:html={JSON.stringify(docs)} />
+</Base>
+
+<style>
+  .finder-head { padding-block: 1.75rem 2rem; display: grid; gap: 1rem; }
+  .finder > * { min-width: 0; }
+  .finder { display: grid; grid-template-columns: 20rem minmax(0, 1fr); gap: 3rem; padding-bottom: 5rem; align-items: start; }
+  .filters { display: grid; gap: 1.25rem; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; padding: 1.25rem; background: var(--papier-2); border-top: 4px solid var(--bkk-gelb); }
+  .more summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; gap: .5rem; align-items: baseline; padding: .25rem 0; }
+  .more summary::-webkit-details-marker { display: none; }
+  .more-body { display: grid; gap: 1.25rem; margin-top: .75rem; }
+  .chip span { min-height: 2.25rem; font-size: var(--fs--1); }
+  :global(html.js) .nojs-only { display: none; }
+  .results-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; align-items: center; border-bottom: 2px solid #000; padding-bottom: .9rem; }
+  .sort { min-height: 2.5rem; width: auto; padding-block: .3rem; }
+  .share-msg { min-height: 1.5rem; margin-top: .35rem; }
+  .list { list-style: none; padding: 0; margin: 0; }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) 15rem auto; gap: 1rem 2rem; padding: 1.35rem 0; border-bottom: 1px solid var(--ink-20); }
+  .row-main { display: grid; gap: .35rem; }
+  .row-title { font-size: var(--fs-1); font-weight: 600; }
+  .row-title a { text-decoration: none; }
+  .row-title a:hover { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+  .row-teaser { color: var(--ink-80); font-size: var(--fs--1); max-width: 62ch; }
+  .row-facts { display: grid; gap: .3rem; font-size: var(--fs--1); align-content: start; }
+  .row-facts div { display: grid; grid-template-columns: 4.5rem 1fr; }
+  .row-facts dt { color: var(--ink-60); }
+  .row-facts dd { margin: 0; font-variant-numeric: tabular-nums; }
+  .open { color: var(--ink-60); }
+  .bm { align-self: start; display: inline-flex; gap: .4rem; align-items: center; background: none; border: 1.5px solid var(--ink-20); padding: .4rem .7rem; cursor: pointer; font-size: var(--fs--1); min-height: 2.5rem; }
+  .bm[aria-pressed='true'] { background: var(--bkk-gelb); border-color: var(--bkk-gelb); }
+  .bm[aria-pressed='true'] path { fill: currentColor; }
+  .row[hidden] { display: none; }
+  .empty { padding: 2.5rem 0; display: grid; gap: .75rem; max-width: 60ch; }
+  .finder-foot { margin-top: 2.5rem; }
+  mark { background: var(--gelb-hell); color: inherit; box-shadow: inset 0 -0.15em 0 var(--bkk-gelb); }
+  @media (max-width: 64rem) {
+    .finder { grid-template-columns: 1fr; gap: 1.5rem; }
+    .filters { position: static; max-height: none; }
+    .row { grid-template-columns: 1fr auto; }
+    .row-facts { grid-column: 1 / 2; }
+    .bm { grid-row: 1; grid-column: 2; }
+  }
+</style>
+<script>
+  import '../../../scripts/finder';
+</script>

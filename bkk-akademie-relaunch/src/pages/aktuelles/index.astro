@@ -1,0 +1,28 @@
+---
+import Content from '../../layouts/Content.astro';
+import { getCollection } from 'astro:content';
+const news = (await getCollection('aktuelles')).sort((a, b) => +b.data.date - +a.data.date);
+const fmt = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: 'long', year: 'numeric' });
+const cats = [...new Set(news.map((n) => n.data.category))];
+---
+<Content title="Aktuelles" description="Neuigkeiten der BKK Akademie: Weiterbildungsprogramm, freie Seminarplätze, Speiseplan, Newsletter und Einblicke." crumbs={[{ label: 'Service', href: '/service' }, { label: 'Aktuelles' }]} section="service" kicker="Neues aus der Akademie" lead="Programm, freie Plätze, Speiseplan und Einblicke." wide>
+  <p class="meta cats">Kategorien: {cats.join(' · ')}</p>
+  <ol class="news plain" role="list">
+    {news.map((n) => (
+      <li><article>
+        <p class="meta"><time datetime={n.data.date.toISOString().slice(0, 10)}>{fmt.format(n.data.date)}</time> · {n.data.category}</p>
+        <h2 class="h2"><a href={`/aktuelles/detail/${n.id}`}>{n.data.title}</a></h2>
+        <p>{n.data.teaser}</p>
+      </article></li>
+    ))}
+  </ol>
+</Content>
+<style>
+  .cats { margin-bottom: 1rem; }
+  .news { list-style: none; padding: 0; border-top: 2px solid #000; max-width: 52rem; }
+  .news li { padding: 1.5rem 0; border-bottom: 1px solid var(--ink-20); }
+  .news article { display: grid; gap: .5rem; }
+  .news h2 { font-size: var(--fs-2); }
+  .news h2 a { text-decoration: none; }
+  .news h2 a:hover { text-decoration: underline; text-decoration-color: var(--bkk-gelb); }
+</style>

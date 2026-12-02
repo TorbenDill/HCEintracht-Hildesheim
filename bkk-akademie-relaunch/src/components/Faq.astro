@@ -1,0 +1,23 @@
+---
+/** FAQ-Akkordeon auf Basis nativer <details>-Elemente (tastatur- und screenreaderfreundlich, ohne JS). */
+interface Props { items: { q: string; a: string }[]; idPrefix?: string }
+const { items, idPrefix = 'faq' } = Astro.props;
+---
+<div class="faq">
+  {items.map((f, i) => (
+    <details id={`${idPrefix}-${i + 1}`}>
+      <summary><span>{f.q}</span></summary>
+      <div class="faq-a"><p>{f.a}</p></div>
+    </details>
+  ))}
+</div>
+<style>
+  .faq { border-top: 1px solid var(--ink-20); }
+  details { border-bottom: 1px solid var(--ink-20); }
+  summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem; padding: 1.05rem 0; font-weight: 600; font-size: var(--fs-1); }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ''; flex: none; width: .75rem; height: .75rem; margin-top: .45rem; border-right: 2px solid; border-bottom: 2px solid; transform: rotate(45deg); transition: transform .15s; }
+  details[open] summary::after { transform: rotate(-135deg); margin-top: .75rem; }
+  summary:hover span { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+  .faq-a { padding: 0 0 1.25rem; max-width: var(--measure); color: var(--ink-80); }
+</style>

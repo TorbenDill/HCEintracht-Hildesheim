@@ -1,0 +1,23 @@
+---
+import Content from '../../layouts/Content.astro';
+import Gallery from '../../components/Gallery.astro';
+import { external } from '../../data/site';
+---
+<Content title="Freizeit und Entspannung" description="Schwimmbad, Sauna, Dampfbad, Fitness- und Freizeitraum in der BKK Akademie – und Ausflugsziele rund um Rotenburg an der Fulda." crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Freizeit & Entspannung' }]} section="haus" kicker="Erholung für Körper und Seele" lead="Abschalten nach dem Seminar – im Haus und in der Region." image="freizeit-092.jpg" imageAlt="Panorama-Schwimmbecken mit Fensterfront">
+  <p>Besonders beliebt ist unser Wellnessbereich mit großem Panorama-Schwimmbecken, Dampfbad, finnischer Sauna und Ruheraum. Im Fitnessraum trainieren Sie an modernen Cardiogeräten, im Freizeitraum warten Billard, Tischtennis und Kicker. Fitness- und Freizeitraum öffnen Sie mit Ihrem Zimmerschlüssel von 06:00 bis 24:00 Uhr.</p>
+  <h2>Im Haus</h2>
+  <ul><li>Schwimmbad: täglich 06:00–22:00 Uhr</li><li>Sauna und Dampfbad: Mo–Fr 18:00–21:30, Sa, So und Feiertage 14:00–21:30 Uhr</li><li>Fitness- und Freizeitraum: 06:00–24:00 Uhr</li><li>Kleinsportplatz mit Equipment, Disco 84, Fahrräder und Nordic-Walking-Stöcke zum Ausleihen</li></ul>
+  <h2>In der Region</h2>
+  <p>Spaziergänge und Wanderungen, Reiten, Freibad, Golf, Tennis oder der Kletterwald Braach. Rotenburg an der Fulda lädt mit Fachwerkhäusern, Schlosspark und Veranstaltungskalender zum Bummeln ein. In wenigen Autominuten erreichen Sie die Festspiele in Bad Hersfeld, das Weltkulturerbe Bergpark Wilhelmshöhe in Kassel oder die Wartburg in Eisenach.</p>
+  <p>Vergünstigte Eintrittskarten am Empfang: <a href={external.highwalk} rel="noopener">Highwalk Rotenburg</a> und – bei Vorlage des Seminarausweises – <a href={external.wortreich} rel="noopener">wortReich Bad Hersfeld</a>.</p>
+  <Gallery label="Bilder Freizeit und Region" items={[
+    { name: 'freizeit-096.jpg', alt: 'Ruheraum mit Liegen' },
+    { name: 'freizeit-099.jpg', alt: 'Eingang zur Sauna mit Hinweistafel' },
+    { name: 'freizeit-105.jpg', alt: 'Fitnessraum mit Cardiogeräten' },
+    { name: 'freizeit-108.jpg', alt: 'Tischkicker im Freizeitraum' },
+    { name: 'freizeit-111.jpg', alt: 'Billardtisch' },
+    { name: 'kleinsportplatz.jpg', alt: 'Kleinsportplatz mit Tischtennisplatte' },
+    { name: 'highwalk.jpg', alt: 'Hängebrücke Highwalk mit Blick ins Fuldatal' },
+    { name: 'rotenburg-fachwerk.jpg', alt: 'Fachwerkhäuser am Fuldaufer in Rotenburg' },
+  ]} />
+</Content>

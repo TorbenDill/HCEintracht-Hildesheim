@@ -1,0 +1,52 @@
+---
+import Content from '../../layouts/Content.astro';
+import Person from '../../components/Person.astro';
+import { programmes } from '../../data/programmes';
+const groups = [['Fachberater', 'Fachberaterinnen und Fachberater'], ['Lehrgang', 'Lehrgänge'], ['Fortbildung', 'Fortbildung mit IHK-vergleichbarem Abschluss'], ['Qualifizierung', 'Qualifizierung für Auszubildende anderer Berufe']] as const;
+const schema = programmes.map((p) => ({ '@type': 'Course', name: p.title, description: p.audience, provider: { '@id': 'https://www.bkk-akademie.de/#organization' }, ...(p.fee ? { offers: { '@type': 'Offer', price: p.fee.replace(/[^\d,]/g, '').replace(',', '.'), priceCurrency: 'EUR' } } : {}), ...(p.start ? { hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'onsite', startDate: p.start.split('.').reverse().join('-') } } : {}) }));
+---
+<Content title="Fachberater, Lehrgänge und Fortbildung" description="Mehrwöchige Bildungsgänge der BKK Akademie: Fachberater/in Leistungen, Meldungen und Beiträge, Krankengeld- und Reha-Fallmanagement, Pflege, Rentenberater, KKFW, FWMF." crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Fachberater & Lehrgänge' }]} section="bildung" kicker="Fortbildung" lead="Mehrwöchige Bildungsgänge mit Prüfung – für Einsteigende, Quereinsteigende und erfahrene Fachkräfte." jsonld={schema} wide>
+  {groups.map(([k, label]) => (
+    <section class="grp">
+      <h2 class="h2">{label}</h2>
+      {programmes.filter((p) => p.kind === k).map((p) => (
+        <article class="prog" id={p.id}>
+          <div class="p-head">
+            <h3 class="h2 p-title">{p.title}</h3>
+            {p.start && <p class="p-start"><span class="meta">Start</span><br />{p.start}</p>}
+          </div>
+          <div class="p-body">
+            <p>{p.audience}</p>
+            <dl class="p-facts">
+              {p.scope && <div><dt>Umfang</dt><dd>{p.scope}</dd></div>}
+              {p.fee && <div><dt>Seminargebühr</dt><dd>{p.fee}</dd></div>}
+              {p.requirements && <div><dt>Voraussetzungen</dt><dd>{p.requirements}</dd></div>}
+              {p.certificate && <div><dt>Abschluss</dt><dd>{p.certificate}</dd></div>}
+            </dl>
+            {p.sections && <details><summary>Termine der Abschnitte</summary><ul>{p.sections.map((s) => <li>{s}</li>)}</ul></details>}
+            <p class="cluster">{p.pdf && <a href={p.pdf}>Faltblatt / Prüfungsordnung (PDF)</a>}<a href={`/kontakt?thema=Fortbildung&betreff=${encodeURIComponent(p.title)}`}>Beratung anfragen</a></p>
+          </div>
+        </article>
+      ))}
+    </section>
+  ))}
+  <p class="meta">Quelle: Faltblätter der BKK Akademie, Stand November 2026. Änderungen vorbehalten; es gelten die <a href="/agb">AGB</a>.</p>
+  <div class="contact"><Person name="Irene Foltys-Harth" heading="Krankenkassenfachwirt (KKFW)" compact /><Person name="Michael Pilgram" heading="Fachwirt Management und Führung (FWMF)" compact /><Person name="Carina Wolf" heading="Organisation Fortbildung" compact /></div>
+</Content>
+<style>
+  .grp + .grp { margin-top: 4rem; }
+  .grp > h2 { font-size: var(--fs--1); color: var(--ink-60); font-weight: 600; letter-spacing: 0; border-bottom: 2px solid #000; padding-bottom: .5rem; }
+  .prog { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 1rem 3rem; padding: 2rem 0; border-bottom: 1px solid var(--ink-20); }
+  .p-head { display: grid; gap: 1rem; align-content: start; }
+  .p-title { font-size: var(--fs-2); }
+  .p-start { font-size: var(--fs-2); line-height: 1.1; border-left: 6px solid var(--bkk-gelb); padding-left: .75rem; }
+  .p-body { display: grid; gap: 1rem; }
+  .p-facts { display: grid; gap: .5rem; }
+  .p-facts div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; }
+  .p-facts dt { color: var(--ink-60); }
+  .p-facts dd { margin: 0; }
+  details summary { cursor: pointer; font-weight: 600; }
+  details ul { margin-top: .5rem; padding-left: 1.2rem; }
+  .contact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; border-top: 4px solid var(--bkk-gelb); padding-top: 1.5rem; }
+  @media (max-width: 56rem) { .prog, .contact { grid-template-columns: 1fr; } .p-facts div { grid-template-columns: 1fr; gap: 0; } }
+</style>

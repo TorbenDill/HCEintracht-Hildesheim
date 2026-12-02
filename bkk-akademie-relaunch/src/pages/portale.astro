@@ -1,0 +1,27 @@
+---
+import Content from '../layouts/Content.astro';
+import Person from '../components/Person.astro';
+import Faq from '../components/Faq.astro';
+import { portals } from '../data/site';
+import faq from '../data/faq.json';
+---
+<Content title="Portale und Login" description="Login zu Seminarportal, Firmenportal und Lernplattform KV@kademie der BKK Akademie – mit Anleitungen und Ansprechpersonen." crumbs={[{ label: 'Service', href: '/service' }, { label: 'Portale' }]} section="service" kicker="Anmelden" lead="Zugangsdaten erhalten Sie ausschließlich über den persönlichen Kontakt zur BKK Akademie." wide>
+  <ul class="portals plain" role="list">
+    {portals.map((p) => (
+      <li><h2 class="h2">{p.name}</h2><p class="meta">{p.audience}</p><p>{p.text}</p><p><a class="btn" href={p.url} rel="noopener" data-track="portal_click" data-portal={p.id}>Zum {p.name.split(' ')[0]} ↗</a></p></li>
+    ))}
+  </ul>
+  <p class="meta">Die Portale sind externe Anwendungen (Antrago Cloud bzw. Moodle) mit eigenem Login und eigenen Datenschutzhinweisen. Anleitungen: <a href="/downloads/Tutorial_Zugang_Portale_20170728.pdf">Zugang zu den Portalen (PDF)</a> · <a href="/downloads/Tutorial_Buchung_Firmenportal_20170728.pdf">Buchung im Firmenportal (PDF)</a></p>
+  <div class="cols">
+    <section><h2 class="h3">Häufige Fragen zu den Portalen</h2><Faq items={faq.filter((f) => f.cat === 'Portale')} idPrefix="portale" /></section>
+    <section class="people"><h2 class="h3">Ansprechpersonen</h2><Person name="Lara Schade" role="Seminar- und Firmenportal" compact /><Person name="Gina Groth" role="Seminar- und Firmenportal" compact /><Person name="Victoria Berninger" role="Lernplattform KV@kademie" compact /><Person name="Rebecca Laabs" role="Lernplattform KV@kademie" compact /></section>
+  </div>
+</Content>
+<style>
+  .portals { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .portals li { border-top: 6px solid var(--bkk-gelb); padding-top: 1rem; display: grid; gap: .6rem; align-content: start; }
+  .portals h2 { font-size: var(--fs-2); }
+  .cols { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; margin-top: 3rem; }
+  .people { display: grid; gap: 1.25rem; align-content: start; }
+  @media (max-width: 56rem) { .portals, .cols { grid-template-columns: 1fr; } }
+</style>

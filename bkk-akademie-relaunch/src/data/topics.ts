@@ -1,0 +1,22 @@
+/**
+ * Themenbereiche des Weiterbildungsprogramms (Gliederung 1:1 aus dem
+ * Seminarprogramm, Stand 12.11.2026). Die Einleitungstexte fassen die
+ * Seminarbeschreibungen des jeweiligen Bereichs sachlich zusammen.
+ */
+export interface Topic { id: string; label: string; intro: string; keywords: string[] }
+
+export const topics: Topic[] = [
+  { id: 'recht-und-verwaltung', label: 'Recht & Verwaltung', keywords: ['Sozialrecht', 'Verwaltungsverfahren', 'Widerspruch', 'Sozialgericht', 'Personalrat', 'BPersVG'], intro: 'Rechtliche Grundlagen für die tägliche Arbeit in der Krankenkasse: Verwaltungs- und Widerspruchsverfahren, Sozialgerichtsverfahren, Personalvertretungsrecht, Schwerbehindertenvertretung und aktuelle Rechtsprechung in der GKV – vom Einführungsseminar bis zum Best-Practice-Austausch.' },
+  { id: 'fuehrung-und-management', label: 'Führung & Management', keywords: ['Führung', 'Teamleitung', 'Projektmanagement', 'Agil', 'Konflikt', 'Compliance'], intro: 'Seminare und Workshops für Führungskräfte, Teamleitungen und Ausbildungsverantwortliche: Teamführung, Führen auf Distanz, Coaching, Konflikt- und Projektmanagement, agiles Arbeiten, Compliance-Management und persönliche Arbeitstechniken.' },
+  { id: 'vertrieb', label: 'Vertrieb & Kundenbindung', keywords: ['Vertrieb', 'Kundengewinnung', 'Beratung'], intro: 'Vertrauen aufbauen, Kundenbedürfnisse erkennen und Beziehungen nachhaltig gestalten – praxisnahe Vertriebsseminare für Mitarbeitende mit Kundenkontakt in der Krankenversicherung.' },
+  { id: 'versicherung-und-beitraege', label: 'Versicherung & Beiträge', keywords: ['Versicherungspflicht', 'Familienversicherung', 'KVdR', 'Beitragseinzug', 'Insolvenz', 'Arbeitsentgelt'], intro: 'Versicherungs- und Beitragsrecht in der Tiefe: Versicherungspflicht und -freiheit, Familien- und freiwillige Versicherung, Krankenversicherung der Rentner, Arbeitsentgelt, Beitragseinzug, Vollstreckung und Insolvenzrecht.' },
+  { id: 'forderungsmanagement', label: 'Forderungsmanagement', keywords: ['Regress', '§ 116 SGB X', 'Behandlungsfehler', 'Erstattungsansprüche', 'Abrechnungsbetrug'], intro: 'Ersatz- und Erstattungsansprüche sicher durchsetzen: § 116 SGB X, Behandlungsfehler, Arbeitsunfälle und Berufskrankheiten, Erstattungsansprüche zwischen Leistungsträgern sowie Fehlverhalten und Abrechnungsbetrug im Gesundheitswesen.' },
+  { id: 'geldleistungen', label: 'Geldleistungen & Krankengeld', keywords: ['Krankengeld', 'Kinderkrankengeld', 'AU-Fallmanagement', 'Pfändung'], intro: 'Krankengeld von den Grundlagen bis zum modularen Krankengeldfallmanagement – inklusive Kommunikation im AU-Fallmanagement, psychischer Erkrankungsbilder, Kinderkrankengeld und Pfändung.' },
+  { id: 'sachleistungen', label: 'Sachleistungen', keywords: ['Hilfsmittel', 'Häusliche Krankenpflege', 'Schwangerschaft', 'Persönliches Budget', 'Genehmigungsfiktion'], intro: 'Leistungsrecht der Krankenversicherung: Sachleistungen, Hilfsmittelmanagement, häusliche Krankenpflege, Leistungen bei Schwangerschaft und Mutterschaft, Persönliches Budget und Genehmigungsfiktion.' },
+  { id: 'pflege', label: 'Pflegeversicherung', keywords: ['SGB XI', 'Pflegepersonen', 'Wohnumfeld'], intro: 'Soziale Pflegeversicherung nach dem SGB XI: Leistungen, soziale Sicherung und Rentenversicherungspflicht der Pflegepersonen, wohnumfeldverbessernde Maßnahmen sowie Updates für Fachberaterinnen und Fachberater.' },
+  { id: 'versorgungsmanagement', label: 'Versorgungsmanagement & Reha', keywords: ['Rehabilitation', 'Reha-Fallmanagement', 'Vorsorge', 'Sucht', 'psychische Erkrankungen'], intro: 'Vorsorge und Rehabilitation, psychische und psychosomatische Erkrankungen und das modulare Reha-Fallmanagement – von den Grundlagen über Sucht und Kinderreha bis zu Erstattungsansprüchen.' },
+  { id: 'vertragsmanagement', label: 'Vertragsmanagement', keywords: ['Vertragsarzt', 'Selektivvertrag', 'Zahnarzt', 'Hybrid-DRG', 'ambulantes Operieren'], intro: 'Vertragsärztliche und zahnärztliche Versorgung, Kollektiv- und Selektivverträge, Kalkulation von Satzungsleistungen, ambulantes Operieren und Hybrid-DRGs.' },
+  { id: 'finanzen-und-controlling', label: 'Finanzen & Controlling', keywords: ['Haushalt', 'Innenrevision', 'Morbi-RSA', 'Gesundheitsfonds'], intro: 'Haushalts- und Rechnungswesen, Jahresrechnung, Innenrevision sowie Risikostrukturausgleich (Morbi-RSA), RSA-Datenmeldungen und Finanzplanung.' },
+];
+
+export const topicById = Object.fromEntries(topics.map((t) => [t.id, t])) as Record<string, Topic>;

@@ -1,0 +1,38 @@
+---
+/** Redaktioneller Seitenkopf: Kicker, H1 (Regular, groß), Einleitung, optionales Bild rechts mit Schrägschnitt. */
+import Photo from './Photo.astro';
+interface Props { kicker?: string | undefined; title: string; lead?: string | undefined; image?: string | undefined; imageAlt?: string | undefined; position?: string | undefined }
+const { kicker, title, lead, image, imageAlt = '', position } = Astro.props;
+---
+<header class={`page-head wrap ${image ? 'has-image' : ''}`}>
+  <div class="ph-text">
+    {kicker && <p class="kicker">{kicker}</p>}
+    <h1>{title}</h1>
+    {lead && <p class="lead">{lead}</p>}
+    <slot />
+  </div>
+  {!image && <span class="ph-mark" aria-hidden="true"><span></span><span></span></span>}
+  {image && (
+    <div class="ph-media">
+      <Photo name={image} alt={imageAlt} priority sizes="(min-width: 64rem) 46vw, 100vw" widths={[480, 800, 1100, 1500]} position={position} />
+      <span class="ph-band" aria-hidden="true"></span>
+    </div>
+  )}
+</header>
+<style>
+  .page-head { position: relative; display: grid; gap: 2rem; padding-block: clamp(1.75rem, 1rem + 3vw, 3.75rem) clamp(2rem, 1rem + 3vw, 4rem); }
+  .page-head.has-image { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: end; }
+  .ph-text { display: grid; gap: 1.1rem; align-content: end; }
+  .ph-text h1 { max-width: 18ch; }
+  .ph-media { position: relative; aspect-ratio: 4 / 3; }
+  .ph-media :global(img) { width: 100%; height: 100%; object-fit: cover; clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%, 0 22%); }
+  .ph-band { position: absolute; left: -1.25rem; top: 0; width: 22%; height: 34%; background: var(--bkk-gelb); clip-path: polygon(0 64%, 64% 0, 64% 36%, 0 100%); }
+  /* Signet-Geometrie: zwei Parallelogramme im Winkel der Bildmarke (nicht das Logo) */
+  .ph-mark { position: absolute; right: var(--gutter); top: 50%; width: clamp(7rem, 16vw, 15rem); aspect-ratio: 1.05; translate: 0 -46%; pointer-events: none; display: block; }
+  .ph-mark span { position: absolute; top: 0; width: 46%; height: 100%; background: var(--bkk-gelb); clip-path: polygon(0 62%, 100% 0, 100% 38%, 0 100%); }
+  .ph-mark span:first-child { left: 0; opacity: .95; }
+  .ph-mark span:last-child { right: 0; top: -14%; }
+  .page-head:not(.has-image) .ph-text { max-width: min(48rem, 72%); }
+  @media (max-width: 40rem) { .ph-mark { width: 4.5rem; top: 1.25rem; translate: 0 0; } .page-head:not(.has-image) .ph-text { max-width: 100%; padding-right: 4.5rem; } }
+  @media (max-width: 56rem) { .page-head.has-image { grid-template-columns: 1fr; } .ph-media { aspect-ratio: 16 / 10; } .ph-band { left: -.5rem; } }
+</style>

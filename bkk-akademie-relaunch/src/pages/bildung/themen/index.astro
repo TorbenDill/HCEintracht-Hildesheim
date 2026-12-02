@@ -1,0 +1,8 @@
+---
+import Content from '../../../layouts/Content.astro';
+import { topics } from '../../../data/topics';
+import { seminars } from '../../../lib/seminars';
+---
+<Content title="Themenbereiche" description="Die elf Themenbereiche des Weiterbildungsprogramms der BKK Akademie – von Recht und Verwaltung bis Finanzen und Controlling." crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Themenbereiche' }]} section="bildung" kicker="Weiterbildungsprogramm" lead="Elf Themenbereiche, gegliedert wie das Weiterbildungsprogramm.">
+  <ul>{topics.map((t) => <li><a href={`/bildung/themen/${t.id}`}>{t.label}</a> – {seminars.filter((s) => s.category === t.id).length} Seminare</li>)}</ul>
+</Content>

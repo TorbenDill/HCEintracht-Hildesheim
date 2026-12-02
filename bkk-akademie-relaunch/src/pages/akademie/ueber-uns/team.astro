@@ -1,0 +1,77 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PageHead from '../../../components/PageHead.astro';
+import { Image } from 'astro:assets';
+import team from '../../../data/team.json';
+import { teamPhoto } from '../../../lib/images';
+const order = ['Geschäftsführung', 'Bildung', 'Seminarorganisation', 'Lernmanagement', 'Dozentinnen und Dozenten', 'Empfang', 'Service', 'Küche', 'Hausdamen', 'Haustechnik', 'Gebäudemanagement', 'Finanzen, Controlling, Einkauf', 'Zentrale Dienste – Personal', 'Zentrale Dienste – IT', 'Zentrale Dienste – Output Management'];
+const slug = (s: string) => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const groups = order.map((d) => ({ d, id: slug(d), people: team.filter((p) => p.departments.includes(d)) })).filter((g) => g.people.length);
+const persons = team.filter((p) => p.name !== 'Empfang' && p.name !== 'Küchenteam').map((p) => ({ '@type': 'Person', name: p.name, jobTitle: p.role, worksFor: { '@id': 'https://www.bkk-akademie.de/#organization' } }));
+---
+<Base title="Team und Ansprechpersonen" description="Ansprechpersonen der BKK Akademie nach Bereichen: Bildung, Seminarorganisation, Empfang, Tagungen, Küche, Verwaltung – mit Telefon und E-Mail." crumbs={[{ label: 'Akademie', href: '/akademie' }, { label: 'Team' }]} section="akademie" jsonld={persons}>
+  <PageHead kicker="Ansprechpersonen" title="Wer hilft Ihnen weiter?" lead={`${team.length} Ansprechpersonen in ${groups.length} Bereichen – von der Seminarorganisation bis zur Haustechnik.`} />
+  <div class="wrap team">
+    <nav class="dept-nav" aria-label="Bereiche">
+      <label for="team-filter" class="label">Name oder Aufgabe suchen</label>
+      <input id="team-filter" type="search" class="input" placeholder="z. B. Krankengeld, Empfang, Müller" autocomplete="off" />
+      <p class="meta" data-team-count role="status" aria-live="polite"></p>
+      <ul role="list" class="plain">{groups.map((g) => <li><a href={`#${g.id}`}>{g.d} <span class="meta">({g.people.length})</span></a></li>)}</ul>
+      <p><a href="/downloads/Organigramm_leer.pdf">Organigramm (PDF)</a></p>
+    </nav>
+    <div class="groups">
+      {groups.map((g) => (
+        <section id={g.id} aria-labelledby={`h-${g.id}`} data-group>
+          <h2 id={`h-${g.id}`} class="h2">{g.d}</h2>
+          <ul role="list" class="people plain">
+            {g.people.map((p) => {
+              const img = teamPhoto(p.photo);
+              return (
+                <li data-person={`${p.name} ${p.role} ${g.d}`.toLowerCase()}>
+                  {img ? <Image src={img} alt="" width={96} height={146} class="pimg" quality={72} /> : <span class="pimg ph" aria-hidden="true"></span>}
+                  <div>
+                    <h3 class="h4">{p.name}</h3>
+                    {p.role && <p class="meta">{p.role}</p>}
+                    {p.phone && <p><a href={`tel:${p.phone.replace(/[^+\d]/g, '')}`}>{p.phone}</a></p>}
+                    {p.email && <p><a href={`mailto:${p.email}`}>E-Mail<span class="visually-hidden"> an {p.name}</span></a></p>}
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+      <p class="empty" data-team-empty hidden>Keine Person gefunden. Unsere Zentrale hilft Ihnen gerne weiter: <a href="tel:+496623840">+49 6623 84-0</a>.</p>
+    </div>
+  </div>
+</Base>
+<style>
+  .team { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 3rem; padding-bottom: 5rem; align-items: start; }
+  .dept-nav { position: sticky; top: 1rem; display: grid; gap: .6rem; }
+  .dept-nav ul { list-style: none; padding: 0; margin: .5rem 0; border-top: 1px solid var(--ink-20); }
+  .dept-nav li a { display: block; padding: .4rem 0; border-bottom: 1px solid var(--linie); }
+  .groups section + section { margin-top: 3.5rem; }
+  .groups h2 { border-bottom: 2px solid #000; padding-bottom: .5rem; margin-bottom: 1.5rem; font-size: var(--fs-2); }
+  .people { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.75rem 2rem; }
+  .people li { display: grid; grid-template-columns: 96px 1fr; gap: 1rem; align-items: start; }
+  .pimg { width: 96px; height: 146px; object-fit: cover; background: var(--papier-2); display: block; }
+  .ph { background: repeating-linear-gradient(135deg, var(--papier-2) 0 10px, #ececea 10px 20px); }
+  .people li[hidden], section[hidden] { display: none; }
+  @media (max-width: 56rem) { .team { grid-template-columns: 1fr; } .dept-nav { position: static; } .dept-nav ul { columns: 2; } }
+</style>
+<script>
+  const input = document.getElementById('team-filter') as HTMLInputElement;
+  const count = document.querySelector<HTMLElement>('[data-team-count]')!;
+  const empty = document.querySelector<HTMLElement>('[data-team-empty]')!;
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    let n = 0;
+    document.querySelectorAll<HTMLElement>('[data-group]').forEach((g) => {
+      let any = false;
+      g.querySelectorAll<HTMLElement>('[data-person]').forEach((p) => { const ok = !q || p.dataset['person']!.includes(q); p.hidden = !ok; if (ok) { any = true; n++; } });
+      g.hidden = !any;
+    });
+    count.textContent = q ? `${n} Treffer` : '';
+    empty.hidden = n > 0;
+  });
+</script>

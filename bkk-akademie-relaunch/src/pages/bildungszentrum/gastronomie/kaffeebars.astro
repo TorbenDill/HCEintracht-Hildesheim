@@ -1,0 +1,12 @@
+---
+import Content from '../../../layouts/Content.astro';
+import Gallery from '../../../components/Gallery.astro';
+---
+<Content title="Kaffeebars" description="Zwei Kaffeebars in der BKK Akademie: Kaffeespezialitäten, Chococcino an der „Café Sichtbar“ und rund um die Uhr Wasser und Tee." crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Gastronomie', href: '/bildungszentrum/gastronomie' }, { label: 'Kaffeebars' }]} section="haus" kicker="Einen Kaffee, bitte!" lead="Kaffeespezialitäten zwischen zwei Seminareinheiten." image="kaffeebar-007.jpg" imageAlt="Kaffeebar mit Tassen und Maschinen">
+  <p>An unseren beiden Kaffeebars gibt es Kaffeespezialitäten von Espresso bis Latte Macchiato – an der „Café Sichtbar“ zusätzlich unseren Chococcino. Rund um die Uhr stehen Wasser und Tee in großer Auswahl bereit, mit speziellen Sommer- und Wintersorten.</p>
+  <Gallery label="Bilder der Kaffeebars" items={[
+    { name: 'kaffeebar-022.jpg', alt: 'Wasserspender neben Gläsern' },
+    { name: 'kaffeebar-120.jpg', alt: 'Kaffeeautomat mit Touch-Display' },
+    { name: 'kaffeebar-007.jpg', alt: 'Kaffeebar mit Tassen' },
+  ]} />
+</Content>

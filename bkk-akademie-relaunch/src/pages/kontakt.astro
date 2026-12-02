@@ -1,0 +1,49 @@
+---
+import Content from '../layouts/Content.astro';
+import SandboxNotice from '../components/SandboxNotice.astro';
+import { org } from '../data/site';
+const topicsList = ['Weiterbildung und Seminare', 'Fortbildung / Fachberater', 'Inhouse-Seminar', 'Ausbildung', 'Tagungen', 'Zimmer und Aufenthalt', 'Portale und Login', 'Online-Schulungen', 'Karriere', 'Feedback zur Website', 'Sonstiges'];
+const contacts = [
+  ['Zentrale / Empfang', org.phone, org.emailEmpfang],
+  ['Bildung und Seminare', '+49 6623 84-3190', 'Seminarorganisation@bkk-akademie.de'],
+  ['Tagungen', '+49 6623 84-3302', 'Empfang@bkk-akademie.de'],
+  ['Küche (Allergien, Diäten)', '+49 6623 84-3142', 'Koechin@bkk-akademie.de'],
+  ['Lernplattform KV@kademie', '+49 6623 84-3106', 'Lernmanagement@bkk-akademie.de'],
+];
+const schema = { '@type': 'ContactPage', about: { '@id': 'https://www.bkk-akademie.de/#organization' } };
+---
+<Content title="Kontakt" description={`Kontakt zur BKK Akademie GmbH: ${org.phone}, ${org.street}, ${org.zip} ${org.city} – Kontaktformular und direkte Ansprechpersonen.`} crumbs={[{ label: 'Kontakt' }]} section="service" kicker="Wir sind für Sie da" lead="Rufen Sie an, schreiben Sie uns – oder nutzen Sie das Formular. Wir leiten Ihr Anliegen an die richtige Stelle weiter." jsonld={[schema]}>
+  <SandboxNotice>Nachrichten werden in der Testumgebung nicht versendet.</SandboxNotice>
+  <form id="contact-form" class="process" data-form="contact" action="/api/sandbox/contact" method="post" novalidate>
+    <div class="error-summary" data-error-summary hidden role="alert"></div>
+    <p class="visually-hidden" data-step-status></p>
+    <div class="form-grid">
+      <div class="field"><label for="k-name">Name <span class="req" aria-hidden="true">*</span></label><input id="k-name" name="name" class="input" required autocomplete="name" maxlength="120" /></div>
+      <div class="field"><label for="k-mail">E-Mail <span class="req" aria-hidden="true">*</span></label><input id="k-mail" name="email" type="email" class="input" required autocomplete="email" maxlength="160" /></div>
+      <div class="field"><label for="k-thema">Worum geht es? <span class="req" aria-hidden="true">*</span></label><select id="k-thema" name="thema" class="select" required><option value="">Bitte wählen</option>{topicsList.map((t) => <option>{t}</option>)}</select></div>
+      <div class="field"><label for="k-tel">Telefon <span class="meta">(optional, für Rückruf)</span></label><input id="k-tel" name="telefon" type="tel" class="input" autocomplete="tel" pattern="[+0-9 ()/\-]{6,25}" data-pattern-msg="Bitte nur Ziffern, Leerzeichen und + ( ) / - verwenden." /></div>
+      <div class="field span-2"><label for="k-msg">Nachricht <span class="req" aria-hidden="true">*</span></label><textarea id="k-msg" name="nachricht" class="textarea" required maxlength="3000" rows="6"></textarea></div>
+    </div>
+    <label class="check check-field"><input type="checkbox" name="datenschutz" value="ja" required /> <span>Ich stimme zu, dass meine Angaben zur Beantwortung meiner Anfrage verarbeitet werden. Die Daten werden nach abgeschlossener Bearbeitung gelöscht. <a href="/datenschutz">Datenschutzhinweise</a> <span class="req" aria-hidden="true">*</span></span></label>
+    <div class="hp-field" aria-hidden="true"><label for="k-website">Website</label><input id="k-website" name="website" tabindex="-1" autocomplete="off" /></div>
+    <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    <p><button class="btn" type="submit">Nachricht senden (Test)</button></p>
+  </form>
+  <section class="success-panel" data-success="contact-form" hidden>
+    <p class="badge badge-sandbox">Simulation</p>
+    <h2>Danke für Ihre Nachricht.</h2>
+    <p>Vorgangsnummer <span class="ref" data-ref></span>. Im Produktivbetrieb würde Ihre Nachricht zum Thema „<span data-echo="thema"></span>“ an die zuständige Stelle weitergeleitet. In der Testumgebung wurde nichts versendet.</p>
+  </section>
+  <Fragment slot="aside">
+    <div class="aside-box"><p class="h4">{org.name}</p><p>{org.street}<br />{org.zip} {org.city}</p><p><a href={`tel:${org.phoneHref}`}>{org.phone}</a><br />Fax {org.fax}<br /><a href={`mailto:${org.email}`}>{org.email}</a></p><p><a href="/anreise">Anreise</a></p></div>
+    <div class="aside-box"><p class="h4">Direkte Durchwahlen</p><dl class="direct">{contacts.map(([a, t, m]) => <div><dt>{a}</dt><dd><a href={`tel:${t!.replace(/[^+\d]/g, '')}`}>{t}</a><br /><a href={`mailto:${m}`}>{m}</a></dd></div>)}</dl><p><a href="/akademie/ueber-uns/team">Alle Ansprechpersonen</a></p></div>
+  </Fragment>
+</Content>
+<style>.direct { display: grid; gap: .8rem; font-size: var(--fs--1); } .direct dt { font-weight: 600; } .direct dd { margin: 0; word-break: break-word; }</style>
+<script>
+  import '../scripts/forms';
+  const p = new URLSearchParams(location.search);
+  const t = p.get('thema'); const b = p.get('betreff');
+  if (t) { const s = document.getElementById('k-thema') as HTMLSelectElement; const o = [...s.options].find((x) => x.text.startsWith(t)); if (o) s.value = o.value; }
+  if (b) (document.getElementById('k-msg') as HTMLTextAreaElement).value = `Ich interessiere mich für: ${b}\n\n`;
+</script>

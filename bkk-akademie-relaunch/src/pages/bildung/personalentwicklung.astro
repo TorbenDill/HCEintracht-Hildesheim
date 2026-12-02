@@ -1,0 +1,22 @@
+---
+import Content from '../../layouts/Content.astro';
+import Person from '../../components/Person.astro';
+import { portals } from '../../data/site';
+---
+<Content title="Für Personalverantwortliche" description="Weiterbildung für Mitarbeitende organisieren: Anmeldung über das Firmenportal, Inhouse-Seminare, Fachberater-Lehrgänge, E-Learning und persönliche Beratung durch die BKK Akademie." crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Für Personalverantwortliche' }]} section="bildung" kicker="Personalentwicklung" lead="Sie planen die Qualifizierung Ihrer Mitarbeitenden? So unterstützen wir Personalabteilungen, Ausbildende und Führungskräfte.">
+  <h2>1. Passende Angebote finden</h2>
+  <p>Im <a href="/bildung/seminarfinder">Seminarfinder</a> filtern Sie nach Themenbereich, Zeitraum und Zielgruppe; mit der <strong>Merkliste</strong> stellen Sie Seminare zusammen und teilen die Auswahl per Link mit Kolleginnen und Kollegen. Für längere Entwicklungswege eignen sich die <a href="/bildung/fortbildung">Fachberater-Lehrgänge</a>, für ganze Belegschaften die <a href="/bildung/online-schulungen">Online-Schulungen</a>.</p>
+  <h2>2. Mitarbeitende anmelden</h2>
+  <p>Über das <a href={portals[1].url} rel="noopener" data-track="portal_click" data-portal="firmenportal">Firmenportal</a> melden Sie Mitarbeitende an, sehen gemeldete Teilnehmende und nehmen Stornierungen vor. Zugangsdaten erhalten Sie über die Seminarorganisation. <a href="/downloads/Tutorial_Buchung_Firmenportal_20170728.pdf">Anleitung zur Buchung (PDF)</a></p>
+  <h2>3. Inhouse-Seminare</h2>
+  <p>Viele Seminare führen wir auch in Ihrem Haus durch. Reisekosten der Dozierenden werden nach Bundesreisekostengesetz abgerechnet (AGB 5.1). Sprechen Sie uns für ein Angebot an.</p>
+  <h2>4. Gut zu wissen</h2>
+  <ul>
+    <li>Mit der Seminaranmeldung werden Unterkunft und Verpflegung automatisch gebucht (AGB 4.3).</li>
+    <li>Ersatzteilnehmende können jederzeit benannt werden – dann entfallen Stornogebühren (AGB 6.2).</li>
+    <li>Für Seminare ohne festen Termin gibt es eine Interessentenliste; bei ausreichender Nachfrage schlagen wir einen Termin vor.</li>
+    <li>Für Teilnehmende unter 27 Jahren sind Beherbergung und Verpflegung umsatzsteuerbefreit (§ 4 Nr. 23 UStG).</li>
+  </ul>
+  <p><a class="btn" href="/kontakt?thema=Inhouse-Seminar">Beratung anfragen</a></p>
+  <Fragment slot="aside"><div class="aside-box"><Person name="Gina Groth" heading="Weiterbildung, Inhouse, Fachberater" compact /><Person name="Ann-Cathrin Linke" compact /><Person name="Nadine Jasiulek" role="Leiterin Seminarorganisation" compact /></div></Fragment>
+</Content>

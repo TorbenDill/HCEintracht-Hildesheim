@@ -1,0 +1,134 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import PageHead from '../../../../components/PageHead.astro';
+import Person from '../../../../components/Person.astro';
+import { rooms, roomSlug, seatingLabels, maxCap, standardEquipment, optionalEquipment } from '../../../../lib/rooms';
+---
+<Base title="Tagungsräume und Raumfinder" description="Alle 19 Tagungsräume und Raumkombinationen der BKK Akademie mit Fläche und Kapazität je Bestuhlung – passenden Raum nach Teilnehmerzahl finden." crumbs={[{ label: 'Tagungen', href: '/bildungszentrum/tagungen' }, { label: 'Tagungsräume' }]} section="tagungen">
+  <PageHead kicker="Raumfinder" title="Welcher Raum passt zu Ihrer Veranstaltung?" lead="Geben Sie Teilnehmerzahl und Bestuhlung an – wir zeigen Ihnen die passenden Räume auf Basis der bestätigten Raumdaten." />
+  <div class="wrap rf">
+    <form class="rf-form" id="room-finder" action="/bildungszentrum/tagungen/tagungsraeume" method="get" aria-label="Raumfinder">
+      <div class="field">
+        <label for="rf-n">Teilnehmende</label>
+        <input id="rf-n" name="personen" type="number" inputmode="numeric" min="1" max="400" class="input" placeholder="z. B. 24" />
+      </div>
+      <div class="field">
+        <label for="rf-art">Art der Veranstaltung</label>
+        <select id="rf-art" name="art" class="select">
+          <option value="">Beliebig</option>
+          <option value="uform">Seminar oder Workshop</option>
+          <option value="uinnen">Besprechung oder Klausur</option>
+          <option value="parlament">Schulung mit Arbeitsplätzen</option>
+          <option value="reihen">Vortrag oder Konferenz</option>
+        </select>
+        <span class="hint">Setzt eine passende Bestuhlung voraus – frei änderbar.</span>
+      </div>
+      <fieldset class="choice-group">
+        <legend>Bestuhlung</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="bestuhlung" value="" checked /><span>Egal</span></label>
+          {Object.entries(seatingLabels).map(([k, v]) => <label class="chip"><input type="radio" name="bestuhlung" value={k} /><span>{v}</span></label>)}
+        </div>
+      </fieldset>
+      <label class="check"><input type="checkbox" name="kombi" value="1" checked /> <span>Raumkombinationen einbeziehen</span></label>
+      <label class="check"><input type="checkbox" name="uebernachtung" value="1" /> <span>Teilnehmende übernachten im Haus</span></label>
+      <fieldset class="choice-group">
+        <legend>Zusätzliche Technik</legend>
+        <div class="tech">{optionalEquipment.map((t) => <label class="check"><input type="checkbox" name="technik" value={t} /> <span>{t}</span></label>)}</div>
+      </fieldset>
+      <button class="btn btn-dark nojs-only" type="submit">Räume anzeigen</button>
+    </form>
+
+    <section aria-labelledby="rf-results">
+      <div class="rf-bar"><h2 id="rf-results" class="h3" role="status" aria-live="polite" data-rf-count>{rooms.length} Räume und Kombinationen</h2><a class="btn btn-small" href="/bildungszentrum/tagungen/anfrage" data-rf-inquiry>Tagung anfragen</a></div>
+      <p class="notice rf-note" data-rf-note hidden><span class="notice-icon" aria-hidden="true">i</span><span data-rf-note-text></span></p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="rf-results">
+        <table class="table rf-table">
+          <caption class="visually-hidden">Tagungsräume mit Fläche und Kapazität je Bestuhlung</caption>
+          <thead><tr><th scope="col">Raum</th><th scope="col" class="num">Fläche</th>{Object.values(seatingLabels).map((l) => <th scope="col" class="num">{l}</th>)}<th scope="col"><span class="visually-hidden">Aktion</span></th></tr></thead>
+          <tbody>
+            {rooms.map((r) => (
+              <tr data-room={roomSlug(r)} data-combined={r.combined ? '1' : ''} data-parlament={r.parlament} data-uform={r.uform} data-uinnen={r.uinnen} data-reihen={r.reihen ?? 0} data-max={maxCap(r)}>
+                <th scope="row"><a href={`/bildungszentrum/tagungen/tagungsraeume/${roomSlug(r)}`}>{r.name}</a><span class="meta"> · {r.id}{r.combined ? ' · Kombination' : ''}{r.type ? ` · ${r.type}` : ''}</span></th>
+                <td class="num">{r.area} m²</td>
+                <td class="num" data-col="parlament">{r.parlament}</td><td class="num" data-col="uform">{r.uform}</td><td class="num" data-col="uinnen">{r.uinnen}</td><td class="num" data-col="reihen">{r.reihen ?? '–'}</td>
+                <td><a class="btn btn-ghost btn-small" href={`/bildungszentrum/tagungen/anfrage?raum=${roomSlug(r)}`} data-inquire>Anfragen<span class="visually-hidden"> – {r.name}</span></a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="meta rf-empty" data-rf-empty hidden>Für diese Kombination gibt es keinen einzelnen Raum. Für größere Gruppen sprechen Sie uns gerne an – wir prüfen Raumkombinationen und Alternativen individuell.</p>
+      <h2 class="h3 eq-h">In jedem Raum enthalten</h2>
+      <p>{standardEquipment.join(' · ')}</p>
+      <p class="meta">Quelle: Raumübersicht der BKK Akademie. Kapazitäten sind Höchstwerte je Bestuhlungsform; Angaben zu Tageslicht und Barrierefreiheit je Raum stimmen wir im Angebot individuell mit Ihnen ab. <a href="/bildungszentrum/tagungen/tagungsraeume/seminarraeume">Bestuhlungspläne und Grundrisse</a></p>
+      <div class="rf-contact"><Person name="Regina Neufeld" heading="Beratung zum Raumangebot" compact /></div>
+    </section>
+  </div>
+</Base>
+<style>
+  .rf { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 3rem; padding-bottom: 5rem; align-items: start; }
+  .rf-form { display: grid; gap: 1.1rem; background: var(--papier-2); padding: 1.25rem; border-top: 4px solid var(--bkk-gelb); position: sticky; top: 1rem; }
+  .tech { display: grid; gap: .4rem; font-size: var(--fs--1); }
+  :global(html.js) .nojs-only { display: none; }
+  .rf-bar { display: flex; justify-content: space-between; gap: 1rem; align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
+  .rf-note { margin-bottom: 1rem; }
+  .rf-table td[data-hl] { background: var(--gelb-hell); font-weight: 700; }
+  .rf-table tr[hidden] { display: none; }
+  .rf-table tr.best th a::after { content: ' · beste Passung'; font-weight: 400; color: var(--akzent-gruen); font-size: var(--fs--1); }
+  .eq-h { margin-top: 2.5rem; }
+  .rf-contact { margin-top: 2rem; }
+  @media (max-width: 60rem) { .rf { grid-template-columns: 1fr; } .rf-form { position: static; } }
+</style>
+<script>
+  const form = document.getElementById('room-finder') as HTMLFormElement;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('tr[data-room]')];
+  const tbody = rows[0]!.parentElement!;
+  const count = document.querySelector<HTMLElement>('[data-rf-count]')!;
+  const empty = document.querySelector<HTMLElement>('[data-rf-empty]')!;
+  const note = document.querySelector<HTMLElement>('[data-rf-note]')!;
+  const noteText = document.querySelector<HTMLElement>('[data-rf-note-text]')!;
+  const inquiry = document.querySelector<HTMLAnchorElement>('[data-rf-inquiry]')!;
+  const art = form.querySelector<HTMLSelectElement>('[name=art]')!;
+  art.addEventListener('change', () => { const r = form.querySelector<HTMLInputElement>(`[name=bestuhlung][value="${art.value}"]`); if (r) r.checked = true; });
+
+  function apply(track = false) {
+    const fd = new FormData(form);
+    const n = Number(fd.get('personen') || 0);
+    const seat = String(fd.get('bestuhlung') ?? '');
+    const kombi = fd.get('kombi') === '1';
+    const tech = fd.getAll('technik').map(String);
+    const over = fd.get('uebernachtung') === '1';
+    const cap = (r: HTMLElement) => Number(seat ? r.dataset[seat] : r.dataset['max']);
+    const vis = rows.filter((r) => {
+      const ok = (!n || cap(r) >= n) && (kombi || !r.dataset['combined']) && (!seat || Number(r.dataset[seat]) > 0);
+      r.hidden = !ok;
+      r.classList.remove('best');
+      r.querySelectorAll('td[data-col]').forEach((td) => td.toggleAttribute('data-hl', !!seat && (td as HTMLElement).dataset['col'] === seat));
+      const a = r.querySelector<HTMLAnchorElement>('[data-inquire]')!;
+      const p = new URLSearchParams({ raum: r.dataset['room']! });
+      if (n) p.set('personen', String(n)); if (seat) p.set('bestuhlung', seat); if (over) p.set('uebernachtung', 'ja');
+      tech.forEach((t) => p.append('technik', t));
+      a.href = `/bildungszentrum/tagungen/anfrage?${p}`;
+      return ok;
+    });
+    if (n) vis.sort((a, b) => cap(a) - cap(b)).forEach((r) => tbody.append(r));
+    if (n && vis[0]) vis[0].classList.add('best');
+    count.textContent = `${vis.length} ${vis.length === 1 ? 'passender Raum' : 'passende Räume'}${n ? ` für ${n} Personen` : ''}`;
+    empty.hidden = vis.length > 0;
+    const msgs: string[] = [];
+    if (over && n > 218) msgs.push(`Im Haus stehen 218 Zimmer zur Verfügung – für ${n} Übernachtungsgäste stimmen wir Alternativen mit Ihnen ab.`);
+    else if (over) msgs.push('Übernachtung: 187 Einzel- und 31 Doppelzimmer im Haus; das Kontingent wird mit Ihrer Anfrage geprüft.');
+    if (tech.length) msgs.push(`Zusätzliche Technik (${tech.join(', ')}) stellen wir gegen Aufpreis in jedem Raum bereit.`);
+    note.hidden = !msgs.length; noteText.textContent = msgs.join(' ');
+    const q = new URLSearchParams(); if (n) q.set('personen', String(n)); if (seat) q.set('bestuhlung', seat); if (over) q.set('uebernachtung', 'ja'); tech.forEach((t) => q.append('technik', t));
+    inquiry.href = `/bildungszentrum/tagungen/anfrage${q.toString() ? `?${q}` : ''}`;
+    if (track) window.bkkTrack?.('conference_room_search', { results: vis.length, filter_value: seat || 'egal' });
+  }
+  let t = 0;
+  form.addEventListener('input', () => { clearTimeout(t); t = window.setTimeout(() => apply(true), 250); });
+  form.addEventListener('submit', (e) => { e.preventDefault(); apply(true); });
+  const p = new URLSearchParams(location.search);
+  if (p.get('personen')) (form.querySelector('[name=personen]') as HTMLInputElement).value = p.get('personen')!;
+  apply();
+</script>

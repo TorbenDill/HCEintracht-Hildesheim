@@ -1,0 +1,30 @@
+---
+import Content from '../../../layouts/Content.astro';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+export async function getStaticPaths() {
+  return (await getCollection('aktuelles')).map((e) => ({ params: { id: e.id }, props: { e } }));
+}
+interface Props { e: CollectionEntry<'aktuelles'> }
+const { e } = Astro.props;
+const { Content: Body } = await render(e);
+const iso = e.data.date.toISOString().slice(0, 10);
+const fmt = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: 'long', year: 'numeric' }).format(e.data.date);
+const schema = { '@type': 'NewsArticle', headline: e.data.title, datePublished: iso, dateModified: iso, description: e.data.teaser, author: { '@id': 'https://www.bkk-akademie.de/#organization' }, publisher: { '@id': 'https://www.bkk-akademie.de/#organization' }, image: 'https://www.bkk-akademie.de/logo-bkk-akademie.png' };
+const hasVideo = e.body?.includes('video-placeholder');
+---
+<Content title={e.data.title} description={e.data.teaser} crumbs={[{ label: 'Service', href: '/service' }, { label: 'Aktuelles', href: '/aktuelles' }, { label: e.data.title }]} section="service" kicker={`${fmt} · ${e.data.category}`} lead={e.data.teaser} jsonld={[schema]} updated={iso}>
+  <Body />
+  {hasVideo && (
+    <div class="video-consent" data-embed="https://livid.com/embed/dLV1nHZYpbFj?autoplay=0" data-provider="livid">
+      <p><strong>Video der Auszubildenden</strong></p>
+      <p>Beim Abspielen wird ein Video des Anbieters Livid geladen; dabei werden Daten an den Anbieter übertragen.</p>
+      <p class="cluster"><button type="button" class="btn btn-dark" data-load-embed>Video laden und abspielen</button><button type="button" class="btn btn-ghost btn-small" data-consent-open>Externe Medien immer erlauben</button></p>
+    </div>
+  )}
+  {e.data.pdf && <p><a class="btn btn-ghost" href={e.data.pdf}>Zugehörige Datei (PDF)</a></p>}
+  {e.data.externalUrl && <p><a class="btn" href={e.data.externalUrl} rel="noopener">{e.data.externalLabel ?? 'Mehr erfahren'} ↗</a></p>}
+  <p><a href="/aktuelles">← Alle Meldungen</a></p>
+</Content>
+<script>
+  import '../../../scripts/embeds';
+</script>

@@ -1,0 +1,15 @@
+---
+import Content from '../../layouts/Content.astro';
+const chapters = ['Der Kunde steht im Mittelpunkt', 'Miteinander leben und arbeiten', 'Transparenz und Information', 'Wir sind gut organisiert', 'Wir entwickeln uns weiter', 'Wir sind wirtschaftlich erfolgreich'];
+---
+<Content title="Unser Leitbild" description="Das Leitbild der BKK Akademie GmbH – sechs Grundsätze für die Zusammenarbeit mit Kunden, Kollegen und Partnern." crumbs={[{ label: 'Akademie', href: '/akademie' }, { label: 'Leitbild' }]} section="akademie" kicker="Orientierung für unser Handeln" lead="Wer wir sind, was uns wichtig ist und wofür wir stehen – gemeinsam entwickelt von Führungskräften und Mitarbeitenden.">
+  <p>Im Alltagsgeschäft hilft ein gemeinsames Verständnis, den Kurs zu halten. Das Leitbild ist fest in unserer Organisation verankert und spiegelt Philosophie, Prinzipien und Werte der BKK Akademie wider. Die vereinbarten Grundsätze regeln die Zusammenarbeit – mit Kunden, Kolleginnen und Kollegen, Vorgesetzten und externen Partnern.</p>
+  <ol class="chapters plain" role="list">{chapters.map((c, i) => <li><span aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>{c}</li>)}</ol>
+  <p><a href="/downloads/Leitbild_20190611_web.pdf">Das ausführliche Leitbild als PDF (1 Seite)</a></p>
+</Content>
+<style>
+  .chapters { list-style: none; padding: 0 !important; border-top: 2px solid #000; }
+  .chapters li { padding: 1rem 0 1rem 0 !important; border-bottom: 1px solid var(--ink-20); font-size: var(--fs-2); display: flex; gap: 1.25rem; }
+  .chapters li::before { display: none; }
+  .chapters span { color: var(--ink-60); font-size: var(--fs-0); padding-top: .5rem; }
+</style>

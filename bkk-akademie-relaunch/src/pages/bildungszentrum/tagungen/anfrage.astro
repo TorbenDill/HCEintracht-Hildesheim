@@ -1,0 +1,119 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SandboxNotice from '../../../components/SandboxNotice.astro';
+import Person from '../../../components/Person.astro';
+import { rooms, roomSlug, roomLabel, seatingLabels, optionalEquipment } from '../../../lib/rooms';
+---
+<Base title="Tagung anfragen" description="Unverbindliche Tagungsanfrage an die BKK Akademie in vier kurzen Schritten: Veranstaltung, Leistungen, Kontakt, Zusammenfassung." crumbs={[{ label: 'Tagungen', href: '/bildungszentrum/tagungen' }, { label: 'Anfrage' }]} section="tagungen">
+  <div class="wrap inquiry">
+    <div class="iq-main">
+      <header class="iq-head">
+        <p class="kicker">Tagungsanfrage</p>
+        <h1>Ihre Veranstaltung in der BKK Akademie</h1>
+        <p class="lead">Vier kurze Schritte, etwa drei Minuten. Wir melden uns mit einem individuellen Angebot.</p>
+      </header>
+      <SandboxNotice>Die Anfrage wird nur simuliert. Sie ist <strong>keine Reservierung und keine Verfügbarkeitsbestätigung</strong>; es werden keine Daten gespeichert und keine E-Mails versendet.</SandboxNotice>
+
+      <form id="conference-form" class="process" data-form="conference" action="/api/sandbox/conference" method="post" novalidate>
+        <ol class="progress" data-progress aria-hidden="true"><li><span>Veranstaltung</span></li><li><span>Leistungen</span></li><li><span>Kontakt</span></li><li><span>Prüfen</span></li></ol>
+        <p class="visually-hidden" data-step-status aria-live="polite"></p>
+        <div class="error-summary" data-error-summary hidden role="alert"></div>
+
+        <fieldset class="step" data-step>
+          <legend>Veranstaltung</legend>
+          <div class="form-grid">
+            <div class="field"><label for="c-art">Art der Veranstaltung <span class="req" aria-hidden="true">*</span></label>
+              <select id="c-art" name="art" class="select" required><option value="">Bitte wählen</option><option>Seminar oder Schulung</option><option>Tagung oder Konferenz</option><option>Workshop oder Klausur</option><option>Gremiensitzung</option><option>Sonstige Veranstaltung</option></select></div>
+            <div class="field"><label for="c-titel">Titel <span class="meta">(optional)</span></label><input id="c-titel" name="titel" class="input" maxlength="150" /></div>
+            <div class="field"><label for="c-von">Beginn <span class="req" aria-hidden="true">*</span></label><input id="c-von" name="von" type="date" class="input" required /></div>
+            <div class="field"><label for="c-bis">Ende <span class="req" aria-hidden="true">*</span></label><input id="c-bis" name="bis" type="date" class="input" required data-after="von" data-after-msg="Das Ende darf nicht vor dem Beginn liegen." /></div>
+            <div class="field span-2"><label for="c-alt">Alternativtermin <span class="meta">(optional)</span></label><input id="c-alt" name="alternativ" class="input" maxlength="120" placeholder="z. B. eine Woche später oder flexibel im Mai" /></div>
+            <div class="field"><label for="c-pers">Teilnehmende <span class="req" aria-hidden="true">*</span></label><input id="c-pers" name="personen" type="number" inputmode="numeric" min="1" max="400" class="input" required /></div>
+            <div class="field"><label for="c-raeume">Benötigte Räume <span class="req" aria-hidden="true">*</span></label><input id="c-raeume" name="raeume" type="number" inputmode="numeric" min="1" max="22" value="1" class="input" required /><span class="hint">Plenum plus Gruppenräume</span></div>
+            <div class="field"><label for="c-best">Bestuhlung im Plenum</label><select id="c-best" name="bestuhlung" class="select"><option value="">Noch offen</option>{Object.entries(seatingLabels).map(([k, v]) => <option value={k}>{v}</option>)}</select></div>
+            <div class="field"><label for="c-raum">Wunschraum</label><select id="c-raum" name="wunschraum" class="select"><option value="">Kein Wunsch – bitte beraten</option>{rooms.map((r) => <option value={roomSlug(r)}>{roomLabel(r)} – {r.area} m²</option>)}</select></div>
+          </div>
+          <div class="step-nav"><span></span><button class="btn btn-dark" data-next>Weiter: Leistungen <span class="arrow" aria-hidden="true">→</span></button></div>
+        </fieldset>
+
+        <fieldset class="step" data-step>
+          <legend>Leistungen</legend>
+          <fieldset class="choice-group"><legend>Übernachtung im Haus <span class="req" aria-hidden="true">*</span></legend>
+            <label class="check"><input type="radio" name="uebernachtung" value="ja" required /> <span>Ja, für alle Teilnehmenden</span></label>
+            <label class="check"><input type="radio" name="uebernachtung" value="teilweise" /> <span>Ja, für einen Teil</span></label>
+            <label class="check"><input type="radio" name="uebernachtung" value="nein" /> <span>Nein, nur Tagesveranstaltung</span></label>
+          </fieldset>
+          <div class="form-grid" data-rooms-needed>
+            <div class="field"><label for="c-ez">Einzelzimmer pro Nacht</label><input id="c-ez" name="ez" type="number" min="0" max="218" class="input" inputmode="numeric" /><span class="hint">Im Haus: 187 Einzelzimmer</span></div>
+            <div class="field"><label for="c-dz">Doppelzimmer pro Nacht</label><input id="c-dz" name="dz" type="number" min="0" max="31" class="input" inputmode="numeric" /><span class="hint">Im Haus: 31 Doppelzimmer</span></div>
+          </div>
+          <div class="field"><label for="c-verpf">Verpflegung</label><select id="c-verpf" name="verpflegung" class="select"><option>Vollverpflegung (Frühstück, Mittag, Abend, Kaffeepausen)</option><option>Tagungspauschale (Mittagessen und Getränke)</option><option>Nur Kaffeepausen</option><option>Noch offen</option></select></div>
+          <fieldset class="choice-group"><legend>Zusätzliche Technik <span class="meta">(Leinwand, Beamer, Whiteboard, Pinnwand, Flipchart, digitales Flipchart, Moderatorenkoffer und WLAN sind immer enthalten)</span></legend>
+            <div class="tech-grid">{optionalEquipment.map((t) => <label class="check"><input type="checkbox" name="technik" value={t} /> <span>{t}</span></label>)}</div>
+          </fieldset>
+          <div class="field"><label for="c-anf">Besondere Anforderungen <span class="meta">(optional)</span></label><textarea id="c-anf" name="anforderungen" class="textarea" maxlength="1500" placeholder="z. B. barrierefreier Zugang, Rahmenprogramm, Abendveranstaltung, Ernährungswünsche"></textarea></div>
+          <div class="step-nav"><button class="btn btn-ghost" data-back>← Zurück</button><button class="btn btn-dark" data-next>Weiter: Kontakt <span class="arrow" aria-hidden="true">→</span></button></div>
+        </fieldset>
+
+        <fieldset class="step" data-step>
+          <legend>Kontakt</legend>
+          <div class="form-grid">
+            <div class="field span-2"><label for="c-org">Organisation <span class="req" aria-hidden="true">*</span></label><input id="c-org" name="organisation" class="input" required maxlength="150" autocomplete="organization" /></div>
+            <div class="field"><label for="c-name">Ansprechperson <span class="req" aria-hidden="true">*</span></label><input id="c-name" name="ansprechperson" class="input" required maxlength="120" autocomplete="name" /></div>
+            <div class="field"><label for="c-mail">E-Mail <span class="req" aria-hidden="true">*</span></label><input id="c-mail" name="email" type="email" class="input" required maxlength="160" autocomplete="email" /></div>
+            <div class="field"><label for="c-tel">Telefon <span class="req" aria-hidden="true">*</span></label><input id="c-tel" name="telefon" type="tel" class="input" required autocomplete="tel" pattern="[+0-9 ()/\-]{6,25}" data-pattern-msg="Bitte nur Ziffern, Leerzeichen und + ( ) / - verwenden." /></div>
+            <div class="field span-2"><label for="c-msg">Ergänzende Informationen <span class="meta">(optional)</span></label><textarea id="c-msg" name="nachricht" class="textarea" maxlength="2000"></textarea></div>
+          </div>
+          <div class="step-nav"><button class="btn btn-ghost" data-back>← Zurück</button><button class="btn btn-dark" data-next>Anfrage prüfen <span class="arrow" aria-hidden="true">→</span></button></div>
+        </fieldset>
+
+        <fieldset class="step" data-step>
+          <legend>Zusammenfassung</legend>
+          <div data-summary></div>
+          <label class="check check-field"><input type="checkbox" name="datenschutz" value="ja" required /> <span>Ich stimme zu, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. <a href="/datenschutz" target="_blank">Datenschutzhinweise</a> <span class="req" aria-hidden="true">*</span></span></label>
+          <div class="hp-field" aria-hidden="true"><label for="c-website">Website</label><input id="c-website" name="website" tabindex="-1" autocomplete="off" /></div>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          <div class="step-nav"><button class="btn btn-ghost" data-back>← Zurück</button><button class="btn" type="submit">Testanfrage senden <span class="arrow" aria-hidden="true">→</span></button></div>
+        </fieldset>
+      </form>
+
+      <section class="success-panel" data-success="conference-form" hidden aria-live="polite">
+        <p class="badge badge-sandbox">Simulation – keine Reservierung</p>
+        <h2>Vielen Dank – Ihre Testanfrage ist eingegangen.</h2>
+        <p>Vorgangsnummer: <span class="ref" data-ref></span> · <span data-received></span></p>
+        <p>Im Produktivbetrieb prüft das Tagungsteam Räume, Zimmerkontingent und Verpflegung und sendet Ihnen innerhalb von zwei Werktagen ein individuelles Angebot. <strong>Diese Bestätigung ist keine Reservierung und keine Verfügbarkeitszusage.</strong></p>
+        <p class="cluster"><a class="btn btn-dark" href="/bildungszentrum/tagungen">Zurück zu den Tagungen</a><a class="btn btn-ghost" href="/bildungszentrum/zimmer">Zimmer ansehen</a></p>
+      </section>
+    </div>
+    <aside class="iq-side">
+      <Person name="Carolin Doktorowski" heading="Lieber persönlich?" />
+      <Person name="Regina Neufeld" compact />
+      <p class="meta">Mo–Fr erreichbar über die Zentrale <a href="tel:+496623840">+49 6623 84-0</a>.</p>
+    </aside>
+  </div>
+</Base>
+<style>
+  .inquiry { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: clamp(2rem, 5vw, 5rem); padding-block: 1.5rem 5rem; align-items: start; }
+  .iq-main { display: grid; gap: 1.75rem; max-width: 50rem; }
+  .iq-head { display: grid; gap: .9rem; }
+  .iq-head h1 { font-size: var(--fs-3); }
+  .iq-side { display: grid; gap: 1.5rem; position: sticky; top: 1rem; border-top: 4px solid var(--bkk-gelb); padding-top: 1rem; }
+  .tech-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1.5rem; }
+  @media (max-width: 60rem) { .inquiry { grid-template-columns: 1fr; } .iq-side { position: static; } .tech-grid { grid-template-columns: 1fr; } }
+</style>
+<script>
+  import '../../../scripts/forms';
+  const f = document.getElementById('conference-form') as HTMLFormElement;
+  const p = new URLSearchParams(location.search);
+  const set = (n: string, v: string | null) => { const el = f.querySelector<HTMLInputElement>(`[name="${n}"]`); if (el && v) el.value = v; };
+  set('wunschraum', p.get('raum')); set('personen', p.get('personen')); set('bestuhlung', p.get('bestuhlung'));
+  if (p.get('uebernachtung') === 'ja') { const r = f.querySelector<HTMLInputElement>('[name=uebernachtung][value=ja]'); if (r) r.checked = true; }
+  p.getAll('technik').forEach((t) => { const c = [...f.querySelectorAll<HTMLInputElement>('[name=technik]')].find((x) => x.value === t); if (c) c.checked = true; });
+  const min = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
+  f.querySelectorAll<HTMLInputElement>('[type=date]').forEach((d) => (d.min = min));
+  const von = f.querySelector<HTMLInputElement>('[name=von]')!; const bis = f.querySelector<HTMLInputElement>('[name=bis]')!;
+  von.addEventListener('change', () => { bis.min = von.value; if (!bis.value) bis.value = von.value; });
+  const roomsBox = f.querySelector<HTMLElement>('[data-rooms-needed]')!;
+  const sync = () => { roomsBox.hidden = f.querySelector<HTMLInputElement>('[name=uebernachtung]:checked')?.value === 'nein'; };
+  f.addEventListener('change', sync); sync();
+</script>

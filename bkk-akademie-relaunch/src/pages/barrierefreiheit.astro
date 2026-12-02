@@ -1,0 +1,31 @@
+---
+import Content from '../layouts/Content.astro';
+import downloads from '../data/downloads.json';
+const untagged = downloads.filter((d) => !d.tagged);
+---
+<Content title="Erklärung zur Barrierefreiheit" description="Stand der Barrierefreiheit der Website der BKK Akademie, bekannte Einschränkungen und Kontakt für Rückmeldungen." crumbs={[{ label: 'Barrierefreiheit' }]} kicker="Barrierefreiheit" lead="Die BKK Akademie möchte ihre Website für alle Menschen zugänglich machen – unabhängig von Alter, Technik und individuellen Einschränkungen." updated="2026-12-02">
+  <div class="notice"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Entwurf für den Relaunch.</strong> Die Erklärung beschreibt den Stand der neuen Website (Selbstbewertung, automatisierte und manuelle Prüfung im Dezember 2026). Sie ist vor dem Livegang durch die BKK Akademie freizugeben; die Rechtsgrundlage (BITV 2.0/BFSG) ist zu bestätigen.</p></div>
+  <h2>Stand der Vereinbarkeit</h2>
+  <p>Ziel ist die Konformität mit den WCAG 2.2, Stufe AA, bzw. EN 301 549. Die Website ist nach unserer Selbstbewertung <strong>weitgehend</strong> barrierefrei.</p>
+  <h2>Umgesetzte Maßnahmen</h2>
+  <ul>
+    <li>Semantische Seitenstruktur mit Landmarken, logischer Überschriftenfolge und Sprunglink zum Inhalt</li>
+    <li>Vollständige Bedienbarkeit per Tastatur, deutlich sichtbarer Fokus (schwarzer Rahmen mit gelbem Saum)</li>
+    <li>Kontraste mindestens 4,5 : 1 für Text; Gelb wird nie als Schriftfarbe auf Weiß verwendet</li>
+    <li>Informationen werden nicht allein über Farbe vermittelt; Links im Text sind unterstrichen</li>
+    <li>Formulare mit sichtbaren Beschriftungen, verständlichen Fehlermeldungen, Fehlerzusammenfassung und Zusammenfassung vor dem Absenden</li>
+    <li>Vergrößerung bis 400 % ohne horizontales Scrollen, reduzierte Bewegung bei entsprechender Systemeinstellung</li>
+    <li>Kein Accessibility-Overlay – Barrierefreiheit ist im Code umgesetzt</li>
+  </ul>
+  <h2>Nicht barrierefreie Inhalte</h2>
+  <ul>
+    <li>{untagged.length} von {downloads.length} PDF-Dokumenten sind nicht mit Tags versehen und daher für Screenreader nur eingeschränkt nutzbar, u. a. das Weiterbildungsprogramm und die Faltblätter. Die wichtigsten Inhalte (Seminare, Lehrgänge, Speiseplan, Hausordnung) stehen zusätzlich als barrierefreie Webseiten zur Verfügung.</li>
+    <li>Grundrisse und Bestuhlungspläne sind Bilder; die Raumdaten sind zusätzlich als Tabelle verfügbar.</li>
+    <li>Videos externer Anbieter haben ggf. keine Untertitel.</li>
+    <li>Die externen Portale (Antrago Cloud, KV@kademie) und Microsoft-Formulare liegen außerhalb dieser Website.</li>
+  </ul>
+  <h2>Feedback und Kontakt</h2>
+  <p>Ist Ihnen eine Barriere aufgefallen? Schreiben Sie an <a href="mailto:Output-Management@bkk-akademie.de">Output-Management@bkk-akademie.de</a> oder rufen Sie an: <a href="tel:+496623840">+49 6623 84-0</a>. Bitte nennen Sie die Adresse der Seite und beschreiben Sie das Problem.</p>
+  <h2>Durchsetzungsverfahren</h2>
+  <p>Erhalten Sie innerhalb von sechs Wochen keine zufriedenstellende Antwort, können Sie sich an die <a href="https://www.schlichtungsstelle-bgg.de/" rel="noopener">Schlichtungsstelle nach § 16 BGG</a> wenden.</p>
+</Content>

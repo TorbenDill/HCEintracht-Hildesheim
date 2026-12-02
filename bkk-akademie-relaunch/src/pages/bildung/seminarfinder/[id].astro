@@ -1,0 +1,178 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Person from '../../../components/Person.astro';
+import SandboxNotice from '../../../components/SandboxNotice.astro';
+import { seminars, formatRange, formatLong, topicLabel, type Seminar } from '../../../lib/seminars';
+import { courseSchema } from '../../../lib/schema';
+import { external } from '../../../data/site';
+
+export function getStaticPaths() {
+  return seminars.map((s) => ({ params: { id: s.id }, props: { s } }));
+}
+interface Props { s: Seminar }
+const { s } = Astro.props;
+const url = `https://www.bkk-akademie.de/bildung/seminarfinder/${s.id}`;
+const related = seminars
+  .filter((x) => x.category === s.category && x.id !== s.id)
+  .map((x) => ({ x, score: x.title.split(/\s|–/)[0] === s.title.split(/\s|–/)[0] ? 2 : x.level === s.level ? 1 : 0 }))
+  .sort((a, b) => b.score - a.score).slice(0, 4).map((r) => r.x);
+const desc = (s.teaser || s.audience).slice(0, 155).replace(/\s\S*$/, '') + ' …';
+const today = new Date().toISOString().slice(0, 10);
+const upcoming = s.dates.filter((d) => d.end >= today);
+---
+<Base
+  title={`${s.title} – Seminar`}
+  description={desc}
+  crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Seminarfinder', href: '/bildung/seminarfinder' }, { label: s.title }]}
+  section="bildung"
+  jsonld={[courseSchema(s, url)]}
+>
+  <article class="wrap seminar" data-seminar={s.id} data-topic={s.category}>
+    <header class="s-head">
+      <p class="kicker"><a class="plain" href={`/bildung/themen/${s.category}`}>{topicLabel(s.category)}</a> · {s.level}</p>
+      <h1>{s.title}</h1>
+      {s.teaser && <p class="lead">{s.teaser}</p>}
+    </header>
+
+    <div class="s-grid">
+      <div class="s-main prose">
+        <section aria-labelledby="h-zg">
+          <h2 id="h-zg">Für wen ist das Seminar?</h2>
+          <p>{s.audience}</p>
+        </section>
+
+        {s.goals.length > 0 && (
+          <section aria-labelledby="h-goals">
+            <h2 id="h-goals">Das nehmen Sie mit</h2>
+            <dl class="goals">
+              {s.goals.map((g) => <div><dt>{g.t}</dt>{g.d && <dd>{g.d}</dd>}</div>)}
+            </dl>
+          </section>
+        )}
+
+        {s.contents.length > 0 && (
+          <section aria-labelledby="h-content">
+            <h2 id="h-content">Inhalte</h2>
+            <ul>
+              {s.contents.map((c) => (
+                <li>{c.t}{c.sub.length > 0 && <ul class="sub">{c.sub.map((x) => <li>{x}</li>)}</ul>}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <section aria-labelledby="h-trainer">
+          <h2 id="h-trainer">{s.trainers.length > 1 ? 'Dozierende' : 'Dozent/in'}</h2>
+          <p>{s.trainers.join(', ') || 'Dozententeam der BKK Akademie'}</p>
+        </section>
+
+        <section aria-labelledby="h-orga">
+          <h2 id="h-orga">Organisatorisches</h2>
+          <ul>
+            <li>Veranstaltungsort: BKK Akademie GmbH, Am Alten Feld 30, 36199 Rotenburg an der Fulda – <a href="/anreise">Anreise</a></li>
+            <li>Die Seminargebühr versteht sich ohne Unterkunft und Verpflegung; diese werden mit der Anmeldung automatisch gebucht und gesondert berechnet (<a href="/agb#a4-3">AGB Ziffer 4.3</a>).</li>
+            <li>Bei Seminarbeginn am Morgen steht Ihr Zimmer am Vortag ab 16:00 Uhr bereit; Abreise bis 09:00 Uhr bzw. vor Seminarbeginn.</li>
+            <li>Bei Abmeldung ab 21 Tage vor Beginn wird die volle Seminargebühr fällig, sofern keine Ersatzperson entsandt wird (<a href="/agb#a6-2">AGB Ziffer 6.2</a>).</li>
+            <li>Bei Allergien oder besonderen Ernährungswünschen: <a href="/bildungszentrum/gastronomie/restaurant">Küchenteam</a>.</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="s-side" aria-label="Termine und Anmeldung">
+        <div class="book-box">
+          <dl class="s-facts">
+            <div><dt>Dauer</dt><dd>{s.durationLabel}</dd></div>
+            <div><dt>Format</dt><dd>{s.formatLabel}</dd></div>
+            <div><dt>Ort</dt><dd>BKK Akademie, Rotenburg a. d. Fulda</dd></div>
+            <div><dt>Gebühr</dt><dd>{s.feeLabel}<span class="meta"> zzgl. Unterkunft und Verpflegung</span></dd></div>
+          </dl>
+          <h2 class="h3 dates-h">Termine</h2>
+          {upcoming.length > 0 ? (
+            <ul class="dates plain" role="list">
+              {upcoming.map((d) => (
+                <li>
+                  <p><time datetime={d.start}>{formatRange(d)}</time></p>
+                  <p class="meta">{formatLong(d.start)}, {d.startTime} Uhr bis {d.start !== d.end ? `${formatLong(d.end)}, ` : ''}{d.endTime} Uhr</p>
+                  <a class="btn" href={`/bildung/seminarfinder/buchung?seminar=${s.id}&termin=${d.start}`} data-track="seminar_booking_start">Anmelden <span class="arrow" aria-hidden="true">→</span></a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <div class="no-date">
+              <p>Für dieses Seminar ist noch kein Termin festgelegt. Tragen Sie sich unverbindlich in die Interessentenliste ein – sobald genügend Anmeldungen vorliegen, melden wir uns mit einem Terminvorschlag.</p>
+              <a class="btn" href={`/bildung/seminarfinder/buchung?seminar=${s.id}&termin=interesse`} data-track="seminar_booking_start">Interesse anmelden <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          )}
+          <p class="meta avail">Freie Plätze: in der Projektvorschau nicht abrufbar.</p>
+          <div class="cluster side-actions">
+            <button type="button" class="btn btn-ghost btn-small" data-bookmark={s.id} aria-pressed="false"><span class="bm-label">Merken</span><span class="visually-hidden"> – {s.title}</span></button>
+            <a class="btn btn-ghost btn-small" href={external.antragoKatalog} rel="noopener" data-track="seminar_booking_redirect">Im Seminarportal ansehen ↗</a>
+          </div>
+        </div>
+        <SandboxNotice>Die Anmeldung wird vollständig simuliert. Es entsteht keine Buchung und es werden keine E-Mails versendet.</SandboxNotice>
+        <div class="contact-box">
+          <Person name="Gina Groth" heading="Fragen zum Seminar?" compact />
+          <Person name="Ann-Cathrin Linke" compact />
+        </div>
+        <p class="meta"><a href="/downloads/WB_Seminarprogramm_BKK_Akademie.pdf">Weiterbildungsprogramm (PDF, 3,8 MB, 174 Seiten)</a><br />Quelle: {s.source}</p>
+      </aside>
+    </div>
+
+    {related.length > 0 && (
+      <section class="related" aria-labelledby="h-rel">
+        <h2 id="h-rel" class="h2">Weitere Seminare im Bereich {topicLabel(s.category)}</h2>
+        <ul role="list" class="plain">
+          {related.map((r) => (
+            <li><a href={`/bildung/seminarfinder/${r.id}`}><span class="meta">{r.level} · {r.durationLabel}{r.dates[0] ? ` · ab ${formatRange(r.dates[0])}` : ''}</span><span class="rel-t">{r.title}</span></a></li>
+          ))}
+        </ul>
+        <p><a class="arrow-link" href={`/bildung/themen/${s.category}`}>Alle Seminare im Themenbereich <span class="arrow" aria-hidden="true">→</span></a></p>
+      </section>
+    )}
+  </article>
+</Base>
+
+<style>
+  .seminar { padding-bottom: 5rem; }
+  .s-head { padding-block: 1.75rem 2.5rem; display: grid; gap: 1rem; max-width: 56rem; }
+  .s-grid { display: grid; grid-template-columns: minmax(0, 1fr) 24rem; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .s-main h2 { font-size: var(--fs-2); }
+  .s-main section:first-child h2 { margin-top: 0; }
+  .goals { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 2rem; }
+  .goals dt { font-weight: 600; }
+  .goals dt::before { content: ''; display: block; width: 2rem; height: 3px; background: var(--bkk-gelb); margin-bottom: .6rem; }
+  .goals dd { margin: .25rem 0 0; color: var(--ink-80); font-size: var(--fs--1); }
+  .prose .sub { margin-top: .35rem; color: var(--ink-80); font-size: var(--fs--1); }
+  .s-side { display: grid; gap: 1.5rem; position: sticky; top: 1rem; }
+  .book-box { border-top: 6px solid var(--bkk-gelb); background: var(--papier-2); padding: 1.5rem; display: grid; gap: 1rem; }
+  .s-facts { display: grid; gap: .55rem; }
+  .s-facts div { display: grid; grid-template-columns: 4.5rem 1fr; gap: .5rem; }
+  .s-facts dt { color: var(--ink-60); }
+  .s-facts dd { margin: 0; }
+  .dates-h { border-top: 1px solid var(--ink-20); padding-top: 1rem; }
+  .dates { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .dates li { display: grid; gap: .3rem; background: #fff; padding: 1rem; }
+  .dates li .btn { justify-self: start; margin-top: .4rem; }
+  .dates time { font-weight: 600; font-size: var(--fs-1); }
+  .no-date { display: grid; gap: .75rem; }
+  .no-date .btn { justify-self: start; }
+  .avail { margin: 0; }
+  .contact-box { display: grid; gap: 1.25rem; }
+  .related { margin-top: 5rem; border-top: 2px solid #000; padding-top: 2rem; }
+  .related ul { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; }
+  .related li a { display: grid; gap: .2rem; padding: 1rem 0; border-bottom: 1px solid var(--ink-20); text-decoration: none; }
+  .rel-t { font-size: var(--fs-1); }
+  .related li a:hover .rel-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+  .side-actions [aria-pressed='true'] { background: var(--bkk-gelb); border-color: var(--bkk-gelb); }
+  @media (max-width: 64rem) { .s-grid { grid-template-columns: 1fr; } .s-side { position: static; } .goals, .related ul { grid-template-columns: 1fr; } }
+</style>
+<script>
+  import { getBookmarks, toggleBookmark, onBookmarksChange } from '../../../scripts/bookmarks';
+  const btn = document.querySelector<HTMLButtonElement>('[data-bookmark]')!;
+  const id = btn.dataset['bookmark']!;
+  const sync = () => { const on = getBookmarks().includes(id); btn.setAttribute('aria-pressed', String(on)); btn.querySelector('.bm-label')!.textContent = on ? 'Gemerkt' : 'Merken'; };
+  btn.addEventListener('click', () => { if (toggleBookmark(id)) window.bkkTrack?.('seminar_bookmark', { seminar_id: id }); });
+  onBookmarksChange(sync); sync();
+  const el = document.querySelector<HTMLElement>('[data-seminar]')!;
+  window.bkkTrack?.('seminar_view', { seminar_id: id, seminar_topic: el.dataset['topic'] });
+</script>

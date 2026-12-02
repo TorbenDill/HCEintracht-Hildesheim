@@ -1,0 +1,26 @@
+---
+/** Inhaltsseite: Seitenkopf + Fließtext (max. 68 Zeichen) + optionale Seitenspalte. */
+import Base, { type Crumb } from './Base.astro';
+import PageHead from '../components/PageHead.astro';
+interface Props {
+  title: string; description: string; crumbs: Crumb[]; section?: string; kicker?: string; lead?: string;
+  image?: string; imageAlt?: string; position?: string; jsonld?: Record<string, unknown>[]; updated?: string; wide?: boolean;
+}
+const p = Astro.props;
+const hasAside = Astro.slots.has('aside');
+---
+<Base title={p.title} description={p.description} crumbs={p.crumbs} section={p.section} jsonld={p.jsonld} updated={p.updated}>
+  <PageHead kicker={p.kicker} title={p.title} lead={p.lead} image={p.image} imageAlt={p.imageAlt} position={p.position}><slot name="head" /></PageHead>
+  <div class={`wrap content-grid ${hasAside ? 'with-aside' : ''}`}>
+    <div class={p.wide ? 'content-main' : 'content-main prose'}><slot /></div>
+    {hasAside && <aside class="content-aside"><slot name="aside" /></aside>}
+  </div>
+  <slot name="after" />
+</Base>
+<style>
+  .content-grid { padding-bottom: clamp(3rem, 2rem + 4vw, 6rem); }
+  .content-grid.with-aside { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .content-aside { display: grid; gap: 2rem; position: sticky; top: 1.5rem; }
+  .content-aside :global(.aside-box) { border-top: 4px solid var(--bkk-gelb); padding-top: 1rem; display: grid; gap: .6rem; }
+  @media (max-width: 60rem) { .content-grid.with-aside { grid-template-columns: 1fr; } .content-aside { position: static; } }
+</style>

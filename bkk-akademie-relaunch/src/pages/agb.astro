@@ -1,0 +1,10 @@
+---
+import Content from '../layouts/Content.astro';
+import html from '../legacy/agb.html?raw';
+---
+<Content title="Allgemeine Geschäftsbedingungen" description="Allgemeine Geschäftsbedingungen der BKK Akademie GmbH für Seminare, Tagungen, Übernachtung und Verpflegung (Stand 17.12.2024)." crumbs={[{ label: 'AGB' }]} kicker="Rechtliches" lead="Gültig für alle Leistungen der BKK Akademie GmbH: Seminare, Inhouse-Seminare, Tagungen sowie Übernachtung und Verpflegung.">
+  <Fragment set:html={html} />
+  <Fragment slot="aside">
+    <div class="aside-box"><p class="h4">Als PDF</p><p><a href="/downloads/AGB_BKKAkademie_20241217.pdf">AGB (PDF, 10 Seiten)</a><br /><a href="/downloads/AGB_Widerrufsformular.pdf">Muster-Widerrufsformular (PDF)</a><br /><a href="/downloads/AGB_eLearning_B2B_20141002.pdf">AGB Online-Schulungen (PDF)</a></p></div>
+  </Fragment>
+</Content>

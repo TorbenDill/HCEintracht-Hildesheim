@@ -1,0 +1,20 @@
+---
+import Content from '../../layouts/Content.astro';
+import Person from '../../components/Person.astro';
+import downloads from '../../data/downloads.json';
+import { external } from '../../data/site';
+const dl = downloads.filter((d) => d.group === 'Ausbildung');
+---
+<Content title="Ausbildung zur/zum Sozialversicherungsfachangestellten" description="Überbetriebliche Ausbildung zur/zum Sozialversicherungsfachangestellten bei Betriebskrankenkassen an der BKK Akademie – auch als duales Studium Gesundheitsökonomie (B. Sc.)." crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Ausbildung' }]} section="bildung" kicker="Ausbildung" lead="Der Einstieg in eine Karriere bei einer Betriebskrankenkasse – von Insidern liebevoll „Sofa“ genannt." image="seminarraum-laptops.jpg" imageAlt="Seminarraum mit Laptop-Arbeitsplätzen">
+  <p>Während der dreijährigen Ausbildung lernen Sie im Betrieb Ihrer BKK und in der überbetrieblichen Ausbildung an der BKK Akademie in Rotenburg an der Fulda. So erwerben Sie fachliches Know-how und Sicherheit in Kommunikation und Vertrieb.</p>
+  <h2>So kommen Sie zum Ausbildungsplatz</h2>
+  <p>Ausbildungsplätze vergeben die Betriebskrankenkassen direkt. Aktuelle Angebote finden Sie im <a href={external.bkkStellenportal} rel="noopener">Stellenportal des BKK Dachverbandes</a>. Für Schülerinnen und Schüler gibt es ein <a href="/downloads/FB_Karriere.pdf">Informations-Faltblatt (PDF)</a>.</p>
+  <h2 id="duales-studium">Ausbildung plus Studium</h2>
+  <p>Gemeinsam mit der Hochschule für Wirtschaft und Gesellschaft Ludwigshafen bieten wir den dualen, ausbildungsintegrierten Bachelorstudiengang <strong>„Gesundheitsökonomie GIP“</strong> an: die Berufsausbildung zur/zum Sozialversicherungsfachangestellten bei einer BKK verbunden mit einem Hochschulstudium und dem Abschluss Bachelor of Science (B. Sc.). <a href="/bildung/kooperation">Mehr zur Kooperation</a></p>
+  <h2>Nach der Ausbildung</h2>
+  <p>Mit der Fortbildung zur/zum <a href="/bildung/fortbildung#krankenkassenfachwirt">Krankenkassenfachwirt/in</a> oder zur/zum <a href="/bildung/fortbildung#fachwirt-management-fuehrung">Fachwirt/in für Management und Führung</a> geht es weiter – oder mit einem <a href="/bildung/fortbildung">Fachberater-Lehrgang</a>.</p>
+  <h2>Für Ausbildende in der BKK</h2>
+  <p>Seminare für Ausbildungsverantwortliche, Best-Practice-Workshops und die Sozialrechtliche Qualifizierung für Auszubildende anderer Berufe (SozQ) unterstützen Sie bei der Ausbildung im eigenen Haus. Formulare:</p>
+  <ul>{dl.map((d) => <li><a href={d.file}>{d.title}</a> <span class="meta">(PDF, {d.pages} S.)</span></li>)}<li><a href={external.bibbVertrag} rel="noopener">Ausbildungsvertragsmuster beim BIBB</a></li></ul>
+  <Fragment slot="aside"><div class="aside-box"><Person name="Lara Schade" heading="Organisation Ausbildung" compact /><Person name="Harald Kroppmanns" heading="Beratung duales Studium" compact /></div></Fragment>
+</Content>

@@ -1,0 +1,59 @@
+---
+import Content from '../../../../layouts/Content.astro';
+import Person from '../../../../components/Person.astro';
+import Photo from '../../../../components/Photo.astro';
+import { Image } from 'astro:assets';
+import { rooms, roomSlug, seatingLabels, standardEquipment, optionalEquipment, maxCap, type Room } from '../../../../lib/rooms';
+import { plan } from '../../../../lib/images';
+
+export function getStaticPaths() {
+  return rooms.map((r) => ({ params: { room: roomSlug(r) }, props: { r } }));
+}
+interface Props { r: Room }
+const { r } = Astro.props;
+const parts = r.combined ? rooms.filter((x) => r.combined!.includes(x.id)) : [];
+const partOf = rooms.filter((x) => x.combined?.includes(r.id));
+const similar = rooms.filter((x) => x.id !== r.id && !x.combined && Math.abs(x.area - r.area) <= 20).slice(0, 4);
+const schema = { '@type': 'MeetingRoom', name: `Tagungsraum ${r.name}`, floorSize: { '@type': 'QuantitativeValue', value: r.area, unitCode: 'MTK' }, maximumAttendeeCapacity: maxCap(r), containedInPlace: { '@id': 'https://www.bkk-akademie.de/bildungszentrum#place' } };
+---
+<Content title={`Tagungsraum ${r.name}`} description={`Tagungsraum ${r.name} (${r.id}) in der BKK Akademie: ${r.area} m², bis zu ${maxCap(r)} Personen – Kapazitäten für Parlament, U-Form und Reihenbestuhlung.`} crumbs={[{ label: 'Tagungen', href: '/bildungszentrum/tagungen' }, { label: 'Tagungsräume', href: '/bildungszentrum/tagungen/tagungsraeume' }, { label: r.name }]} section="tagungen" kicker={`Raum ${r.id}${r.type ? ` · ${r.type}` : ''}${r.combined ? ' · Raumkombination' : ''}`} lead={`${r.area} m² für bis zu ${maxCap(r)} Personen.`} jsonld={[schema]}>
+  <Fragment slot="head"><p class="cluster"><a class="btn" href={`/bildungszentrum/tagungen/anfrage?raum=${roomSlug(r)}`} data-track="conference_inquiry_start">Diesen Raum anfragen <span class="arrow" aria-hidden="true">→</span></a></p></Fragment>
+  <h2>Kapazität nach Bestuhlung</h2>
+  <dl class="caps">
+    {(Object.keys(seatingLabels) as (keyof typeof seatingLabels)[]).map((k) => (
+      <div><dt>{seatingLabels[k]}</dt><dd>{r[k] ? `${r[k]} Personen` : 'nicht vorgesehen'}</dd></div>
+    ))}
+  </dl>
+  {parts.length > 0 && <p>Kombination aus {parts.map((p, i) => <>{i > 0 && ' + '}<a href={`/bildungszentrum/tagungen/tagungsraeume/${roomSlug(p)}`}>{p.name}</a></>)}.</p>}
+  {partOf.length > 0 && <p>Kombinierbar zu {partOf.map((p) => <a href={`/bildungszentrum/tagungen/tagungsraeume/${roomSlug(p)}`}>{p.name}</a>)}.</p>}
+  <h2>Ausstattung</h2>
+  <p><strong>Standard:</strong> {standardEquipment.join(', ')}.</p>
+  <p><strong>Gegen Aufpreis:</strong> {optionalEquipment.join(', ')}.</p>
+  {r.photo && <figure><Photo name={r.photo} alt={`Tagungsraum ${r.name}`} sizes="(min-width: 64rem) 50vw, 100vw" /></figure>}
+  {r.seating && (
+    <>
+      <h2>Bestuhlungsbeispiel</h2>
+      <figure><Image src={plan(r.seating)} alt={`Bestuhlungsplan für ${r.name}`} widths={[600, 1000]} sizes="(min-width: 64rem) 50vw, 100vw" /><figcaption>Schematische Darstellung; Kapazitäten siehe Tabelle oben.</figcaption></figure>
+    </>
+  )}
+  {r.plan && (
+    <>
+      <h2>Grundriss</h2>
+      <figure><Image src={plan(r.plan)} alt={`Grundriss mit Lage des Raums ${r.name} (${r.id})`} widths={[500, 900]} sizes="(min-width: 64rem) 40vw, 100vw" class="plan" /><figcaption>Grundriss aus dem Bestand der BKK Akademie.</figcaption></figure>
+    </>
+  )}
+  <p class="meta">Angaben zu Tageslicht, Verdunkelung und barrierefreiem Zugang dieses Raums stimmen wir im Angebot mit Ihnen ab.</p>
+  {similar.length > 0 && <><h2>Ähnliche Räume</h2><ul>{similar.map((s) => <li><a href={`/bildungszentrum/tagungen/tagungsraeume/${roomSlug(s)}`}>{s.name}</a> – {s.area} m², bis {maxCap(s)} Personen</li>)}</ul></>}
+  <Fragment slot="aside"><div class="aside-box"><Person name="Carolin Doktorowski" heading="Ihre Ansprechpartnerin" compact /></div></Fragment>
+</Content>
+<script>
+  const id = location.pathname.split('/').pop();
+  window.bkkTrack?.('conference_room_view', { room_id: id ?? '' });
+</script>
+<style>
+  .caps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; border-top: 2px solid #000; }
+  .caps div { padding: .8rem 0; border-bottom: 1px solid var(--ink-20); }
+  .caps dt { color: var(--ink-60); font-size: var(--fs--1); }
+  .caps dd { margin: 0; font-size: var(--fs-2); }
+  .plan { max-width: 32rem; border: 1px solid var(--linie); }
+</style>

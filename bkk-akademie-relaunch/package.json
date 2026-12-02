@@ -1,0 +1,30 @@
+{
+  "name": "bkk-akademie-relaunch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Relaunch der Website der BKK Akademie GmbH – Astro, statisch generiert, Netlify",
+  "engines": {
+    "node": ">=20.3"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/postbuild.mjs",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test:e2e": "playwright test --trace off"
+  },
+  "dependencies": {
+    "@fontsource-variable/source-sans-3": "5.3.1",
+    "@netlify/blobs": "10.7.13",
+    "astro": "5.18.2",
+    "sharp": "0.34.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@netlify/edge-functions": "4.0.4",
+    "@netlify/functions": "4.3.0",
+    "@playwright/test": "1.65.2",
+    "typescript": "5.9.3"
+  }
+}

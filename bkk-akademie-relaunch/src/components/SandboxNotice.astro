@@ -1,0 +1,11 @@
+---
+interface Props { title?: string }
+const { title = 'Testumgebung' } = Astro.props;
+const isTest = (import.meta.env.PUBLIC_SITE_ENV ?? 'test') !== 'production';
+---
+{isTest && (
+  <div class="notice notice-sandbox" role="note">
+    <span class="notice-icon" aria-hidden="true">T</span>
+    <div><strong>{title}:</strong>{' '}<slot /></div>
+  </div>
+)}

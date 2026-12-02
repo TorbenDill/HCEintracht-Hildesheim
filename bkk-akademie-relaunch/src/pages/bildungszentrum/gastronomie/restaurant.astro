@@ -1,0 +1,40 @@
+---
+import Content from '../../../layouts/Content.astro';
+import Gallery from '../../../components/Gallery.astro';
+import Person from '../../../components/Person.astro';
+const schema = { '@type': 'Restaurant', name: 'Restaurant der BKK Akademie', servesCuisine: 'Regional, saisonal; vegetarisch; vegan, laktose- und glutenfrei an der „Frei & Ohne“-Theke', address: { '@type': 'PostalAddress', streetAddress: 'Am Alten Feld 30', postalCode: '36199', addressLocality: 'Rotenburg an der Fulda', addressCountry: 'DE' }, containedInPlace: { '@id': 'https://www.bkk-akademie.de/bildungszentrum#place' }, openingHoursSpecification: [
+  { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], opens: '06:45', closes: '09:00' },
+  { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Sunday', opens: '07:30', closes: '11:30' },
+  { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], opens: '12:00', closes: '14:00' },
+  { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Sunday', opens: '12:00', closes: '13:00' },
+  { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Sunday'], opens: '17:30', closes: '19:45' },
+  { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '17:30', closes: '19:00' } ] };
+---
+<Content title="Restaurant" description="Das Restaurant der BKK Akademie: Frühstücks-, Mittags- und Abendbüfett mit regionalen Produkten, vegetarischen Gerichten und Angeboten bei Unverträglichkeiten." crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Gastronomie', href: '/bildungszentrum/gastronomie' }, { label: 'Restaurant' }]} section="haus" kicker="Gesunder Genuss – den ganzen Tag" lead="Frisch, ausgewogen und regional – vom Frühstücksbüfett bis zum Abendessen." image="restaurant-058.jpg" imageAlt="Frühstücksbüfett mit Brot und Backwaren" jsonld={[schema]}>
+  <p>Der Tag beginnt mit einem reichhaltigen Frühstücksbüfett: Getränke, Cerealien, frisches Obst, Backwaren, Brotbeläge und Eierspeisen. Mittags gibt es ein frisches Salatbüfett, ein warmes Gericht – vegetarisch sowie mit Fisch oder Fleisch – und ein Dessert. Abends bieten wir verschiedene Kleinigkeiten vom Büfett, frische Backwaren mit Aufschnitt und eine große Auswahl an Salaten.</p>
+  <p>Allergien, Unverträglichkeiten oder eine besondere Diät? Sprechen Sie uns an – oder schreiben Sie uns einige Tage vor Ihrem Aufenthalt. Vegane, laktose- und glutenfreie Speisen finden Sie an der „Frei & Ohne“-Theke.</p>
+  <h2>Regionale Partner</h2>
+  <p>Kartoffeln aus sozialer Bio-Landwirtschaft vom Gut Halbersdorf, gentechnikfreie Bio-Eier vom benachbarten Geflügelhof Leonhard Häde, Landmilch vom Bauernhof Rautenkranz in Waldkappel-Schemmern und Gewürze der Traditionsmarke Wiberg.</p>
+  <h2>Öffnungszeiten (Büfett-Selbstbedienung)</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Öffnungszeiten Restaurant">
+    <table class="table">
+      <thead><tr><th scope="col">Mahlzeit</th><th scope="col">Montag – Freitag</th><th scope="col">Samstag</th><th scope="col">Sonn- und Feiertage</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Frühstück</th><td>06:45 – 09:00</td><td>06:45 – 09:00</td><td>07:30 – 11:30</td></tr>
+        <tr><th scope="row">Mittagessen</th><td>12:00 – 14:00</td><td>12:00 – 14:00</td><td>12:00 – 13:00</td></tr>
+        <tr><th scope="row">Abendessen</th><td>17:30 – 19:45</td><td>17:30 – 19:00</td><td>17:30 – 19:45</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><a class="btn" href="/bildungszentrum/speiseplan">Zum aktuellen Speiseplan</a></p>
+  <h2>Eindrücke</h2>
+  <Gallery label="Bilder aus dem Restaurant" items={[
+    { name: 'restaurant-083.jpg', alt: 'Speisesaal mit großen Fenstern' },
+    { name: 'restaurant-141.jpg', alt: 'Warme Speisen in der Ausgabetheke' },
+    { name: 'restaurant-054.jpg', alt: 'Brötchen und Obst am Frühstücksbüfett' },
+    { name: 'restaurant-069.jpg', alt: 'Sonderbar-Theke mit Tafel' },
+    { name: 'restaurant-080.jpg', alt: 'Büfett mit Backwaren' },
+    { name: 'restaurant-147.jpg', alt: 'Teller wird am Büfett angerichtet' },
+  ]} />
+  <Fragment slot="aside"><div class="aside-box"><Person name="Küchenteam" role="Allergien, Unverträglichkeiten, Diäten" heading="Ihre Ansprechpartner" compact /></div></Fragment>
+</Content>

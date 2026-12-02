@@ -1,0 +1,345 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { getCollection } from 'astro:content';
+import { seminars, formatRange, topicLabel } from '../lib/seminars';
+import { topics } from '../data/topics';
+import { programmes } from '../data/programmes';
+import { org, facts } from '../data/site';
+import { orgSchema } from '../lib/schema';
+
+const news = (await getCollection('aktuelles')).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const today = new Date().toISOString().slice(0, 10);
+const upcoming = seminars
+  .flatMap((s) => s.dates.filter((d) => d.start >= today).map((d) => ({ s, d })))
+  .sort((a, b) => a.d.start.localeCompare(b.d.start))
+  .slice(0, 6);
+const datedCount = seminars.filter((s) => s.dates.length).length;
+const fmtNews = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: 'long', year: 'numeric' });
+
+const audiences = [
+  { n: '01', t: 'Ich suche eine Weiterbildung', d: 'Seminare zu Leistungs-, Beitrags- und Vertragsrecht, Führung und Vertrieb – mit Terminen und Gebühren.', h: '/bildung/seminarfinder' },
+  { n: '02', t: 'Ich organisiere Weiterbildung für Mitarbeitende', d: 'Firmenportal, Fachberater-Lehrgänge, Inhouse-Angebote und E-Learning für ganze Teams.', h: '/bildung/personalentwicklung' },
+  { n: '03', t: 'Ich möchte eine Tagung veranstalten', d: '22 Räume, bis zu 218 Teilnehmende, Übernachtung und Vollverpflegung im Haus.', h: '/bildungszentrum/tagungen' },
+  { n: '04', t: 'Ich bin zu Gast in der Akademie', d: 'Anreise, Speiseplan, Gäste-ABC und Ansprechpersonen – optimiert für das Smartphone.', h: '/gaeste' },
+  { n: '05', t: 'Ich interessiere mich für eine Ausbildung', d: 'Sozialversicherungsfachangestellte/r bei einer BKK – und das duale Studium Gesundheitsökonomie.', h: '/bildung/ausbildung' },
+  { n: '06', t: 'Ich möchte bei der BKK Akademie arbeiten', d: 'Mehr als 90 Mitarbeitende in Lehre, Verwaltung und Service.', h: '/akademie/karriere' },
+];
+const website = {
+  '@type': 'WebSite', '@id': `${org.url}/#website`, url: `${org.url}/`, name: org.shortName, inLanguage: 'de-DE',
+  publisher: { '@id': `${org.url}/#organization` },
+  potentialAction: { '@type': 'SearchAction', target: `${org.url}/suche?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
+};
+---
+<Base
+  title="Weiterbildung für Krankenkassen & Tagungszentrum"
+  description="Die BKK Akademie in Rotenburg an der Fulda ist seit 1975 Bildungsträger der Betriebskrankenkassen: Seminare, Fachberater-Lehrgänge und Ausbildung für die GKV – plus Tagungszentrum mit 218 Zimmern."
+  jsonld={[orgSchema(), website]}
+>
+  <!-- 1 · Einstieg -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="kicker">Bildungszentrum der Betriebskrankenkassen · seit 1975</p>
+        <h1 id="hero-title" class="h-display">Wissen für die gesetzliche Kranken&shy;versicherung.</h1>
+        <p class="lead">Die BKK Akademie qualifiziert Mitarbeitende von Krankenkassen – in Seminaren, Fachberater-Lehrgängen und der überbetrieblichen Ausbildung. In Rotenburg an der Fulda, mit 218 Zimmern direkt im Haus.</p>
+      </div>
+      <div class="hero-media">
+        <Photo name="tagung-panoramaraum.jpg" alt="Tagungsraum der BKK Akademie mit Fensterfront und Blick über Rotenburg an der Fulda" priority sizes="(min-width: 64rem) 52vw, 100vw" widths={[600, 900, 1200]} position="50% 60%" />
+        <span class="hero-band" aria-hidden="true"></span>
+      </div>
+
+      <form class="quick surface-yellow" action="/bildung/seminarfinder" method="get" role="search" aria-labelledby="quick-title">
+        <h2 id="quick-title" class="h3">Seminar finden</h2>
+        <div class="quick-fields">
+          <div class="field q-term">
+            <label for="qs-q">Suchbegriff</label>
+            <input id="qs-q" name="q" class="input" type="search" list="qs-titles" placeholder="z. B. Krankengeld, Führung, Morbi-RSA" autocomplete="off" />
+            <datalist id="qs-titles">{seminars.map((s) => <option value={s.title} />)}</datalist>
+          </div>
+          <div class="field">
+            <label for="qs-topic">Themenbereich</label>
+            <select id="qs-topic" name="thema" class="select">
+              <option value="">Alle Themen</option>
+              {topics.map((t) => <option value={t.id}>{t.label}</option>)}
+            </select>
+          </div>
+          <div class="field">
+            <label for="qs-when">Zeitraum</label>
+            <select id="qs-when" name="zeitraum" class="select">
+              <option value="">Beliebig</option>
+              <option value="q1-2027">Januar – März 2027</option>
+              <option value="q2-2027">April – Juni 2027</option>
+              <option value="q3-2027">Juli – September 2027</option>
+              <option value="q4-2027">Oktober – Dezember 2027</option>
+              <option value="offen">Termin auf Anfrage</option>
+            </select>
+          </div>
+          <button class="btn btn-dark q-submit" type="submit">Seminare anzeigen <span class="arrow" aria-hidden="true">→</span></button>
+        </div>
+        <p class="quick-foot">{seminars.length} Seminare aus dem Weiterbildungsprogramm 2027 · <a href="/bildung/fortbildung">Fachberater & Lehrgänge</a> · <a href="/bildung/online-schulungen">E-Learning</a></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2 · Zielgruppen-Einstiege -->
+  <section class="section" aria-labelledby="aud-title">
+    <div class="wrap">
+      <SectionHead kicker="Ihr Anliegen" title="Womit können wir Ihnen helfen?" id="aud-title" />
+      <ol class="aud plain" role="list">
+        {audiences.map((a) => (
+          <li><a href={a.h}><span class="aud-n" aria-hidden="true">{a.n}</span><span class="aud-t">{a.t}</span><span class="aud-d">{a.d}</span><span class="aud-arrow" aria-hidden="true">→</span></a></li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- Kennzahlen-Band: belegte Fakten, Schrägkanten im Winkel der Bildmarke -->
+  <section class="band surface-yellow edge-top" aria-label="Die BKK Akademie in Zahlen">
+    <div class="wrap band-grid">
+      <p class="band-claim">Bildung auf höchstem Niveau – seit 1975 für die Betriebs&shy;krankenkassen.</p>
+      <dl class="band-figs">
+        <div><dt>Seminare im Programm 2027</dt><dd>{seminars.length}</dd></div>
+        <div><dt>Gästezimmer im Haus</dt><dd>{facts.rooms}</dd></div>
+        <div><dt>Quadratmeter Bildungszentrum</dt><dd>13.000</dd></div>
+        <div><dt>Mitarbeitende</dt><dd>90+</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 3 · Bildungsangebote -->
+  <section class="section surface edge-top" aria-labelledby="edu-title">
+    <div class="wrap edu">
+      <div class="edu-intro">
+        <SectionHead kicker="Bildung" title="Fachwissen, das in der Sachbearbeitung trägt." id="edu-title" text="Kernaufgabe der BKK Akademie sind Bildungsdienstleistungen mit Bezug zum Sozialversicherungsrecht. Das Programm wird mit dem Bildungsbeirat der Betriebskrankenkassen abgestimmt und laufend an neue Rechtslagen angepasst." />
+        <dl class="figures">
+          <div><dt>Seminare mit festen Terminen</dt><dd>{datedCount}</dd></div>
+          <div><dt>Fachberater & Lehrgänge</dt><dd>{programmes.length}</dd></div>
+          <div><dt>Themenbereiche</dt><dd>{topics.length}</dd></div>
+        </dl>
+        <p class="cluster" style="margin-top:2rem"><a class="btn" href="/bildung/seminarfinder">Zum Seminarfinder <span class="arrow" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="/bildung">Alle Bildungsangebote</a></p>
+      </div>
+      <nav class="topics" aria-label="Themenbereiche">
+        <p class="meta topics-head">Themenbereiche</p>
+        <ul role="list" class="plain">
+          {topics.map((t) => (
+            <li><a href={`/bildung/themen/${t.id}`}><span>{t.label}</span><span class="count">{seminars.filter((s) => s.category === t.id).length}<span class="visually-hidden"> Seminare</span></span></a></li>
+          ))}
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap paths">
+      <a class="path" href="/bildung/ausbildung"><span class="kicker">Ausbildung</span><span class="path-t">Sozialversicherungs&shy;fachangestellte</span><span class="meta">Überbetriebliche Ausbildung für Betriebskrankenkassen, auch als duales Studium.</span></a>
+      <a class="path" href="/bildung/fortbildung"><span class="kicker">Fortbildung</span><span class="path-t">Fachberater, KKFW, FWMF</span><span class="meta">Mehrwöchige Bildungsgänge mit Prüfung und Zertifikat.</span></a>
+      <a class="path" href="/bildung/online-schulungen"><span class="kicker">E-Learning</span><span class="path-t">Online-Schulungen für ganze Teams</span><span class="meta">Compliance, Datenschutz, Cyber Security, KI – ab 2,50 € je Person.</span></a>
+    </div>
+  </section>
+
+  <!-- 4 · Nächste Termine -->
+  <section class="section" aria-labelledby="dates-title">
+    <div class="wrap">
+      <div class="split-head">
+        <SectionHead kicker="Termine" title="Die nächsten Seminare" id="dates-title" />
+        <a class="arrow-link" href="/bildung/seminarfinder?sort=datum">Alle Termine <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <ol class="dates plain" role="list">
+        {upcoming.map(({ s, d }) => (
+          <li>
+            <a href={`/bildung/seminarfinder/${s.id}`}>
+              <time datetime={d.start} class="d-date">{formatRange(d)}</time>
+              <span class="d-title">{s.title}</span>
+              <span class="d-meta meta">{topicLabel(s.category)} · {s.durationLabel} · {s.feeLabel}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5 · Bildungszentrum & Tagungen -->
+  <section class="section house" aria-labelledby="house-title">
+    <div class="wrap house-grid">
+      <div class="house-media">
+        <div class="hm-a"><Photo name="haus-panorama.jpg" alt="Das Gebäude der BKK Akademie in Panoramalage über Rotenburg an der Fulda" sizes="(min-width: 64rem) 40vw, 100vw" widths={[600, 1000, 1400]} position="30% 50%" /></div>
+        <div class="hm-b"><Photo name="tagung-saal.jpg" alt="Großer Tagungsraum in Reihenbestuhlung" sizes="(min-width: 64rem) 22vw, 50vw" widths={[400, 700]} /></div>
+        <div class="hm-c"><Photo name="zimmer-154.jpg" alt="Gästezimmer mit Doppelbett, Schreibtisch und Sessel" sizes="(min-width: 64rem) 18vw, 50vw" widths={[400, 700]} /></div>
+      </div>
+      <div class="house-text">
+        <SectionHead kicker="Bildungszentrum & Tagungen" title="Lernen, tagen und übernachten unter einem Dach." id="house-title" />
+        <p>Das 13.000 Quadratmeter große Haus liegt in Panoramalage über der Fachwerkstadt Rotenburg an der Fulda. Neben den eigenen Seminaren richten wir Tagungen, Kongresse und Schulungen externer Veranstalter aus – mit hauseigener Küche, Schwimmbad und Biergarten.</p>
+        <dl class="facts">
+          <div><dt>Zimmer mit eigenem Bad</dt><dd>{facts.rooms}</dd></div>
+          <div><dt>Tagungs- und Gruppenräume</dt><dd>{facts.meetingRooms}</dd></div>
+          <div><dt>Personen in einer Veranstaltung</dt><dd>bis {facts.maxPersons}</dd></div>
+          <div><dt>Raumgrößen</dt><dd class="small">41–420 m²</dd></div>
+        </dl>
+        <p class="cluster"><a class="btn" href="/bildungszentrum/tagungen/anfrage">Tagung anfragen <span class="arrow" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="/bildungszentrum/tagungen/tagungsraeume">Passenden Raum finden</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · Aktuelles -->
+  <section class="section surface edge-top" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="split-head">
+        <SectionHead kicker="Aktuelles" title="Neues aus der Akademie" id="news-title" />
+        <a class="arrow-link" href="/aktuelles">Alle Meldungen <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <ul class="news plain" role="list">
+        {news.map((n) => (
+          <li>
+            <article>
+              <p class="meta"><time datetime={n.data.date.toISOString().slice(0, 10)}>{fmtNews.format(n.data.date)}</time> · {n.data.category}</p>
+              <h3><a href={`/aktuelles/detail/${n.id}`}>{n.data.title}</a></h3>
+              <p>{n.data.teaser}</p>
+            </article>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7 · Service -->
+  <section class="section-tight" aria-labelledby="svc-title">
+    <div class="wrap svc">
+      <h2 id="svc-title" class="h3">Schnell gefunden</h2>
+      <ul role="list" class="svc-list plain">
+        <li><a href="/gaeste">Gäste-Service</a></li>
+        <li><a href="/anreise">Anreise</a></li>
+        <li><a href="/bildungszentrum/speiseplan">Speiseplan</a></li>
+        <li><a href="/akademie/gaeste-abc">Gäste-ABC</a></li>
+        <li><a href="/service/downloads">Downloads</a></li>
+        <li><a href="/service/hilfefaq">Häufige Fragen</a></li>
+        <li><a href="/portale">Portale & Login</a></li>
+        <li><a href="/kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-tight seals" aria-label="Qualität und Mitgliedschaften">
+    <div class="wrap seals-inner">
+      <a href="/downloads/WB_Hessen_Zertifikat_BKK_Akademie_GmbH_20240618.pdf" class="seal plain">
+        <Photo name="WB_Hessen_Siegel_GWE.jpg" alt="Qualitätssiegel Weiterbildung Hessen" widths={[209]} sizes="90px" />
+        <span class="meta">Weiterbildung Hessen – Zertifikat (PDF)</span>
+      </a>
+      <div class="seal">
+        <Photo name="degefest_Siegel_rgb.jpg" alt="degefest – Verband der Kongress- und Seminarwirtschaft" widths={[200]} sizes="120px" />
+        <span class="meta">Mitglied im degefest – Verband der Kongress- und Seminarwirtschaft</span>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* Hero: asymmetrisches Raster, Bild rechts mit Schrägschnitt nach der Bildmarke */
+  .hero { padding-top: clamp(1.5rem, 1rem + 3vw, 4rem); }
+  .hero-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--s-5); }
+  .hero-text { grid-column: 1 / span 6; grid-row: 1; display: grid; gap: 1.5rem; align-content: start; padding-top: clamp(0rem, 2vw, 2rem); position: relative; z-index: 2; }
+  .hero-text h1 { max-width: 12ch; hyphens: manual; }
+  .hero-media { grid-column: 7 / -1; grid-row: 1 / span 2; position: relative; min-height: 32rem; }
+  .hero-media :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%, 0 26%); }
+  .hero-band { position: absolute; left: -2.5rem; top: 0; width: 26%; height: 42%; background: var(--bkk-gelb); clip-path: polygon(0 62%, 62% 0, 62% 38%, 0 100%); }
+  .quick { grid-column: 1 / span 8; grid-row: 2; align-self: end; margin-top: 2.5rem; padding: clamp(1.25rem, 1rem + 1.5vw, 2rem); position: relative; z-index: 3; margin-bottom: -3rem; }
+  .quick h2 { margin-bottom: 1rem; }
+  .quick-fields { display: grid; grid-template-columns: 1.6fr 1fr 1fr auto; gap: .9rem; align-items: end; }
+  .quick .input, .quick .select { border-color: #000; }
+  .q-submit { min-height: 3rem; }
+  .quick-foot { margin-top: 1rem; font-size: var(--fs--1); }
+  .quick-foot a { text-decoration-color: rgba(0,0,0,.45); }
+
+  /* Zielgruppen als typografischer Index – bewusst keine Kacheln */
+  .aud { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; border-top: 2px solid #000; }
+  .aud li { border-bottom: 1px solid var(--ink-20); }
+  .aud a { display: grid; grid-template-columns: 3rem 1fr 1.5rem; grid-template-areas: 'n t a' '. d a'; gap: .2rem .5rem; padding: 1.25rem 0; text-decoration: none; }
+  .aud-n { grid-area: n; color: var(--ink-60); font-variant-numeric: tabular-nums; padding-top: .2rem; }
+  .aud-t { grid-area: t; font-size: var(--fs-1); font-weight: 600; }
+  .aud-d { grid-area: d; color: var(--ink-60); font-size: var(--fs--1); }
+  .aud-arrow { grid-area: a; font-size: 1.3rem; align-self: center; transition: transform .15s; }
+  .aud a:hover .aud-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; text-underline-offset: .2em; }
+  .aud a:hover .aud-arrow { transform: translateX(4px); }
+
+  .band { --edge: 4.5rem; padding-bottom: calc(clamp(3rem, 2rem + 4vw, 6.5rem) + 3.5rem); }
+  .band-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem 4rem; align-items: center; }
+  .band-claim { font-size: var(--fs-3); line-height: 1.15; max-width: 20ch; }
+  .band-figs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .band-figs div { display: flex; flex-direction: column-reverse; gap: .35rem; border-top: 2px solid #000; padding-top: .75rem; }
+  .band-figs dt { font-size: var(--fs--1); }
+  .band-figs dd { margin: 0; font-size: var(--fs-4); line-height: 1; font-variant-numeric: tabular-nums; }
+  .edu { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 5vw, 5rem); }
+  .figures { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; margin-top: 1rem; }
+  .figures div { display: flex; flex-direction: column-reverse; }
+  .figures dt { font-size: var(--fs--1); color: var(--ink-60); }
+  .figures dd { margin: 0; font-size: var(--fs-4); line-height: 1; }
+  .topics-head { border-bottom: 2px solid #000; padding-bottom: .5rem; }
+  .topics ul { list-style: none; padding: 0; margin: 0; }
+  .topics a { display: flex; justify-content: space-between; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--ink-20); font-size: var(--fs-1); }
+  .topics .count { color: var(--ink-60); font-variant-numeric: tabular-nums; font-size: var(--fs-0); }
+  .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: clamp(2.5rem, 5vw, 4.5rem); border-top: 1px solid var(--ink-20); }
+  .path { display: grid; gap: .5rem; align-content: start; padding: 1.5rem 1.5rem 1.5rem 0; text-decoration: none; }
+  .path + .path { border-left: 1px solid var(--ink-20); padding-left: 1.5rem; }
+  .path-t { font-size: var(--fs-2); line-height: 1.15; }
+  .path:hover .path-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .14em; text-underline-offset: .15em; }
+
+  .split-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; }
+  .split-head :global(.section-head) { margin-bottom: 1.5rem; }
+  .split-head .arrow-link { margin-bottom: 1.75rem; }
+  .dates { list-style: none; padding: 0; border-top: 2px solid #000; }
+  .dates li { border-bottom: 1px solid var(--ink-20); }
+  .dates a { display: grid; grid-template-columns: 13rem 1fr; gap: .25rem 2rem; padding: 1rem 0; text-decoration: none; }
+  .d-date { font-variant-numeric: tabular-nums; font-weight: 600; grid-row: span 2; }
+  .d-title { font-size: var(--fs-1); }
+  .dates a:hover .d-title { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+
+  .house-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .house-media { display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(6, clamp(3rem, 5.5vw, 5.25rem)); gap: .75rem; }
+  .house-media > div { overflow: hidden; }
+  .house-media :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .hm-a { grid-column: 1 / 7; grid-row: 1 / 4; }
+  .hm-b { grid-column: 1 / 4; grid-row: 4 / 7; }
+  .hm-c { grid-column: 4 / 7; grid-row: 4 / 6; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 2rem; margin: 2rem 0; border-top: 1px solid var(--ink-20); padding-top: 1.5rem; }
+  .facts div { display: flex; flex-direction: column-reverse; }
+  .facts dt { font-size: var(--fs--1); color: var(--ink-60); }
+  .facts dd { margin: 0; font-size: var(--fs-3); line-height: 1.1; }
+  .facts dd.small { font-size: var(--fs-2); padding-top: .4rem; }
+  .house-text > p:first-of-type { max-width: 56ch; }
+
+  .news { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; border-top: 2px solid #000; padding-top: 1.5rem; }
+  .news article { display: grid; gap: .6rem; }
+  .news h3 { font-size: var(--fs-2); font-weight: 400; }
+  .news h3 a { text-decoration: none; }
+  .news h3 a:hover { text-decoration: underline; text-decoration-color: var(--bkk-gelb); }
+
+  .svc { display: grid; grid-template-columns: auto 1fr; gap: 1rem 3rem; align-items: center; }
+  .svc-list { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0; }
+  .svc-list a { display: inline-flex; padding: .55rem 1rem; border: 1.5px solid var(--ink-20); text-decoration: none; font-weight: 600; min-height: 2.75rem; align-items: center; }
+  .svc-list a:hover { border-color: #000; background: var(--gelb-hell); }
+  .seals { border-top: 1px solid var(--linie); }
+  .seals-inner { display: flex; flex-wrap: wrap; gap: 2rem 4rem; align-items: center; }
+  .seal { display: flex; gap: 1rem; align-items: center; max-width: 24rem; }
+  .seal :global(img) { width: 90px; height: auto; }
+  .seal:nth-child(2) :global(img) { width: 120px; }
+
+  @media (max-width: 64rem) {
+    .band-grid { grid-template-columns: 1fr; }
+    .band-figs { grid-template-columns: repeat(2, 1fr); }
+    .hero-text { grid-column: 1 / -1; }
+    .hero-media { grid-column: 1 / -1; grid-row: 2; min-height: 18rem; margin-top: 2rem; }
+    .quick { grid-column: 1 / -1; grid-row: 3; margin-top: -2rem; margin-inline: clamp(0rem, 3vw, 2rem); margin-bottom: 0; }
+    .quick-fields { grid-template-columns: 1fr 1fr; }
+    .q-term { grid-column: 1 / -1; }
+    .edu, .house-grid { grid-template-columns: 1fr; }
+    .news { grid-template-columns: 1fr; gap: 1.75rem; }
+    .svc { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 44rem) {
+    .aud { grid-template-columns: 1fr; }
+    .paths { grid-template-columns: 1fr; }
+    .path + .path { border-left: 0; border-top: 1px solid var(--ink-20); padding-left: 0; }
+    .dates a { grid-template-columns: 1fr; }
+    .d-date { grid-row: auto; }
+    .quick-fields { grid-template-columns: 1fr; }
+    .hero-band { left: -1rem; }
+  }
+</style>

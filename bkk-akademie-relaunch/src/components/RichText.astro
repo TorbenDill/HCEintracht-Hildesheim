@@ -1,0 +1,12 @@
+---
+/** Rendert Text mit einfachen Inline-Links im Format [Text](URL) – sicher escaped. */
+interface Props { text: string; as?: 'p' | 'span' }
+const { text, as = 'p' } = Astro.props;
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const html = esc(text).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t: string, u: string) => {
+  const ext = /^https?:/.test(u);
+  return `<a href="${u}"${ext ? ' rel="noopener"' : ''}>${t}${ext ? '<span class="visually-hidden"> (externer Link)</span>' : ''}</a>`;
+});
+const Tag = as;
+---
+<Tag set:html={html} />

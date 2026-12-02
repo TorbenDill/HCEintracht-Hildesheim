@@ -1,0 +1,7 @@
+---
+import Content from '../../layouts/Content.astro';
+import html from '../../legacy/bewerber.html?raw';
+---
+<Content title="Datenschutzinformationen für Bewerbende" description="Informationen zur Verarbeitung von Bewerberdaten nach Art. 13, 14 und 21 DSGVO bei der BKK Akademie." crumbs={[{ label: 'Akademie', href: '/akademie' }, { label: 'Karriere', href: '/akademie/karriere' }, { label: 'Datenschutz für Bewerbende' }]} section="akademie" kicker="Karriere">
+  <Fragment set:html={html.replace('Download (PDF, Datei ist nicht barrierefrei)', 'Download als PDF (Datei ist nicht barrierefrei)')} />
+</Content>

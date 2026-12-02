@@ -1,0 +1,32 @@
+---
+import Content from '../layouts/Content.astro';
+import { org, external } from '../data/site';
+import { placeSchema } from '../lib/schema';
+const routes = [
+  ['Von Norden und aus Berlin', 'Über die A2 (Hamburg/Bremen) bzw. A7 (Kassel – Frankfurt am Main/Würzburg) bis zur Ausfahrt Malsfeld, von dort über L3224/B83 der Beschilderung Rotenburg an der Fulda folgen.'],
+  ['Von Osten', 'Über die A4 (Dresden – Erfurt) bis zur Ausfahrt Wildeck-Hönebach, von dort über L3251/B27 der Beschilderung Rotenburg an der Fulda folgen.'],
+  ['Von Westen', 'Über die A44 (Dortmund – Kassel) bis zum Autobahnkreuz Kassel-Süd, dann A7 Richtung Frankfurt am Main bis Ausfahrt Malsfeld, weiter über L3224/B83.'],
+  ['Von Südwesten', 'Über die A5 (Frankfurt am Main – Kassel) bis zum Kirchheimer Dreieck, dann A4 Richtung Eisenach/Erfurt bis Ausfahrt Bad Hersfeld, weiter über B27 und B83.'],
+  ['Von Süden', 'Über die A5 (Basel – Frankfurt) oder A7 (München – Würzburg – Fulda) bis zum Kirchheimer Dreieck, dann A4 bis Ausfahrt Bad Hersfeld, weiter über B27 und B83.'],
+];
+---
+<Content title="Anreise" description="Anreise zur BKK Akademie in Rotenburg an der Fulda mit Auto, Bahn und Bus – 142 kostenlose Parkplätze direkt am Haus." crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Anreise' }]} section="haus" kicker="So finden Sie uns" lead={`${org.street}, ${org.zip} ${org.city}. Über der Fachwerkstadt, gut erreichbar über A7, A4 und A44.`} image="haus-panorama.jpg" imageAlt="Die BKK Akademie oberhalb von Rotenburg an der Fulda" position="35% 50%" jsonld={[placeSchema()]}>
+  <p class="cluster"><a class="btn" href={external.googleRoute} rel="noopener">Route planen (Google Maps) ↗</a><a class="btn btn-ghost" href={`tel:${org.phoneHref}`}>Empfang anrufen</a></p>
+  <h2>Mit dem Auto</h2>
+  <dl class="routes">{routes.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+  <p>In Rotenburg an der Fulda an der Tankstelle/am Kreisverkehr abbiegen und der Beschilderung folgen. <strong>142 kostenlose Parkplätze</strong> direkt am Haus, zusätzlich oberes und unteres Parkdeck. E-Ladestation vorhanden (Ladekarte am Empfang).</p>
+  <h2>Mit Bahn und Bus</h2>
+  <p>Über Kassel-Wilhelmshöhe oder Bebra zum Bahnhof Rotenburg an der Fulda. Von dort ca. 15 bis 20 Minuten Fußweg (überwiegend steil bergauf), mit dem Bus (<a href={external.nvv} rel="noopener">Fahrpläne beim NVV</a>) oder mit dem Taxi: Taxi Marggraff <a href="tel:+4966237840">06623 7840</a>, Taxi Engel <a href="tel:+4966232525">06623 2525</a>.</p>
+  <h2>An- und Abreisezeiten</h2>
+  <p>Zimmer stehen ab 16:00 Uhr bereit; bitte reisen Sie bis spätestens 22:00 Uhr an. Am Abreisetag geben Sie das Zimmer bis 09:00 Uhr frei. Gepäck können Sie im Gepäckraum am Empfang abstellen.</p>
+  <p class="meta">Wir verzichten bewusst auf eine eingebettete Karte, damit beim Seitenaufruf keine Daten an Kartendienste übertragen werden. Koordinaten: {org.geo.lat}, {org.geo.lng}.</p>
+  <Fragment slot="aside">
+    <div class="aside-box"><p class="h4">Adresse für das Navi</p><p>{org.street}<br />{org.zip} {org.city}</p><p><a href={`tel:${org.phoneHref}`}>{org.phone}</a></p></div>
+    <div class="aside-box"><p class="h4">Vor Ort</p><p><a href="/gaeste">Gäste-Service</a><br /><a href="/akademie/gaeste-abc">Gäste-ABC</a><br /><a href="/bildungszentrum/speiseplan">Speiseplan</a></p></div>
+  </Fragment>
+</Content>
+<style>
+  .routes { display: grid; gap: .9rem; }
+  .routes dt { font-weight: 600; }
+  .routes dd { margin: .15rem 0 0; }
+</style>

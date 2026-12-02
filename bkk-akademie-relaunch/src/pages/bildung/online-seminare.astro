@@ -1,0 +1,19 @@
+---
+import Content from '../../layouts/Content.astro';
+import Person from '../../components/Person.astro';
+import Faq from '../../components/Faq.astro';
+import faq from '../../data/faq.json';
+const items = faq.filter((f) => f.cat === 'Online-Seminare');
+const schema = { '@type': 'FAQPage', mainEntity: items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Content title="Online-Seminare" description="Live-Online-Seminare der BKK Akademie zu gesetzlichen Neuregelungen und Fachthemen der GKV – meist 60 Minuten, über Microsoft Teams oder Webex, mit Aufzeichnung." crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Online-Seminare' }]} section="bildung" kicker="Ortsunabhängig und flexibel" lead="Schnell, effektiv und von überall: kompakte Live-Seminare zu Neuregelungen und Fachthemen." jsonld={[schema]}>
+  <p>Ob im Büro oder im Homeoffice: Mit unseren Online-Seminaren informieren Sie sich schnell über gesetzliche Neuregelungen oder verschaffen sich einen kompakten Überblick zu einem Fachthema – ohne Anfahrt. Die meist einstündigen Seminare werden live übertragen und professionell moderiert. Wer nicht live dabei sein kann, erhält auf Wunsch eine Aufzeichnung.</p>
+  <p>Aktuelle Online-Seminare werden kurzfristig zu neuen Rechtslagen angeboten und über das Seminarportal gebucht.</p>
+  <h2 id="technik">So funktioniert’s – in drei Schritten</h2>
+  <ol><li>Online-Seminar im Seminarportal auswählen und anmelden.</li><li>Den Hinweisen in der Einladungs-E-Mail folgen.</li><li>Per Klick den virtuellen Seminarraum betreten – er öffnet etwa 30 Minuten vor Beginn.</li></ol>
+  <h2>Technische Voraussetzungen</h2>
+  <p>Ein Endgerät mit aktuellem Browser und stabiler Internetverbindung. Wir nutzen Microsoft Teams oder Cisco Webex; Ton über Lautsprecher, Headset oder Telefon. Mikrofon und Kamera sind nicht erforderlich. Vor einer Supportanfrage: Systemvoraussetzungen aus der Einladung prüfen und ggf. Ihre Administration hinzuziehen.</p>
+  <h2>Häufige Fragen</h2>
+  <Faq items={items} idPrefix="online" />
+  <Fragment slot="aside"><div class="aside-box"><Person name="Gina Groth" heading="Ihre Ansprechpartnerin" compact /></div></Fragment>
+</Content>

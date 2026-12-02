@@ -1,0 +1,192 @@
+[
+ {
+  "cat": "Allgemeines",
+  "q": "Gibt es kostenfreies WLAN?",
+  "a": "In unserem gesamten Haus steht Ihnen kostenfreies WLAN zur Verfügung. Die Zugangsdaten erhalten Sie am Empfang."
+ },
+ {
+  "cat": "Allgemeines",
+  "q": "Sind meine persönlichen Daten bei der BKK Akademie sicher?",
+  "a": "Ja. Wir tun – auf persönlicher wie auf technischer Ebene – alles dafür, um die Sicherheit Ihrer persönlichen Daten zu gewährleisten. Weitere Informationen zum Datenschutz."
+ },
+ {
+  "cat": "Allgemeines",
+  "q": "Wer kann mir bei meiner Frage weiterhelfen?",
+  "a": "Das kommt darauf an. Generell besteht die Möglichkeit unser Kontaktformular zu nutzen. Gezielte Unterstützung finden Sie auf den jeweiligen Themenseiten: zum Bildungsangebot zu Unterkunft und Verpflegung zu Tagungen zum Seminar- und Firmenportal zur Lernplattform Beachten Sie bitte auch die Anleitungen und die FAQ."
+ },
+ {
+  "cat": "Allgemeines",
+  "q": "Wo finde ich die aktuellen AGB?",
+  "a": "Die Allgemeinen Geschäftsbedingungen finden sie hier."
+ },
+ {
+  "cat": "Seminarangebote",
+  "q": "Warum ist bei einem Weiterbildungsseminar kein Durchführungstermin angegeben?",
+  "a": "Es handelt es sich um ein Seminar, dessen Termin erst vereinbart wird, wenn sich ausreichend viele Interessenten gemeldet haben. Sie können sich unverbindlich auf einer Interessentenliste anmelden. Wenn genügend Interessenten vorhanden sind, kontaktieren wir Sie wegen eines Durchführungstermins; erst dann entscheiden Sie über Ihre Teilnahme."
+ },
+ {
+  "cat": "Seminarangebote",
+  "q": "Wo finde ich das Programm mit den Angeboten für Aus- und Fortbildungsseminare?",
+  "a": "Unser Seminarprogramm können Sie hier aufrufen."
+ },
+ {
+  "cat": "Seminarangebote",
+  "q": "Wo finde ich das Weiterbildungsprogramm?",
+  "a": "Unser Seminarangebot können Sie hier aufrufen."
+ },
+ {
+  "cat": "Verpflegung",
+  "q": "Darf ich mir einen Nachschlag holen?",
+  "a": "Ja, Sie dürfen essen, bis Sie satt sind."
+ },
+ {
+  "cat": "Verpflegung",
+  "q": "Ich habe eine Nahrungsmittelunverträglichkeit. Wie werde ich bei Ihnen verpflegt?",
+  "a": "Bei Ihrem ersten Aufenthalt in der BKK Akademie kommen Sie in der Küche vorbei und geben Ihren Wunsch bzw. Bedarf an uns weiter. Oder Sie schreiben uns ein paar Tage vor ihrem Aufenthalt eine E-Mail."
+ },
+ {
+  "cat": "Verpflegung",
+  "q": "Muss ich mich für ein Gericht entscheiden; vegetarisch oder mit Fleisch?",
+  "a": "Nein, Sie können sich Ihr Essen individuell zusammenstellen oder zusammenstellen lassen."
+ },
+ {
+  "cat": "Verpflegung",
+  "q": "Wo kann ich mich über die Inhalts- und Zusatzstoffe informieren?",
+  "a": "Im Eingangsbereich unseres Restaurants finden Sie alle wichtigen Informationen über die angebotenen Speisen."
+ },
+ {
+  "cat": "Unterbringung",
+  "q": "Gibt es kostenfreies WLAN?",
+  "a": "In unserem gesamten Haus steht Ihnen kostenfreies WLAN zur Verfügung. Die Zugangsdaten erhalten Sie am Empfang."
+ },
+ {
+  "cat": "Unterbringung",
+  "q": "Kann ich ein bestimmtes Zimmer reservieren?",
+  "a": "Sofern unsere Belegung es zulässt, berücksichtigen wir gerne Ihre Wünsche. Haben Sie aber bitte Verständnis dafür, dass Auskünfte zur Zimmerbelegung immer unverbindlich sind. Unsere Zimmerplanung und -verteilung ist so konzipiert, dass die Belegung unter Berücksichtigung interner Prozesse optimal erfolgt. Die Zimmervergabe erfolgt grundsätzlich seminarweise und nach Verfügbarkeit."
+ },
+ {
+  "cat": "Unterbringung",
+  "q": "Kann ich mein Zimmer tauschen?",
+  "a": "Ein Zimmertausch innerhalb eines Seminars ist jederzeit möglich. Vorrausetzung ist das Einverständnis aller beteiligten Personen."
+ },
+ {
+  "cat": "Online-Angebote",
+  "q": "01. Technische Voraussetzungen",
+  "a": "Die Nutzung von Online-Angeboten verlangt gewisse technische Voraussetzungen, die von dem Teilnehmer/der Teilnehmerin zu leisten sind. Alle Online-Kurse laufen unter den gängigen Betriebssystemen (Windows, iOS, Linux) und Browservarianten (Chrome, Firefox, Safari). Für einzelne Kurse muss der Teilnehmer/die Teilnehmerin evtl. über weitere Standardsoftware (Office, Apps), Hardware (Digicam, Smartphone) oder Web-Dienste (Facebook, Wikis, Google) verfügen. Je nach Konfiguration des Rechners muss der Pop-Up Blocker für einige Anwendung deaktiviert werden und auf dem Rechner das Adobe-Flash-Plug-In installiert sein bzw. das Adobe-Flash-Plug-In diese lokalen Inhalte zulassen. Alle Inhalte sollten ohne Flash-Unterstützung laufen, es kann jedoch gerade unter iOS vereinzelt zu Problemen kommen."
+ },
+ {
+  "cat": "Online-Angebote",
+  "q": "02. Hard- und Software",
+  "a": "Die nachfolgende Auflistung gibt einen Überblick über die erforderliche PC-Ausstattung für die Online-Angebote: Computer: Internetfähiger PC Betriebssystem: Windows, Linux, iOS Monitor: mindestens 17\" , empfohlen 22\" Bildschirmauflösung: mindestens 1024x768 Pixel , empfohlen 1680x1050 oder höher Multimedia-Ausstattung: Lautsprecher für Audioausgabe, Kopfhörer + Mikrofon (Headset) und Webcam für Webkonferenz Browser: Firefox/Chrome/Safari/Internet Explorer (eingeschränkt) Netzzugang: DSL oder Breibandinternet"
+ },
+ {
+  "cat": "Online-Angebote",
+  "q": "03. Ergänzung Betriebssysteme, Tablets und Smartphones",
+  "a": "Grundsätzlich werden alle Betriebssysteme (Android, Linux, iOS), Browser (Opera, Safari) und auch die Mobile Devices (Tablets, Smartphones) von den Kernsystemen unterstützt, jedoch kann der volle Funktionsumfang nicht immer garantiert werden. Da die Anbieterin keinen Einfluss auf die technischen Gegebenheiten bei dem von dem Teilnehmer/der Teilnehmerin gewählten Provider und auf das Internet an sich hat, übernimmt sie keine Gewähr für die Erreichbarkeit ihres Online-Angebots mittels des von dem Teilnehmer/der Teilnehmerin gewählten Providers für den Internetzugang."
+ },
+ {
+  "cat": "Portale",
+  "q": "Was muss ich tun, wenn ich mein Passwort vergessen habe?",
+  "a": "Wenn Sie in Ihren Stammdaten Ihre E-Mail Adresse hinterlegt haben, können Sie die Funktion „Passwort vergessen“ nutzen. Sie erhalten dann ein neues Passwort an Ihre hinterlegte E-Mail Adresse. Ansonsten wenden Sie sich bitte direkt an die Mitarbeiterinnen und Mitarbeiter der BKK Akademie. Dort erhalten Sie ein neues Passwort."
+ },
+ {
+  "cat": "Portale",
+  "q": "Welche Teilnehmer sehe ich unter „gemeldete Teilnehmer“?",
+  "a": "Alle Teilnehmerinnen und Teilnehmer, die zu einem in der Zukunft liegenden Seminar angemeldet sind, können Sie unter „gemeldete Teilnehmer“ sehen."
+ },
+ {
+  "cat": "Portale",
+  "q": "Wie erhalte ich einen Zugang zu den Portalen?",
+  "a": "Wenn Sie einen Zugang zu unseren Portalen benötigen, wenden Sie sich bitte direkt an die Mitarbeiterinnen und Mitarbeiter der BKK Akademie. Dort erhalten Sie Ihre Log-in-Daten. Die ersten Schritte, um Ihren Zugang einzurichten, werden hier noch mal genau erklärt."
+ },
+ {
+  "cat": "Portale",
+  "q": "Wieso sehe ich unter „gemeldete Teilnehmer“ keine Teilnehmer?",
+  "a": "Sollten Sie keine Teilnehmerinnen und Teilnehmer sehen können, wenden Sie sich bitte an die Mitarbeiterinnen und Mitarbeiter der BKK Akademie."
+ },
+ {
+  "cat": "Portale",
+  "q": "Wofür gibt es die Webportale?",
+  "a": "Die Webportale Seminar- und Firmenportal geben jeder registrierten Person die Möglichkeit, sich oder weitere Mitarbeiterinnen und Mitarbeiter zu den gewünschten Seminaren der Aus-, Fort- oder Weiterbildung anzumelden. Zudem werden im Seminarportal jedem Teilnehmer, speziell den Auszubildenden, sämtliche erforderlichen Unterlagen (z. B. Seminarpläne, Ergebnisse) für sein Seminar und zu seiner Person bereitgestellt."
+ },
+ {
+  "cat": "Portale",
+  "q": "Worin unterscheiden sich unsere Portale?",
+  "a": "Das Seminarportal richtet sich an unsere Seminarteilnehmer in der Aus-, Fort- und Weiterbildung. Dort werden Seminarpläne und Noten, sowie Dokumente bereitgestellt. Außerdem können über das Seminarportal die Anmeldungen für die eigene Person vorgenommen werden. Das Firmenportal richtet sich an die Ausbilder und Personalverantwortlichen. Von da aus können Seminaranmeldungen und -stornierungen für Mitarbeiterinnen und Mitarbeiter vorgenommen werden. Außerdem werden gemeldete Teilnehmer, von in der Zukunft liegenden Seminaren, angezeigt. Die Lernplattform unterstützt die Online-Lernphasen unserer Ausbildungsseminare."
+ },
+ {
+  "cat": "Anmeldung zum Seminar",
+  "q": "Warum ist bei einem Weiterbildungsseminar kein Durchführungstermin angegeben?",
+  "a": "Es handelt es sich um ein Seminar, dessen Termin erst vereinbart wird, wenn sich ausreichend viele Interessenten gemeldet haben. Sie können sich unverbindlich auf einer Interessentenliste anmelden. Wenn genügend Interessenten vorhanden sind, kontaktieren wir Sie wegen eines Durchführungstermins; erst dann entscheiden Sie über Ihre Teilnahme."
+ },
+ {
+  "cat": "Anmeldung zum Seminar",
+  "q": "Welche Teilnehmer sehe ich unter „gemeldete Teilnehmer“?",
+  "a": "Alle Teilnehmerinnen und Teilnehmer, die zu einem in der Zukunft liegenden Seminar angemeldet sind, können Sie unter „gemeldete Teilnehmer“ sehen."
+ },
+ {
+  "cat": "Anmeldung zum Seminar",
+  "q": "Wie melde ich mich zu einem Seminar an?",
+  "a": "Melden Sie sich bitte im Seminarportal an. Suchen Sie sich das gewünschte Seminar bzw. Webinar und klicken „in den Warenkorb“, dann füllen Sie die “Daten des Teilnehmers“ aus, klicken „in den Warenkorb“, dann „zum Warenkorb“ und „Anmeldung abschließen“. Anschließend erhalten Sie eine Anmeldebestätigung per E-Mail."
+ },
+ {
+  "cat": "Anmeldung zum Seminar",
+  "q": "Wie melde ich Mitarbeiter/innen zu einem Seminar an?",
+  "a": "In diesem Tutorial wird Ihnen der Buchungsvorgang Schritt für Schritt dargestellt."
+ },
+ {
+  "cat": "Anmeldung zum Seminar",
+  "q": "Wieso sehe ich unter „gemeldete Teilnehmer“ keine Teilnehmer?",
+  "a": "Sollten Sie keine Teilnehmerinnen und Teilnehmer sehen können, wenden Sie sich bitte an die Mitarbeiterinnen und Mitarbeiter der BKK Akademie."
+ },
+ {
+  "cat": "Anmeldung zum Seminar",
+  "q": "Wofür wird das Geburtsdatum der anzumeldenden Person benötigt?",
+  "a": "Unsere Leistungen für Beherbergung und Verpflegung sind, aufgrund der Vorschrift des § 4 Nr. 23 UStG, für Teilnehmer unter 27 Jahren von der Umsatzsteuer befreit."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Benötige ich ein Mikrofon oder eine Webcam?",
+  "a": "Grundsätzlich nein. Sie benötigen weder Mikrofon noch Webcam. Als Teilnehmer/in sind Sie während des Online-Seminars automatisch auf stumm geschaltet. Ihre Fragen an die Referenten können Sie bequem über die Chat-Funktion stellen."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Kann ich auch mobil an einem Online-Seminar teilnehmen?",
+  "a": "Ja, das ist sowohl mit iPhone und iPad als auch mit Android-Geräten möglich. Hierzu benötigen Sie lediglich eine App, die Sie selbstständig auf Ihrem mobilen Gerät installieren müssen. In den App-Stores von Apple (iOS) und Google (Android) finden Sie die benötigte App für Microsoft Teams oder für Webex Meetings zum Download."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Kann man individuelle Fragen stellen?",
+  "a": "Sie haben die Möglichkeit, eine Frage in den Chat zu schreiben. Ihr Referent kann dann auf Ihre Frage eingehen. Eine direkte Kommunikation zwischen dem Referenten und den Teilnehmern ist nur möglich, wenn Referent und Teilnehmer die Sprachoption freischalten."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Können mich Referenten oder Teilnehmer sehen und hören?",
+  "a": "Nein, als Teilnehmer/in nehmen Sie grundsätzlich passiv am Online-Seminar teil. Niemand kann Sie sehen oder hören. Der Referent kann die Sprachfunktion für die Teilnehmer allerdings freischalten. Diese muss aber von jedem Teilnehmer individuell aktiviert werden, zum Beispiel wenn er eine Frage direkt an den Referenten stellen möchte. Generell gilt: Als Teilnehmer können Sie nichts kaputt machen oder zufällig etwas starten. Sie können also keinen falschen Knopf drücken. Sie haben aber die Möglichkeit, Ihre Fragen in den Chat als Texteingabe zu stellen. Ihr Referent kann dann auf Ihre Fragen eingehen. Eine direkte Kommunikation zwischen den Referenten und Teilnehmern ist nur möglich, wenn Referenten und Teilnehmer die Sprachoption freischalten."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Was ist ein Online-Seminar und wie kann ich daran teilnehmen?",
+  "a": "Online-Seminare sind Seminare, die live über das Internet übertragen und professionell moderiert werden. Teilnehmen kann jede Person, die sich für ein Online-Seminar über unsere Webportale anmeldet. Wenn Sie sich selbst anmelden möchten nutzen Sie das Seminarportal. Für die Anmeldung von Mitarbeiterinnen und Mitarbeitern nutzen Sie das Firmenportal. Einige Tage vor dem Online-Seminar erhalten Sie eine E-Mail mit Ihren Zugangsdaten und weiteren Informationen zur Teilnahme am Online-Seminar."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Welche technischen Voraussetzungen sind für die Teilnahme erforderlich?",
+  "a": "Als Veranstaltungsplattform nutzen wir wahlweise Microsoft Teams und Cisco Webex. Sie benötigen außer Ihrem Endgerät mit Webbrowser keine weitere Software. In den virtuellen Seminarraum gelangen Sie ganz einfach über einen Link, den Sie per E-Mail erhalten und der kurz vor Seminarbeginn freigeschaltet wird. Ton hören Sie über Ihre Lautsprecher oder Kopfhörer (Headset) oder über Telefon."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Wie lange dauern Online-Seminare?",
+  "a": "Unsere Online-Seminare dauern in der Regel 60 Minuten."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Wie und wann erhalte ich die Zugangsdaten?",
+  "a": "Sie erhalten nach Anmeldung zum Online-Seminar eine E-Mail mit den Zugangsdaten sowie weitere Informationen zur Teilnahme am Online-Seminar."
+ },
+ {
+  "cat": "Online-Seminare",
+  "q": "Wie verläuft die Teilnahme am Online-Seminar?",
+  "a": "Unsere Webinare beginnen pünktlich zu der angegebenen Uhrzeit. Der virtuelle Konferenzraum ist ca. 30 Minuten vor Beginn des Webinars geöffnet. In den meisten Fällen führen die Referenten eine Präsentation vor und erläutern diese mündlich."
+ }
+]

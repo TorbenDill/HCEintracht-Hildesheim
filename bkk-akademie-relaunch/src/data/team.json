@@ -1,0 +1,747 @@
+[
+ {
+  "name": "Sandra Barborseck",
+  "role": "Buchhaltung",
+  "phone": "+49 6623 84-3134",
+  "email": "Buchhaltung@bkk-akademie.de",
+  "departments": [
+   "Finanzen, Controlling, Einkauf"
+  ],
+  "photo": "BKK_Akademie_SandraBarborseck.jpg"
+ },
+ {
+  "name": "Gabriele Bensch",
+  "role": "Mitarbeiterin Empfang",
+  "phone": "+49 6623 84-3100",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Victoria Berninger",
+  "role": "Medienredakteurin",
+  "phone": "+49 6623 84-1441",
+  "email": "Lernmanagement@bkk-akademie.de",
+  "departments": [
+   "Lernmanagement"
+  ],
+  "photo": "BKK_Akademie_VictoriaBerninger.jpg"
+ },
+ {
+  "name": "Alexandra Breidenstein",
+  "role": "Zentrale Dienste – Output Management",
+  "phone": "+49 6623 84-3114",
+  "email": "Output-Management@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – Output Management"
+  ],
+  "photo": "BKK_Akademie_AlexandraBreidenstein.jpg"
+ },
+ {
+  "name": "Markus Buhrmann",
+  "role": "Dozent Leistungen",
+  "phone": "+49 6623 84-3140",
+  "email": "BuhrmannM@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_MarkusBuhrmann.jpg"
+ },
+ {
+  "name": "Patrick Böhmer",
+  "role": "Haustechnik",
+  "phone": "+49 6623 84-3358",
+  "email": "Haustechnik@bkk-akademie.de",
+  "departments": [
+   "Haustechnik"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Ingo Damsch",
+  "role": "Dozent Wirtschaft",
+  "phone": "+49 6623 84-3111",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_IngoDamsch.jpg"
+ },
+ {
+  "name": "Petra Deubener",
+  "role": "Hausdame",
+  "phone": "+49 6623 84-3355",
+  "email": "Hausdamen@bkk-akademie.de",
+  "departments": [
+   "Hausdamen"
+  ],
+  "photo": "BKK_Akademie_PetraDeubener.jpg"
+ },
+ {
+  "name": "Marion Dietrich",
+  "role": "Dozentin Versicherungen",
+  "phone": "+49 6623 84-3130",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Carolin Doktorowski",
+  "role": "Mitarbeiterin Empfang und Tagungsgeschäft",
+  "phone": "+49 6623 84-3302",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Marc Donaj",
+  "role": "Dozent Leistungen",
+  "phone": "+49 6623 84-3357",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_MarcDonaj.jpg"
+ },
+ {
+  "name": "Tanja Döhrer",
+  "role": "Dozentin Leistungen",
+  "phone": "+49 6623 84-3122",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKK_Akademie_Döhrer.jpg"
+ },
+ {
+  "name": "Elias von der Ehe",
+  "role": "Mitarbeiter Empfang",
+  "phone": "+49 6623 84-3100",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": "BKK_Akademie_Elias_von_der_Ehe.jpg"
+ },
+ {
+  "name": "Maren von der Ehe",
+  "role": "Geschäftsführerin",
+  "phone": "+49 6623 84-3139",
+  "email": "geschaeftsfuehrung@bkk-akademie.de",
+  "departments": [
+   "Geschäftsführung"
+  ],
+  "photo": "BKK_Akademie_MarenvonderEhe.jpg"
+ },
+ {
+  "name": "Kai Ellerkamm",
+  "role": "Dozent Versicherungen",
+  "phone": "+49 6623 84-3153",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_KaiEllerkamm.jpg"
+ },
+ {
+  "name": "Empfang",
+  "role": "Zentrale / Empfang",
+  "phone": "+49 6623 84-0",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Volkmar Ernst",
+  "role": "Haustechnik",
+  "phone": "+49 6623 84-3410",
+  "email": "Haustechnik@bkk-akademie.de",
+  "departments": [
+   "Haustechnik"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Dr. Dominik Fiedler",
+  "role": "Dr. Dominik Fiedler Dozent Recht",
+  "phone": "+49 6623 84-3150",
+  "email": "FiedlerD@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Irene Foltys-Harth",
+  "role": "Produktleiterin KKFW und Fachkoordinatorin Leistungen",
+  "phone": "+49 6623 84-3151",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Bildung"
+  ],
+  "photo": "BKKAkademie_IreneFoltysHarth.jpg"
+ },
+ {
+  "name": "Pascal Gimbel",
+  "role": "Dozent Leistungen",
+  "phone": "+49 6623 84-3149",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKK_Akademie_PascalGimbel.jpg"
+ },
+ {
+  "name": "Peter Grenzebach",
+  "role": "Leiter Finanzen, Controlling, Einkauf, Warenwirtschaft",
+  "phone": "+49 6623 84-3123",
+  "email": "Buchhaltung@bkk-akademie.de",
+  "departments": [
+   "Finanzen, Controlling, Einkauf"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Gina Groth",
+  "role": "Weiterbildung, Inhouse und Fachberater",
+  "phone": "+49 6623 84-3190",
+  "email": "Seminarorganisation@bkk-akademie.de",
+  "departments": [
+   "Seminarorganisation"
+  ],
+  "photo": "BKKAkademie_GinaGroth.jpg"
+ },
+ {
+  "name": "Doreen Hansen",
+  "role": "Dozentin Leistungen",
+  "phone": "+49 6623 84-3157",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Tanja Harms",
+  "role": "Dozentin Leistungen",
+  "phone": "+49 6623 84-3158",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkadmie_TanjaHarms.jpg"
+ },
+ {
+  "name": "Stefan Hebestreit",
+  "role": "Dozent Versicherungen",
+  "phone": "+49 6623 84-3161",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_StefanHebestreit.jpg"
+ },
+ {
+  "name": "Tim Heidenreich",
+  "role": "Leiter Haustechnik",
+  "phone": "+49 6623 84-3431",
+  "email": "Haustechnik@bkk-akademie.de",
+  "departments": [
+   "Haustechnik"
+  ],
+  "photo": "BKK_Akademie_TimHeidenreich.jpg"
+ },
+ {
+  "name": "Sandra Hesse",
+  "role": "Dozentin Wirtschaft",
+  "phone": "+49 6623 84-3103",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Kerstin Huwald",
+  "role": "Leiterin Service",
+  "phone": "+49 6623 84-3141",
+  "email": "Bauernstube@bkk-akademie.de",
+  "departments": [
+   "Service"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Nadine Jasiulek",
+  "role": "Leiterin Seminarorganisation",
+  "phone": "+49 6623 84-3426",
+  "email": "Seminarorganisation@bkk-akademie.de",
+  "departments": [
+   "Seminarorganisation"
+  ],
+  "photo": "BKKAkademie_NadineJasiulek.jpg"
+ },
+ {
+  "name": "Marina Jäger",
+  "role": "Leiterin Empfang",
+  "phone": "+49 6623 84-3108",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": "BKKAkademie_MarinaJaeger.jpg"
+ },
+ {
+  "name": "Maria Kacmaz",
+  "role": "Zentrale Dienste – Personal",
+  "phone": "+49 6623 84-3310",
+  "email": "Personal@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – Personal"
+  ],
+  "photo": "BKK_Akademie_Kacmaz.jpg"
+ },
+ {
+  "name": "Tamara Karpa",
+  "role": "Mitarbeiterin Empfang",
+  "phone": "+49 6623 84-3100",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Laura Kerst",
+  "role": "Zentrale Dienste – Personal",
+  "phone": "+49 6623 84-3110",
+  "email": "Personal@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – Personal"
+  ],
+  "photo": "BKKAkademie_LauraKerst.jpg"
+ },
+ {
+  "name": "Sandra Klapdor",
+  "role": "Assistentin",
+  "phone": "+49 6623 84-3200",
+  "email": "Geschaeftsfuehrung@bkk-akademie.de",
+  "departments": [
+   "Geschäftsführung"
+  ],
+  "photo": "BKK_Akademie_Klapdor.jpg"
+ },
+ {
+  "name": "Tino Knierim-Prinz",
+  "role": "Leiter Gebäudemanagement",
+  "phone": "+49 6623 84-3422",
+  "email": "Haustechnik@bkk-akademie.de",
+  "departments": [
+   "Gebäudemanagement"
+  ],
+  "photo": "BKK_Akademie_TinoKnierimPrinz.jpg"
+ },
+ {
+  "name": "Harald Kroppmanns",
+  "role": "Leiter Bildung und Lernmanagement",
+  "phone": "+49 6623 84-3169",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Bildung",
+   "Lernmanagement"
+  ],
+  "photo": "BKK_Akademie_HaraldKroppmanns.jpg"
+ },
+ {
+  "name": "Jörg Krug",
+  "role": "Bauernstube/Veranstaltungen",
+  "phone": "+49 6623 84-3141",
+  "email": "Bauernstube@bkk-akademie.de",
+  "departments": [
+   "Service"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Marc König",
+  "role": "Nachtportier",
+  "phone": "+49 6623 84-3100",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Küchenteam",
+  "role": "",
+  "phone": "+49 6623 84-3142",
+  "email": "Koechin@bkk-akademie.de",
+  "departments": [
+   "Küche"
+  ],
+  "photo": "BKK_Akademie_Gruppenbild_Kueche_1_test.jpg"
+ },
+ {
+  "name": "Rebecca Laabs",
+  "role": "Medienredakteurin",
+  "phone": "+49 6623 84-3106",
+  "email": "Lernmanagement@bkk-akademie.de",
+  "departments": [
+   "Lernmanagement"
+  ],
+  "photo": "BKK_Akademie_RebeccaLaabs.jpg"
+ },
+ {
+  "name": "Ann-Cathrin Linke",
+  "role": "Weiterbildung, Inhouse und Fachberater",
+  "phone": "+49 6623 84-3117",
+  "email": "Seminarorganisation@bkk-akademie.de",
+  "departments": [
+   "Seminarorganisation"
+  ],
+  "photo": "BKK_Akademie_Linke.jpg"
+ },
+ {
+  "name": "Andreas Maidorn",
+  "role": "Leiter Zentrale Dienste – IT",
+  "phone": "+49 6623 84-3165",
+  "email": "EDV@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – IT",
+   "Zentrale Dienste – Output Management",
+   "Zentrale Dienste – Personal"
+  ],
+  "photo": "BKKAkademie_AndreasMaidorn.jpg"
+ },
+ {
+  "name": "Nicola Matten",
+  "role": "Termin- und Dozenteneinsatzplanung",
+  "phone": "+49 6623 84-3429",
+  "email": "Seminarorganisation@bkk-akademie.de",
+  "departments": [
+   "Seminarorganisation"
+  ],
+  "photo": "BKK_Akademie_Matten_Nicola.jpg"
+ },
+ {
+  "name": "Michelle Meise",
+  "role": "Leitung Hauswirtschaft",
+  "phone": "+49 6623 84-3384",
+  "email": "Hausdamen@bkk-akademie.de",
+  "departments": [
+   "Hausdamen"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Peter Müller",
+  "role": "Dozent Versicherungen",
+  "phone": "+49 6623 84-3159",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_PeterMueller.jpg"
+ },
+ {
+  "name": "Regina Neufeld",
+  "role": "Mitarbeiterin Empfang und Tagungsgeschäft",
+  "phone": "+49 6623 84-3303",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang",
+   "Finanzen, Controlling, Einkauf"
+  ],
+  "photo": "BKKAkademie_ReginaNeufeld.jpg"
+ },
+ {
+  "name": "Sabine Olsberg",
+  "role": "Dozentin Versicherungen",
+  "phone": "+49 6623 84-3158",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_SabineOlsberg.jpg"
+ },
+ {
+  "name": "Iris Ort",
+  "role": "Tagungsservice",
+  "phone": "+49 6623 84-3383",
+  "email": "Bauernstube@bkk-akademie.de",
+  "departments": [
+   "Service"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Andreas Penner",
+  "role": "Haustechnik",
+  "phone": "+49 6623 84-3321",
+  "email": "Haustechnik@bkk-akademie.de",
+  "departments": [
+   "Haustechnik"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Michael Pilgram",
+  "role": "Produktleiter FWMF und Weiterbildung, Fachkoordinator Wirtschaft und Recht",
+  "phone": "+49 6623 84-3115",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Bildung"
+  ],
+  "photo": "BKKAkadmie_MichaelPilgram.jpg"
+ },
+ {
+  "name": "Dorothee Rautenkranz",
+  "role": "Termin- und Dozenteneinsatzplanung",
+  "phone": "+49 6623 84-3346",
+  "email": "Seminarorganisation@bkk-akademie.de",
+  "departments": [
+   "Seminarorganisation"
+  ],
+  "photo": "BKK_Akademie_DorotheeRautenkranz_3.jpg"
+ },
+ {
+  "name": "Roland Sader",
+  "role": "Dozent Leistungen",
+  "phone": "+49 6623 84-3157",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Markus Sandrock",
+  "role": "Dozent Versicherungen",
+  "phone": "+49 6623 84-3155",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKK_Akademie_Sandrock_Markus.jpg"
+ },
+ {
+  "name": "Lara Schade",
+  "role": "Ausbildung",
+  "phone": "+49 6623 84-3102",
+  "email": "Seminarorganisation@bkk-akademie.de",
+  "departments": [
+   "Seminarorganisation"
+  ],
+  "photo": "BKKAkademie_LaraLinss.jpg"
+ },
+ {
+  "name": "Yannick Schade",
+  "role": "Zentrale Dienste – IT",
+  "phone": "+49 6623 84-3166",
+  "email": "Edv@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – IT"
+  ],
+  "photo": "BKK_Akademie_YannickSchade.jpg"
+ },
+ {
+  "name": "Alexander Schaum",
+  "role": "Zentrale Dienste – IT",
+  "phone": "+49 6623 84-3382",
+  "email": "Edv@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – IT"
+  ],
+  "photo": "BKK_Akademie_AlexanderSchaum.jpg"
+ },
+ {
+  "name": "Jürgen Schmidt",
+  "role": "Dozent Versicherungen",
+  "phone": "+49 6623 84-3152",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_JuergenSchmidt.jpg"
+ },
+ {
+  "name": "Henrik Schröder",
+  "role": "Dozent Versicherungen",
+  "phone": "+49 6623 84-3121",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKK_Akademie_Schroeder.jpg"
+ },
+ {
+  "name": "Simone Schuchardt",
+  "role": "Zentrale Dienste – Personal",
+  "phone": "+49 6623 84-3126",
+  "email": "Personal@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – Personal"
+  ],
+  "photo": "BKK_Akademie_SimoneSchuchardt.jpg"
+ },
+ {
+  "name": "Carsten Schuster",
+  "role": "Dozent Leistungen",
+  "phone": "+49 6623 84-3223",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKK_Akademie_CarstenSchuster.jpg"
+ },
+ {
+  "name": "Michaela Schügner",
+  "role": "Mitarbeiterin Empfang",
+  "phone": "+49 6623 84-3100",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Johannes Sinnigen",
+  "role": "Dozent Leistungen",
+  "phone": "+49 6623 84-3168",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKK_Akademie_JohannesSinnigen.jpg"
+ },
+ {
+  "name": "Björn Sip",
+  "role": "Dozent Leistungen",
+  "phone": "+49 6623 84-3160",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_BjoernSip.jpg"
+ },
+ {
+  "name": "Nicole Storch",
+  "role": "Assistentin Gebäudemanagement und Haustechnik",
+  "phone": "+49 6623 84-3131",
+  "email": "Haustechnik@bkk-akademie.de",
+  "departments": [
+   "Gebäudemanagement",
+   "Haustechnik"
+  ],
+  "photo": "BKK_Akademie_NicoleStorch.jpg"
+ },
+ {
+  "name": "Nina Tripp",
+  "role": "Leiterin Seminarorganisation",
+  "phone": "+49 6623 84-3360",
+  "email": "Seminarorganisation@bkk-akademie.de",
+  "departments": [
+   "Seminarorganisation"
+  ],
+  "photo": "BKK_Akademie_NinaTripp.jpg"
+ },
+ {
+  "name": "Karla Walley",
+  "role": "Bauernstube/Veranstaltungen",
+  "phone": "+49 6623 84-3141",
+  "email": "Bauernstube@bkk-akademie.de",
+  "departments": [
+   "Service"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Beate Weisert",
+  "role": "Zentrale Dienste – Output Management",
+  "phone": "+49 6623 84-3167",
+  "email": "Output-Management@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – Output Management"
+  ],
+  "photo": "BKK_Akademie_BeateIdziaszczyk.jpg"
+ },
+ {
+  "name": "Andrea Westermann",
+  "role": "Einkauf und Warenwirtschaft",
+  "phone": "+49 6623 84-3361",
+  "email": "Beschaffung@bkk-akademie.de",
+  "departments": [
+   "Finanzen, Controlling, Einkauf"
+  ],
+  "photo": "BKK_Akademie_AndreaWestermann_3.jpg"
+ },
+ {
+  "name": "Lydia Wettlaufer",
+  "role": "Zentrale Dienste – Output Management",
+  "phone": "+49 6623 84-3177",
+  "email": "Output-Management@bkk-akademie.de",
+  "departments": [
+   "Zentrale Dienste – Output Management"
+  ],
+  "photo": ""
+ },
+ {
+  "name": "Brigitte Wild",
+  "role": "Dozentin Wirtschaft",
+  "phone": "+49 6623 84-3351",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKKAkademie_BrigitteWild.jpg"
+ },
+ {
+  "name": "Claudia Wilken",
+  "role": "Dozentin Leistungen",
+  "phone": "+49 6623 84-3120",
+  "email": "Bildung@bkk-akademie.de",
+  "departments": [
+   "Dozentinnen und Dozenten"
+  ],
+  "photo": "BKK_Akademie_ClaudiaWilken.jpg"
+ },
+ {
+  "name": "Anna-Katharina Wille",
+  "role": "Medienredakteurin",
+  "phone": "+49 6623 84-3359",
+  "email": "Lernmanagement@bkk-akademie.de",
+  "departments": [
+   "Lernmanagement"
+  ],
+  "photo": "BKK_Akademie_Anna_KatharinaWille.jpg"
+ },
+ {
+  "name": "Carina Wolf",
+  "role": "Fortbildung, Klausuren, Lernerfolgskontrollen und Studienarbeiten",
+  "phone": "+49 6623 84-3104",
+  "email": "Seminarorganisation@bkk-akademie.de",
+  "departments": [
+   "Seminarorganisation"
+  ],
+  "photo": "BKKAkademie_CarinaWolf.jpg"
+ },
+ {
+  "name": "Andreas Yilmaz",
+  "role": "Mitarbeiter Empfang",
+  "phone": "+49 6623 84-3100",
+  "email": "Empfang@bkk-akademie.de",
+  "departments": [
+   "Empfang"
+  ],
+  "photo": ""
+ }
+]

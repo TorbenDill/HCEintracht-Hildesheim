@@ -1,0 +1,64 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import RichText from '../../components/RichText.astro';
+import { abc } from '../../data/gaeste-abc';
+const letterOf = (t: string) => t[0]!.toUpperCase().replace('Ö', 'O');
+const letters = [...new Set(abc.map((e) => letterOf(e.term)))];
+const slug = (s: string) => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+---
+<Base title="Gäste-ABC" description="Von Allergene bis Zimmerwünsche: Alle Informationen für Ihren Aufenthalt in der BKK Akademie – Öffnungszeiten, Anreise, WLAN, Parken, Notfall." crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Gäste-ABC' }]} section="haus">
+  <PageHead kicker="Für Ihren Aufenthalt" title="Gäste-ABC" lead={`${abc.length} Stichworte von „Allergene“ bis „Zimmerwünsche“ – durchsuchbar und auf dem Smartphone gut lesbar.`} />
+  <div class="wrap abc">
+    <div class="abc-tools">
+      <label for="abc-q" class="label">Stichwort suchen</label>
+      <input id="abc-q" type="search" class="input" placeholder="z. B. WLAN, Sauna, Check-out" autocomplete="off" />
+      <p class="meta" role="status" aria-live="polite" data-abc-status></p>
+      <nav aria-label="Alphabet"><ul role="list" class="letters plain">{letters.map((l) => <li><a href={`#buchstabe-${l}`}>{l}</a></li>)}</ul></nav>
+      <p class="meta">Notfall im Haus: <strong>Haustelefon 3222</strong> · Notruf <strong>112</strong></p>
+    </div>
+    <div class="entries">
+      {letters.map((l) => (
+        <section id={`buchstabe-${l}`} aria-labelledby={`h-${l}`} data-letter>
+          <h2 id={`h-${l}`} class="letter">{l}</h2>
+          {abc.filter((e) => letterOf(e.term) === l).map((e) => (
+            <div class="entry" id={slug(e.term)} data-entry={`${e.term} ${(e.tags ?? []).join(' ')} ${e.text.join(' ')}`.toLowerCase()}>
+              <h3>{e.term}</h3>
+              {e.text.map((t) => <RichText text={t} />)}
+            </div>
+          ))}
+        </section>
+      ))}
+      <p data-abc-empty hidden>Kein Eintrag gefunden. Der Empfang hilft Ihnen gerne: Haustelefon 3100 oder <a href="tel:+496623840">+49 6623 84-0</a>.</p>
+    </div>
+  </div>
+</Base>
+<style>
+  .abc { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 3rem; padding-bottom: 5rem; align-items: start; }
+  .abc-tools { position: sticky; top: 1rem; display: grid; gap: .6rem; }
+  .letters { display: flex; flex-wrap: wrap; gap: .3rem; list-style: none; padding: 0; margin: .5rem 0; }
+  .letters a { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 1.5px solid var(--ink-20); font-weight: 600; text-decoration: none; }
+  .letters a:hover { background: var(--bkk-gelb); border-color: var(--bkk-gelb); }
+  .letter { font-size: var(--fs-4); line-height: 1; border-bottom: 2px solid #000; padding-bottom: .3rem; margin-bottom: .5rem; }
+  section + section { margin-top: 3rem; }
+  .entry { padding: 1rem 0; border-bottom: 1px solid var(--ink-20); max-width: var(--measure); display: grid; gap: .45rem; scroll-margin-top: 1rem; }
+  .entry h3 { font-size: var(--fs-1); }
+  .entry:target { background: var(--gelb-hell); padding-inline: .75rem; }
+  [hidden] { display: none !important; }
+  @media (max-width: 56rem) { .abc { grid-template-columns: 1fr; gap: 1.5rem; } .abc-tools { position: static; } }
+</style>
+<script>
+  const q = document.getElementById('abc-q') as HTMLInputElement;
+  const status = document.querySelector<HTMLElement>('[data-abc-status]')!;
+  q.addEventListener('input', () => {
+    const v = q.value.trim().toLowerCase();
+    let n = 0;
+    document.querySelectorAll<HTMLElement>('[data-letter]').forEach((s) => {
+      let any = false;
+      s.querySelectorAll<HTMLElement>('[data-entry]').forEach((e) => { const ok = !v || e.dataset['entry']!.includes(v); e.hidden = !ok; if (ok) { any = true; n++; } });
+      s.hidden = !any;
+    });
+    status.textContent = v ? `${n} ${n === 1 ? 'Eintrag' : 'Einträge'}` : '';
+    document.querySelector<HTMLElement>('[data-abc-empty]')!.hidden = n > 0;
+  });
+</script>

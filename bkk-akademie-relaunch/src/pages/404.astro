@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Seite nicht gefunden" description="Die angeforderte Seite wurde nicht gefunden." noindex>
+  <div class="wrap nf">
+    <p class="kicker">Fehler 404</p>
+    <h1>Diese Seite gibt es nicht (mehr).</h1>
+    <p class="lead">Vielleicht wurde sie mit dem Relaunch verschoben. Hier geht es weiter:</p>
+    <form action="/suche" method="get" role="search" class="nf-form"><label for="nf-q" class="visually-hidden">Suchbegriff</label><input id="nf-q" name="q" class="input" placeholder="Wonach suchen Sie?" /><button class="btn btn-dark">Suchen</button></form>
+    <ul class="cluster plain"><li><a href="/bildung/seminarfinder">Seminarfinder</a></li><li><a href="/bildungszentrum/tagungen">Tagungen</a></li><li><a href="/gaeste">Gäste-Service</a></li><li><a href="/kontakt">Kontakt</a></li><li><a href="/">Startseite</a></li></ul>
+  </div>
+</Base>
+<style>.nf { padding-block: 4rem 6rem; display: grid; gap: 1.25rem; max-width: 44rem; } .nf-form { display: flex; gap: .5rem; } .nf ul { --gap: .5rem 1.5rem; list-style: none; padding: 0; }</style>

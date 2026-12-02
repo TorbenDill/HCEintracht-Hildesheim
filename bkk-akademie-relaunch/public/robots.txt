@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Testumgebung – nicht indexieren. Produktive robots.txt: siehe docs/seo-konfiguration.md

@@ -1,0 +1,123 @@
+# Decap CMS – Redaktions-Demo der Testumgebung
+# backend "test-repo": Inhalte liegen nur im Browser (keine Schreibzugriffe auf Git oder Server).
+# Produktiv: backend "github" (bzw. "git-gateway") + publish_mode: editorial_workflow.
+backend:
+  name: test-repo
+publish_mode: editorial_workflow
+locale: de
+media_folder: public/uploads
+public_folder: /uploads
+site_url: /
+display_url: /
+logo_url: /_gate/logo.webp
+
+collections:
+  - name: aktuelles
+    label: Aktuelles
+    label_singular: Meldung
+    description: Neuigkeiten, Seminarhinweise und organisatorische Hinweise. Rolle Redaktion.
+    folder: src/content/aktuelles
+    create: true
+    slug: "{{slug}}"
+    preview_path: "aktuelles/detail/{{slug}}"
+    fields:
+      - { label: Titel, name: title, widget: string }
+      - { label: Datum, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false }
+      - { label: Kategorie, name: category, widget: select, options: [Neuigkeit, Weiterbildungsprogramm, Seminarhinweis, Veranstaltung, Organisatorisches, Speiseplan] }
+      - { label: Anreißer, name: teaser, widget: text, hint: "1–2 Sätze, erscheint in Listen und als Meta-Beschreibung" }
+      - { label: PDF (optional), name: pdf, widget: string, required: false }
+      - { label: Externer Link (optional), name: externalUrl, widget: string, required: false }
+      - { label: Text, name: body, widget: markdown }
+
+  - name: speiseplan
+    label: Speiseplan
+    label_singular: Wochenplan
+    description: Ein Plan je Kalenderwoche. Rolle Gastronomie.
+    folder: src/content/speiseplan
+    extension: json
+    format: json
+    create: true
+    slug: "{{year}}-kw{{fields.week}}"
+    fields:
+      - { label: Kalenderwoche, name: week, widget: number, value_type: int }
+      - { label: Von, name: from, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { label: Bis, name: to, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { label: Aufgestellt von, name: author, widget: string }
+      - label: Tage
+        name: days
+        widget: list
+        fields:
+          - { label: Wochentag, name: day, widget: select, options: [Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag] }
+          - { label: "Mittag Fleisch/Fisch", name: lunchMeat, widget: list, fields: [{ label: Gericht, name: name, widget: string }, { label: Beilagen, name: detail, widget: string, required: false }] }
+          - { label: "Mittag vegetarisch", name: lunchVeg, widget: list, fields: [{ label: Gericht, name: name, widget: string }, { label: Beilagen, name: detail, widget: string, required: false }] }
+          - { label: Abendessen, name: dinner, widget: list, fields: [{ label: Gericht, name: name, widget: string }, { label: Beilagen, name: detail, widget: string, required: false }] }
+          - { label: Dessert, name: dessert, widget: string, required: false }
+      - { label: Hinweise der Küche, name: note, widget: text }
+
+  - name: daten
+    label: Stammdaten
+    description: Team, Tagungsräume, FAQ und Stellenangebote.
+    files:
+      - name: team
+        label: Team und Ansprechpersonen (Rolle Personalabteilung)
+        file: src/data/team.json
+        format: json
+        fields:
+          - label: Personen
+            name: items
+            widget: list
+            summary: "{{fields.name}} – {{fields.role}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Funktion, name: role, widget: string }
+              - { label: Telefon, name: phone, widget: string }
+              - { label: E-Mail, name: email, widget: string }
+              - { label: Bereiche, name: departments, widget: list }
+              - { label: Foto (Dateiname), name: photo, widget: string, required: false }
+      - name: rooms
+        label: Tagungsräume (Rolle Veranstaltungsmanagement)
+        file: src/data/rooms.json
+        format: json
+        fields:
+          - { label: Quelle, name: _source, widget: text }
+          - { label: Standardausstattung, name: standardEquipment, widget: list }
+          - { label: Zusatzausstattung, name: optionalEquipment, widget: list }
+          - label: Räume
+            name: rooms
+            widget: list
+            summary: "{{fields.id}} {{fields.name}} – {{fields.area}} m²"
+            fields:
+              - { label: Raumnummer, name: id, widget: string }
+              - { label: Name, name: name, widget: string }
+              - { label: Fläche (m²), name: area, widget: number }
+              - { label: Parlament, name: parlament, widget: number }
+              - { label: U-Form, name: uform, widget: number }
+              - { label: U-Form innen, name: uinnen, widget: number }
+              - { label: Stuhlreihen, name: reihen, widget: number, required: false }
+      - name: faq
+        label: Häufige Fragen (Rolle Redaktion)
+        file: src/data/faq.json
+        format: json
+        fields:
+          - label: Fragen
+            name: items
+            widget: list
+            summary: "{{fields.cat}}: {{fields.q}}"
+            fields:
+              - { label: Kategorie, name: cat, widget: string }
+              - { label: Frage, name: q, widget: string }
+              - { label: Antwort, name: a, widget: text }
+      - name: jobs
+        label: Stellenangebote (Rolle Personalabteilung)
+        file: src/data/jobs.json
+        format: json
+        fields:
+          - label: Stellen
+            name: items
+            widget: list
+            fields:
+              - { label: Titel, name: title, widget: string }
+              - { label: Art, name: type, widget: select, options: [FULL_TIME, PART_TIME, TEMPORARY, INTERN] }
+              - { label: Veröffentlicht ab, name: start, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+              - { label: Gültig bis, name: validThrough, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+              - { label: Beschreibung, name: text, widget: markdown }

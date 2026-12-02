@@ -1,0 +1,10 @@
+---
+import Content from '../../layouts/Content.astro';
+import html from '../../legacy/hinweisgeber.html?raw';
+import { external } from '../../data/site';
+---
+<Content title="Hinweisgebersystem und Korruptionsbekämpfung" description="Verstöße vertraulich und auf Wunsch anonym melden – Hinweisgebersystem der BKK Akademie nach EU-Richtlinie 2019/1937." crumbs={[{ label: 'Akademie', href: '/akademie' }, { label: 'Hinweisgeber' }]} section="akademie" kicker="Compliance" lead="Hinweise auf Fehlverhalten können Sie vertraulich und auf Wunsch anonym abgeben.">
+  <p><a class="btn" href={external.hinweisgeber} rel="noopener">Zum Hinweisgebersystem ↗</a></p>
+  <Fragment set:html={html} />
+  <Fragment slot="aside"><div class="aside-box"><p class="h4">Compliance- und Datenschutzbeauftragter</p><p>Roland Sader<br /><a href="tel:+496623843157">+49 6623 84-3157</a><br /><a href="mailto:Datenschutzbeauftragter@bkk-akademie.de">Datenschutzbeauftragter@bkk-akademie.de</a></p></div></Fragment>
+</Content>

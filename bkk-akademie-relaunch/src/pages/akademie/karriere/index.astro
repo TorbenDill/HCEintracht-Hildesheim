@@ -1,0 +1,19 @@
+---
+import Content from '../../../layouts/Content.astro';
+import Person from '../../../components/Person.astro';
+import jobs from '../../../data/jobs.json';
+import { external } from '../../../data/site';
+---
+<Content title="Karriere bei der BKK Akademie" description="Arbeiten bei der BKK Akademie in Lehre, Verwaltung und Service – Stellenangebote, Ausbildung bei Betriebskrankenkassen und Jobs im BKK-System." crumbs={[{ label: 'Akademie', href: '/akademie' }, { label: 'Karriere' }]} section="akademie" kicker="Karriere" lead="Bei der BKK Akademie arbeiten mehr als 90 Menschen in Lehre, Verwaltung und Service." image="foyer.jpg" imageAlt="Helles Foyer der BKK Akademie">
+  <h2>Stellenangebote der BKK Akademie</h2>
+  {jobs.length ? <p><a href="/akademie/karriere/stellenangebote">{jobs.length} offene Stellen ansehen</a></p> : <p>Derzeit haben wir keine offenen Stellen. Initiativbewerbungen sind willkommen – bitte richten Sie diese an das Team Zentrale Dienste – Personal. <a href="/akademie/karriere/stellenangebote">Zur Seite Stellenangebote</a></p>}
+  <h2>Ausbildung zur/zum Sozialversicherungsfachangestellten</h2>
+  <p>Ausbildungsplätze für diesen Beruf werden direkt von den Betriebskrankenkassen angeboten; die überbetriebliche Ausbildung findet bei uns in Rotenburg an der Fulda statt. <a href="/bildung/ausbildung">Mehr zur Ausbildung</a> · <a href="/akademie/karriere/ausbildung-bei-betriebskrankenkassen">Aktuelle Ausbildungsplätze bei BKK</a></p>
+  <h2>Stellenangebote aus dem BKK-System</h2>
+  <p>Im Stellenportal des BKK Dachverbandes finden Berufserfahrene, Hochschulabsolventinnen und -absolventen, Studierende und Auszubildende Angebote von Betriebskrankenkassen und Landesverbänden.</p>
+  <p><a class="btn btn-ghost" href={external.bkkStellenportal} rel="noopener" data-track="job_application_redirect">Zum Stellenportal des BKK Dachverbandes ↗</a></p>
+  <h2>Nebenberuflich als Dozentin oder Dozent</h2>
+  <p>Sie arbeiten bei einer BKK und möchten Ihr Praxiswissen weitergeben? Nebenberufliche Dozierende bringen Praxisnähe in unsere Seminare und profitieren von Qualifizierungsmöglichkeiten. <a href="/downloads/FB_NB_Dozenten_20241129.pdf">Faltblatt „Nebenberufliches Engagement“ (PDF)</a></p>
+  <p><a href="/akademie/datenschutzinformationen-fuer-bewerber">Datenschutzinformationen für Bewerbende</a></p>
+  <Fragment slot="aside"><div class="aside-box"><Person name="Laura Kerst" heading="Zentrale Dienste – Personal" compact /><Person name="Simone Schuchardt" compact /></div></Fragment>
+</Content>

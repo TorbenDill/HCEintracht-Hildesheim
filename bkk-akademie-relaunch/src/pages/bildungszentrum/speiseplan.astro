@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import { getCollection } from 'astro:content';
+const plans = (await getCollection('speiseplan')).sort((a, b) => +b.data.from - +a.data.from);
+const plan = plans[0]!;
+const d = (x: Date) => x.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' });
+const dayDate = (i: number) => new Date(+plan.data.from + i * 86400000);
+---
+<Base title={`Speiseplan KW ${plan.data.week}`} description={`Speiseplan der BKK Akademie vom ${d(plan.data.from)} bis ${d(plan.data.to)}: Mittagessen mit Fleisch/Fisch und vegetarisch, Abendessen und Dessert.`} crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Gastronomie', href: '/bildungszentrum/gastronomie' }, { label: 'Speiseplan' }]} section="haus" updated={plan.data.from.toISOString().slice(0, 10)}>
+  <PageHead kicker={`Kalenderwoche ${plan.data.week}`} title="Speiseplan" lead={`${d(plan.data.from)} bis ${d(plan.data.to)} – frisch und täglich wechselnd zubereitet.`} />
+  <div class="wrap menu">
+    <nav aria-label="Wochentage" class="days-nav"><ul role="list" class="plain">{plan.data.days.map((x, i) => <li><a href={`#tag-${i}`} data-daylink={x.day}>{x.day.slice(0, 2)}<span class="visually-hidden">{x.day.slice(2)}</span> <span class="meta">{dayDate(i).getDate()}.</span></a></li>)}</ul></nav>
+    <div class="days" data-from={plan.data.from.toISOString().slice(0, 10)} data-to={plan.data.to.toISOString().slice(0, 10)}>
+      {plan.data.days.map((x, i) => (
+        <section id={`tag-${i}`} class="day" data-day={x.day} aria-labelledby={`dh-${i}`}>
+          <h2 id={`dh-${i}`} class="h3">{x.day}, {dayDate(i).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}</h2>
+          <dl>
+            <div><dt>Mittagessen · Fleisch/Fisch</dt><dd>{x.lunchMeat.map((m) => <p><strong>{m.name}</strong>{m.detail && <><br />{m.detail}</>}</p>)}</dd></div>
+            <div><dt>Mittagessen · vegetarisch</dt><dd>{x.lunchVeg.map((m) => <p><strong>{m.name}</strong>{m.detail && <><br />{m.detail}</>}</p>)}</dd></div>
+            <div><dt>Abendessen</dt><dd>{x.dinner.map((m) => <p><strong>{m.name}</strong>{m.detail && <><br />{m.detail}</>}</p>)}</dd></div>
+            {x.dessert && <div><dt>Dessert</dt><dd><p>{x.dessert}</p></dd></div>}
+          </dl>
+        </section>
+      ))}
+      <aside class="note">
+        <p class="h4">Hinweise der Küche</p>
+        <p>{plan.data.note}</p>
+        <p class="meta">Aufgestellt: {plan.data.author}. Die Kennzeichnung von Zusatzstoffen und Allergenen finden Sie im Restaurant. Salatbar und vegane, laktose- und glutenfreie Speisen an der „Frei & Ohne“-Theke täglich.</p>
+        <p><a href="/downloads/Speiseplan49KW.pdf">Speiseplan als PDF</a> · <a href="/bildungszentrum/gastronomie/restaurant">Öffnungszeiten Restaurant</a></p>
+      </aside>
+    </div>
+  </div>
+</Base>
+<style>
+  .menu { padding-bottom: 5rem; display: grid; gap: 1.5rem; max-width: 60rem; }
+  .days-nav { position: sticky; top: 0; z-index: 5; background: #fff; padding: .5rem 0; border-bottom: 1px solid var(--ink-20); }
+  .days-nav ul { display: flex; gap: .35rem; list-style: none; padding: 0; margin: 0; overflow-x: auto; }
+  .days-nav a { display: inline-flex; gap: .25rem; align-items: baseline; padding: .55rem .8rem; border: 1.5px solid var(--ink-20); text-decoration: none; font-weight: 600; min-height: 2.75rem; }
+  .days-nav a.is-today { background: var(--bkk-gelb); border-color: var(--bkk-gelb); }
+  .day { padding: 1.5rem 0; border-bottom: 1px solid var(--ink-20); scroll-margin-top: 4.5rem; }
+  .day.is-today { border-left: 6px solid var(--bkk-gelb); padding-left: 1rem; background: linear-gradient(90deg, var(--gelb-hell), transparent 60%); }
+  .day.is-today h2::after { content: ' – heute'; font-weight: 400; color: var(--ink-60); }
+  .day dl { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem 2rem; margin-top: 1rem; }
+  .day dt { font-size: var(--fs--1); color: var(--ink-60); font-weight: 600; margin-bottom: .2rem; }
+  .day dd { margin: 0; }
+  .day dd p + p { margin-top: .5rem; }
+  .note { margin-top: 2rem; padding: 1.25rem; background: var(--papier-2); border-top: 4px solid var(--bkk-gelb); display: grid; gap: .6rem; }
+  @media (max-width: 40rem) { .day dl { grid-template-columns: 1fr; } }
+</style>
+<script>
+  const box = document.querySelector<HTMLElement>('.days')!;
+  const iso = new Date().toISOString().slice(0, 10);
+  if (iso >= box.dataset['from']! && iso <= box.dataset['to']!) {
+    const t = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'][new Date().getDay()];
+    document.querySelector(`.day[data-day="${t}"]`)?.classList.add('is-today');
+    document.querySelector(`[data-daylink="${t}"]`)?.classList.add('is-today');
+  }
+</script>

@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+---
+<Base title="Suche" description="Die gesamte Website der BKK Akademie durchsuchen: Seminare, Tagungsräume, Ansprechpersonen, FAQ und Downloads." crumbs={[{ label: 'Suche' }]} noindex>
+  <PageHead title="Suche" lead="Seminare, Räume, Ansprechpersonen, Antworten und Downloads – alles an einem Ort." />
+  <div class="wrap-narrow search-page">
+    <form action="/suche" method="get" role="search" class="sp-form">
+      <label for="sp-q" class="visually-hidden">Suchbegriff</label>
+      <input id="sp-q" name="q" type="search" class="input" autocomplete="off" placeholder="z. B. Krankengeld, Sauna, Raum für 40 Personen" aria-describedby="sp-status" />
+      <button class="btn btn-dark" type="submit">Suchen</button>
+    </form>
+    <p id="sp-status" class="meta" role="status" aria-live="polite"></p>
+    <noscript><p>Die Suche benötigt JavaScript. Alternativ: <a href="/bildung/seminarfinder">Seminarfinder</a>, <a href="/service/hilfefaq">FAQ</a>, <a href="/sitemap.xml">Sitemap</a>.</p></noscript>
+    <ol id="sp-results" class="plain sp-results" role="list"></ol>
+  </div>
+</Base>
+<style>
+  .search-page { padding-bottom: 5rem; }
+  .sp-form { display: flex; gap: .5rem; }
+  .sp-form .input { font-size: var(--fs-1); min-height: 3.5rem; border: 2px solid #000; }
+  .sp-results { list-style: none; padding: 0; }
+  .sp-results :global(.result-group) { margin-top: 2rem; border-bottom: 2px solid #000; padding-bottom: .3rem; }
+</style>
+<script>
+  import { initSearchUI } from '../scripts/search-ui';
+  const input = document.getElementById('sp-q') as HTMLInputElement;
+  const ui = initSearchUI(input, document.getElementById('sp-results')!, document.getElementById('sp-status')!, 60, true);
+  const q = new URLSearchParams(location.search).get('q');
+  document.querySelector('.sp-form')!.addEventListener('submit', (e) => { e.preventDefault(); history.replaceState(null, '', `?q=${encodeURIComponent(input.value)}`); void ui.run(); });
+  if (q) { input.value = q; void ui.run(); }
+  input.focus();
+</script>

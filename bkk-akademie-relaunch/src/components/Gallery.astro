@@ -1,0 +1,57 @@
+---
+/** Bildergalerie mit zugänglicher Großansicht (<dialog>, Tastatur: ←/→/Esc). */
+import { Picture, getImage } from 'astro:assets';
+import { photo } from '../lib/images';
+interface Props { items: { name: string; alt: string }[]; label: string }
+const { items, label } = Astro.props;
+const large = await Promise.all(items.map((i) => getImage({ src: photo(i.name), width: 1600, format: 'webp', quality: 78 })));
+---
+<div class="gallery" data-gallery role="group" aria-label={label}>
+  {items.map((i, n) => (
+    <a href={large[n]!.src} class="g-item" data-index={n} data-alt={i.alt}>
+      <Picture src={photo(i.name)} alt={i.alt} widths={[360, 640]} sizes="(min-width: 64rem) 25vw, 50vw" formats={['avif', 'webp']} fallbackFormat="jpg" loading="lazy" quality={70} />
+      <span class="visually-hidden"> – Großansicht öffnen</span>
+    </a>
+  ))}
+  <dialog class="lightbox" aria-label={`${label} – Großansicht`}>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <div class="lb-nav">
+      <button type="button" class="btn btn-ghost btn-small" data-lb="prev">← Vorheriges</button>
+      <span class="meta" data-lb-count></span>
+      <button type="button" class="btn btn-ghost btn-small" data-lb="next">Nächstes →</button>
+      <button type="button" class="btn btn-dark btn-small" data-lb="close">Schließen</button>
+    </div>
+  </dialog>
+</div>
+<style>
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: .6rem; }
+  .g-item { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--papier-2); }
+  .g-item :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+  .g-item:hover :global(img) { transform: scale(1.03); }
+  .g-item:first-child { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+  .lightbox { width: min(72rem, calc(100vw - 2rem)); border: 0; padding: 1rem; background: #fff; }
+  .lightbox::backdrop { background: rgba(0,0,0,.82); }
+  .lightbox img { width: 100%; max-height: 74vh; object-fit: contain; background: #111; }
+  .lb-nav { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; margin-top: .75rem; }
+  @media (max-width: 40rem) { .g-item:first-child { grid-column: auto; grid-row: auto; aspect-ratio: 3/2; } }
+</style>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((g) => {
+    const links = [...g.querySelectorAll<HTMLAnchorElement>('.g-item')];
+    const dlg = g.querySelector('dialog')!;
+    const img = dlg.querySelector('img')!;
+    const cap = dlg.querySelector('figcaption')!;
+    const cnt = dlg.querySelector<HTMLElement>('[data-lb-count]')!;
+    let i = 0;
+    const show = (n: number) => { i = (n + links.length) % links.length; img.src = links[i]!.href; img.alt = links[i]!.dataset['alt'] ?? ''; cap.textContent = links[i]!.dataset['alt'] ?? ''; cnt.textContent = `Bild ${i + 1} von ${links.length}`; };
+    links.forEach((a, n) => a.addEventListener('click', (e) => { e.preventDefault(); show(n); dlg.showModal(); }));
+    dlg.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-lb]');
+      if (b?.dataset['lb'] === 'prev') show(i - 1);
+      if (b?.dataset['lb'] === 'next') show(i + 1);
+      if (b?.dataset['lb'] === 'close' || e.target === dlg) dlg.close();
+    });
+    dlg.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1); });
+    dlg.addEventListener('close', () => links[i]?.focus());
+  });
+</script>

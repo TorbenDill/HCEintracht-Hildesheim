@@ -1,0 +1,31 @@
+---
+import Content from '../../../../layouts/Content.astro';
+import { Image } from 'astro:assets';
+import { plan } from '../../../../lib/images';
+const seatings = [
+  { f: 'bestuhlung-1001-1004-parlamentarisch.jpg', t: 'Räume 1001–1004: Parlamentarische Bestuhlung' },
+  { f: 'bestuhlung-2029-a-b-parlamentarisch.jpg', t: 'Räume 2029 a/b (Berlin 1 und 2): Parlamentarische Bestuhlung' },
+  { f: 'bestuhlung-3001-3003-parlamentarisch.jpg', t: 'Räume 3001–3003 (Rotenburg): Parlamentarische Bestuhlung' },
+  { f: 'bestuhlung-3001-3002-uform.jpg', t: 'Räume 3001–3002 (Rotenburg): U-Form' },
+];
+const plans = [
+  { f: 'Grundriss_1001_1002.png', t: 'Grundriss Räume 1001 München und 1002 Stuttgart' },
+  { f: 'Grundriss_1003_1004.png', t: 'Grundriss Räume 1003 Mainz und 1004 Hannover' },
+  { f: 'Grundriss_2A01.png', t: 'Grundriss Raum 2A01 Magdeburg' },
+  { f: 'Grundriss_2A03_2A05.png', t: 'Grundriss Räume 2A03 Bremen und 2A05 Hamburg' },
+  { f: 'Grundriss_3004_3008.png', t: 'Grundriss Räume 3004 bis 3008 (Weimar, Essen, Potsdam, Schwerin, Leipzig)' },
+];
+---
+<Content title="Bestuhlung und Grundrisse" description="Bestuhlungsbeispiele und Grundrisse der Tagungsräume der BKK Akademie – Parlament, U-Form und Reihenbestuhlung." crumbs={[{ label: 'Tagungen', href: '/bildungszentrum/tagungen' }, { label: 'Tagungsräume', href: '/bildungszentrum/tagungen/tagungsraeume' }, { label: 'Bestuhlung & Grundrisse' }]} section="tagungen" kicker="Planungshilfen" lead="Bestuhlungsbeispiele und Grundrisse für Ihre Veranstaltungsplanung. Die Kapazitäten aller Räume finden Sie als Tabelle im Raumfinder." wide>
+  <p class="prose"><a class="arrow-link" href="/bildungszentrum/tagungen/tagungsraeume">Kapazitäten im Raumfinder vergleichen <span class="arrow" aria-hidden="true">→</span></a></p>
+  <h2 class="h2 sh">Bestuhlungsformen</h2>
+  <div class="grid">{seatings.map((s) => <figure><Image src={plan(s.f)} alt={s.t} widths={[500, 900]} sizes="(min-width: 64rem) 45vw, 100vw" /><figcaption>{s.t}</figcaption></figure>)}</div>
+  <h2 class="h2 sh">Grundrisse</h2>
+  <div class="grid">{plans.map((s) => <figure><Image src={plan(s.f)} alt={s.t} widths={[400, 800]} sizes="(min-width: 64rem) 45vw, 100vw" class="gp" /><figcaption>{s.t}</figcaption></figure>)}</div>
+</Content>
+<style>
+  .sh { margin: 3rem 0 1.5rem; border-bottom: 2px solid #000; padding-bottom: .5rem; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; align-items: start; }
+  .gp { max-height: 34rem; width: auto; border: 1px solid var(--linie); }
+  @media (max-width: 48rem) { .grid { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,71 @@
+---
+import { org, portals } from '../data/site';
+import { mainNav } from '../data/navigation';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer on-dark">
+  <div class="wrap footer-grid">
+    <div class="f-org">
+      <p class="f-name">BKK Akademie GmbH</p>
+      <address>
+        {org.street}<br />{org.zip} {org.city}
+      </address>
+      <p><a href={`tel:${org.phoneHref}`} data-track="phone_click">{org.phone}</a><br />
+        <a href={`mailto:${org.email}`} data-track="email_click">{org.email}</a></p>
+      <p class="cluster"><a class="btn btn-small" href="/kontakt">Kontakt aufnehmen</a><a class="btn btn-small btn-ghost f-ghost" href="/anreise">Anreise</a></p>
+    </div>
+    {mainNav.map((s) => (
+      <nav class="f-col" aria-label={`Fußnavigation ${s.label}`}>
+        <p class="f-head"><a class="plain" href={s.href}>{s.label}</a></p>
+        <ul role="list">
+          {s.feature && <li><a href={s.feature.href}>{s.feature.label}</a></li>}
+          {s.items.slice(0, 6).filter((i) => i.href !== s.href).map((i) => <li><a href={i.href}>{i.label}</a></li>)}
+        </ul>
+      </nav>
+    ))}
+  </div>
+  <div class="wrap f-portals">
+    <p class="f-head">Portale</p>
+    <ul role="list" class="cluster">
+      {portals.map((p) => <li><a href={p.url} rel="noopener" data-track="portal_click" data-portal={p.id}>{p.name}<span class="visually-hidden"> (externe Anwendung)</span> ↗</a></li>)}
+    </ul>
+  </div>
+  <div class="f-legal">
+    <div class="wrap f-legal-inner">
+      <p>© {year} BKK Akademie GmbH</p>
+      <ul role="list" class="cluster">
+        <li><a href="/impressum">Impressum</a></li>
+        <li><a href="/datenschutz">Datenschutz</a></li>
+        <li><a href="/agb">AGB</a></li>
+        <li><a href="/barrierefreiheit">Barrierefreiheit</a></li>
+        <li><a href="/urheberrecht/copyright">Urheberrecht</a></li>
+        <li><a href="/cookies">Cookie-Informationen</a></li>
+        <li><button type="button" class="linklike" data-consent-open>Datenschutz-Einstellungen</button></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: #161616; color: #e9e9e9; border-top: 6px solid var(--bkk-gelb); margin-top: 0; }
+  .site-footer a { color: #fff; text-decoration-color: #777; }
+  .site-footer a:hover { text-decoration-color: var(--bkk-gelb); }
+  .footer-grid { display: grid; grid-template-columns: 1.4fr repeat(5, 1fr); gap: 2.5rem 2rem; padding-block: 3.5rem 2.5rem; }
+  .f-name { font-size: var(--fs-1); color: #fff; margin-bottom: .5rem; }
+  .f-org address { font-style: normal; margin-bottom: .75rem; }
+  .f-org p + p { margin-top: 1rem; }
+  .f-ghost { --fg: #fff; --bd: #fff; }
+  .f-ghost:hover { --bg: #2a2a2a; --bd: #fff; }
+  .f-head { font-weight: 600; color: #fff; margin-bottom: .75rem; }
+  .f-col ul, .f-portals ul, .f-legal ul { list-style: none; padding: 0; margin: 0; }
+  .f-col li { padding: .2rem 0; font-size: var(--fs--1); }
+  .f-portals { border-top: 1px solid #333; padding-block: 1.5rem; display: flex; gap: 1.5rem; align-items: baseline; flex-wrap: wrap; }
+  .f-portals .f-head { margin: 0; }
+  .f-portals ul { --gap: .5rem 1.75rem; }
+  .f-legal { border-top: 1px solid #333; font-size: var(--fs--1); }
+  .f-legal-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+  .f-legal ul { --gap: .35rem 1.25rem; }
+  .linklike { background: none; border: 0; padding: 0; color: #fff; text-decoration: underline; text-decoration-color: #777; text-underline-offset: .2em; cursor: pointer; font-size: inherit; }
+  @media (max-width: 70rem) { .footer-grid { grid-template-columns: repeat(3, 1fr); } .f-org { grid-column: 1 / -1; } }
+  @media (max-width: 40rem) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+</style>

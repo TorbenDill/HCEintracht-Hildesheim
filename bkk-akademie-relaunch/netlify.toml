@@ -1,0 +1,114 @@
+# BKK Akademie – Relaunch (Kunden-Testumgebung)
+# Geheimnisse (SITE_PASSWORD, SESSION_SECRET) werden ausschließlich in den
+# Netlify-Umgebungsvariablen gepflegt – niemals in dieser Datei.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+  edge_functions = "netlify/edge-functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+  PUBLIC_SITE_ENV = "test"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# --------------------------------------------------------------------------
+# Sicherheits-Header (gelten für alle statischen Antworten)
+# --------------------------------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-OuZY6WzJOIh2C89ThsUSxQtxIJomDP4jHuL8NXL3o5c='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://player.vimeo.com https://livid.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+    Cross-Origin-Opener-Policy = "same-origin"
+    X-Robots-Tag = "noindex, nofollow, noarchive"
+
+# Redaktions-Demo (Decap CMS) benötigt Skripte von unpkg und eval
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+    X-Frame-Options = "SAMEORIGIN"
+
+[[headers]]
+  for = "/_assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/search-index.json"
+  [headers.values]
+    Cache-Control = "public, max-age=300"
+
+# --------------------------------------------------------------------------
+# Weiterleitungen alter TYPO3-URLs (301, ohne Ketten) – siehe docs/url-migration.md
+# Die meisten Bestands-URLs bleiben unverändert erhalten.
+# --------------------------------------------------------------------------
+[[redirects]]
+  from = "/bildung/webinare/voraussetzungen"
+  to = "/bildung/online-seminare#technik"
+  status = 301
+[[redirects]]
+  from = "/akademie/ueber-uns/team/*"
+  to = "/akademie/ueber-uns/team"
+  status = 301
+[[redirects]]
+  from = "/BKK_Panoramen/*"
+  to = "/bildungszentrum"
+  status = 301
+[[redirects]]
+  from = "/bildung/seminarfinder/"
+  to = "/bildung/seminarfinder"
+  status = 301
+[[redirects]]
+  from = "/kontakt/"
+  to = "/kontakt"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/downloads/*"
+  to = "/downloads/:splat"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/hausordnung/*"
+  to = "/downloads/:splat"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/agb/*"
+  to = "/downloads/:splat"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/praevention/*"
+  to = "/downloads/:splat"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/stellenangebote/*"
+  to = "/downloads/:splat"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/portale/*"
+  to = "/downloads/:splat"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/bildung/WB_Hessen_Zertifikat_BKK_Akademie_GmbH_20240618.pdf"
+  to = "/downloads/WB_Hessen_Zertifikat_BKK_Akademie_GmbH_20240618.pdf"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/team/Organigramm_leer.pdf"
+  to = "/downloads/Organigramm_leer.pdf"
+  status = 301
+[[redirects]]
+  from = "/fileadmin/user_upload/Speiseplan*"
+  to = "/bildungszentrum/speiseplan"
+  status = 301

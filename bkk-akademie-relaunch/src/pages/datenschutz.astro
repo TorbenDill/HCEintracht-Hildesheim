@@ -1,0 +1,40 @@
+---
+import Content from '../layouts/Content.astro';
+import { org } from '../data/site';
+---
+<Content title="Datenschutzerklärung" description="Informationen zur Verarbeitung personenbezogener Daten auf der Website der BKK Akademie GmbH." crumbs={[{ label: 'Datenschutz' }]} kicker="Rechtliches" lead="Wir verarbeiten personenbezogene Daten nur, soweit dies für den Betrieb dieser Website und die Bearbeitung Ihrer Anliegen erforderlich ist." updated="2026-12-02">
+  <div class="notice"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Entwurf für den Relaunch – Freigabe durch den Datenschutzbeauftragten erforderlich.</strong> Die Erklärung wurde an die neue technische Umsetzung angepasst (Hosting bei Netlify, eigene Einwilligungsverwaltung ohne Drittanbieter, keine Karten- und Chatbot-Dienste). Die bisherige Fassung bleibt bis zur Freigabe maßgeblich.</p></div>
+
+  <h2>1. Verantwortliche Stelle</h2>
+  <p>BKK Akademie GmbH, {org.street}, {org.zip} {org.city}<br />Telefon {org.phone} · E-Mail <a href={`mailto:${org.emailBildung}`}>{org.emailBildung}</a></p>
+
+  <h2>2. Datenschutzbeauftragter</h2>
+  <p>Datenschutzbeauftragter der BKK Akademie GmbH, Anschrift wie oben<br />Telefon <a href="tel:+496623843157">+49 6623 84-3157</a> · E-Mail <a href="mailto:Datenschutzbeauftragter@bkk-akademie.de">Datenschutzbeauftragter@bkk-akademie.de</a></p>
+
+  <h2>3. Hosting und Server-Logdateien</h2>
+  <p>Die Website wird bei Netlify, Inc. (USA) über ein weltweites Content-Delivery-Netzwerk bereitgestellt. Beim Aufruf werden technisch notwendige Daten verarbeitet (IP-Adresse, Datum und Uhrzeit, aufgerufene Adresse, Browser-Kennung). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (sichere und stabile Bereitstellung). Mit dem Anbieter ist ein Vertrag zur Auftragsverarbeitung inklusive EU-Standardvertragsklauseln abzuschließen; Netlify ist unter dem EU-U.S. Data Privacy Framework zertifiziert. <em>Prüfhinweis: Vertragsabschluss und Speicherdauer der Logdaten vor Livegang bestätigen.</em></p>
+
+  <h2>4. Speicherungen im Browser</h2>
+  <p>Wir setzen keine Werbe- oder Tracking-Cookies ohne Ihre Einwilligung. Technisch notwendig sind: Ihre Datenschutz-Entscheidung und Ihre Seminar-Merkliste (beide im lokalen Speicher Ihres Browsers, ohne Übertragung an uns) sowie in der Projektvorschau ein Sitzungs-Cookie für den Zugangsschutz. Einzelheiten: <a href="/cookies">Cookie-Informationen</a>.</p>
+
+  <h2>5. Kontakt-, Anmelde- und Anfrageformulare</h2>
+  <p>Angaben aus Kontaktformular, Seminaranmeldung und Tagungsanfrage verarbeiten wir zur Bearbeitung Ihres Anliegens bzw. zur Vertragsanbahnung und -durchführung (Art. 6 Abs. 1 lit. b DSGVO). Pflichtfelder sind gekennzeichnet und auf das Notwendige beschränkt. Die Übertragung erfolgt verschlüsselt (TLS). Daten werden gelöscht, sobald sie für den Zweck nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen. <em>In der Testumgebung werden Formulareingaben weder gespeichert noch weitergeleitet.</em></p>
+
+  <h2>6. Seminarbuchung über Antrago Cloud</h2>
+  <p>Für die Verwaltung von Seminaren und die Portale (Seminar- und Firmenportal) nutzen wir die Anwendung Antrago Cloud. Beim Wechsel in die Portale gelten zusätzlich deren Datenschutzhinweise.</p>
+
+  <h2>7. Newsletter</h2>
+  <p>Für den Newsletter verarbeiten wir Ihre E-Mail-Adresse auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) im Double-Opt-in-Verfahren. Sie können die Einwilligung jederzeit über den Abmeldelink widerrufen. Versanddienstleister: wird mit der Produktivanbindung festgelegt (bisher sendcockpit).</p>
+
+  <h2>8. Videos externer Anbieter</h2>
+  <p>Videos von Vimeo und Livid werden erst geladen, wenn Sie in die Kategorie „Externe Medien“ einwilligen oder ein einzelnes Video aktiv starten (Art. 6 Abs. 1 lit. a DSGVO). Dabei werden Daten wie Ihre IP-Adresse an den jeweiligen Anbieter übertragen.</p>
+
+  <h2>9. Statistik (Google Analytics 4)</h2>
+  <p>Nur mit Ihrer Einwilligung (Kategorie „Statistik“) setzen wir Google Analytics 4 ein, um die Nutzung der Website zu verstehen. Es werden keine Formularinhalte übertragen; Google Signals und Werbefunktionen sind deaktiviert. Sie können Ihre Einwilligung jederzeit unter <button type="button" class="linklike-dark" data-consent-open>Datenschutz-Einstellungen</button> widerrufen. <em>In der Testumgebung ist die Übertragung an Google technisch deaktiviert.</em></p>
+
+  <h2>10. Ihre Rechte</h2>
+  <p>Sie haben das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO) sowie auf Widerruf erteilter Einwilligungen (Art. 7 Abs. 3 DSGVO). Sie können sich bei einer Aufsichtsbehörde beschweren, z. B. beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit, Gustav-Stresemann-Ring 1, 65189 Wiesbaden.</p>
+
+  <h2>11. Bewerbungen</h2>
+  <p>Informationen zur Verarbeitung von Bewerberdaten: <a href="/akademie/datenschutzinformationen-fuer-bewerber">Datenschutzinformationen für Bewerbende</a>.</p>
+</Content>

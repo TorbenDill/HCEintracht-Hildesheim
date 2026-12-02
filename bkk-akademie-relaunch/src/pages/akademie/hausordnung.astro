@@ -1,0 +1,8 @@
+---
+import Content from '../../layouts/Content.astro';
+import html from '../../legacy/hausordnung.html?raw';
+---
+<Content title="Hausordnung" description="Hausordnung der BKK Akademie GmbH für Gäste und Seminarteilnehmende (Stand 26.03.2026)." crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Hausordnung' }]} section="akademie" kicker="Für ein gutes Miteinander" lead="Für ein harmonisches Miteinander und erfolgreiches Lernen ist ein notwendiges Maß an Ordnung und gegenseitiger Rücksichtnahme erforderlich.">
+  <Fragment set:html={html} />
+  <Fragment slot="aside"><div class="aside-box"><p class="h4">Für unterwegs</p><p><a href="/gaeste">Gäste-Service</a><br /><a href="/akademie/gaeste-abc">Gäste-ABC</a><br /><a href="/downloads/Hausordnung_BKKAkademie_20260326.pdf">Hausordnung als PDF</a></p></div></Fragment>
+</Content>

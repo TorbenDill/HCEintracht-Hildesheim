@@ -1,0 +1,35 @@
+---
+import Content from '../../layouts/Content.astro';
+import downloads from '../../data/downloads.json';
+const groups = [...new Set(downloads.map((d) => d.group))];
+const size = (b: number) => (b > 1e6 ? `${(b / 1e6).toFixed(1).replace('.', ',')} MB` : `${Math.round(b / 1e3)} KB`);
+const slug = (s: string) => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/[^a-z0-9]+/g, '-');
+---
+<Content title="Downloads" description="Downloads der BKK Akademie: Weiterbildungsprogramm, Faltblätter, Formulare zur Ausbildung, Prüfungsordnungen, Hausordnung, AGB und Anleitungen." crumbs={[{ label: 'Service', href: '/service' }, { label: 'Downloads' }]} section="service" kicker="Service" lead={`${downloads.length} Dokumente – mit Dateigröße, Seitenzahl und Hinweis zur Barrierefreiheit.`} wide>
+  <nav aria-label="Kategorien" class="dl-nav"><ul role="list" class="cluster plain">{groups.map((g) => <li><a href={`#${slug(g)}`}>{g}</a></li>)}</ul></nav>
+  {groups.map((g) => (
+    <section id={slug(g)} class="dl-group" aria-labelledby={`h-${slug(g)}`}>
+      <h2 id={`h-${slug(g)}`} class="h2">{g}</h2>
+      <ul role="list" class="dl plain">
+        {downloads.filter((d) => d.group === g).map((d) => (
+          <li><a href={d.file} download><span class="dl-t">{d.title}</span><span class="meta">PDF · {size(d.bytes)} · {d.pages} {d.pages === 1 ? 'Seite' : 'Seiten'}{d.tagged ? '' : ' · nicht barrierefrei'}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <section class="dl-group"><h2 class="h2">Video</h2><div class="video-consent" data-embed="https://player.vimeo.com/video/882473463?dnt=1&title=0&byline=0&portrait=0" data-provider="vimeo"><p><strong>Informationsvideo Krankenkassenfachwirt/in</strong></p><p>Beim Abspielen wird ein Video von Vimeo geladen; dabei werden Daten an Vimeo übertragen.</p><p class="cluster"><button type="button" class="btn" data-load-embed>Video laden und abspielen</button><button type="button" class="btn btn-ghost btn-small" data-consent-open>Externe Medien immer erlauben</button></p></div></section>
+</Content>
+<style>
+  .dl-nav { margin-bottom: 2rem; }
+  .dl-nav ul { --gap: .5rem; list-style: none; padding: 0; }
+  .dl-nav a { display: inline-flex; padding: .4rem .8rem; border: 1.5px solid var(--ink-20); text-decoration: none; font-weight: 600; }
+  .dl-group { margin-top: 3rem; scroll-margin-top: 1rem; }
+  .dl-group h2 { font-size: var(--fs-2); border-bottom: 2px solid #000; padding-bottom: .5rem; }
+  .dl { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; }
+  .dl a { display: grid; grid-template-columns: 2.25rem 1fr; grid-template-rows: auto auto; column-gap: .75rem; padding: .9rem 0; border-bottom: 1px solid var(--ink-20); text-decoration: none; }
+  .dl a::before { content: 'PDF'; grid-row: span 2; display: grid; place-items: center; height: 2.6rem; background: var(--papier-2); border-top: 3px solid var(--bkk-gelb); font-size: .7rem; font-weight: 700; }
+  .dl-t { font-weight: 600; }
+  .dl a:hover .dl-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+  @media (max-width: 52rem) { .dl { grid-template-columns: 1fr; } }
+</style>
+<script>import '../../scripts/embeds';</script>

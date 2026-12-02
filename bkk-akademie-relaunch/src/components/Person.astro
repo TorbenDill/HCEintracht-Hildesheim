@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import { teamPhoto } from '../lib/images';
+import team from '../data/team.json';
+interface Props { name: string; role?: string; compact?: boolean; heading?: string }
+const { name, role, compact = false, heading } = Astro.props;
+const p = team.find((x) => x.name === name);
+const img = p?.photo ? teamPhoto(p.photo) : undefined;
+const tel = p?.phone?.replace(/[^+\d]/g, '');
+---
+{p && (
+  <div class={`person ${compact ? 'compact' : ''}`}>
+    {heading && <p class="kicker person-heading">{heading}</p>}
+    <div class="person-body">
+      {img ? <Image src={img} alt="" width={compact ? 72 : 96} height={compact ? 109 : 146} class="person-img" quality={75} /> : <span class="person-img ph" aria-hidden="true"></span>}
+      <div>
+        <p class="person-name">{p.name}</p>
+        <p class="meta">{role ?? p.role}</p>
+        {p.phone && <p><a href={`tel:${tel}`} data-track="phone_click">{p.phone}</a></p>}
+        {p.email && <p><a href={`mailto:${p.email}`} data-track="email_click">{p.email}</a></p>}
+      </div>
+    </div>
+  </div>
+)}
+<style>
+  .person-body { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start; }
+  .person-img { width: 96px; height: 146px; object-fit: cover; background: var(--papier-2); }
+  .compact .person-img { width: 72px; height: 109px; }
+  .person-img.ph { display: block; background: linear-gradient(135deg, var(--papier-2), #e8e8e4); }
+  .person-name { font-weight: 600; font-size: var(--fs-1); line-height: 1.25; }
+  .person-heading { margin-bottom: .75rem; }
+  .person p a { word-break: break-word; }
+</style>

@@ -1,0 +1,46 @@
+---
+import Content from '../../layouts/Content.astro';
+import Person from '../../components/Person.astro';
+import { topics } from '../../data/topics';
+import { seminars } from '../../lib/seminars';
+import { programmes } from '../../data/programmes';
+const offers = [
+  { h: '/bildung/seminarfinder', t: 'Weiterbildungsseminare', d: `${seminars.length} Seminare von einem bis vier Tagen – Grundlagen, Aufbau, Workshops und Best Practice.` },
+  { h: '/bildung/fortbildung', t: 'Fachberater & Lehrgänge', d: `${programmes.length} mehrwöchige Bildungsgänge mit Prüfung, darunter Fachberater, KKFW und FWMF.` },
+  { h: '/bildung/ausbildung', t: 'Ausbildung & duales Studium', d: 'Überbetriebliche Ausbildung zur/zum Sozialversicherungsfachangestellten, auch mit Bachelor.' },
+  { h: '/bildung/online-seminare', t: 'Online-Seminare', d: 'Meist einstündige Live-Seminare zu gesetzlichen Neuregelungen – mit Aufzeichnung.' },
+  { h: '/bildung/online-schulungen', t: 'Online-Schulungen', d: 'E-Learning für ganze Belegschaften: Compliance, Datenschutz, Cyber Security, KI.' },
+  { h: '/bildung/personalentwicklung', t: 'Für Personalverantwortliche', d: 'Mitarbeitende anmelden, Inhouse-Seminare, Firmenportal und Beratung.' },
+];
+---
+<Content title="Aus-, Fort- und Weiterbildung" description="Bildungsangebote der BKK Akademie für die gesetzliche Krankenversicherung: Seminare, Fachberater-Lehrgänge, Ausbildung, Online-Seminare und E-Learning." crumbs={[{ label: 'Weiterbildung' }]} section="bildung" kicker="Bestens qualifiziert" lead="Für alle, die in Krankenkassen Aufgaben und Verantwortung tragen – von der Ausbildung bis zur Führungskräfteentwicklung." image="seminarraum-technik.jpg" imageAlt="Seminarraum mit Bildschirmen und Laptops" wide>
+  <div class="prose intro">
+    <p>Krankenkassen erleben bewegte Zeiten: Strukturelle Veränderungen und neue gesetzliche Regelungen verlangen qualifizierte Mitarbeitende. Als Partner in der Aus-, Fort- und Weiterbildung helfen wir, Mitarbeiterinnen und Mitarbeiter für die Aufgaben der Zukunft fit zu machen – praxisnah, aktuell und abgestimmt mit dem <a href="/bildung/bildungsbeirat">Bildungsbeirat</a>.</p>
+  </div>
+  <ol class="offers plain" role="list">{offers.map((o, i) => <li><a href={o.h}><span class="o-n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><span class="o-t">{o.t}</span><span class="o-d">{o.d}</span></a></li>)}</ol>
+  <section class="topics" aria-labelledby="t-h">
+    <h2 id="t-h" class="h2">Themenbereiche der Weiterbildung</h2>
+    <ul role="list" class="plain">{topics.map((t) => <li><a href={`/bildung/themen/${t.id}`}><span class="tt">{t.label}</span><span class="meta">{seminars.filter((s) => s.category === t.id).length} Seminare</span></a><p class="meta">{t.intro}</p></li>)}</ul>
+  </section>
+  <div class="contact"><Person name="Harald Kroppmanns" heading="Beratung zu Bildungsangeboten" /><Person name="Gina Groth" heading="Weiterbildung, Inhouse und Fachberater" /></div>
+</Content>
+<style>
+  .intro { margin-bottom: 2.5rem; }
+  .offers { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid #000; }
+  .offers li { border-bottom: 1px solid var(--ink-20); }
+  .offers li:nth-child(3n+2), .offers li:nth-child(3n+3) { border-left: 1px solid var(--ink-20); }
+  .offers a { display: grid; gap: .4rem; padding: 1.4rem 1.4rem 1.6rem; text-decoration: none; height: 100%; }
+  .offers li:nth-child(3n+1) a { padding-left: 0; }
+  .o-n { color: var(--ink-60); font-size: var(--fs--1); }
+  .o-t { font-size: var(--fs-2); line-height: 1.15; }
+  .o-d { color: var(--ink-80); font-size: var(--fs--1); }
+  .offers a:hover .o-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .14em; }
+  .topics { margin-top: 4rem; }
+  .topics ul { list-style: none; padding: 0; margin-top: 1.5rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; }
+  .topics li { padding: 1rem 0; border-bottom: 1px solid var(--ink-20); display: grid; gap: .35rem; }
+  .topics a { display: flex; justify-content: space-between; gap: 1rem; text-decoration: none; }
+  .tt { font-size: var(--fs-1); font-weight: 600; }
+  .topics a:hover .tt { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+  .contact { margin-top: 4rem; display: grid; grid-template-columns: repeat(2, minmax(0, 22rem)); gap: 2rem; border-top: 4px solid var(--bkk-gelb); padding-top: 1.5rem; }
+  @media (max-width: 56rem) { .offers { grid-template-columns: 1fr; } .offers li { border-left: 0 !important; } .offers a { padding-left: 0; } .topics ul, .contact { grid-template-columns: 1fr; } }
+</style>

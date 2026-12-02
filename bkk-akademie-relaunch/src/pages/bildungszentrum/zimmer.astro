@@ -1,0 +1,25 @@
+---
+import Content from '../../layouts/Content.astro';
+import Gallery from '../../components/Gallery.astro';
+import Person from '../../components/Person.astro';
+import { facts } from '../../data/site';
+---
+<Content title="Zimmer" description={`${facts.singleRooms} Einzel- und ${facts.doubleRooms} Doppelzimmer mit eigenem Bad direkt im Haus der BKK Akademie – barrierefreie Zimmer vorhanden.`} crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Zimmer' }]} section="haus" kicker="Übernachten wie zuhause" lead="Vom Seminarraum bis zum Bett ist es nur ein Katzensprung." image="zimmer-163.jpg" imageAlt="Einzelzimmer mit Bett, Schreibtisch und Fenster">
+  <p>Die BKK Akademie verfügt direkt im Haus über <strong>{facts.singleRooms} Einzelzimmer und {facts.doubleRooms} Doppelzimmer</strong>, jeweils mit eigenem Bad. Die Zimmer bieten Platz, Ruhe und Komfort, um sich zu erholen oder Seminare ungestört vor- und nachzubereiten.</p>
+  <h2>Ausstattung</h2>
+  <ul><li>Dusche und WC, Föhn</li><li>Schreibtisch</li><li>Telefon, Satelliten-TV und Radio</li><li>Safe im Kleiderschrank</li><li>Bettwäsche und Handtücher, Reinigung dreimal wöchentlich</li><li>Kostenfreies WLAN</li></ul>
+  <p>Für Gäste mit Behinderungen stehen <strong>barrierefreie Zimmer</strong> zur Verfügung – bitte geben Sie Ihren Bedarf bei der Anmeldung an.</p>
+  <h2>Organisatorisches</h2>
+  <ul><li>Zimmer ab 16:00 Uhr verfügbar, Anreise bis 22:00 Uhr</li><li>Abreise bis 09:00 Uhr bzw. vor Seminarbeginn</li><li>Seminarteilnehmende: Unterkunft und Verpflegung werden mit der Seminaranmeldung automatisch gebucht</li><li>Zimmerwünsche nimmt der Empfang gerne entgegen, sofern es die Belegung zulässt</li><li>Auszubildende haben grundsätzlich keinen Anspruch auf ein Einzelzimmer (AGB 4.3)</li></ul>
+  <p>Eine Zimmerbuchung ohne Seminar oder Tagung ist nicht vorgesehen. Für Tagungsgäste fragen Sie Zimmerkontingente einfach mit Ihrer <a href="/bildungszentrum/tagungen/anfrage">Tagungsanfrage</a> an.</p>
+  <h2>Eindrücke</h2>
+  <Gallery label="Bilder der Gästezimmer" items={[
+    { name: 'zimmer-154.jpg', alt: 'Doppelzimmer mit Doppelbett, Sessel und Schreibtisch' },
+    { name: 'zimmer-150.jpg', alt: 'Einzelzimmer mit Bett, Schreibtisch und großem Fenster' },
+    { name: 'zimmer-152.jpg', alt: 'Einzelzimmer mit Leselampe und Sitzecke' },
+    { name: 'zimmer-153.jpg', alt: 'Arbeitsplatz mit Schreibtischstuhl im Gästezimmer' },
+    { name: 'zimmer-158.jpg', alt: 'Zimmer mit Bett, Fernseher und Sesseln' },
+    { name: 'zimmer-schluessel.jpg', alt: 'Zimmerschlüssel am Empfang' },
+  ]} />
+  <Fragment slot="aside"><div class="aside-box"><Person name="Marina Jäger" heading="Empfang" compact /><p class="meta">Allgemein: <a href="mailto:empfang@bkk-akademie.de">empfang@bkk-akademie.de</a></p></div></Fragment>
+</Content>

@@ -1,0 +1,23 @@
+---
+/**
+ * Responsives Bild: AVIF + WebP + JPEG-Fallback, feste Seitenverhältnisse
+ * gegen Layout-Verschiebungen (CLS). LCP-Bilder mit priority=true.
+ */
+import { Picture } from 'astro:assets';
+import { photo } from '../lib/images';
+import type { ImageMetadata } from 'astro';
+interface Props {
+  name?: string; image?: ImageMetadata; alt: string; widths?: number[]; sizes?: string;
+  priority?: boolean; class?: string; ratio?: string | undefined; position?: string | undefined;
+}
+const { name, image, alt, widths = [480, 800, 1200, 1600], sizes = '(min-width: 64rem) 50vw, 100vw', priority = false, class: cls, ratio, position = 'center' } = Astro.props;
+const src = image ?? photo(name!);
+const w = widths.filter((x) => x <= src.width);
+if (!w.length) w.push(src.width);
+---
+<Picture
+  src={src} alt={alt} widths={w} sizes={sizes} formats={['avif', 'webp']} fallbackFormat="jpg"
+  loading={priority ? 'eager' : 'lazy'} decoding={priority ? 'sync' : 'async'}
+  fetchpriority={priority ? 'high' : 'auto'} quality={72}
+  class={cls} style={`object-position:${position};${ratio ? `aspect-ratio:${ratio};` : ''}`}
+/>

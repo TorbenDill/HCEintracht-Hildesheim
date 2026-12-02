@@ -1,0 +1,52 @@
+---
+---
+<dialog id="search-dialog" class="search-dialog" aria-labelledby="search-dialog-title">
+  <div class="sd-head wrap-narrow">
+    <h2 id="search-dialog-title" class="visually-hidden">Website durchsuchen</h2>
+    <form action="/suche" method="get" role="search" class="sd-form" data-search-form>
+      <label for="sd-q" class="visually-hidden">Suchbegriff</label>
+      <input id="sd-q" name="q" type="search" class="input sd-input" placeholder="Seminar, Thema, Raum, Ansprechperson …" autocomplete="off" spellcheck="false"
+        aria-controls="sd-results" aria-describedby="sd-status" />
+      <button class="btn btn-dark" type="submit">Suchen</button>
+      <button class="btn btn-ghost" type="button" data-search-close>Schließen</button>
+    </form>
+    <p id="sd-status" class="meta sd-status" role="status" aria-live="polite"></p>
+    <p class="meta sd-tips">Tipp: Auch Abkürzungen funktionieren – z. B. „KG“, „Reha“, „RSA“, „Sofa“.</p>
+  </div>
+  <div class="wrap-narrow">
+    <ol id="sd-results" class="sd-results plain" role="list"></ol>
+  </div>
+</dialog>
+<style>
+  .search-dialog { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; border: 0; padding: 0; background: #fff; }
+  .search-dialog::backdrop { background: rgba(0,0,0,.4); }
+  .sd-head { padding-top: clamp(1.5rem, 5vw, 4rem); }
+  .sd-form { display: flex; gap: .5rem; flex-wrap: wrap; }
+  .sd-input { flex: 1 1 18rem; font-size: var(--fs-1); min-height: 3.5rem; border-width: 2px; border-color: #000; }
+  .sd-status { margin-top: .75rem; }
+  .sd-tips { margin-top: .25rem; }
+  .sd-results { list-style: none; padding: 1rem 0 4rem; margin: 0; }
+</style>
+<style is:global>
+  .result { border-bottom: 1px solid var(--linie); }
+  .result a { display: grid; gap: .2rem; padding: 1rem 0; text-decoration: none; }
+  .result a:hover .result-title, .result a:focus-visible .result-title { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .18em; }
+  .result-cat { font-size: var(--fs--1); color: var(--ink-60); font-weight: 600; }
+  .result-title { font-size: var(--fs-1); font-weight: 600; }
+  .result-text { color: var(--ink-80); font-size: var(--fs--1); }
+  mark { background: var(--gelb-hell); color: inherit; box-shadow: inset 0 -0.15em 0 var(--bkk-gelb); padding: 0 .05em; }
+</style>
+<script>
+  import { initSearchUI } from '../scripts/search-ui';
+  const dlg = document.getElementById('search-dialog') as HTMLDialogElement;
+  const input = dlg.querySelector<HTMLInputElement>('#sd-q')!;
+  const ui = initSearchUI(input, dlg.querySelector('#sd-results')!, dlg.querySelector('#sd-status')!, 8);
+  document.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement;
+    if (t.closest('[data-search-open]')) { dlg.showModal(); input.focus(); ui.warm(); }
+    if (t.closest('[data-search-close]')) dlg.close();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && !(e.target as HTMLElement).closest('input, textarea, select, [contenteditable]')) { e.preventDefault(); dlg.showModal(); input.focus(); ui.warm(); }
+  });
+</script>

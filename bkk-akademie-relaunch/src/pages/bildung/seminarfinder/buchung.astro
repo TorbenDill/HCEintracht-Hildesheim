@@ -1,0 +1,131 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SandboxNotice from '../../../components/SandboxNotice.astro';
+import { seminars, formatRange } from '../../../lib/seminars';
+import { external } from '../../../data/site';
+/* Statische Seite; Seminar und Termin werden clientseitig aus der URL gewählt.
+   Ohne JavaScript ist die Auswahl über die Auswahllisten möglich. */
+const options = seminars.map((s) => ({ id: s.id, title: s.title, fee: s.feeLabel, dates: s.dates.map((d) => ({ v: d.start, l: formatRange(d) })) }));
+---
+<Base
+  title="Seminaranmeldung"
+  description="Anmeldung zu einem Seminar der BKK Akademie – in drei Schritten."
+  crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Seminarfinder', href: '/bildung/seminarfinder' }, { label: 'Anmeldung' }]}
+  section="bildung"
+  noindex
+>
+  <div class="wrap-narrow booking">
+    <header class="b-head">
+      <p class="kicker">Seminaranmeldung</p>
+      <h1 data-b-title>Seminar anmelden</h1>
+      <p class="lead" data-b-sub>Melden Sie sich oder eine Mitarbeiterin bzw. einen Mitarbeiter in drei Schritten an.</p>
+    </header>
+
+    <SandboxNotice>Diese Anmeldung ist eine Simulation. Es wird <strong>keine Buchung</strong> im Seminarverwaltungssystem angelegt, keine E-Mail versendet und es werden keine personenbezogenen Daten gespeichert. Verbindliche Buchungen: <a href={external.antragoKatalog} rel="noopener">Seminarportal</a> bzw. Firmenportal.</SandboxNotice>
+
+    <form id="booking-form" class="process" data-form="booking" action="/api/sandbox/booking" method="post" novalidate>
+      <ol class="progress" data-progress aria-hidden="true">
+        <li><span>Seminar & Termin</span></li><li><span>Teilnehmende Person</span></li><li><span>Prüfen & absenden</span></li>
+      </ol>
+      <p class="visually-hidden" data-step-status aria-live="polite"></p>
+      <div class="error-summary" data-error-summary hidden role="alert"></div>
+
+      <fieldset class="step" data-step>
+        <legend>Seminar und Termin</legend>
+        <div class="form-grid">
+          <div class="field span-2">
+            <label for="b-seminar">Seminar <span class="req" aria-hidden="true">*</span></label>
+            <select id="b-seminar" name="seminar" class="select" required>
+              <option value="">Bitte wählen</option>
+              {options.map((o) => <option value={o.id}>{o.title}</option>)}
+            </select>
+          </div>
+          <div class="field span-2">
+            <label for="b-termin">Termin <span class="req" aria-hidden="true">*</span></label>
+            <select id="b-termin" name="termin" class="select" required>
+              <option value="">Bitte zuerst ein Seminar wählen</option>
+            </select>
+            <p class="hint" data-fee></p>
+            <input type="hidden" name="seminar_titel" value="" />
+          </div>
+          <fieldset class="choice-group span-2">
+            <legend>Wer nimmt teil? <span class="req" aria-hidden="true">*</span></legend>
+            <label class="check"><input type="radio" name="anmeldung" value="selbst" required checked /> <span>Ich melde mich selbst an</span></label>
+            <label class="check"><input type="radio" name="anmeldung" value="mitarbeitende" /> <span>Ich melde eine Mitarbeiterin / einen Mitarbeiter an</span></label>
+          </fieldset>
+          <fieldset class="choice-group span-2">
+            <legend>Unterkunft <span class="req" aria-hidden="true">*</span></legend>
+            <label class="check"><input type="radio" name="unterkunft" value="mit Übernachtung und Vollverpflegung" required checked /> <span>Mit Übernachtung und Vollverpflegung im Haus <span class="meta">(Regelfall, AGB 4.3)</span></span></label>
+            <label class="check"><input type="radio" name="unterkunft" value="Tagesgast" /> <span>Als Tagesgast ohne Übernachtung <span class="meta">(Tagungspauschale je Veranstaltungstag)</span></span></label>
+          </fieldset>
+        </div>
+        <div class="step-nav"><span></span><button class="btn btn-dark" data-next>Weiter zu Schritt 2 <span class="arrow" aria-hidden="true">→</span></button></div>
+      </fieldset>
+
+      <fieldset class="step" data-step>
+        <legend>Teilnehmende Person</legend>
+        <div class="form-grid">
+          <div class="field"><label for="b-vorname">Vorname <span class="req" aria-hidden="true">*</span></label><input id="b-vorname" name="vorname" class="input" required autocomplete="given-name" maxlength="80" /></div>
+          <div class="field"><label for="b-nachname">Nachname <span class="req" aria-hidden="true">*</span></label><input id="b-nachname" name="nachname" class="input" required autocomplete="family-name" maxlength="80" /></div>
+          <div class="field"><label for="b-email">E-Mail <span class="req" aria-hidden="true">*</span></label><input id="b-email" name="email" type="email" class="input" required autocomplete="email" maxlength="160" /><span class="hint">Für die Anmeldebestätigung.</span></div>
+          <div class="field"><label for="b-tel">Telefon (mobil) <span class="req" aria-hidden="true">*</span></label><input id="b-tel" name="telefon" type="tel" class="input" required autocomplete="tel" pattern="[+0-9 ()/\-]{6,25}" data-pattern-msg="Bitte nur Ziffern, Leerzeichen und + ( ) / - verwenden." /><span class="hint">Nur für kurzfristige Absagen am Wochenende oder Anreisetag (AGB 4.1).</span></div>
+          <div class="field span-2"><label for="b-kasse">Arbeitgeber / Krankenkasse <span class="req" aria-hidden="true">*</span></label><input id="b-kasse" name="arbeitgeber" class="input" required autocomplete="organization" maxlength="120" /></div>
+          <div class="field span-2"><label for="b-rechnung">Rechnungsanschrift <span class="req" aria-hidden="true">*</span></label><textarea id="b-rechnung" name="rechnungsanschrift" class="textarea" required rows="3" maxlength="400" autocomplete="street-address"></textarea></div>
+          <label class="check span-2 check-field"><input type="checkbox" name="unter27" value="ja" /> <span>Die teilnehmende Person ist zum Seminarbeginn jünger als 27 Jahre. <span class="meta">Statt des Geburtsdatums fragen wir nur dieses Merkmal ab – es ist für die umsatzsteuerliche Behandlung von Unterkunft und Verpflegung (§ 4 Nr. 23 UStG) erforderlich.</span></span></label>
+          <div class="field span-2"><label for="b-hinweis">Hinweise <span class="meta">(optional)</span></label><textarea id="b-hinweis" name="hinweise" class="textarea" rows="3" maxlength="1000" placeholder="z. B. Unverträglichkeiten, barrierefreies Zimmer, Zimmerwunsch"></textarea><span class="hint">Bitte keine Gesundheitsdaten angeben, die über das für die Unterbringung Notwendige hinausgehen.</span></div>
+        </div>
+        <div class="step-nav"><button class="btn btn-ghost" data-back>← Zurück</button><button class="btn btn-dark" data-next>Angaben prüfen <span class="arrow" aria-hidden="true">→</span></button></div>
+      </fieldset>
+
+      <fieldset class="step" data-step>
+        <legend>Prüfen und absenden</legend>
+        <div data-summary></div>
+        <label class="check check-field"><input type="checkbox" name="agb" value="ja" required /> <span>Ich habe die <a href="/agb" target="_blank">Allgemeinen Geschäftsbedingungen</a> (Stand 17.12.2024) zur Kenntnis genommen. <span class="req" aria-hidden="true">*</span></span></label>
+        <label class="check check-field"><input type="checkbox" name="datenschutz" value="ja" required /> <span>Ich habe die <a href="/datenschutz" target="_blank">Datenschutzhinweise</a> gelesen. <span class="req" aria-hidden="true">*</span></span></label>
+        <div class="hp-field" aria-hidden="true"><label for="b-website">Website</label><input id="b-website" name="website" tabindex="-1" autocomplete="off" /></div>
+        <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        <div class="step-nav"><button class="btn btn-ghost" data-back>← Zurück</button><button class="btn" type="submit">Testanmeldung absenden <span class="arrow" aria-hidden="true">→</span></button></div>
+      </fieldset>
+    </form>
+
+    <section class="success-panel" data-success="booking-form" hidden aria-live="polite">
+      <p class="badge badge-sandbox">Simulation – keine echte Buchung</p>
+      <h2>Vielen Dank – Ihre Testanmeldung ist eingegangen.</h2>
+      <p>Vorgangsnummer: <span class="ref" data-ref></span> · eingegangen am <span data-received></span></p>
+      <p><strong data-echo="seminar_titel"></strong></p>
+      <p>Im Produktivbetrieb würde die Anmeldung jetzt an die Seminarorganisation übergeben. Sie erhielten eine Anmeldebestätigung per E-Mail; die Einladung mit Seminarplan folgt rechtzeitig vor Seminarbeginn. <strong>In der Testumgebung wurde nichts gebucht und keine E-Mail versendet.</strong></p>
+      <p class="cluster"><a class="btn btn-dark" href="/bildung/seminarfinder">Weitere Seminare finden</a><a class="btn btn-ghost" href="/anreise">Anreise planen</a></p>
+    </section>
+  </div>
+  <script type="application/json" id="booking-data" set:html={JSON.stringify(options)} />
+</Base>
+<style>
+  .booking { padding-block: 1.5rem 5rem; display: grid; gap: 2rem; }
+  .b-head { display: grid; gap: .9rem; }
+  .b-head h1 { font-size: var(--fs-3); }
+</style>
+<script>
+  import '../../../scripts/forms';
+  interface Opt { id: string; title: string; fee: string; dates: { v: string; l: string }[] }
+  const data = JSON.parse(document.getElementById('booking-data')!.textContent!) as Opt[];
+  const sel = document.getElementById('b-seminar') as HTMLSelectElement;
+  const term = document.getElementById('b-termin') as HTMLSelectElement;
+  const fee = document.querySelector<HTMLElement>('[data-fee]')!;
+  const title = document.querySelector<HTMLElement>('[data-b-title]')!;
+  function fill(pref?: string | null) {
+    const o = data.find((d) => d.id === sel.value);
+    term.innerHTML = '';
+    if (!o) { term.append(new Option('Bitte zuerst ein Seminar wählen', '')); fee.textContent = ''; return; }
+    term.append(new Option('Bitte wählen', ''));
+    o.dates.forEach((d) => term.append(new Option(d.l, d.v)));
+    term.append(new Option('Kein passender Termin – auf Interessentenliste setzen', 'interesse'));
+    if (pref) term.value = pref;
+    fee.textContent = `Seminargebühr ${o.fee} zzgl. Unterkunft und Verpflegung.`;
+    title.textContent = o.title;
+    (document.querySelector('[name=seminar_titel]') as HTMLInputElement).value = o.title;
+  }
+  const p = new URLSearchParams(location.search);
+  if (p.get('seminar')) sel.value = p.get('seminar')!;
+  fill(p.get('termin'));
+  sel.addEventListener('change', () => fill());
+</script>

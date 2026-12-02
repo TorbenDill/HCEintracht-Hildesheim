@@ -1,0 +1,9 @@
+---
+import Content from '../../layouts/Content.astro';
+import html from '../../legacy/urheberrecht.html?raw';
+---
+<Content title="Urheberrecht" description="Hinweise zum Urheberrecht und zur Nutzung der Inhalte der BKK Akademie." crumbs={[{ label: 'Urheberrecht' }]} kicker="Rechtliches">
+  <Fragment set:html={html} />
+  <h2>Bildnachweise</h2>
+  <p>Fotografien des Gebäudes, der Räume, der Gastronomie und des Teams: BKK Akademie GmbH. Fotos aus der Region (Rotenburg an der Fulda, Highwalk) wurden aus dem Bestand der bisherigen Website übernommen; die Nutzungsrechte sind vor dem Livegang zu bestätigen.</p>
+</Content>

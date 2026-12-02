@@ -1,0 +1,30 @@
+---
+import Content from '../../layouts/Content.astro';
+import SandboxNotice from '../../components/SandboxNotice.astro';
+import { external } from '../../data/site';
+---
+<Content title="Newsletter" description="Newsletter der BKK Akademie abonnieren: neue Seminare, freie Plätze und Neuigkeiten aus dem Bildungszentrum." crumbs={[{ label: 'Service', href: '/service' }, { label: 'Newsletter' }]} section="service" kicker="Immer informiert" lead="Neue Seminare, freie Plätze und Neuigkeiten – direkt in Ihr Postfach.">
+  <SandboxNotice>Die Anmeldung wird simuliert; es wird keine E-Mail-Adresse an den Versanddienst übertragen. Im Produktivbetrieb erfolgt die Anmeldung per Double-Opt-in.</SandboxNotice>
+  <form id="newsletter-form" class="process" data-form="newsletter" action="/api/sandbox/newsletter" method="post" novalidate>
+    <div class="error-summary" data-error-summary hidden role="alert"></div>
+    <p class="visually-hidden" data-step-status></p>
+    <div class="field"><label for="n-mail">E-Mail-Adresse <span class="req" aria-hidden="true">*</span></label><input id="n-mail" name="email" type="email" class="input" required autocomplete="email" /></div>
+    <fieldset class="choice-group"><legend>Interessen <span class="meta">(optional)</span></legend>
+      <label class="check"><input type="checkbox" name="interessen" value="Weiterbildung" /> <span>Weiterbildung und freie Plätze</span></label>
+      <label class="check"><input type="checkbox" name="interessen" value="Ausbildung" /> <span>Aus- und Fortbildung</span></label>
+      <label class="check"><input type="checkbox" name="interessen" value="Tagungen" /> <span>Tagungen und Bildungszentrum</span></label>
+    </fieldset>
+    <label class="check check-field"><input type="checkbox" name="datenschutz" value="ja" required /> <span>Ich möchte den Newsletter erhalten und kann die Einwilligung jederzeit widerrufen. <a href="/datenschutz">Datenschutzhinweise</a> <span class="req" aria-hidden="true">*</span></span></label>
+    <div class="hp-field" aria-hidden="true"><label for="n-website">Website</label><input id="n-website" name="website" tabindex="-1" autocomplete="off" /></div>
+    <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    <p><button class="btn" type="submit">Newsletter abonnieren (Test)</button></p>
+  </form>
+  <section class="success-panel" data-success="newsletter-form" hidden>
+    <p class="badge badge-sandbox">Simulation</p>
+    <h2>Fast geschafft – bitte bestätigen Sie Ihre Anmeldung.</h2>
+    <p>Vorgangsnummer <span class="ref" data-ref></span>. Im Produktivbetrieb erhielten Sie jetzt eine E-Mail an <strong data-echo="email"></strong> mit einem Bestätigungslink (Double-Opt-in). In der Testumgebung wurde keine E-Mail versendet.</p>
+  </section>
+  <h2>Bisherige Ausgaben</h2>
+  <p><a href={external.newsletterArchiv} rel="noopener">Aktuellen Newsletter online lesen ↗</a></p>
+</Content>
+<script>import '../../scripts/forms';</script>

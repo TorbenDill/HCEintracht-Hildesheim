@@ -1,0 +1,58 @@
+---
+/**
+ * Einwilligungsmanagement (eigene, schlanke Lösung ohne Drittanbieter).
+ * - Keine optionalen Dienste vor Einwilligung, keine Vorauswahl
+ * - „Ablehnen“ und „Akzeptieren“ gleichwertig auf erster Ebene
+ * - Entscheidung jederzeit über den Footer änderbar/widerrufbar
+ * Speicherung der Entscheidung in localStorage (kein Cookie).
+ */
+---
+<section class="consent" data-consent-banner hidden aria-labelledby="consent-title">
+  <div class="wrap consent-inner">
+    <div class="consent-text">
+      <h2 id="consent-title" class="h3">Ihre Datenschutz-Einstellungen</h2>
+      <p>Diese Website setzt nur technisch notwendige Speicherungen ein. Videos externer Anbieter und eine anonymisierte Nutzungsstatistik laden wir nur, wenn Sie zustimmen. Sie können Ihre Entscheidung jederzeit im Fußbereich ändern. <a href="/cookies">Mehr erfahren</a></p>
+    </div>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-ghost" data-consent="reject">Nur notwendige</button>
+      <button type="button" class="btn btn-ghost" data-consent-open>Einstellungen</button>
+      <button type="button" class="btn btn-ghost" data-consent="accept">Alle akzeptieren</button>
+    </div>
+  </div>
+</section>
+
+<dialog class="consent-dialog" id="consent-dialog" aria-labelledby="consent-dialog-title">
+  <form method="dialog" class="stack" style="--stack:1.25rem">
+    <h2 id="consent-dialog-title" class="h2">Datenschutz-Einstellungen</h2>
+    <p>Wählen Sie, welche optionalen Dienste wir verwenden dürfen. Ohne Ihre Zustimmung bleiben diese Dienste technisch blockiert.</p>
+    <fieldset class="cat">
+      <legend class="visually-hidden">Kategorien</legend>
+      <div class="cat-row">
+        <label class="check"><input type="checkbox" checked disabled /> <span><strong>Technisch notwendig</strong><br /><span class="meta">Zugangsschutz der Projektvorschau, Speicherung Ihrer Datenschutz-Entscheidung und Merkliste in Ihrem Browser. Immer aktiv.</span></span></label>
+      </div>
+      <div class="cat-row">
+        <label class="check"><input type="checkbox" name="media" /> <span><strong>Externe Medien</strong><br /><span class="meta">Videos von Vimeo und Livid. Beim Abspielen werden Daten (u. a. IP-Adresse) an den jeweiligen Anbieter übertragen.</span></span></label>
+      </div>
+      <div class="cat-row">
+        <label class="check"><input type="checkbox" name="stats" /> <span><strong>Statistik</strong><br /><span class="meta">Google Analytics 4 zur Verbesserung des Angebots (IP-Kürzung, keine Formularinhalte). In der Testumgebung deaktiviert – Ereignisse werden nur lokal protokolliert.</span></span></label>
+      </div>
+    </fieldset>
+    <div class="cluster">
+      <button class="btn btn-ghost" value="reject" data-consent="reject">Alle ablehnen</button>
+      <button class="btn btn-ghost" value="save" data-consent="save">Auswahl speichern</button>
+      <button class="btn btn-ghost" value="accept" data-consent="accept">Alle akzeptieren</button>
+    </div>
+  </form>
+</dialog>
+
+<style>
+  .consent { position: fixed; inset: auto 0 0 0; z-index: 60; background: #fff; border-top: 4px solid var(--bkk-gelb); box-shadow: 0 -10px 30px -12px rgba(0,0,0,.3); }
+  .consent-inner { display: grid; grid-template-columns: 1fr auto; gap: 1rem 2rem; align-items: center; padding-block: 1.25rem; }
+  .consent-text p { font-size: var(--fs--1); margin-top: .35rem; max-width: 70ch; }
+  .consent-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .consent-dialog { width: min(40rem, calc(100vw - 2rem)); border: 0; padding: clamp(1.25rem, 3vw, 2.25rem); border-top: 6px solid var(--bkk-gelb); }
+  .consent-dialog::backdrop { background: rgba(0,0,0,.5); }
+  .cat { border: 0; padding: 0; margin: 0; display: grid; gap: .75rem; }
+  .cat-row { border: 1px solid var(--linie); padding: .9rem 1rem; }
+  @media (max-width: 52rem) { .consent-inner { grid-template-columns: 1fr; } .consent-actions .btn { flex: 1 1 auto; } }
+</style>

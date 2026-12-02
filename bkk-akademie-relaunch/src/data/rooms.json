@@ -1,0 +1,26 @@
+{
+  "_source": "Raumübersicht 'Tagungsraume.png' und Grundrisse der bestehenden Website, abgerufen 02.12.2026. Werte unverändert übernommen. Angaben zu Tageslicht und Barrierefreiheit je Raum liegen nicht vor und werden nicht dargestellt.",
+  "standardEquipment": ["Leinwand", "Beamer", "Whiteboard", "Pinnwand", "Flipchart mit Papier und Stiften", "Digitales Flipchart", "Moderatorenkoffer", "WLAN (kostenfrei)"],
+  "optionalEquipment": ["Weitere Flipcharts, Pinnwände, Whiteboards, Beamer", "Videokamera", "Monitor", "Mikrofonanlage (drahtlos oder drahtgebunden)", "Dokumentenkamera", "Rednerpult", "Laserpointer", "Laptop", "Großbildfernseher"],
+  "rooms": [
+    { "id": "1001", "name": "München", "area": 76, "parlament": 27, "uform": 20, "uinnen": 30, "reihen": 40, "plan": "Grundriss_1001_1002.png", "seating": "bestuhlung-1001-1004-parlamentarisch.jpg" },
+    { "id": "1002", "name": "Stuttgart", "area": 76, "parlament": 27, "uform": 20, "uinnen": 30, "reihen": 40, "plan": "Grundriss_1001_1002.png", "seating": "bestuhlung-1001-1004-parlamentarisch.jpg" },
+    { "id": "1003", "name": "Mainz", "area": 76, "parlament": 27, "uform": 20, "uinnen": 30, "reihen": 40, "plan": "Grundriss_1003_1004.png", "seating": "bestuhlung-1001-1004-parlamentarisch.jpg" },
+    { "id": "1004", "name": "Hannover", "area": 76, "parlament": 27, "uform": 20, "uinnen": 30, "reihen": 40, "plan": "Grundriss_1003_1004.png", "seating": "bestuhlung-1001-1004-parlamentarisch.jpg" },
+    { "id": "2029a", "name": "Berlin 1", "area": 100, "parlament": 25, "uform": 18, "uinnen": 28, "reihen": 80, "seating": "bestuhlung-2029-a-b-parlamentarisch.jpg" },
+    { "id": "2029b", "name": "Berlin 2", "area": 100, "parlament": 25, "uform": 18, "uinnen": 28, "reihen": 80, "seating": "bestuhlung-2029-a-b-parlamentarisch.jpg" },
+    { "id": "2029ab", "name": "Berlin 1 + 2", "area": 200, "parlament": 120, "uform": 35, "uinnen": 40, "reihen": 180, "combined": ["2029a", "2029b"], "seating": "bestuhlung-2029-a-b-parlamentarisch.jpg" },
+    { "id": "2A01", "name": "Magdeburg", "area": 76, "parlament": 27, "uform": 20, "uinnen": 30, "reihen": 40, "plan": "Grundriss_2A01.png" },
+    { "id": "2A03", "name": "Bremen", "area": 76, "parlament": 24, "uform": 20, "uinnen": 30, "reihen": null, "plan": "Grundriss_2A03_2A05.png" },
+    { "id": "2A05", "name": "Hamburg", "area": 76, "parlament": 24, "uform": 20, "uinnen": 30, "reihen": null, "plan": "Grundriss_2A03_2A05.png" },
+    { "id": "3001-3", "name": "Rotenburg 1 + 2 + 3", "area": 420, "parlament": 220, "uform": 180, "uinnen": 80, "reihen": 350, "combined": ["3001", "3002", "3003"], "seating": "bestuhlung-3001-3003-parlamentarisch.jpg", "photo": "tagung-saal.jpg" },
+    { "id": "3001", "name": "Rotenburg 1", "area": 130, "parlament": 36, "uform": 26, "uinnen": 34, "reihen": 40, "seating": "bestuhlung-3001-3002-uform.jpg", "photo": "tagung-uform.jpg" },
+    { "id": "3002", "name": "Rotenburg 2", "area": 143, "parlament": 36, "uform": 26, "uinnen": 34, "reihen": 40, "seating": "bestuhlung-3001-3002-uform.jpg" },
+    { "id": "3003", "name": "Rotenburg 3", "area": 145, "parlament": 36, "uform": 26, "uinnen": 34, "reihen": 40, "seating": "bestuhlung-3001-3003-parlamentarisch.jpg" },
+    { "id": "3004", "name": "Weimar", "type": "Konferenz- und Gruppenraum", "area": 45, "parlament": 16, "uform": 16, "uinnen": 18, "reihen": 20, "plan": "Grundriss_3004_3008.png" },
+    { "id": "3005", "name": "Essen", "type": "Konferenz- und Gruppenraum", "area": 45, "parlament": 16, "uform": 16, "uinnen": 18, "reihen": 20, "plan": "Grundriss_3004_3008.png" },
+    { "id": "3006", "name": "Potsdam", "area": 57, "parlament": 24, "uform": 18, "uinnen": 20, "reihen": 26, "plan": "Grundriss_3004_3008.png" },
+    { "id": "3007", "name": "Schwerin", "area": 57, "parlament": 24, "uform": 18, "uinnen": 20, "reihen": 26, "plan": "Grundriss_3004_3008.png" },
+    { "id": "3008", "name": "Leipzig", "area": 45, "parlament": 16, "uform": 16, "uinnen": 18, "reihen": 20, "plan": "Grundriss_3004_3008.png" }
+  ]
+}

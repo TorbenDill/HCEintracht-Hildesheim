@@ -1,0 +1,12 @@
+---
+import Content from '../../layouts/Content.astro';
+import Person from '../../components/Person.astro';
+import { external } from '../../data/site';
+---
+<Content title="Duales Studium Gesundheitsökonomie" description="Ausbildung zur/zum Sozialversicherungsfachangestellten plus Bachelorstudium Gesundheitsökonomie GIP – Kooperation der BKK Akademie mit der HWG Ludwigshafen." crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Ausbildung', href: '/bildung/ausbildung' }, { label: 'Duales Studium' }]} section="bildung" kicker="Kooperation" lead="Ausbildung zur/zum Sozialversicherungsfachangestellten plus Studium.">
+  <p>Damit Sie beruflich vorankommen, ist die BKK Akademie gut vernetzt. Mit der Hochschule für Wirtschaft und Gesellschaft Ludwigshafen bieten wir gemeinsam den dualen, ausbildungsintegrierten Bachelorstudiengang „Gesundheitsökonomie GIP“ an.</p>
+  <p>Junge Menschen verbinden so eine praxisbezogene Berufsausbildung zur/zum Sozialversicherungsfachangestellten bei einer Betriebskrankenkasse mit einem Hochschulstudium und dem Abschluss Bachelor of Science (B. Sc.).</p>
+  <p><a href={external.hwgStudium} rel="noopener">Studiengang Gesundheitsökonomie bei der HWG Ludwigshafen ↗</a></p>
+  <p>Fragen zum dualen Studium? Rufen Sie uns an – wir beraten Sie gerne.</p>
+  <Fragment slot="aside"><div class="aside-box"><Person name="Harald Kroppmanns" heading="Beratung" compact /></div></Fragment>
+</Content>

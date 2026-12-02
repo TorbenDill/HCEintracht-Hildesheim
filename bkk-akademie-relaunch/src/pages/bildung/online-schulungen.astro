@@ -1,0 +1,24 @@
+---
+import Content from '../../layouts/Content.astro';
+import Person from '../../components/Person.astro';
+import { elearning } from '../../data/programmes';
+---
+<Content title="Online-Schulungen (E-Learning)" description="Webbasierte Pflichtschulungen für Betriebskrankenkassen: Compliance, Datenschutz, Cyber Security, KI in der GKV, Vollmachten und Betreuungen – ab 2,50 € je Mitarbeitendem." crumbs={[{ label: 'Weiterbildung', href: '/bildung' }, { label: 'Online-Schulungen' }]} section="bildung" kicker="E-Learning für ganze Teams" lead="Speziell für die Arbeitswelt der Betriebskrankenkassen entwickelt – über die Lernplattform KV@kademie." wide>
+  <div class="prose">
+    <p>Sie erwerben Zugangscodes für Ihre Mitarbeitenden; die Codes sind ab Kaufdatum zwei Jahre gültig. Nach der Anmeldung hat jede Person 90 Tage Zeit, alle Lektionen zu bearbeiten – jederzeit unterbrechbar, der Fortschritt wird gespeichert. Nach erfolgreichem Abschluss gibt es ein individuelles Zertifikat. Welche Personengruppen geschult werden und in welchem Turnus, bestimmen Sie.</p>
+  </div>
+  <div class="table-wrap el" tabindex="0" role="region" aria-label="Online-Schulungen im Überblick">
+    <table class="table">
+      <thead><tr><th scope="col">Schulung</th><th scope="col">Inhalte</th><th scope="col">Preis</th><th scope="col">Infoblatt</th></tr></thead>
+      <tbody>{elearning.map((e) => <tr><th scope="row">{e.title}{e.lessons ? <span class="meta"><br />{e.lessons} {e.lessons === 1 ? 'Lektion' : 'Lektionen'}</span> : null}</th><td>{e.topics.length ? e.topics.join(' · ') : <span class="meta">siehe Infoblatt</span>}</td><td>{e.price}</td><td><a href={e.pdf}>PDF<span class="visually-hidden"> {e.title}</span></a></td></tr>)}</tbody>
+    </table>
+  </div>
+  <p class="cluster order"><a class="btn" href="/downloads/Bestellformular_Online-Schulungen.pdf">Bestellformular (PDF)</a><a class="btn btn-ghost" href="/downloads/AGB_eLearning_B2B_20141002.pdf">AGB Online-Schulungen (PDF)</a></p>
+  <div class="contact"><Person name="Rebecca Laabs" heading="Lernplattform KV@kademie" compact /><Person name="Anna-Katharina Wille" compact /></div>
+</Content>
+<style>
+  .el { margin-top: 2rem; }
+  .order { margin-top: 1.5rem; }
+  .contact { display: grid; grid-template-columns: repeat(2, minmax(0, 22rem)); gap: 2rem; margin-top: 3rem; border-top: 4px solid var(--bkk-gelb); padding-top: 1.5rem; }
+  @media (max-width: 40rem) { .contact { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,31 @@
+---
+import Content from '../../layouts/Content.astro';
+import Photo from '../../components/Photo.astro';
+import Person from '../../components/Person.astro';
+import { facts } from '../../data/site';
+---
+<Content title="Über die BKK Akademie" description="Seit 1975 überbetrieblicher Bildungsträger der Betriebskrankenkassen: Aus-, Fort- und Weiterbildung mit Bezug zum Sozialversicherungsrecht in Rotenburg an der Fulda." crumbs={[{ label: 'Akademie' }]} section="akademie" kicker="Seit 1975" lead="Die BKK Akademie GmbH ist der überbetriebliche Bildungsträger der Betriebskrankenkassen für Aus-, Fort- und Weiterbildung." image="haus-fassade.jpg" imageAlt="Fassade der BKK Akademie mit Glasfront vor blauem Himmel">
+  <p>Kernaufgabe sind Bildungsdienstleistungen mit thematischem Bezug zum Sozialversicherungsrecht. Unter dem Leitsatz <em>„Bildung auf höchstem Niveau“</em> verbinden wir aktuelle Wissensvermittlung mit einem 13.000 Quadratmeter großen Bildungszentrum in Panoramalage über der hessischen Fachwerkstadt Rotenburg an der Fulda.</p>
+  <p>Helle Seminarräume, moderne Technik und ein erfahrenes Team schaffen eine Lernatmosphäre, in der man sich auf das Wesentliche konzentrieren kann. {facts.staff.charAt(0).toUpperCase() + facts.staff.slice(1)} feste Mitarbeitende sowie hauptberufliche und nebenberufliche Dozentinnen und Dozenten sorgen dafür, dass sich der Aufenthalt in jeder Hinsicht lohnt.</p>
+  <p>Unsere Bildungsangebote entwickeln wir gemeinsam mit dem <a href="/bildung/bildungsbeirat">Bildungsbeirat</a> stetig weiter und passen sie an die Bedürfnisse der Teilnehmenden und die Anforderungen der Krankenkassen an – mit hohem Praxisbezug und zeitgemäßen Lernformen.</p>
+  <h2>Die Akademie auf einen Blick</h2>
+  <ul>
+    <li>Gegründet 1975, Sitz in Rotenburg an der Fulda (Hessen)</li>
+    <li>Gesellschafter: Betriebskrankenkassen; Aufsicht: Bundesamt für Soziale Sicherung</li>
+    <li>{facts.rooms} Gästezimmer, {facts.meetingRooms} Tagungs- und Gruppenräume, hauseigene Küche</li>
+    <li>Qualitätssiegel „Weiterbildung Hessen“, Mitglied im degefest</li>
+  </ul>
+  <h2>Mehr erfahren</h2>
+  <ul>
+    <li><a href="/akademie/ueber-uns/team">Team und Ansprechpersonen</a></li>
+    <li><a href="/akademie/unser-leitbild">Unser Leitbild</a></li>
+    <li><a href="/akademie/karriere">Karriere bei der BKK Akademie</a></li>
+    <li><a href="/akademie/hinweisgeber">Hinweisgebersystem</a> und <a href="/akademie/praevention-sexualisierter-gewalt">Prävention sexualisierter Gewalt</a></li>
+  </ul>
+  <h2>Wussten Sie schon?</h2>
+  <p>„Nobody is perfect“ – wir sind es auch nicht. Wenn Ihnen auf dieser Website ein Fehler auffällt, schreiben Sie uns über das <a href="/kontakt">Kontaktformular</a>.</p>
+  <Fragment slot="aside">
+    <div class="aside-box"><Person name="Maren von der Ehe" heading="Geschäftsführung" /></div>
+    <figure><Photo name="empfang.jpg" alt="Empfangsbereich der BKK Akademie" widths={[480, 800]} sizes="20rem" /><figcaption>Der Empfang – erste Anlaufstelle für alle Gäste.</figcaption></figure>
+  </Fragment>
+</Content>

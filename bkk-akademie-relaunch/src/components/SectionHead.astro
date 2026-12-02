@@ -1,0 +1,14 @@
+---
+interface Props { kicker?: string; title: string; id?: string; text?: string; level?: 2 | 3 }
+const { kicker, title, id, text, level = 2 } = Astro.props;
+const H = level === 2 ? 'h2' : 'h3';
+---
+<div class="section-head">
+  {kicker && <p class="kicker">{kicker}</p>}
+  <H id={id} class={level === 2 ? 'h2' : 'h3'}>{title}</H>
+  {text && <p class="lead">{text}</p>}
+  <slot />
+</div>
+<style>
+  .section-head { display: grid; gap: .8rem; margin-bottom: clamp(1.5rem, 1rem + 2vw, 2.75rem); max-width: 52rem; }
+</style>

@@ -1,0 +1,162 @@
+---
+/**
+ * Kopfbereich. Logo gemäß Handbuch 1.2 grundsätzlich oben rechts auf weißer
+ * Fläche, mit Schutzzone (½ Höhe der Bildmarke) und Mindestbreite
+ * (20 mm ≙ ≥ 96 CSS-px; hier 128–168 px). Navigation links.
+ */
+import { Picture } from 'astro:assets';
+import logo from '../assets/logo-bkk-akademie.jpg';
+import { mainNav, quickNav } from '../data/navigation';
+import { org } from '../data/site';
+interface Props { current?: string | undefined }
+const { current } = Astro.props;
+---
+<header class="site-header">
+  <div class="utility no-print">
+    <div class="wrap utility-inner">
+      <ul class="cluster plain utility-links" role="list">
+        {quickNav.map((q) => <li><a href={q.href}>{q.label}</a></li>)}
+        <li><a href={`tel:${org.phoneHref}`} data-track="phone_click"><span class="visually-hidden">Telefon: </span>{org.phone}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap bar">
+    <button class="menu-btn" type="button" aria-controls="mobile-nav" aria-expanded="false" data-menu-open>
+      <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>Menü</span>
+    </button>
+
+    <nav class="primary" aria-label="Hauptnavigation">
+      <ul role="list" class="primary-list">
+        {mainNav.map((s) => (
+          <li class="nav-item" data-nav-item>
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls={`panel-${s.id}`} aria-current={current === s.id ? 'true' : undefined}>
+              {s.label}<svg aria-hidden="true" width="11" height="7" viewBox="0 0 11 7"><path d="M1 1l4.5 4.5L10 1" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </button>
+            <div class="panel" id={`panel-${s.id}`}>
+              <div class="wrap panel-inner">
+                <div class="panel-intro">
+                  <p class="panel-title"><a class="plain" href={s.href}>{s.label} – Übersicht <span aria-hidden="true">→</span></a></p>
+                  <p class="meta">{s.intro}</p>
+                </div>
+                <ul role="list" class="panel-links plain">
+                  {s.items.map((i) => <li><a href={i.href}>{i.label}</a></li>)}
+                </ul>
+                {s.feature && (
+                  <a class="panel-feature plain" href={s.feature.href}>
+                    <span class="panel-feature-label">{s.feature.label}</span>
+                    <span class="panel-feature-text">{s.feature.text}</span>
+                    <span class="arrow" aria-hidden="true">→</span>
+                  </a>
+                )}
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="bar-end">
+      <button type="button" class="search-btn" data-search-open aria-haspopup="dialog">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5L19 19" stroke="currentColor" stroke-width="2"/></svg>
+        <span class="search-label">Suche</span>
+      </button>
+      <a href="/" class="logo" aria-label="BKK Akademie – zur Startseite">
+        <Picture src={logo} alt="BKK Akademie" widths={[168, 336]} sizes="(min-width: 64rem) 168px, 128px" formats={['avif', 'webp']} fallbackFormat="jpg" loading="eager" fetchpriority="high" quality={90} />
+      </a>
+    </div>
+  </div>
+  <hr class="rule-yellow header-rule" />
+
+  <dialog id="mobile-nav" class="mobile-nav" aria-label="Menü">
+    <div class="mobile-head">
+      <button type="button" class="btn btn-ghost btn-small" data-menu-close>Schließen <span aria-hidden="true">×</span></button>
+    </div>
+    <nav aria-label="Hauptnavigation (mobil)">
+      <ul role="list" class="m-list plain">
+        <li><a class="m-feature" href="/bildung/seminarfinder">Seminar finden</a></li>
+        {mainNav.map((s) => (
+          <li>
+            <details>
+              <summary>{s.label}</summary>
+              <ul role="list">
+                <li><a href={s.href}>Übersicht {s.label}</a></li>
+                {s.feature && <li><a href={s.feature.href}>{s.feature.label}</a></li>}
+                {s.items.filter((i) => i.href !== s.href).map((i) => <li><a href={i.href}>{i.label}</a></li>)}
+              </ul>
+            </details>
+          </li>
+        ))}
+      </ul>
+      <div class="m-contact">
+        <p class="meta">BKK Akademie GmbH · {org.street} · {org.zip} {org.city}</p>
+        <p><a href={`tel:${org.phoneHref}`}>{org.phone}</a></p>
+      </div>
+    </nav>
+  </dialog>
+</header>
+
+<style>
+  .site-header { position: relative; z-index: 40; background: #fff; }
+  .utility { border-bottom: 1px solid var(--linie); font-size: var(--fs--1); }
+  .utility-inner { display: flex; justify-content: flex-start; padding-block: .35rem; }
+  .utility-links { --gap: .25rem 1.4rem; list-style: none; padding: 0; color: var(--ink-60); }
+  .utility-links a { color: var(--ink-80); display: inline-block; padding-block: .3rem; }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: var(--header-h); }
+  .primary-list { display: flex; gap: .25rem; list-style: none; margin: 0; padding: 0; }
+  .nav-trigger {
+    display: inline-flex; align-items: center; gap: .45rem; background: none; border: 0; cursor: pointer;
+    font-size: var(--fs-0); font-weight: 600; padding: .8rem .75rem; border-bottom: 3px solid transparent; margin-bottom: -3px;
+  }
+  .nav-trigger svg { transition: transform .15s; }
+  .nav-trigger[aria-expanded='true'] svg { transform: rotate(180deg); }
+  .nav-trigger[aria-current='true'] { border-bottom-color: var(--bkk-gelb); }
+  .nav-trigger:hover { border-bottom-color: var(--ink-20); }
+  .panel { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-top: 3px solid var(--bkk-gelb); box-shadow: 0 18px 30px -18px rgba(0,0,0,.28); }
+  .nav-item.open .panel { display: block; }
+  :global(html.no-js) .nav-item:focus-within .panel, :global(html.no-js) .nav-item:hover .panel { display: block; }
+  .panel-inner { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 2.5rem; padding-block: 2rem 2.5rem; }
+  .panel-title { font-size: var(--fs-2); margin-bottom: .5rem; }
+  .panel-links { list-style: none; padding: 0; columns: 2; column-gap: 2rem; }
+  .panel-links li { break-inside: avoid; }
+  .panel-links a { display: block; padding: .4rem 0; }
+  .panel-feature { display: grid; gap: .35rem; align-content: start; background: var(--bkk-gelb); color: #000; padding: 1.25rem 1.35rem; position: relative; }
+  .panel-feature-label { font-size: var(--fs-1); font-weight: 600; }
+  .panel-feature .arrow { position: absolute; right: 1.2rem; bottom: 1rem; font-size: 1.4rem; }
+  .panel-feature:hover { background: var(--gelb-tief); text-decoration: none !important; }
+  .bar-end { display: flex; align-items: center; gap: 1.25rem; }
+  .search-btn { display: inline-flex; align-items: center; gap: .5rem; background: none; border: 0; padding: .6rem; cursor: pointer; font-weight: 600; min-height: 2.75rem; }
+  /* Schutzzone: Innenabstand ≥ ½ Höhe der Bildmarke; weißer Träger */
+  .logo { display: block; background: #fff; padding: 14px 0 14px 14px; }
+  .logo :global(img) { width: 168px; height: auto; }
+  .header-rule { margin: 0; }
+  .menu-btn { display: none; align-items: center; gap: .6rem; background: none; border: 0; padding: .5rem 0; font-weight: 600; cursor: pointer; min-height: 2.75rem; }
+  .burger { display: grid; gap: 4px; width: 22px; }
+  .burger span { height: 2px; background: currentColor; display: block; }
+
+  .mobile-nav { width: min(100vw, 26rem); max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0 auto 0 0; padding: 0; border: 0; overflow-y: auto; }
+  .mobile-nav::backdrop { background: rgba(0,0,0,.45); }
+  .mobile-head { display: flex; justify-content: flex-end; padding: 1rem var(--gutter); border-bottom: 3px solid var(--bkk-gelb); position: sticky; top: 0; background: #fff; }
+  .m-list { list-style: none; padding: 0 var(--gutter); margin: 0; }
+  .m-list > li { border-bottom: 1px solid var(--linie); }
+  .m-feature { display: block; padding: 1rem 0; font-weight: 600; font-size: var(--fs-1); }
+  .m-list summary { cursor: pointer; padding: 1rem 0; font-size: var(--fs-1); list-style: none; display: flex; justify-content: space-between; }
+  .m-list summary::-webkit-details-marker { display: none; }
+  .m-list summary::after { content: '+'; font-size: 1.4rem; line-height: 1; }
+  .m-list details[open] summary::after { content: '–'; }
+  .m-list details ul { list-style: none; padding: 0 0 1rem; margin: 0; }
+  .m-list details a { display: block; padding: .55rem 0; }
+  .m-contact { padding: 1.5rem var(--gutter) 2rem; }
+
+  @media (max-width: 70rem) {
+    .primary { display: none; }
+    .menu-btn { display: inline-flex; }
+    .search-label { display: none; }
+    .logo { padding: 10px 0 10px 10px; }
+    .logo :global(img) { width: 128px; }
+    :root { --header-h: 4.5rem; }
+  }
+  @media (max-width: 30rem) {
+    .utility { display: none; }
+  }
+</style>

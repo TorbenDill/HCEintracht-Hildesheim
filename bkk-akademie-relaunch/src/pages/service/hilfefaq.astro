@@ -1,0 +1,18 @@
+---
+import Content from '../../layouts/Content.astro';
+import Faq from '../../components/Faq.astro';
+import faq from '../../data/faq.json';
+const order = ['Allgemeines', 'Anmeldung zum Seminar', 'Seminarangebote', 'Portale', 'Unterbringung', 'Verpflegung', 'Online-Seminare', 'Online-Angebote'];
+const slug = (s: string) => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/[^a-z0-9]+/g, '-');
+const seen = new Set<string>();
+const unique = faq.filter((f) => { if (seen.has(f.q)) return false; seen.add(f.q); return true; });
+const schema = { '@type': 'FAQPage', mainEntity: unique.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Content title="Häufige Fragen" description="Antworten auf häufige Fragen zur BKK Akademie: Seminaranmeldung, Portale, Unterbringung, Verpflegung, Online-Seminare und technische Voraussetzungen." crumbs={[{ label: 'Service', href: '/service' }, { label: 'Häufige Fragen' }]} section="service" kicker="Hilfe" lead={`${unique.length} Antworten – nach Themen geordnet.`} jsonld={[schema]}>
+  <nav aria-label="Themen"><ul>{order.map((c) => <li><a href={`#${slug(c)}`}>{c}</a></li>)}</ul></nav>
+  {order.map((c) => {
+    const items = faq.filter((f) => f.cat === c);
+    return items.length ? <section id={slug(c)}><h2>{c}</h2><Faq items={items} idPrefix={slug(c)} /></section> : null;
+  })}
+  <p>Ihre Frage ist nicht dabei? <a href="/kontakt">Schreiben Sie uns</a> oder rufen Sie an: <a href="tel:+496623840">+49 6623 84-0</a>.</p>
+</Content>

@@ -1,0 +1,49 @@
+---
+import Content from '../../layouts/Content.astro';
+import Photo from '../../components/Photo.astro';
+import { facts, org } from '../../data/site';
+import { placeSchema } from '../../lib/schema';
+const parts = [
+  { h: '/bildungszentrum/zimmer', t: 'Zimmer', d: `${facts.singleRooms} Einzel- und ${facts.doubleRooms} Doppelzimmer, alle mit eigenem Bad`, img: 'zimmer-154.jpg', alt: 'Gästezimmer' },
+  { h: '/bildungszentrum/gastronomie', t: 'Gastronomie', d: 'Restaurant mit Büfett, Bauernstube, Biergarten und zwei Kaffeebars', img: 'restaurant-147.jpg', alt: 'Ausgabe am warmen Büfett' },
+  { h: '/bildungszentrum/tagungen', t: 'Tagungen', d: `${facts.meetingRooms} Räume von 41 bis 420 m² für bis zu ${facts.maxPersons} Personen`, img: 'tagung-uform.jpg', alt: 'Tagungsraum in U-Form' },
+  { h: '/bildungszentrum/freizeit-entspannung', t: 'Freizeit & Entspannung', d: 'Schwimmbad, Sauna, Fitnessraum und die Region um Rotenburg', img: 'freizeit-092.jpg', alt: 'Panorama-Schwimmbad' },
+];
+---
+<Content title="Das Bildungszentrum" description={`Bildungs- und Tagungszentrum in Rotenburg an der Fulda: ${facts.rooms} Zimmer, ${facts.meetingRooms} Tagungsräume, Vollverpflegung, Schwimmbad und Sauna unter einem Dach.`} crumbs={[{ label: 'Haus & Aufenthalt' }]} section="haus" kicker="Viel mehr als Bildung" lead="Lernen, tagen, übernachten und abschalten – unter einem Dach, in Panoramalage über Rotenburg an der Fulda." image="haus-panorama.jpg" imageAlt="Die BKK Akademie über den Dächern von Rotenburg an der Fulda" position="30% 50%" jsonld={[placeSchema()]} wide>
+  <div class="intro prose">
+    <p>Die BKK Akademie ist weit mehr als ein Aus-, Fort- und Weiterbildungsanbieter. Das großzügige Haus bietet neben frischer Vollverpflegung {facts.rooms} gut ausgestattete Zimmer direkt im Haus. Neben den eigenen Seminaren richten wir Tagungen, Kongresse und Schulungen externer Veranstalter aus – mit großem, flexiblem Raumprogramm und moderner Tagungstechnik.</p>
+    <p>Viele Gäste kommen regelmäßig wieder oder bleiben länger – je nach Ausbildung bis zu 19 Wochen. Deshalb legen wir Wert auf Freizeitangebote: Wellnessbereich mit Schwimmbad, Fitnessraum, Bauernstube und Biergarten.</p>
+  </div>
+  <ul class="parts plain" role="list">
+    {parts.map((p, i) => (
+      <li class={`part part-${i}`}>
+        <a href={p.h}>
+          <span class="part-img"><Photo name={p.img} alt="" widths={[480, 800]} sizes="(min-width: 64rem) 40vw, 100vw" /></span>
+          <span class="part-t">{p.t} <span aria-hidden="true">→</span></span>
+          <span class="meta">{p.d}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <div class="cta surface-yellow">
+    <p class="h2">Fragen zu Zimmern oder Tagungen?</p>
+    <p>Empfang: <a href={`tel:${org.phoneHref}`}>{org.phone}</a> · <a href={`mailto:${org.emailEmpfang}`}>{org.emailEmpfang}</a></p>
+    <p><a class="btn btn-dark" href="/bildungszentrum/tagungen/anfrage">Tagung anfragen</a></p>
+  </div>
+</Content>
+<style>
+  .intro { margin-bottom: 3rem; }
+  .parts { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 2.5rem 2rem; }
+  .part a { display: grid; gap: .5rem; text-decoration: none; }
+  .part-img { display: block; overflow: hidden; aspect-ratio: 4 / 3; }
+  .part-img :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+  .part a:hover :global(img) { transform: scale(1.03); }
+  .part-t { font-size: var(--fs-2); }
+  .part a:hover .part-t { text-decoration: underline; text-decoration-color: var(--bkk-gelb); text-decoration-thickness: .14em; }
+  .part-0 { grid-column: 1 / span 7; } .part-1 { grid-column: 8 / span 5; margin-top: 4rem; }
+  .part-2 { grid-column: 1 / span 5; } .part-3 { grid-column: 6 / span 7; margin-top: 3rem; }
+  .cta { margin-top: 4rem; padding: 2rem; display: grid; gap: .75rem; }
+  .cta a:not(.btn) { color: #000; }
+  @media (max-width: 48rem) { .parts > li { grid-column: 1 / -1 !important; margin-top: 0 !important; } }
+</style>

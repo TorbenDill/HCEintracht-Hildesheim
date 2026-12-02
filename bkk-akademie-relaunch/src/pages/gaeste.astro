@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { getCollection } from 'astro:content';
+import { hours } from '../data/hours';
+import { org, external } from '../data/site';
+const plans = (await getCollection('speiseplan')).sort((a, b) => +b.data.from - +a.data.from);
+const plan = plans[0];
+---
+<Base title="Gäste-Service" description="Alles für Ihren Aufenthalt in der BKK Akademie auf einen Blick: Speiseplan, Öffnungszeiten, WLAN, Notfallnummern, Anreise, Gäste-ABC und Ansprechpersonen." crumbs={[{ label: 'Haus & Aufenthalt', href: '/bildungszentrum' }, { label: 'Gäste-Service' }]} section="haus">
+  <PageHead kicker="Willkommen in Rotenburg" title="Gäste-Service" lead="Das Wichtigste für Ihren Aufenthalt – kompakt und für das Smartphone gemacht." />
+  <div class="wrap guest">
+    <section class="g-emergency surface-yellow" aria-labelledby="g-em">
+      <h2 id="g-em" class="h3">Wichtige Nummern im Haus</h2>
+      <dl>
+        <div><dt>Notfall (Haustelefon)</dt><dd><strong>3222</strong></dd></div>
+        <div><dt>Notruf</dt><dd><a href="tel:112"><strong>112</strong></a></dd></div>
+        <div><dt>Empfang (Haustelefon)</dt><dd>3100</dd></div>
+        <div><dt>Empfang von außen</dt><dd><a href={`tel:${org.phoneHref}`}>{org.phone}</a></dd></div>
+        <div><dt>Küche (Allergien)</dt><dd><a href="tel:+496623843142">06623 84-3142</a></dd></div>
+      </dl>
+    </section>
+
+    <nav class="g-quick" aria-label="Schnellzugriff für Gäste">
+      <ul role="list" class="plain">
+        <li><a href="#heute">Speiseplan heute</a></li>
+        <li><a href="#zeiten">Öffnungszeiten</a></li>
+        <li><a href="/akademie/gaeste-abc">Gäste-ABC</a></li>
+        <li><a href="/anreise">Anreise</a></li>
+        <li><a href="/akademie/hausordnung">Hausordnung</a></li>
+        <li><a href={external.formSchaden} rel="noopener">Schaden melden ↗</a></li>
+        <li><a href={external.formMittagessen} rel="noopener">Mittagessen am Abreisetag ↗</a></li>
+        <li><a href={external.formFehlzeit} rel="noopener">Fehlzeit Azubi melden ↗</a></li>
+      </ul>
+    </nav>
+
+    {plan && (
+      <section id="heute" aria-labelledby="g-today" class="g-today" data-from={plan.data.from.toISOString().slice(0, 10)} data-to={plan.data.to.toISOString().slice(0, 10)}>
+        <h2 id="g-today" class="h2">Speiseplan <span data-today-label>dieser Woche</span></h2>
+        <p class="meta">KW {plan.data.week} · {plan.data.from.toLocaleDateString('de-DE')} bis {plan.data.to.toLocaleDateString('de-DE')}</p>
+        <div class="today-days">
+          {plan.data.days.map((d) => (
+            <article class="day" data-day={d.day}>
+              <h3>{d.day}</h3>
+              <p><span class="meta">Mittag:</span> {d.lunchMeat.map((m) => m.name).join(' · ')}</p>
+              <p><span class="meta">Mittag vegetarisch:</span> {d.lunchVeg.map((m) => m.name).join(' · ')}</p>
+              <p><span class="meta">Abend:</span> {d.dinner.map((m) => m.name).join(' · ')}</p>
+            </article>
+          ))}
+        </div>
+        <p><a class="arrow-link" href="/bildungszentrum/speiseplan">Ganzer Speiseplan mit Beilagen und Hinweisen <span class="arrow" aria-hidden="true">→</span></a></p>
+      </section>
+    )}
+
+    <section id="zeiten" aria-labelledby="g-hours">
+      <h2 id="g-hours" class="h2">Öffnungszeiten</h2>
+      <dl class="hours">{hours.map((h) => <div><dt>{h.place}</dt><dd>{h.time}</dd></div>)}</dl>
+    </section>
+
+    <section aria-labelledby="g-good">
+      <h2 id="g-good" class="h2">Gut zu wissen</h2>
+      <ul class="facts-list">
+        <li><strong>WLAN:</strong> kostenfrei im ganzen Haus – Zugangsdaten am Empfang oder im Seminarraum.</li>
+        <li><strong>Zimmer:</strong> ab 16:00 Uhr bezugsfertig, Anreise bis 22:00 Uhr, Abreise bis 09:00 Uhr.</li>
+        <li><strong>Lunchpaket:</strong> am Abreisetag beim Frühstück erfragen.</li>
+        <li><strong>Nachtruhe:</strong> ab 22:00 Uhr, auch im Biergarten.</li>
+        <li><strong>Zahlung:</strong> girocard, Mastercard, Visa, bar – in Bauernstube und Biergarten nur auf Zimmerrechnung.</li>
+        <li><strong>Rauchen:</strong> ausschließlich im Raucherbereich im Biergarten.</li>
+      </ul>
+    </section>
+  </div>
+</Base>
+<style>
+  .guest { display: grid; gap: 3rem; padding-bottom: 5rem; max-width: 60rem; }
+  .g-emergency { padding: 1.5rem; }
+  .g-emergency dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem 2rem; margin-top: 1rem; }
+  .g-emergency dt { font-size: var(--fs--1); }
+  .g-emergency dd { margin: 0; font-size: var(--fs-2); }
+  .g-quick ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .5rem; list-style: none; padding: 0; margin: 0; }
+  .g-quick a { display: flex; align-items: center; min-height: 3.25rem; padding: .5rem 1rem; border: 1.5px solid var(--ink-20); font-weight: 600; text-decoration: none; }
+  .g-quick a:hover { border-color: #000; background: var(--gelb-hell); }
+  .today-days { display: grid; gap: 0; margin: 1.25rem 0; border-top: 2px solid #000; }
+  .day { padding: 1rem 0; border-bottom: 1px solid var(--ink-20); display: grid; gap: .25rem; }
+  .day.is-today { background: var(--gelb-hell); padding-inline: 1rem; border-left: 6px solid var(--bkk-gelb); }
+  .day.is-today h3::after { content: ' – heute'; font-weight: 400; }
+  .hours { margin-top: 1rem; border-top: 2px solid #000; }
+  .hours div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--ink-20); }
+  .hours dd { margin: 0; }
+  .facts-list { margin-top: 1rem; padding-left: 1.2rem; display: grid; gap: .5rem; }
+  @media (max-width: 40rem) { .hours div { grid-template-columns: 1fr; gap: .1rem; } }
+</style>
+<script>
+  const days = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+  const today = days[new Date().getDay()];
+  const sec = document.querySelector<HTMLElement>('.g-today');
+  const iso = new Date().toISOString().slice(0, 10);
+  const inWeek = !!sec && iso >= sec.dataset['from']! && iso <= sec.dataset['to']!;
+  const el = inWeek ? document.querySelector<HTMLElement>(`.day[data-day="${today}"]`) : null;
+  if (el) { el.classList.add('is-today'); el.parentElement!.prepend(el); document.querySelector('[data-today-label]')!.textContent = 'heute und diese Woche'; }
+</script>

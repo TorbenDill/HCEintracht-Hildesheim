@@ -1,0 +1,21 @@
+---
+import Content from '../layouts/Content.astro';
+const rows = [
+  ['bkk-consent', 'Ihre Datenschutz-Entscheidung', 'Lokaler Speicher (Browser)', 'bis zum Widerruf / Löschen', 'notwendig'],
+  ['bkk-merkliste', 'Gemerkte Seminare', 'Lokaler Speicher (Browser)', 'bis zum Löschen', 'notwendig (Funktion auf Wunsch)'],
+  ['draft-*', 'Zwischenspeicher für Formulareingaben', 'Sitzungsspeicher (Tab)', 'bis Tab geschlossen bzw. nach Absenden', 'notwendig'],
+  ['bkk_preview', 'Zugangsschutz der Projektvorschau', 'Cookie (HttpOnly, Secure)', '8 Stunden', 'notwendig – nur Testumgebung'],
+  ['Vimeo / Livid', 'Videowiedergabe', 'Cookies des Anbieters', 'laut Anbieter', 'Externe Medien – nur nach Einwilligung'],
+  ['_ga, _ga_*', 'Google Analytics 4', 'Cookies', 'bis 14 Monate', 'Statistik – nur nach Einwilligung, in der Testumgebung deaktiviert'],
+];
+---
+<Content title="Cookie-Informationen" description="Welche Speicherungen die Website der BKK Akademie verwendet und wie Sie Ihre Einwilligung ändern." crumbs={[{ label: 'Cookie-Informationen' }]} kicker="Datenschutz" lead="Optionale Dienste sind standardmäßig blockiert. Ablehnen ist genauso einfach wie Zustimmen." wide>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Übersicht der Speicherungen">
+    <table class="table">
+      <caption>Übersicht der Speicherungen</caption>
+      <thead><tr><th scope="col">Name</th><th scope="col">Zweck</th><th scope="col">Art</th><th scope="col">Dauer</th><th scope="col">Kategorie</th></tr></thead>
+      <tbody>{rows.map((r) => <tr>{r.map((c, i) => (i === 0 ? <th scope="row">{c}</th> : <td>{c}</td>))}</tr>)}</tbody>
+    </table>
+  </div>
+  <p style="margin-top:2rem"><button type="button" class="btn" data-consent-open>Datenschutz-Einstellungen öffnen</button></p>
+</Content>

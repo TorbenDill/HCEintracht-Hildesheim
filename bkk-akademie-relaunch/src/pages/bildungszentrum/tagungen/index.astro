@@ -1,0 +1,50 @@
+---
+import Content from '../../../layouts/Content.astro';
+import Gallery from '../../../components/Gallery.astro';
+import Person from '../../../components/Person.astro';
+import { rooms, maxCap, roomSlug, standardEquipment } from '../../../lib/rooms';
+import { facts } from '../../../data/site';
+import { placeSchema } from '../../../lib/schema';
+const big = [...rooms].sort((a, b) => b.area - a.area).slice(0, 4);
+const faq = [
+  { q: 'Wie viele Personen passen in den größten Raum?', a: 'Der Saal „Rotenburg 1 + 2 + 3“ (420 m²) bietet bis zu 350 Plätze in Reihenbestuhlung bzw. 220 in Parlamentsbestuhlung. Veranstaltungen mit Übernachtung sind mit bis zu 218 Personen möglich.' },
+  { q: 'Können Teilnehmende im Haus übernachten?', a: `Ja. Die BKK Akademie verfügt über ${facts.singleRooms} Einzel- und ${facts.doubleRooms} Doppelzimmer mit eigenem Bad. Zimmerkontingente fragen Sie zusammen mit Ihrer Tagung an.` },
+  { q: 'Welche Technik ist im Raum enthalten?', a: `Standardmäßig: ${standardEquipment.join(', ')}. Weitere Technik wie Mikrofonanlage, Dokumentenkamera oder Rednerpult stellen wir gegen Aufpreis bereit.` },
+  { q: 'Gibt es Verpflegung für Tagungsgäste?', a: 'Ja – die hauseigene Küche versorgt Ihre Gäste vom Frühstück bis zum Abendessen, inklusive Kaffeepausen. Tagesgäste erhalten eine Tagungspauschale mit Mittagessen und Getränken.' },
+];
+const faqSchema = { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Content title="Tagungen und Veranstaltungen" description={`Tagungshotel in Rotenburg an der Fulda (Hessen): ${facts.meetingRooms} Tagungsräume von 41 bis 420 m² für bis zu ${facts.maxPersons} Personen mit Übernachtung, Vollverpflegung und Tagungstechnik.`} crumbs={[{ label: 'Tagungen' }]} section="tagungen" kicker="Tagen in Osthessen" lead={`${facts.meetingRooms} variable Tagungs- und Gruppenräume, ${facts.rooms} Zimmer und eine hauseigene Küche – für Tagungen, Seminare und Konferenzen mit bis zu ${facts.maxPersons} Personen.`} image="tagung-saal.jpg" imageAlt="Großer Tagungssaal mit Reihenbestuhlung und Tageslicht" jsonld={[placeSchema(), faqSchema]}>
+  <Fragment slot="head"><p class="cluster"><a class="btn" href="/bildungszentrum/tagungen/anfrage">Tagung anfragen <span class="arrow" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="/bildungszentrum/tagungen/tagungsraeume">Raum finden</a></p></Fragment>
+  <p>Die BKK Akademie bietet Platz, Ruhe und professionelle Unterstützung für Seminare, Tagungen, Konferenzen und Vorträge. Die Räume zwischen 41 und 420 Quadratmetern lassen sich zusammenlegen, gestalten und bestuhlen. Einige haben bodentiefe Fenster und Tageslicht – mit Blick über Rotenburg und das grüne Umland.</p>
+  <p>Keine Tagung ist wie die andere: Wir planen jede Veranstaltung individuell und schnüren ein Leistungspaket aus Räumen, Technik, Verpflegung und Übernachtung, das zu Ihnen passt.</p>
+  <h2>Größere Räume im Überblick</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Größte Tagungsräume">
+    <table class="table">
+      <thead><tr><th scope="col">Raum</th><th scope="col" class="num">Fläche</th><th scope="col" class="num">max. Personen</th></tr></thead>
+      <tbody>{big.map((r) => <tr><th scope="row"><a href={`/bildungszentrum/tagungen/tagungsraeume/${roomSlug(r)}`}>{r.name}</a></th><td class="num">{r.area} m²</td><td class="num">{maxCap(r)}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <p><a class="arrow-link" href="/bildungszentrum/tagungen/tagungsraeume">Alle {rooms.length} Räume und Raumkombinationen vergleichen <span class="arrow" aria-hidden="true">→</span></a></p>
+  <h2>Leistungen</h2>
+  <ul><li>Tagungstechnik als Standard: {standardEquipment.join(', ')}</li><li>Übernachtung im Haus mit {facts.rooms} Zimmern</li><li>Vollverpflegung, Kaffeepausen, Tagungspauschale für Tagesgäste</li><li>{facts.parking} kostenlose Parkplätze, E-Ladestation</li><li>Rahmenprogramm: Schwimmbad, Sauna, Bauernstube, Biergarten, Highwalk</li></ul>
+  <h2>Häufige Fragen zu Tagungen</h2>
+  <dl class="qa">{faq.map((f) => <div><dt>{f.q}</dt><dd>{f.a}</dd></div>)}</dl>
+  <h2>Eindrücke</h2>
+  <Gallery label="Bilder der Tagungsräume" items={[
+    { name: 'tagung-panoramaraum.jpg', alt: 'Festlich gedeckter Raum mit Panoramafenstern' },
+    { name: 'tagung-uform.jpg', alt: 'Tagungsraum in U-Form-Bestuhlung' },
+    { name: 'seminarraum-technik.jpg', alt: 'Seminarraum mit Bildschirmen und Laptops' },
+    { name: 'seminarraum-laptops.jpg', alt: 'Seminarraum mit Laptop-Arbeitsplätzen' },
+    { name: 'moderatorenkoffer.jpg', alt: 'Moderatorenkoffer mit Stiften und Karten' },
+  ]} />
+  <Fragment slot="aside">
+    <div class="aside-box"><Person name="Carolin Doktorowski" heading="Tagungsgeschäft" compact /><Person name="Regina Neufeld" compact /></div>
+    <div class="aside-box"><p class="h4">Schnell zum Ziel</p><p><a href="/bildungszentrum/tagungen/tagungsraeume">Raumfinder</a><br /><a href="/bildungszentrum/tagungen/tagungsraeume/seminarraeume">Bestuhlung & Grundrisse</a><br /><a href="/bildungszentrum/zimmer">Zimmer</a><br /><a href="/anreise">Anreise</a></p></div>
+  </Fragment>
+</Content>
+<style>
+  .qa { display: grid; gap: 1.25rem; }
+  .qa dt { font-weight: 600; }
+  .qa dd { margin: .25rem 0 0; }
+</style>
