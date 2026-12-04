@@ -356,5 +356,17 @@
     "license": "CC BY 3.0",
     "artist": "Bobak Ha'Eri",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-0729_Big_Ten_MD_Julian_Sayin.jpeg"
+  },
+  "earnest-greene-iii": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Earnest_Greene_III.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "CC0",
+    "artist": "TarheelBornBred",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earnest_Greene_III.jpg"
+  },
+  "gio-lopez": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/UNC_vs_Richmond_2025_-_006_%28Lopez%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hameltion",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UNC_vs_Richmond_2025_-_006_(Lopez).jpg"
   }
 }
