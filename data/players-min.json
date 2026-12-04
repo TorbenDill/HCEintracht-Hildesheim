@@ -1371,6 +1371,27 @@
     "projection": "UDFA / Watchlist (Specialist)",
     "ranking_overall": 196
   },
+  "earnest-greene-iii": {
+    "name": "Earnest Greene III",
+    "position": "OT",
+    "college": "Georgia",
+    "projection": "Runde 3",
+    "ranking_overall": 197
+  },
+  "adam-trick": {
+    "name": "Adam Trick",
+    "position": "EDGE",
+    "college": "Texas Tech",
+    "projection": "Day 3 / Priority UDFA",
+    "ranking_overall": 198
+  },
+  "gio-lopez": {
+    "name": "Gio Lopez",
+    "position": "QB",
+    "college": "Wake Forest",
+    "projection": "Day 3 / Priority UDFA",
+    "ranking_overall": 199
+  },
   "justin-hasenhuetl": {
     "name": "Justin Hasenhuetl",
     "position": "IOL",
