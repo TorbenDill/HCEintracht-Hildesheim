@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-12-05",
  "notes": {
   "aj-holmes-jr": [
    {
@@ -36,6 +36,16 @@
    }
   ],
   "amauri-washington": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney gibt San Francisco Washington an Position 31; trotz der Rückkehr von DeForest Buckner brauche die Line innen Hilfe, und Washington bringe Größe, Werkzeuge und Athletik für eine Star-Karriere mit.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Begründung."
+   },
    {
     "writer": "kc-chabot",
     "team": "KC",
@@ -149,6 +159,30 @@
     "begruendung": "Konkreter Bezug zur Draftphilosophie des Teams."
    }
   ],
+  "austin-simmons": [
+   {
+    "writer": "mia-poupart",
+    "team": "MIA",
+    "url": "https://www.si.com/nfl/dolphins/onsi/can-the-dolphins-afford-to-wait-on-a-quarterback-in-the-draft-01m8w05p7pf6",
+    "titel": "Can the Dolphins Afford to Wait on a Quarterback in the Draft?",
+    "datum": "2026-12-02",
+    "text": "Poupart greift einen Bericht von Mel Kiper Jr. auf, wonach Simmons ernsthaft über eine Draft-Anmeldung nachdenkt; Miami hätte dann mehr als eine Quarterback-Option.",
+    "wert": "gering",
+    "begruendung": "Wiedergabe einer fremden Meldung."
+   }
+  ],
+  "bear-alexander": [
+   {
+    "writer": "nyg-dabate",
+    "team": "NYG",
+    "url": "https://www.si.com/nfl/giants/onsi/new-york-giants-2027-nfl-draft-prospects-to-watch-rivalry-weekend-01m8fnr9dh7f",
+    "titel": "Giants Draft Watch: 4 Prospects to Track on College Football's Rivalry Weekend",
+    "datum": "2026-11-28",
+    "text": "Der größte Bedarf der Giants ist laut D'Abate ein lauf-stoppender Interior-Lineman, und Alexander passe dazu: Er bindet Blocks und Doppelblocks mit seinem starken Oberkörper und dürfte zunächst als 1- oder 3-Technique starten. Beim Abschließen von Tackles müsse er zulegen.",
+    "wert": "mittel",
+    "begruendung": "Teamfit mit Kaderbezug, Stärken und Schwäche."
+   }
+  ],
   "benjamin-brahmer": [
    {
     "writer": "kc-chabot",
@@ -159,6 +193,42 @@
     "text": "Brahmer steht bei Chabot konstant mit einer Note für Runde 4 oder 5 auf dem Board, im Mock nehmen ihn die Chiefs in Runde 4. Begründung ist der Tight-End-Bedarf nach einem wahrscheinlichen Karriereende von Travis Kelce; er habe alle Anlagen, brauche aber Anlaufzeit in der NFL.",
     "wert": "mittel",
     "begruendung": "Mock-Pick mit Kaderbezug, Fanseite."
+   }
+  ],
+  "boubacar-traore": [
+   {
+    "writer": "sea-nelson",
+    "team": "SEA",
+    "url": "https://www.si.com/nfl/seahawks/onsi/six-players-the-seahawks-should-note-from-college-football-week-13",
+    "titel": "Six Players the Seahawks Should Note from College Football Week 13",
+    "datum": "2026-12-03",
+    "text": "Nelson sieht Traore, lange als Tag-2-Pick gehandelt, inzwischen auf dem Weg in Runde 1 und könnte sich ihn dort auch für Seattle vorstellen, weil er zur Defense passe. Zuletzt fünf Tackles, zwei für Raumverlust inklusive Sack, ein abgewehrter Pass und ein Forced Fumble.",
+    "wert": "mittel",
+    "begruendung": "Einordnung mit Teamfit."
+   }
+  ],
+  "bryant-wesco-jr": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/chiefs-7-round-mock-draft-rebuilds-the-supporting-cast-around-patrick-mahomes",
+    "titel": "Chiefs 7-round mock draft rebuilds the supporting cast around Patrick Mahomes",
+    "datum": "2026-12-02",
+    "text": "Chabot nimmt Wesco in seinem Mock in Runde 2 und nennt ihn seine Lieblingsoption für Kansas City: athletisch und über drei Jahre konstant produktiv. Bleibt einer der beiden Stamm-Receiver, könnte Wesco der gesuchte Außen-Receiver werden.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung; Fanseite."
+   }
+  ],
+  "carter-smith": [
+   {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-no-qb-no-problem",
+    "titel": "Arizona Cardinals 7-Round Mock Draft: No QB, No Problem",
+    "datum": "2026-12-01",
+    "text": "Nach einem Trade-down nimmt Druin Smith an Position 58: Consensus All-American an Left Tackle mit über 50 Starts in Folge und in dieser Saison nur fünf zugelassenen Pressures und einem Sack. Ein Wechsel nach innen werde diskutiert, Arizona brauche ihn aber so oder so.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Kaderbezug."
    }
   ],
   "cayden-green": [
@@ -174,6 +244,26 @@
    }
   ],
   "charlie-becker": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "In Rooneys Mock wählt Tampa Bay Becker an Position 6: Er sei bei Indiana so verlässlich wie explosiv und könne neben Emeka Egbuka die Lücke füllen, die Mike Evans hinterlassen hat.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung."
+   },
+   {
+    "writer": "nyg-dabate",
+    "team": "NYG",
+    "url": "https://www.si.com/nfl/giants/onsi/new-york-giants-2027-nfl-draft-prospects-to-watch-rivalry-weekend-01m8fnr9dh7f",
+    "titel": "Giants Draft Watch: 4 Prospects to Track on College Football's Rivalry Weekend",
+    "datum": "2026-11-28",
+    "text": "D'Abate bringt Becker als großen Receiver neben Rookie Malachi Fields ins Gespräch: Er verbinde Größe, Tempo und Länge wie kaum ein anderer der Klasse, habe bei 81 Targets keinen Drop und gewinne enge Bälle; dazu blocke er bereitwillig.",
+    "wert": "mittel",
+    "begruendung": "Teamfit mit Kaderbezug und Stärkenprofil."
+   },
    {
     "writer": "no-parker",
     "team": "NO",
@@ -209,6 +299,26 @@
   ],
   "cj-carr": [
    {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "In Rooneys Mock nimmt Miami Carr an Position 3. Während die meisten Mestemaker als besten Quarterback sehen, ist Rooney bei Carr sicherer: Er nehme, was die Defense anbietet, und mache trotzdem die großen Würfe. Die College Football Playoffs würden für seinen Kurs entscheidend.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung."
+   },
+   {
+    "writer": "phi-kempski",
+    "team": "PHI",
+    "url": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-horace-lockett-cj-carr-jordan-seaton-kingston-lopa-lawson-luckie/",
+    "titel": "Five college prospects who could interest the Eagles in the 2027 NFL Draft",
+    "datum": "2026-11-28",
+    "text": "Kempski sieht bei Carr keine herausragende Armstärke und nur begrenzte Laufgefahr, dafür Genauigkeit, Timing und Antizipation. In einem Offense-System nach Shanahan/McVay könne er aufblühen; selbst würde Kempski einen Quarterback in den Top 10 aber nur nehmen, wenn er in jedem System funktioniert.",
+    "wert": "hoch",
+    "begruendung": "Eigene Spielerbewertung mit Stärken und Schwächen plus Teamfit."
+   },
+   {
     "writer": "sea-nelson",
     "team": "SEA",
     "url": "https://www.si.com/nfl/seahawks/onsi/six-players-seahawks-should-note-from-college-football-week-10",
@@ -229,6 +339,50 @@
     "begruendung": "Teamumfeld: belegter Scouting-Besuch der Steelers."
    }
   ],
+  "clev-lubin": [
+   {
+    "writer": "det-rogers",
+    "team": "DET",
+    "url": "https://www.detroitfootball.net/p/detroit-lions-2027-draft-watch-a-b43",
+    "titel": "Detroit Lions 2027 Draft Watch: A prospect to watch from all 10 conference championship games",
+    "datum": "2026-12-04",
+    "text": "Rogers notiert für die Niederlage gegen Kentucky sieben Tackles, fünf Stops und einen halben Sack von Lubin in 48 Snaps.",
+    "wert": "gering",
+    "begruendung": "Reine Statistik."
+   },
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney gibt Cleveland Lubin an Position 22 als Edge neben Jared Verse; nach drei sehr guten College-Jahren sehe er wie ein Erstrundenpick aus.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Begründung."
+   }
+  ],
+  "colin-simmons": [
+   {
+    "writer": "ten-melo",
+    "team": "TEN",
+    "url": "https://www.musiccitymiracles.com/tennessee-titans-news/68205/2027-nfl-draft-way-too-early-biggest-needs-for-the-titans",
+    "titel": "2027 NFL Draft: Way-too-early biggest needs for the Titans",
+    "datum": "2026-12-02",
+    "text": "Melo sieht beim Pass Rush den größten Bedarf der Titans, falls sie nicht an Position 1 picken: Seit dem Trade von Jeffery Simmons fehle Druck völlig, die jungen Edges reichten nicht. Simmons und South Carolinas Dylan Stewart seien die besten Prospects auf der Position.",
+    "wert": "mittel",
+    "begruendung": "Bedarfsanalyse mit Kaderbezug."
+   },
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney gibt den Chargers Simmons an Position 2 als besten Edge Rusher des Boards, weil er Khalil Mack nächste Saison anderswo erwartet.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Kaderbegründung."
+   }
+  ],
   "dante-moore": [
    {
     "writer": "cle-mueller",
@@ -242,6 +396,16 @@
    }
   ],
   "darian-mensah": [
+   {
+    "writer": "sea-nelson",
+    "team": "SEA",
+    "url": "https://www.si.com/nfl/seahawks/onsi/six-players-the-seahawks-should-note-from-college-football-week-13",
+    "titel": "Six Players the Seahawks Should Note from College Football Week 13",
+    "datum": "2026-12-03",
+    "text": "Nelson nennt Mensahs Saison bemerkenswert mit mehreren nahezu perfekten Spielen, zuletzt fünf Touchdowns und 431 Yards. Eine Chance, dass Seattle in Runde 1 einen Quarterback nimmt, sieht er durchaus.",
+    "wert": "mittel",
+    "begruendung": "Spielbeobachtung mit Teambezug."
+   },
    {
     "writer": "atl-mixson",
     "team": "ATL",
@@ -285,6 +449,16 @@
   ],
   "devan-thompkins": [
    {
+    "writer": "nyg-dabate",
+    "team": "NYG",
+    "url": "https://www.si.com/nfl/giants/onsi/new-york-giants-2027-nfl-draft-prospects-to-watch-rivalry-weekend-01m8fnr9dh7f",
+    "titel": "Giants Draft Watch: 4 Prospects to Track on College Football's Rivalry Weekend",
+    "datum": "2026-11-28",
+    "text": "D'Abate sieht Thompkins vielseitiger als einen klassischen Nose Tackle: Für seine Größe außergewöhnlich schnell und athletisch, wirksam gegen Pass und Lauf, in neun Spielen fünf Sacks und 6,5 Tackles for Loss. Mehr Gewicht und Kraft würden ihm helfen.",
+    "wert": "mittel",
+    "begruendung": "Einordnung mit Stärken und Schwäche, Teambezug."
+   },
+   {
     "writer": "no-parker",
     "team": "NO",
     "url": "https://www.canalstreetchronicles.com/nfl-draft/117910/saints-draft-position-nfl-week-10",
@@ -296,6 +470,26 @@
    }
   ],
   "drew-mestemaker": [
+   {
+    "writer": "mia-poupart",
+    "team": "MIA",
+    "url": "https://www.si.com/nfl/dolphins/onsi/can-the-dolphins-afford-to-wait-on-a-quarterback-in-the-draft-01m8w05p7pf6",
+    "titel": "Can the Dolphins Afford to Wait on a Quarterback in the Draft?",
+    "datum": "2026-12-02",
+    "text": "Poupart leitet aus Miamis Draft-Historie ab, dass der Quarterback der Zukunft in Runde 1 kommen muss. Steht ein Spieler mit Franchise-Potenzial bereit, solle Miami nicht vorsichtig agieren, auch wenn dieser wie Mestemaker zunächst noch Entwicklungszeit braucht.",
+    "wert": "mittel",
+    "begruendung": "Begründete Einordnung mit Teambezug."
+   },
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney lässt die Jets Mestemaker an Position 4 nehmen und hält ihn nach dem Durchbruch bei North Texas für eine solide, weiter verbesserte Option, zieht selbst aber Carr vor.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung."
+   },
    {
     "writer": "mia-poupart",
     "team": "MIA",
@@ -335,16 +529,6 @@
     "text": "Mueller gibt das Ranking von Dane Brugler wieder, in dem Mestemaker als Gesamt-Zweiter der bestplatzierte von acht Quarterbacks in den Top 50 ist.",
     "wert": "gering",
     "begruendung": "Wiedergabe eines fremden Rankings."
-   },
-   {
-    "writer": "mia-poupart",
-    "team": "MIA",
-    "url": "https://www.si.com/nfl/dolphins/onsi/dolphins-saturday-mailbag-grant-willis-stopping-the-detroit-offense-and-more-01m6vp6114dp",
-    "titel": "Dolphins Saturday Mailbag",
-    "datum": "2026-11-07",
-    "text": "Müssten die Dolphins früh einen Quarterback nehmen, wäre Mestemaker für Poupart derzeit die Wahl, weil er unter den QBs das höchste Potenzial sieht.",
-    "wert": "mittel",
-    "begruendung": "Begründete Präferenz mit Teambezug."
    }
   ],
   "dylan-raiola": [
@@ -360,6 +544,26 @@
    }
   ],
   "dylan-stewart": [
+   {
+    "writer": "ten-melo",
+    "team": "TEN",
+    "url": "https://www.musiccitymiracles.com/tennessee-titans-news/68205/2027-nfl-draft-way-too-early-biggest-needs-for-the-titans",
+    "titel": "2027 NFL Draft: Way-too-early biggest needs for the Titans",
+    "datum": "2026-12-02",
+    "text": "Melo sieht beim Pass Rush den größten Bedarf der Titans, falls sie nicht an Position 1 picken, und nennt Stewart neben Texas' Colin Simmons als besten Edge-Prospect der Klasse.",
+    "wert": "mittel",
+    "begruendung": "Bedarfsanalyse mit Kaderbezug."
+   },
+   {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-no-qb-no-problem",
+    "titel": "Arizona Cardinals 7-Round Mock Draft: No QB, No Problem",
+    "datum": "2026-12-01",
+    "text": "In seinem Sieben-Runden-Mock (Simulator von Pro Football Network) nimmt Druin für Arizona Stewart an Position 5: Größe, Athletik und Motor machten ihn zu einem außergewöhnlichen Pass Rusher, und die Cardinals sollten nicht wie einst bei Will Anderson daran vorbeigehen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung."
+   },
    {
     "writer": "phi-kempski",
     "team": "PHI",
@@ -395,6 +599,16 @@
   ],
   "ellis-robinson-iv": [
    {
+    "writer": "lv-holder",
+    "team": "LV",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/147976/raiders-news-2027-nfl-mock-draft-ellis-robinson",
+    "titel": "Raiders News: Las Vegas makes surprise pick in The Athletic's mock draft",
+    "datum": "2026-12-02",
+    "text": "Holder berichtet, dass Dane Brugler die Raiders in seinem ersten Mock an Position 13 Robinson wählen lässt.",
+    "wert": "gering",
+    "begruendung": "Wiedergabe eines fremden Mocks."
+   },
+   {
     "writer": "dal-sanchez",
     "team": "DAL",
     "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-2027-nfl-mock-draft-premium-cornerback-daron-bland-expendable",
@@ -406,6 +620,16 @@
    }
   ],
   "emmanuel-oyebadejo": [
+   {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-no-qb-no-problem",
+    "titel": "Arizona Cardinals 7-Round Mock Draft: No QB, No Problem",
+    "datum": "2026-12-01",
+    "text": "Druin nimmt Oyebadejo in seinem Mock an Position 69 wegen seiner Maße und seiner Explosivität im Innern; dazu kämen fünf Sacks, 8,5 Tackles for Loss und drei abgewehrte Pässe. Arizonas Defensive Line habe in der Breite viele Fragezeichen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Kaderbezug."
+   },
    {
     "writer": "car-belton",
     "team": "CAR",
@@ -463,7 +687,29 @@
     "begruendung": "Einordnung mit Stärken, Schwäche und Rundenprojektion, Fanseite."
    }
   ],
+  "jackson-harris": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/dane-brugler-s-first-mock-draft-forces-chiefs-to-confront-a-difficult-choice-01m8weh2xgp7",
+    "titel": "Dane Brugler's first mock draft forces Chiefs to confront a difficult choice",
+    "datum": "2026-12-03",
+    "text": "Im ersten Mock von Dane Brugler (The Athletic) gehen die Chiefs an Position 24 auf Harris. Chabot ordnet ein: Nach Umwegen über Stanford und Hawaii gehöre Harris bei LSU zu den besten Route Runnern der Klasse und wäre in Kansas City sofort Receiver Nummer eins, die dringendere Baustelle bleibe aber die Offensive Line.",
+    "wert": "mittel",
+    "begruendung": "Pick fremd (Brugler), eigene Einordnung des Autors mit Kaderbezug; Fanseite."
+   }
+  ],
   "jayden-maiava": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney lässt Minnesota Maiava an Position 28 nehmen: mehrjähriger Starter bei USC, starker Arm, jeder Wurf möglich, Erfahrung in einer temporeichen Offense. Seine Entscheidungen müssten besser werden.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Stärken und Schwäche."
+   },
    {
     "writer": "sea-nelson",
     "team": "SEA",
@@ -476,6 +722,26 @@
    }
   ],
   "jaylen-mcclain": [
+   {
+    "writer": "sea-nelson",
+    "team": "SEA",
+    "url": "https://www.si.com/nfl/seahawks/onsi/six-players-the-seahawks-should-note-from-college-football-week-13",
+    "titel": "Six Players the Seahawks Should Note from College Football Week 13",
+    "datum": "2026-12-03",
+    "text": "Im einseitigen Spiel gegen Michigan bekam McClain laut Nelson wenig Gelegenheiten, kam aber auf drei Tackles und eine Interception beim einzigen Ball in seine Richtung. Nelson gefällt sein Spiel.",
+    "wert": "mittel",
+    "begruendung": "Spielbeobachtung mit knapper Einordnung."
+   },
+   {
+    "writer": "car-belton",
+    "team": "CAR",
+    "url": "https://www.catscratchreader.com/carolina-panthers-draft/62738/carolina-panthers-2027-nfl-draft-prospect-profile-jaylen-mcclain",
+    "titel": "Carolina Panthers 2027 NFL Draft Prospect Profile: Jaylen McClain",
+    "datum": "2026-12-02",
+    "text": "Belton beschreibt McClain als sehr schnellen Safety (4,35 Sekunden über 40 Yards) und sicheren Tackler mit nur einem Fehltackle in dieser Saison, der Routen aus der Tiefe gut liest. Bedenken: Big Plays gab es bislang nur in einer Saison, und gegen kräftige Tight Ends hat er in Manndeckung Probleme. Er erwartet ihn an Tag 2 und sieht ihn als Free Safety für Carolinas Zonendeckung.",
+    "wert": "hoch",
+    "begruendung": "Eigene Analyse mit Stärken und Schwächen; Fanseite."
+   },
    {
     "writer": "den-hart",
     "team": "DEN",
@@ -510,6 +776,26 @@
    }
   ],
   "jeremiah-smith": [
+   {
+    "writer": "mia-poupart",
+    "team": "MIA",
+    "url": "https://www.si.com/nfl/dolphins/onsi/why-trading-down-would-be-better-than-picking-smith-for-the-dolphins-01m91e6g8den",
+    "titel": "Why Trading Down Would Be Better Than Picking Smith for the Dolphins",
+    "datum": "2026-12-04",
+    "text": "Poupart hält Smith für nahezu einhellig den besten Prospect der Klasse, rät Miami bei einem Top-3-Pick aber zum Trade-down. Grund sei nicht das Talent, sondern der Positionswert: Pass Rusher, Defensive Tackles, Tackles, Cornerbacks und Quarterbacks prägten Spiele stärker als ein Receiver, und mehr Picks böten mehr Fehlertoleranz.",
+    "wert": "mittel",
+    "begruendung": "Eigene begründete Einordnung mit Teambezug, keine Spielanalyse."
+   },
+   {
+    "writer": "mia-poupart",
+    "team": "MIA",
+    "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-jon-eric-sullivan-s-senior-bowl-draft-comments-01m8y70g9mv9",
+    "titel": "What to Make of Jon-Eric Sullivan's Senior Bowl Draft Comments",
+    "datum": "2026-12-03",
+    "text": "Poupart verknüpft Smith mit Aussagen von GM Jon-Eric Sullivan im Senior-Bowl-Podcast: Miami draftet nach dem besten verfügbaren Spieler, Bedarf entscheidet nur bei gleichwertigen Kandidaten. Da Smith in jedem Ranking, das Poupart kennt, auf Platz 1 steht, könnte Miami mit dem ersten Pick zwischen Smith und dem besten Quarterback wählen müssen.",
+    "wert": "mittel",
+    "begruendung": "Teamumfeld mit belegter Quelle (GM-Interview), Spielerbezug aber nur über Konsens."
+   },
    {
     "writer": "lac-peterson",
     "team": "LAC",
@@ -549,16 +835,38 @@
     "text": "Die Steelers sahen Ohio State gegen Oregon mit einem Scout vor Ort, laut Saunders bereits der dritte Besuch bei den Buckeyes in dieser Saison. Smith gilt dort als bester Prospect der gesamten Klasse.",
     "wert": "hoch",
     "begruendung": "Wiederholte Scouting-Besuche des Teams sind ein belastbares Interessensignal."
+   }
+  ],
+  "jordan-seaton": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney lässt Philadelphia Seaton an Position 11 nehmen: drei Jahre Starter am College, starke Saison bei LSU, und die Eagles müssten ihre Line nach Verletzungen und dem Karriereende von Lane Johnson neu aufbauen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung."
    },
    {
     "writer": "mia-poupart",
     "team": "MIA",
-    "url": "https://www.si.com/nfl/dolphins/onsi/dolphins-saturday-mailbag-grant-willis-stopping-the-detroit-offense-and-more-01m6vp6114dp",
-    "titel": "Dolphins Saturday Mailbag",
-    "datum": "2026-11-07",
-    "text": "Poupart würde Smith trotz seiner Klasse nicht an Position eins ziehen. Sein Argument ist der Positionswert: Pass Rusher, Tackles und Cornerbacks prägen ein Spiel öfter als ein Receiver.",
-    "wert": "mittel",
-    "begruendung": "Klare, nachvollziehbare Gegenposition zum Consensus."
+    "url": "https://www.si.com/nfl/dolphins/onsi/dolphins-sunday-mailbag-malik-mestemaker-proctor-and-more-01m8kxm8zfgw",
+    "titel": "Dolphins Sunday Mailbag: Malik, Mestemaker, Proctor, and More",
+    "datum": "2026-11-29",
+    "text": "Im Mailbag nennt Poupart Seaton und Utahs Zereoue Williams unter Berufung auf das Ranking von Justin Melo (Draft On SI) als die beiden besten Tackle-Prospects, beide auf der linken Seite.",
+    "wert": "gering",
+    "begruendung": "Wiedergabe eines fremden Rankings."
+   },
+   {
+    "writer": "phi-kempski",
+    "team": "PHI",
+    "url": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-horace-lockett-cj-carr-jordan-seaton-kingston-lopa-lawson-luckie/",
+    "titel": "Five college prospects who could interest the Eagles in the 2027 NFL Draft",
+    "datum": "2026-11-28",
+    "text": "Kempski lobt Seatons Athletik gegen schnelle Pass Rusher, den stabilen Unterbau gegen Power und die Beweglichkeit beim Pullen; mit 33 Starts und erst 21 Jahren eine seltene Kombination. Kritikpunkte: Beim geradlinigen Run Blocking noch unfertig, und die Armlänge dürfte nicht herausragen. Viele sehen ihn in den Top 10.",
+    "wert": "hoch",
+    "begruendung": "Eigene Analyse mit Stärken und Schwächen."
    }
   ],
   "justice-haynes": [
@@ -573,7 +881,29 @@
     "begruendung": "Spielbeobachtung mit Teamfit."
    }
   ],
+  "kade-pieper": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney lässt Cincinnati Pieper an Position 25 nehmen. Nach Positionswert sei das vielleicht etwas früh, aber Pieper sei ein sehr guter Spieler, der die Mitte der Line vor Joe Burrow stabilisieren könne.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Begründung."
+   }
+  ],
   "kelley-jones": [
+   {
+    "writer": "car-belton",
+    "team": "CAR",
+    "url": "https://www.catscratchreader.com/carolina-panthers-draft/62676/carolina-panthers-2027-nfl-draft-prospect-profile-kelley-jones",
+    "titel": "Carolina Panthers 2027 NFL Draft Prospect Profile: Kelley Jones",
+    "datum": "2026-11-30",
+    "text": "Belton sieht Jones' Länge und Tempo als große Stärken; in zwei Jahren ließ er keinen Touchdown-Catch zu, er tackelt solide und war nie verletzt. Schwächen: kaum Interceptions trotz vieler Targets und einige Big Plays gegen sich, etwa gegen Alabama. Er sieht ihn Mitte bis Ende Runde 1 und passend zu Todd Washs Press-Man-Deckung.",
+    "wert": "hoch",
+    "begruendung": "Eigene Analyse mit Stärken und Schwächen; Fanseite."
+   },
    {
     "writer": "no-parker",
     "team": "NO",
@@ -585,7 +915,39 @@
     "begruendung": "Schema- und Bedarfsbezug, Fanseite."
    }
   ],
+  "kingston-lopa": [
+   {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-no-qb-no-problem",
+    "titel": "Arizona Cardinals 7-Round Mock Draft: No QB, No Problem",
+    "datum": "2026-12-01",
+    "text": "Druin gibt Arizona in seinem Mock Lopa an Position 36, weil die Safety-Rotation um Budda Baker offen sei. Lopa gelte als weiträumiger Safety in Coverage, der auch gegen den Lauf zupackt; bislang fünf Interceptions und 37 Tackles.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Kaderbezug."
+   },
+   {
+    "writer": "phi-kempski",
+    "team": "PHI",
+    "url": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-horace-lockett-cj-carr-jordan-seaton-kingston-lopa-lawson-luckie/",
+    "titel": "Five college prospects who could interest the Eagles in the 2027 NFL Draft",
+    "datum": "2026-11-28",
+    "text": "Kempski beschreibt Lopa als ungewöhnlich großen Safety (6'5) mit starker Breakout-Saison und großer Schnelligkeit, Cal testete ihn sogar als Receiver. Ein harter Hitter sei er nicht, und Kempski erwartet, dass die Draft-Szene ihn wegen seiner Maße überbewertet.",
+    "wert": "hoch",
+    "begruendung": "Eigene Bewertung mit Stärken und Schwächen."
+   }
+  ],
   "kj-bolden": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney lässt Seattle Bolden an Position 18 nehmen: ein Cornerback, der überall in der Secondary spielen kann und gut zu Seattles variabler Defense passe.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Teamfit-Begründung."
+   },
    {
     "writer": "sea-nelson",
     "team": "SEA",
@@ -597,7 +959,39 @@
     "begruendung": "Positionsranking mit Spielbeleg."
    }
   ],
+  "kyngstonn-viliamu-asa": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney gibt Dallas Viliamu-Asa an Position 17: kein spektakulärer Pick, aber ein sehr guter Footballspieler, der die Mitte der Defense vom ersten Tag an stabilisieren könne.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Begründung."
+   },
+   {
+    "writer": "det-rogers",
+    "team": "DET",
+    "url": "https://www.detroitfootball.net/p/detroit-lions-2027-draft-watch-violent",
+    "titel": "Detroit Lions 2027 Draft Watch: Violent, high-motor edge and rapidly rising, playmaking LB headline Week 13 list",
+    "datum": "2026-11-28",
+    "text": "Gegen SMU war Viliamu-Asa laut Rogers gegen den Lauf wie gewohnt stark mit vier Solo-Stops und kam bei 16 Rushes aus verschiedenen Ausrichtungen auf drei Pressures, davon zwei Quarterback-Hits.",
+    "wert": "mittel",
+    "begruendung": "Spielbeobachtung mit Einordnung."
+   }
+  ],
   "lance-heard": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/dane-brugler-s-first-mock-draft-forces-chiefs-to-confront-a-difficult-choice-01m8weh2xgp7",
+    "titel": "Dane Brugler's first mock draft forces Chiefs to confront a difficult choice",
+    "datum": "2026-12-03",
+    "text": "Chabot würde statt eines Receivers lieber einen Tackle wie Heard nehmen, weil sich Receiver leichter über die Free Agency finden ließen als Offensive Linemen. Im Brugler-Mock rutschte Heard bis zu den Bills.",
+    "wert": "mittel",
+    "begruendung": "Eigene Bedarfsabwägung mit Kaderbezug; Fanseite."
+   },
    {
     "writer": "kc-chabot",
     "team": "KC",
@@ -619,7 +1013,51 @@
     "begruendung": "Kurze Einordnung ohne Analyse, Fanseite."
    }
   ],
+  "lanorris-sellers": [
+   {
+    "writer": "mia-poupart",
+    "team": "MIA",
+    "url": "https://www.si.com/nfl/dolphins/onsi/can-the-dolphins-afford-to-wait-on-a-quarterback-in-the-draft-01m8w05p7pf6",
+    "titel": "Can the Dolphins Afford to Wait on a Quarterback in the Draft?",
+    "datum": "2026-12-02",
+    "text": "Poupart nennt Sellers als denkbaren Quarterback nach Runde 1, erinnert aber daran, dass solche Picks bei Miami bislang nicht funktioniert haben.",
+    "wert": "gering",
+    "begruendung": "Bloße Erwähnung ohne Spielerbewertung."
+   }
+  ],
+  "lawson-luckie": [
+   {
+    "writer": "phi-kempski",
+    "team": "PHI",
+    "url": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-horace-lockett-cj-carr-jordan-seaton-kingston-lopa-lawson-luckie/",
+    "titel": "Five college prospects who could interest the Eagles in the 2027 NFL Draft",
+    "datum": "2026-11-28",
+    "text": "Luckie hat bei Georgia wenig Volumen (15 Catches), aber 16,7 Yards pro Catch und gilt als einer der besten blockenden Tight Ends. Kempski erwartet ihn trotz Day-3-Projektionen an Tag 2, weil blockstarke Tight Ends gefragt seien, und sieht ihn als Ergänzung zu Stowers.",
+    "wert": "mittel",
+    "begruendung": "Eigene Rundenprojektion mit Argument und Teamfit."
+   }
+  ],
   "leonard-moore": [
+   {
+    "writer": "ten-melo",
+    "team": "TEN",
+    "url": "https://www.musiccitymiracles.com/tennessee-titans-news/68205/2027-nfl-draft-way-too-early-biggest-needs-for-the-titans",
+    "titel": "2027 NFL Draft: Way-too-early biggest needs for the Titans",
+    "datum": "2026-12-02",
+    "text": "Nach der missglückten Verpflichtung von Alontae Taylor fehlt den Titans laut Melo ein Boundary-Cornerback. Moore sei der beste Cornerback der Klasse, dürfte aber wohl in den Top 5 vom Board gehen.",
+    "wert": "mittel",
+    "begruendung": "Bedarfsanalyse mit Kaderbezug und Rundenprojektion."
+   },
+   {
+    "writer": "nyg-dabate",
+    "team": "NYG",
+    "url": "https://www.si.com/nfl/giants/onsi/new-york-giants-2027-nfl-draft-prospects-to-watch-rivalry-weekend-01m8fnr9dh7f",
+    "titel": "Giants Draft Watch: 4 Prospects to Track on College Football's Rivalry Weekend",
+    "datum": "2026-11-28",
+    "text": "D'Abate sieht Moore wegen der offenen Zukunft von Deonte Banks als interessante Option für die Giants, auch wenn andere Positionen dringlicher sind. Er hält ihn am stärksten als Außen-Cornerback in Press-Man-Deckung, mit Größe und Reichweite für umkämpfte Bälle und Einsatzmöglichkeit im Slot.",
+    "wert": "mittel",
+    "begruendung": "Einordnung mit Kaderbezug und Stärkenprofil."
+   },
    {
     "writer": "ten-melo",
     "team": "TEN",
@@ -695,6 +1133,18 @@
     "begruendung": "Spielbeobachtung mit Einordnung."
    }
   ],
+  "makhi-hughes": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/chiefs-7-round-mock-draft-rebuilds-the-supporting-cast-around-patrick-mahomes",
+    "titel": "Chiefs 7-round mock draft rebuilds the supporting cast around Patrick Mahomes",
+    "datum": "2026-12-02",
+    "text": "Chabot nimmt Hughes in seinem Mock in Runde 7: Über 3.000 Scrimmage Yards in zwei Jahren bei Tulane, dann kaum Einsätze und Redshirt 2025 bei Oregon, nun ein starkes Comeback-Jahr bei Houston. Als später Pick für die Running-Back-Gruppe geeignet.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung; Fanseite."
+   }
+  ],
   "mark-fletcher-jr": [
    {
     "writer": "nyg-dabate",
@@ -741,6 +1191,18 @@
     "text": "Nach Verletzungspause meldete sich Frazier mit über 100 Rushing Yards zurück. Nelson wünscht sich für Seattles Backfield genau diese Geradeaus-Geschwindigkeit.",
     "wert": "mittel",
     "begruendung": "Teambedarf und Spielbeleg."
+   }
+  ],
+  "nick-marsh": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney gibt Washington Marsh an Position 15 und traut ihm echtes Star-Potenzial als künftigen Nummer-eins-Receiver zu.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit knapper Begründung."
    }
   ],
   "omarion-miller": [
@@ -801,6 +1263,16 @@
   ],
   "ryan-wingo": [
    {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-no-qb-no-problem",
+    "titel": "Arizona Cardinals 7-Round Mock Draft: No QB, No Problem",
+    "datum": "2026-12-01",
+    "text": "Druin holt Wingo in seinem Mock an Position 105 als Big-Play-Receiver mit Tempo vor und nach dem Catch, nennt aber Drops und umkämpfte Bälle als Schwachstellen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Stärken und Schwächen."
+   },
+   {
     "writer": "kc-chabot",
     "team": "KC",
     "url": "https://arrowheadaddict.com/chiefs-2027-mock-draft-lands-patrick-mahomes-new-protector-weapon",
@@ -821,7 +1293,29 @@
     "begruendung": "Mock-Pick mit Kaderbezug."
    }
   ],
+  "sammy-brown": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/chiefs-7-round-mock-draft-rebuilds-the-supporting-cast-around-patrick-mahomes",
+    "titel": "Chiefs 7-round mock draft rebuilds the supporting cast around Patrick Mahomes",
+    "datum": "2026-12-02",
+    "text": "Chabot holt Brown in seinem Mock in Runde 3: verlässlich gegen den Lauf, füllt Lücken und tackelt von Seitenlinie zu Seitenlinie. Gegen den Pass müsse er sich steigern, und nach frühen Ausrufezeichen sei seine College-Laufbahn zuletzt unstet verlaufen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Stärken und Schwächen, aber ohne erkennbare eigene Filmanalyse; Fanseite."
+   }
+  ],
   "sammy-omosigho": [
+   {
+    "writer": "det-rogers",
+    "team": "DET",
+    "url": "https://www.detroitfootball.net/p/detroit-lions-2027-draft-watch-a-b43",
+    "titel": "Detroit Lions 2027 Draft Watch: A prospect to watch from all 10 conference championship games",
+    "datum": "2026-12-04",
+    "text": "Laut Rogers kam Omosigho bei der 10:45-Niederlage gegen USC auf zwölf Tackles, verpasste aber drei, erst sein zweites Spiel der Saison mit mehreren Fehltackles. In Coverage ließ er nur zwei Catches bei vier Targets für 13 Yards zu.",
+    "wert": "mittel",
+    "begruendung": "Spielbeobachtung mit Stärken und Schwächen."
+   },
    {
     "writer": "den-hart",
     "team": "DEN",
@@ -867,7 +1361,29 @@
     "begruendung": "Konkreter Kaderbezug."
    }
   ],
+  "trevor-goosby": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney gibt Kansas City Goosby an Position 24: Vor seiner Knieverletzung, mit der er den Rest der College-Saison verpasst, sei er ein Top-10-Prospect gewesen; gesund könne er das langjährige Tackle-Problem der Chiefs lösen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Begründung, Verletzung nur als berichteter Status."
+   }
+  ],
   "trevor-lauck": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/chiefs-7-round-mock-draft-rebuilds-the-supporting-cast-around-patrick-mahomes",
+    "titel": "Chiefs 7-round mock draft rebuilds the supporting cast around Patrick Mahomes",
+    "datum": "2026-12-02",
+    "text": "In seinem Sieben-Runden-Mock gibt Chabot den Chiefs Lauck in Runde 1: zwei Jahre Starter an Left Tackle bei Iowa, 2025 Teil der mit dem Joe Moore Award ausgezeichneten Line. Die Chiefs bräuchten auf Tackle dringend Konstanz, und sein Run Blocking passe gut in ihr Offensivkonzept.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung; Fanseite."
+   },
    {
     "writer": "car-belton",
     "team": "CAR",
@@ -877,6 +1393,28 @@
     "text": "Belton lobt Lauck für eine für seine Erfahrung erstaunlich saubere Technik mit Handeinsatz, Spiegelbewegung und gutem Erkennen von Stunts. Wegen durchschnittlicher Fußgeschwindigkeit und begrenzter Armlänge könnten ihn manche Teams auf Guard sehen.",
     "wert": "hoch",
     "begruendung": "Eigene Stärken-Schwächen-Analyse mit klarer NFL-Projektion."
+   }
+  ],
+  "treydez-green": [
+   {
+    "writer": "det-rogers",
+    "team": "DET",
+    "url": "https://www.detroitfootball.net/p/detroit-lions-2027-draft-watch-a-b43",
+    "titel": "Detroit Lions 2027 Draft Watch: A prospect to watch from all 10 conference championship games",
+    "datum": "2026-12-04",
+    "text": "Rogers vermerkt sechs Catches für 91 Yards und einen Touchdown von Green beim Sieg von LSU gegen Arkansas.",
+    "wert": "gering",
+    "begruendung": "Reine Statistik."
+   },
+   {
+    "writer": "sea-nelson",
+    "team": "SEA",
+    "url": "https://www.si.com/nfl/seahawks/onsi/six-players-the-seahawks-should-note-from-college-football-week-13",
+    "titel": "Six Players the Seahawks Should Note from College Football Week 13",
+    "datum": "2026-12-03",
+    "text": "Nelson hält die Tight-End-Klasse für gut, nicht großartig, und Green für einen echten Playmaker, der in Runde 1 gehen könnte und damit für Seattle eher nicht infrage komme. Zuletzt sechs Catches für 91 Yards und einen Touchdown, aber auch zwei Drops.",
+    "wert": "mittel",
+    "begruendung": "Einordnung mit Rundenprojektion und Teambezug."
    }
   ],
   "trinidad-chambliss": [
@@ -961,6 +1499,16 @@
   ],
   "xavier-gilliam": [
    {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney gibt den Giants Gilliam an Position 23: John Harbaugh suche nach dem Abgang von Dexter Lawrence einen dominanten Interior-Lineman, und Gilliam spiele bei Tennessee eine Durchbruchsaison, die ihn in Richtung Runde 1 trage.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Kaderbegründung."
+   },
+   {
     "writer": "det-rogers",
     "team": "DET",
     "url": "https://www.detroitfootball.net/p/detroit-lions-2027-draft-watch-3-101",
@@ -1003,7 +1551,29 @@
     "begruendung": "Mock-Pick mit Bedarfs- und Produktionsbegründung."
    }
   ],
+  "zach-lutmer": [
+   {
+    "writer": "det-rogers",
+    "team": "DET",
+    "url": "https://www.detroitfootball.net/p/detroit-lions-2027-draft-watch-violent",
+    "titel": "Detroit Lions 2027 Draft Watch: Violent, high-motor edge and rapidly rising, playmaking LB headline Week 13 list",
+    "datum": "2026-11-28",
+    "text": "Rogers sah Lutmer beim Sieg gegen Illinois vor allem als Free Safety mit fünf Stops, aber auch zwei Fehltackles; einer davon an der Seitenlinie führte zu einem 75-Yard-Touchdown.",
+    "wert": "mittel",
+    "begruendung": "Spielbeobachtung mit Stärke und Schwäche."
+   }
+  ],
   "zereoue-williams": [
+   {
+    "writer": "chi-rooney",
+    "team": "CHI",
+    "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
+    "titel": "2027 NFL Mock Draft: Jeremiah Smith Still On Top As College Football Regular Season Ends",
+    "datum": "2026-12-02",
+    "text": "Rooney lässt Denver Williams an Position 27 nehmen, weil beide Broncos-Tackles älter werden. Williams hatte in seiner Laufbahn gesundheitliche Probleme, spielt in dieser Saison aber fit und sehr solide und könne es in Runde 1 schaffen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick mit Kaderbegründung."
+   },
    {
     "writer": "phi-kempski",
     "team": "PHI",
