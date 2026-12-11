@@ -1355,6 +1355,12 @@
       },
       "podcast_stimmen": [
         {
+          "folge": "2026-12-10",
+          "minute": "25:33",
+          "sprecher": "forstner",
+          "text": "Forstner zählt Marsh und Charlie Becker zum vielleicht besten Receiver-Duo im College Football, Marsh sieht er dabei knapp hinter Becker. Die Playoffs sind für ihn eine Gelegenheit, dem Spiel noch einmal den Stempel aufzudrücken."
+        },
+        {
           "folge": "2026-08-19",
           "minute": "24:55",
           "sprecher": "forstner",
@@ -1400,6 +1406,12 @@
         "espn.com": "https://www.espn.com/college-football/recap/_/gameId/401858535"
       },
       "podcast_stimmen": [
+        {
+          "folge": "2026-12-10",
+          "minute": "25:33",
+          "sprecher": "forstner",
+          "text": "Forstner zählt Becker und Nick Marsh zum vielleicht besten Receiver-Duo im College Football, Becker sieht er dabei vorn. Die Playoffs sind für ihn eine Gelegenheit, dem Spiel noch einmal den Stempel aufzudrücken."
+        },
         {
           "folge": "2026-11-11",
           "minute": "40:06",
@@ -6761,16 +6773,28 @@
       },
       "podcast_stimmen": [
         {
-          "folge": "2026-08-27",
-          "minute": "30:58",
-          "sprecher": "beide",
-          "text": "Leinweber: Großer, physischer Back mit guter Vision und guten Händen, wird beim Combine kaum glänzen, ist aber ein guter Footballspieler, schwer zu tackeln und mehrjährig produktiv. Er sieht ihn als Day-2- bis früher Day-3-Back; auch ohne Rückkehr wäre er wohl in Runde 3 gegangen."
+          "folge": "2026-12-10",
+          "minute": "22:55",
+          "sprecher": "forstner",
+          "text": "Für Forstner ist Martin ein physischer Downhill-Back, der hinter der Line geduldig wartet, die Lücke findet und dann durchzieht, ein One-Cut-Runner wie gemacht für Inside Zone. Bemerkenswert findet er die verlässliche Pass Protection. Mit starken Playoff-Auftritten kann er sich aus seiner Sicht sicher an Tag 2 des Drafts spielen."
+        },
+        {
+          "folge": "2026-12-10",
+          "minute": "24:34",
+          "sprecher": "leinweber",
+          "text": "Leinweber sieht einen großen, geduldigen Powerback, der eher etwas hoch läuft. Ohne echten Top-Speed wird er niemanden vom Hocker reißen, bringt aber vieles mit, was in der NFL funktioniert, und kann über Jahre ein verlässlicher zweiter Back sein."
         },
         {
           "folge": "2026-10-15",
           "minute": "51:48",
           "sprecher": "leinweber",
           "text": "Powerback (rund 1,88 m) mit guten Händen, Instinkten und Geduld, Top-Spieler der BYU-Offense; wird kaum schnell testen. Leinweber sieht ihn als Sleeper-Typ und langjährige Nummer zwei im Backfield mit Spielstil ähnlich Le'Veon Bell."
+        },
+        {
+          "folge": "2026-08-27",
+          "minute": "30:58",
+          "sprecher": "beide",
+          "text": "Leinweber: Großer, physischer Back mit guter Vision und guten Händen, wird beim Combine kaum glänzen, ist aber ein guter Footballspieler, schwer zu tackeln und mehrjährig produktiv. Er sieht ihn als Day-2- bis früher Day-3-Back; auch ohne Rückkehr wäre er wohl in Runde 3 gegangen."
         }
       ],
       "update_de": "Martin kommt nach acht Einsätzen auf 99 Läufe für 655 Yards und 6 Touchdowns, dazu 8 Catches für 55 Yards (Stand 28.11.2026). Zuletzt kam er beim 42:10-Sieg gegen Cincinnati am 28. November auf 17 Läufe für 116 Yards und einen Touchdown.",
@@ -7048,6 +7072,12 @@
         "cfbstats.com": "https://cfbstats.com/2026/player/306/2001521/index.html"
       },
       "podcast_stimmen": [
+        {
+          "folge": "2026-12-10",
+          "minute": "20:39",
+          "sprecher": "forstner",
+          "text": "Forstner zählt den Safety zu den Schlüsselspielern der Partie. Am College wird er als vielseitiger Safety-Nickel eingesetzt; offen ist für ihn, ob die Athletik reicht, um diese Rolle auch in der NFL als Starter auszufüllen, oder ob es eher auf einen geschätzten Rotationsspieler hinausläuft. Er sorgt nicht nur für Interceptions, sondern mit frühen Stopps gegen den Lauf auch für den Druck, der diese vorbereitet."
+        },
         {
           "folge": "2026-09-30",
           "minute": "65:06",
@@ -9060,6 +9090,86 @@
           "minute": "16:22",
           "sprecher": "forstner",
           "text": "Forstner sieht in Trick am Ende vielleicht kein besonderes Prospect, aber einen großen, schweren Pass Rusher mit NFL-Körpertyp, der Plays macht. Er kommt über Länge, Ausdauer und Penetration statt über einen festen Plan oder besonderen Speed und beschäftigt seinen Gegenspieler permanent; für Utahs Zereoue Williams ist er deshalb ein guter Test."
+        }
+      ]
+    },
+    {
+      "name": "Tobi Osunsanmi",
+      "position": "EDGE",
+      "school": "Indiana",
+      "class_year": "Redshirt Senior",
+      "height": "6'2\"",
+      "weight": "250 lbs",
+      "projection": "Day 3",
+      "round": 6,
+      "report_core_de": "Im Consensus-Board von Stick to the Model steht er auf Rang 161, Bleacher Report führt ihn auf Rang 166, beides deutet auf Day 3 hin. 2025 kam er bei Kansas State verletzungsbedingt nur auf sechs Spiele mit vier Sacks und sechs Tackles for Loss, 2026 bei Indiana stehen bisher zehn Sacks, 16,5 Tackles for Loss und die Auszeichnung als Big Ten Defensive Player of the Year zu Buche.",
+      "report_de": "Tobi Osunsanmi kam als Dreisterne-Recruit des Jahrgangs 2022 von der Wichita East High School zu Kansas State, wo er zunächst als Linebacker geführt wurde. Nach dem Wechsel an die Defensive End kam er 2024 auf 19 Tackles, 5,5 Tackles for Loss, 3,5 Sacks und einen Forced Fumble. 2025 war er mit vier Sacks und sechs Tackles for Loss auf Kurs zu seiner besten Saison, verpasste nach einer Verletzung aber die letzten sechs Spiele. Im Januar 2026 wechselte er für sein letztes Jahr zu Indiana und wurde dort zum Leistungsträger der Defense: Ourlads führt ihn mit 37 Tackles, 16,5 Tackles for Loss, zehn Sacks, sechs QB-Hits und einem Forced Fumble, laut AP gelang ihm vor den Playoffs in acht Spielen in Folge mindestens ein Sack. Dafür wurde er zum Big Ten Defensive Player of the Year, zum Defensive Lineman of the Year und ins First Team All-Big Ten gewählt. Bleacher Report lobt seine Explosivität beim Snap, die Beweglichkeit bei Stunts, aktive Hände mit starkem Rip-Move, das Nachsetzen zum Quarterback und seine Erfahrung in Zone Drops. Kritisch sehen die Scouts die fehlende Kraft am Point of Attack, Probleme beim Lösen von Blocks und beim Setzen der Edge gegen den Lauf sowie ein noch einseitiges Pass-Rush-Repertoire ohne Konter nach innen. Mit 6-2 und 250 Pfund ist er zudem eher kompakt für einen Edge Rusher und wird am Draft-Tag rund 23 Jahre alt sein. In der NFL sieht ihn die Mehrheit der Boards zunächst als situativen Pass Rusher in einer Rotation, die Playoffs und das Testing im Frühjahr können seine Einordnung noch verschieben.",
+      "best_case": "Nick Herbig (Steelers) – ebenfalls kein Gardemaß für die Position, aber aus der Mitte des Drafts zu einem produktiven Pass Rusher geworden, der über Explosivität und Hände gewinnt.",
+      "worst_case": "Jonah Elliss (Broncos) – kompakter Edge aus dem College mit guter Produktion, der in der NFL bisher vor allem als Rotationsspieler in Passing-Situationen eingesetzt wird.",
+      "forstner": "Osunsanmi ist für mich vor allem eine Produktionsgeschichte: Nach vier Jahren in Manhattan hat er sich in Bloomington mit zehn Sacks und 16,5 Tackles for Loss zum besten Defensivspieler der Big Ten entwickelt. Mit 6-2 und 250 Pfund und den Fragezeichen gegen den Lauf sehe ich ihn auf den Boards aktuell im Day-3-Bereich, die Playoffs und das Testing können daran noch etwas bewegen.",
+      "sources": [
+        "ourlads.com",
+        "thescore.com",
+        "bleacherreport.com",
+        "sticktothemodel.com",
+        "insidethehall.com",
+        "nfldraftbuzz.com"
+      ],
+      "source_urls": {
+        "ourlads.com": "https://www.ourlads.com/ncaa-football-depth-charts/player/tobi-osunsanmi/155860",
+        "thescore.com": "https://www.thescore.com/ncaaf/news/3678897/jeremiah-smith-unanimously-voted-ap-big-ten-offensive-player-of-year",
+        "bleacherreport.com": "https://bleacherreport.com/articles/25537071-nfl-draft-2027-scouting-report-indiana-edge-tobi-osunsanmi",
+        "sticktothemodel.com": "https://sticktothemodel.com/player/tobi-osunsanmi",
+        "insidethehall.com": "https://www.insidethehall.com/2026/01/04/kansas-state-transfer-defensive-end-tobi-osunsanmi-commits-to-iu-football/",
+        "nfldraftbuzz.com": "https://www.nfldraftbuzz.com/positions/ALL/18/2027"
+      },
+      "overall_rank": 200,
+      "podcast_stimmen": [
+        {
+          "folge": "2026-12-10",
+          "minute": "16:23",
+          "sprecher": "leinweber",
+          "text": "Der Kansas-State-Transfer ist für Leinweber ein echter Riser, der vorher kaum auf dem Schirm war und Indianas Defense mit zweistelliger Sack-Zahl einen dominanten Edge Rusher gegeben hat. Er sieht ihn technisch sauber und pro-ready gegen Lauf und Pass und auf dem Weg Richtung Day 2, mit einem Playoff-Run eventuell höher; Größe und Traits seien nicht überragend, das Testing müsse man abwarten."
+        }
+      ]
+    },
+    {
+      "name": "Josh Hoover",
+      "position": "QB",
+      "school": "Indiana",
+      "class_year": "Redshirt Senior",
+      "height": "6'2\"",
+      "weight": "205 lbs",
+      "projection": "Day 3 / Priority UDFA",
+      "round": null,
+      "report_core_de": "Auf dem Tankathon Big Board nicht gerankt, im Consensus von StickToTheModel auf Rang 318 und damit an der Grenze zwischen Day 3 und Undrafted. 2025 warf er für TCU 3.472 Yards, 29 Touchdowns und 13 Interceptions, 2026 stehen für Indiana bisher 2.380 Yards, 25 Touchdowns und nur zwei Interceptions in zwölf Spielen.",
+      "report_de": "Josh Hoover kam als Dreisterne-Recruit von der Rockwall-Heath High School in Texas, wo er in drei Jahren 9.953 Yards und 108 Touchdowns warf, zu TCU. Nach dem Redshirt-Jahr 2022 übernahm er 2023 die letzten sechs Spiele als Starter und kam auf 2.206 Yards, 15 Touchdowns und neun Interceptions. 2024 stellte er mit 313 von 471 Pässen für 3.949 Yards, 27 Touchdowns und elf Interceptions den Saisonrekord von TCU auf, 2025 folgten 3.472 Yards, 29 Touchdowns und 13 Interceptions. Im Januar 2026 wechselte er zum Titelverteidiger Indiana als Nachfolger von Fernando Mendoza. Dort hat er in zwölf Einsätzen 156 von 254 Pässen (61,4 Prozent) für 2.380 Yards, 25 Touchdowns und nur zwei Interceptions angebracht, bei einem Passer Rating von 171,0. Indiana gewann mit 11:2 die Big Ten, im Endspiel gegen UCLA warf er beim 31:21 zwei Touchdowns, darunter den entscheidenden 43-Yarder auf Tyler Morris, verlor aber auch einen Fumble, der zum Touchdown zurückgetragen wurde. Am 18.12. trifft Indiana in der ersten Playoff-Runde auswärts auf BYU. Seine Stärken sind die enorme Erfahrung mit über 40 College-Starts, ruhige Fußarbeit in der Pocket sowie Antizipation und Ballplatzierung im mittleren Feld, dazu hebt A to Z Sports Armstärke und Präzision in enge Fenster hervor. Die Interception-Rate hat er 2026 deutlich gesenkt, allerdings wirft Indiana in einer laufstarken Offense spürbar weniger als TCU. Kritisch gesehen werden die Größe, denn bei Scouts soll er knapp unter 6 Fuß gemessen worden sein, während Indiana ihn mit 6-2 führt, außerdem das Lesen über die erste Option hinaus und schwächere Auftritte gegen Ohio State. Mit 23 Jahren am Draft-Tag ist er zudem ein älterer Prospect. In der NFL ist er zunächst ein Backup-Kandidat mit Spielerfahrung, der über Pre-Draft-Prozess und Playoff-Auftritte noch auf Day 3 klettern kann.",
+      "best_case": "Brock Purdy (49ers) – nicht großer, erfahrener Rhythmus-Passer aus dem späten Draft, der sich über Antizipation und Präzision zum Starter entwickelt hat.",
+      "worst_case": "Spencer Rattler (Saints) – produktiver College-Quarterback aus Day 3, der in der NFL vor allem als Backup und Notlösung zum Einsatz kam.",
+      "forstner": "Hoover bringt für mich mehr als 40 College-Starts mit und hat in dieser Saison bei Indiana nur zwei Interceptions geworfen. Die Fragezeichen liegen bei Größe, Alter und dem Lesen über die erste Option hinaus, deshalb sehe ich ihn aktuell eher am Ende des Drafts oder als gesuchten Free Agent. Die Playoffs gegen BYU sind für ihn eine echte Bühne, um Scouts noch zu überzeugen.",
+      "sources": [
+        "iuhoosiers.com",
+        "gofrogs.com",
+        "tankathon.com",
+        "sticktothemodel.com",
+        "atozsports.com",
+        "abcnews.com"
+      ],
+      "source_urls": {
+        "iuhoosiers.com": "https://iuhoosiers.com/sports/football/stats/2026",
+        "gofrogs.com": "https://gofrogs.com/sports/football/stats/2025",
+        "tankathon.com": "https://www.tankathon.com/nfl/big_board",
+        "sticktothemodel.com": "https://sticktothemodel.com/player/josh-hoover",
+        "atozsports.com": "https://atozsports.com/nfl-draft/2027-nfl-draft-intel-scouts-surprise-qb-sleepers-dante-moore-lanorris-sellers-josh-hoover-jaden-craig-trinidad-chambliss/",
+        "abcnews.com": "https://abcnews.com/Sports/wireStory/10-indiana-takes-playoff-spot-31-21-win-138699152"
+      },
+      "overall_rank": 201,
+      "podcast_stimmen": [
+        {
+          "folge": "2026-12-10",
+          "minute": "19:26",
+          "sprecher": "leinweber",
+          "text": "Leinweber hebt hervor, dass Hoover den Ball kaum herschenkt und in dieser Saison nur zwei Interceptions geworfen hat. Für das Playoff-Duell sieht er Indianas Weg eher darin, über Druck der eigenen Defense Ballverluste beim BYU-Quarterback zu erzwingen."
         }
       ]
     }
