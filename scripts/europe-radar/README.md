@@ -204,10 +204,17 @@ des Spielers – eine belegte Zuordnung aus erster Hand.
 im Seitenfuß („weder Hudl noch Europlayers noch die College-Bios geben sie
 preis") ist entsprechend korrigiert.
 
-Die Ausbeute bleibt klein, und das hat einen technischen Grund: Von 106
-gelesenen Bios steht der Text nur bei einem Teil der Hochschulen im
-ausgelieferten HTML. Die übrigen liefern einen leeren Bio-Block mit einem
-Knopf „Read Full Bio" und laden den Inhalt per JavaScript nach; der Endpunkt
-`/services/responsive-roster-bio.ashx` antwortet auf die naheliegenden
-Parameter mit einer leeren Antwort. Wo kein Text ausgeliefert wird, gibt es
-also auch nichts zu belegen — geraten wird deshalb nicht.
+**Korrektur 13.12.2026:** Die frühere Annahme, die meisten Bios würden per
+JavaScript nachgeladen, war falsch. Die klassische Sidearm-Vorlage liefert
+den Text im HTML aus, aber als `<section id="sidearm-roster-player-bio">` –
+gesucht wurde nur nach `class=…`, daher las das Skript fast überall nur die
+Meta-Kurzfassung. Seit der Korrektur: 162 Bios gelesen, 136 davon mit
+ausführlichem Text. Außerdem werden Kadernamen normalisiert („Luke  Dehnicke "
+mit doppeltem Leerzeichen, „BJ" statt „B.J."), sonst verwarf auch
+`verify-hosts.mjs` korrekte Hosts.
+
+Nicht lesbar bleiben Hochschulen auf **PrestoSports** (Emory & Henry, Curry,
+Simpson, Morningside, William Penn, Culver-Stockton, Georgetown (Ky.), Ohio
+Northern) und **Ferris State**: Sie antworten Skripten und dem Browser mit
+einem CloudFront-403. Das wird nicht umgangen; diese Spieler bleiben ohne
+Bio-Abgleich. Coe antwortet gar nicht (TLS-Abbruch).

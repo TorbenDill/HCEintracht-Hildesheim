@@ -174,6 +174,24 @@ const radarNeu = [
   },
 ];
 
+// --- Schreibweise nach Hochschule ------------------------------------------
+// Der Bio-Abgleich vom 13.12. fand zwei Namen, die wir aus den Auswahlteams
+// uebernommen haben, die Hochschule aber anders schreibt. Massgeblich ist die
+// Hochschule; die Identitaet ist jeweils ueber ein zweites Merkmal gesichert.
+//  - Klayton Batten: Bio auf shepherdrams.com (rp_id=5193) nennt die AP-
+//    Second-Team-All-America-Auswahl 2025 als DB.
+//  - Jeffery Jones: Kader nmhuathletics.com (rp_id=7370), Hometown
+//    St. Petersburg, Florida wie im Radar.
+const SCHREIBWEISE = { "Klayten Batten": "Klayton Batten", "Jeffrey Jones": "Jeffery Jones" };
+for (const [alt, neuName] of Object.entries(SCHREIBWEISE)) {
+  for (const p of [...radar.players, ...talents.players]) {
+    if (p.name === alt) p.name = neuName;
+    for (const f of ["highlight", "report_de", "stats_2026"]) {
+      if (typeof p[f] === "string") p[f] = p[f].replaceAll(alt, neuName).replaceAll(alt.split(" ")[0] + " ", p.name === neuName ? neuName.split(" ")[0] + " " : alt.split(" ")[0] + " ");
+    }
+  }
+}
+
 const key = (p) => `${p.name}|${p.division}`;
 const DIV_ORDER = { "NCAA Division II": 0, "NCAA Division III": 1, NAIA: 2 };
 const POS_ORDER = ["QB","RB","WR","TE","OL","T","G","C","DL","DE","DT","LB","DB","CB","S","K","P","LS","RS","RET","APB","AP","ATH","ST"];

@@ -50,7 +50,9 @@ const LAENDER = [
   "Malta", "Maltese", "Cyprus", "Cypriot", "Serbia", "Serbian", "Ukraine", "Ukrainian",
   "England", "English", "Scotland", "Scottish", "Wales", "Welsh", "Britain", "British",
   "United Kingdom", "Israel", "Israeli", "Russia", "Russian", "Albania", "Albanian",
-  "Kosovo", "Macedonia", "Macedonian", "Montenegro", "Bosnia", "Moldova", "Georgia",
+  "Kosovo", "Macedonia", "Macedonian", "Montenegro", "Bosnia", "Moldova",
+  // "Georgia" bewusst nicht: Im Lauf vom 13.12.2026 war es in allen vier
+  // Treffern der US-Bundesstaat (Hometown, Highschool), nie das Land.
 ];
 
 // Formulierungen, die auf Pass, Abstammung oder Nationalmannschaft deuten.
@@ -104,11 +106,34 @@ const klartext = (html) =>
 // der Mitspieler stehen. Ergebnis: "Israel" als angeblicher Laenderhinweis,
 // obwohl dort nur ein Teamkollege namens Israel Bauer im Auswahlfeld stand.
 // Sidearm klammert die Bio sauber ein, also wird genau diese Sektion gelesen.
+//
+// Lehre vom 13.12.2026: Die klassische Sidearm-Vorlage setzt den Block als
+// <section id="sidearm-roster-player-bio">, nicht als class. Gesucht wurde nur
+// nach class - auf diesen Seiten las das Skript deshalb ausschliesslich die
+// Meta-Kurzfassung. Die vermeintlich "per JavaScript nachgeladenen" Bios
+// standen in Wahrheit im HTML. Beide Schreibweisen werden jetzt erkannt, dazu
+// die neue Vorlage (/sports/football/roster/<slug>/<id>), die den Text unter
+// einer Ueberschrift "Biography" ausliefert.
 function bioBlock(html) {
-  const start = html.indexOf('class="sidearm-roster-player-bio');
-  if (start >= 0) {
+  for (const marke of ['id="sidearm-roster-player-bio"', 'class="sidearm-roster-player-bio']) {
+    const start = html.indexOf(marke);
+    if (start < 0) continue;
     const ende = html.indexOf("</section>", start);
-    if (ende > start) return klartext(html.slice(start, ende));
+    if (ende > start) {
+      const t = klartext(html.slice(html.indexOf(">", start) + 1, ende)).trim();
+      if (t.length > 40) return t;
+    }
+  }
+  // Neue Vorlage: Text ab der Ueberschrift "Biography" bis zum naechsten
+  // Seitenbaustein. Der Knopf "Go to player biography" der Kaderauswahl zaehlt
+  // nicht (kleines b, davor "player").
+  const voll = klartext(html);
+  const m = /(?<!player )\bBiography\b/.exec(voll);
+  if (m) {
+    const rest = voll.slice(m.index + 9);
+    const stop = rest.search(/Related Content|Related Headlines|Season Statistics|Career Statistics|Skip Ad/);
+    const t = rest.slice(0, stop > 0 ? stop : 3000).trim();
+    if (t.length > 40) return t;
   }
   // Fallback: die Kurzfassung im description-Meta. Sie ist kurz, aber sauber.
   const meta = /<meta name="description" content="([^"]*)"/i.exec(html);
@@ -123,11 +148,14 @@ async function spielerSeite(host, name) {
     } catch {
       continue;
     }
-    const re = /"name":"([^"]+)","gender":"M","url":"([^"]*rp_id=\d+)"/g;
+    // Klassische Vorlage: roster.aspx?rp_id=…, neue Vorlage: /roster/<slug>/<id>.
+    const re = /"name":"([^"]+)","gender":"M","url":"([^"]*(?:rp_id=\d+|\/sports\/football\/roster\/[a-z0-9-]+\/\d+))"/g;
     let m;
     while ((m = re.exec(roster))) {
-      const got = m[1].toLowerCase();
-      const want = name.toLowerCase();
+      // Uneinheitliche Schreibweise in den Kadern ("Luke  Dehnicke ", "BJ").
+      const norm = (s) => s.toLowerCase().replace(/[.'’]/g, "").replace(/\s+/g, " ").trim();
+      const got = norm(m[1]);
+      const want = norm(name);
       if (got === want || (got.startsWith(want) && /^(jr\.?|ii|iii|iv|sr\.?)$/.test(got.slice(want.length).trim()))) {
         return { url: m[2].startsWith("http") ? m[2] : `https://${host}${m[2]}`, season };
       }
@@ -143,7 +171,7 @@ console.log(
 );
 
 const funde = {};
-let gelesen = 0, ohneSeite = 0;
+let gelesen = 0, ohneSeite = 0, vollBio = 0;
 for (const p of zuPruefen) {
   const host = HOSTS[p.college];
   let seite;
@@ -164,6 +192,7 @@ for (const p of zuPruefen) {
     continue;
   }
   gelesen++;
+  if (text.length > 300) vollBio++;
 
   const treffer = [];
   for (const re of SIGNALE) {
@@ -179,7 +208,10 @@ for (const p of zuPruefen) {
     const re = new RegExp(`\\b${l}\\b`, "g");
     let m;
     while ((m = re.exec(text))) {
-      if (!FACH.test(text.slice(Math.max(0, m.index - 25), m.index))) return true;
+      const davor = text.slice(Math.max(0, m.index - 25), m.index);
+      // "New England" (Region, Hochschulen, Auswahlteams) ist kein England.
+      if (l === "England" && /New\s*$/.test(davor)) continue;
+      if (!FACH.test(davor)) return true;
     }
     return false;
   });
@@ -210,7 +242,7 @@ for (const p of zuPruefen) {
 fs.writeFileSync(new URL("bio-funde.json", import.meta.url), JSON.stringify(funde, null, 2));
 const mitIg = Object.values(funde).filter((f) => f.instagram).length;
 console.log(
-  `\nBios gelesen: ${gelesen}, ohne Spielerseite: ${ohneSeite}, mit Hinweis: ${Object.keys(funde).length}` +
+  `\nBios gelesen: ${gelesen} (davon ${vollBio} mit ausfuehrlichem Text), ohne Spielerseite: ${ohneSeite}, mit Hinweis: ${Object.keys(funde).length}` +
     ` (davon ${mitIg} mit Instagram-Account im Bio-Text)`,
 );
 console.log(

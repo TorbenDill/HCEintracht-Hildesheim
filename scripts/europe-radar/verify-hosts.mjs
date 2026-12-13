@@ -45,8 +45,12 @@ for (const [college, host] of Object.entries(gefunden)) {
   for (const season of ["2026", "2025", "2024"]) {
     const html = await kader(host, season);
     if (!html) continue;
-    const namen = [...html.matchAll(/"name":"([^"]+)","gender":"M"/g)].map((m) => m[1].toLowerCase());
-    const hit = unsere.find((n) => namen.some((k) => k === n.toLowerCase() || k.startsWith(n.toLowerCase())));
+    // Kader schreiben Namen uneinheitlich ("Luke  Dehnicke " mit doppeltem
+    // Leerzeichen, "BJ Stewart" statt "B.J. Stewart") - ohne Normalisierung
+    // wurden korrekte Hosts verworfen.
+    const norm = (s) => s.toLowerCase().replace(/[.'’]/g, "").replace(/\s+/g, " ").trim();
+    const namen = [...html.matchAll(/"name":"([^"]+)","gender":"M"/g)].map((m) => norm(m[1]));
+    const hit = unsere.find((n) => namen.some((k) => k === norm(n) || k.startsWith(norm(n) + " ")));
     if (hit) {
       treffer = { season, hit };
       break;
