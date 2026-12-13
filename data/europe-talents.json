@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-13",
   "intro": "Nicht jeder herausragende College-Football-Spieler geht in die NFL. In Division II und III (und teils NAIA) spielen jedes Jahr Athleten, deren Produktion und Physis für die GFL (German Football League) und die anderen europäischen Ligen sofortigen Star-Status bedeuten würde. Das Vorbild sind Karrieren wie die von AJ Wentland (McKendree, Division II), der als GFL-Rookie mit 206 Tackles einen Ligarekord aufstellte, Griffin Neal (Concordia-Moorhead, Division III), der bei den Hildesheim Invaders anfing und es bis ins NFL-Camp der Saints schaffte, oder Casey Therriault, der Braunschweig zu vier German Bowls und einem Eurobowl führte. Wie gut das funktioniert, zeigt der aktuellste Fall aus dieser Liste: Bay Harvey, im Dezember noch Gagliardi-Finalist in der Division III, führte die Potsdam Royals als Mid-Season-Verpflichtung bis in den GFL Bowl 2026. Diese Liste sammelt genau solche Talente. Sie ist bewusst KEIN Draft-Big-Board und folgt keiner NFL-Draft-Eligibility-Logik.",
   "players": [
     {
@@ -2351,16 +2351,18 @@
       "height": "6'3\"",
       "weight": "205 lbs",
       "highlight": "4.503 Passing-Yards und 53 Touchdown-Pässe in elf Spielen – Bestwerte der Division III 2026, bei 79,5 Prozent angekommenen Bällen (Stand 28.11.2026).",
-      "report_de": "Trey Feeney hat 2026 die produktivste Passing-Saison der Division III gespielt: In elf Spielen brachte er 385 von 484 Pässen an (79,5 Prozent) für 4.503 Yards, 53 Touchdowns und nur acht Interceptions, was laut NCAA einer Passing Efficiency von 190,5 entspricht (Stand 28.11.2026). Bei beiden Kernwerten, Passing-Yards und Passing-Touchdowns, führt er laut NCAA-Statistik die gesamte Division an. Der Quarterback aus Moorhead, Minnesota, kam als Transfer von North Dakota (FCS) zu den Johnnies und teilte sich 2025 zunächst die Snaps, bevor er die Position übernahm. Mit 6'3\" und 205 Pfund bringt er das klassische Pocket-Profil mit, das europäische Offenses mit einem Import-Quarterback suchen. Die Zahlen sind ein Zwischenstand, solange Saint John's in den Playoffs spielt; 2026 ist seine Abschlusssaison.",
+      "report_de": "Trey Feeney hat 2026 die produktivste Passing-Saison der Division III gespielt: In elf Spielen brachte er 385 von 484 Pässen an (79,5 Prozent) für 4.503 Yards, 53 Touchdowns und nur acht Interceptions, was laut NCAA einer Passing Efficiency von 190,5 entspricht (Stand 28.11.2026). Bei beiden Kernwerten, Passing-Yards und Passing-Touchdowns, führt er laut NCAA-Statistik die gesamte Division an. Der Quarterback aus Moorhead, Minnesota, kam als Transfer von North Dakota (FCS) zu den Johnnies und teilte sich 2025 zunächst die Snaps, bevor er die Position übernahm. Mit 6'3\" und 205 Pfund bringt er das klassische Pocket-Profil mit, das europäische Offenses mit einem Import-Quarterback suchen. Die Zahlen sind ein Zwischenstand, solange Saint John's in den Playoffs spielt; 2026 ist seine Abschlusssaison. Gagliardi-Halbfinalist 2026: Am 4. Dezember 2026 nahm ihn der J-Club unter die 16 Halbfinalisten der Gagliardi Trophy auf; die Finalisten folgen am 17. Dezember.",
       "sources": [
         "gojohnnies.com",
         "ncaa.com",
-        "d3football.com"
+        "d3football.com",
+        "dickinsonathletics.com"
       ],
       "source_urls": {
         "gojohnnies.com": "https://gojohnnies.com/sports/football/stats/2026",
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/453",
-        "d3football.com": "https://d3football.com/columns/features/2025/st-johns-settles-on-a-quarterback"
+        "d3football.com": "https://d3football.com/columns/features/2025/st-johns-settles-on-a-quarterback",
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
       },
       "passport": null
     },
@@ -2372,17 +2374,19 @@
       "class_year": "Senior",
       "height": "6'2\"",
       "weight": "206 lbs",
-      "highlight": "Harlon-Hill-Nominee 2026: 4.095 Passing-Yards und 33 Touchdowns – meiste Passing-Yards der Division II, NSIC-Meister.",
-      "report_de": "Gunnar Hensley ist nach einer weitgehend verletzungsbedingt verpassten Saison 2025 als bester Passer der Division II zurückgekehrt: 303 von 459 Pässen für 4.095 Yards, 33 Touchdowns und sieben Interceptions in zwölf Spielen. Mit diesem Yard-Wert führt er laut NCAA-Statistik die Division II an. Augustana beendete die reguläre Saison mit 9:2 Siegen, teilte sich den Titel der NSIC und zog in die NCAA-Playoffs ein; Hensley wurde im Saisonverlauf mehrfach zum Offensive Player of the Week der Conference gewählt. Im November nominierte ihn Augustana für die Harlon Hill Trophy. Der Senior aus Carlsbad, Kalifornien, misst 6'2\" bei 206 Pfund und ist damit ein Pocket-Passer mit dem Volumen, das in der GFL und den übrigen europäischen Ligen von einem Import-Quarterback erwartet wird.",
+      "highlight": "Harlon-Hill-Finalist 2026: 4.095 Passing-Yards und 33 Touchdowns – meiste Passing-Yards der Division II, NSIC-Meister.",
+      "report_de": "Gunnar Hensley ist nach einer weitgehend verletzungsbedingt verpassten Saison 2025 als bester Passer der Division II zurückgekehrt: 303 von 459 Pässen für 4.095 Yards, 33 Touchdowns und sieben Interceptions in zwölf Spielen. Mit diesem Yard-Wert führt er laut NCAA-Statistik die Division II an. Augustana beendete die reguläre Saison mit 9:2 Siegen, teilte sich den Titel der NSIC und zog in die NCAA-Playoffs ein; Hensley wurde im Saisonverlauf mehrfach zum Offensive Player of the Week der Conference gewählt. Im November nominierte ihn Augustana für die Harlon Hill Trophy. Der Senior aus Carlsbad, Kalifornien, misst 6'2\" bei 206 Pfund und ist damit ein Pocket-Passer mit dem Volumen, das in der GFL und den übrigen europäischen Ligen von einem Import-Quarterback erwartet wird. Harlon-Hill-Finalist 2026: Am 2. Dezember 2026 wählten ihn die Sports Information Directors seiner Super Region unter die acht Finalisten der Harlon Hill Trophy; den Sieger bestimmen alle 176 SIDs der Division II, bekanntgegeben wird er am 18. Dezember.",
       "sources": [
         "goaugie.com",
         "d2football.com",
-        "dakotanewsnow.com"
+        "dakotanewsnow.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "goaugie.com": "https://goaugie.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/"
+        "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },
@@ -2395,16 +2399,18 @@
       "height": "5'11\"",
       "weight": "205 lbs",
       "highlight": "2.068 Rushing-Yards, 30 Touchdowns und 223 All-Purpose-Yards pro Spiel – Bestwert der Division II 2026.",
-      "report_de": "Hunter Patterson hat seine Saison 2025, die ihm den Titel des Offensive Player of the Year der Mountain East Conference einbrachte, 2026 noch einmal deutlich übertroffen: 262 Läufe für 2.068 Yards (7,9 pro Lauf) und 25 Rushing-Touchdowns in elf Spielen, dazu 32 Receptions für 387 Yards und fünf weitere Touchdowns. Mit 30 Touchdowns und 182 Punkten war er der Motor der Hilltopper-Offense, mit rund 223 All-Purpose-Yards pro Spiel führt er laut NCAA die gesamte Division II an. West Liberty nominierte ihn für die Harlon Hill Trophy. Der Senior aus Chester, West Virginia, ist bei 5'11\" und 205 Pfund ein Dreifach-Back, der laufen, fangen und über die volle Last eines Spiels tragen kann.",
+      "report_de": "Hunter Patterson hat seine Saison 2025, die ihm den Titel des Offensive Player of the Year der Mountain East Conference einbrachte, 2026 noch einmal deutlich übertroffen: 262 Läufe für 2.068 Yards (7,9 pro Lauf) und 25 Rushing-Touchdowns in elf Spielen, dazu 32 Receptions für 387 Yards und fünf weitere Touchdowns. Mit 30 Touchdowns und 182 Punkten war er der Motor der Hilltopper-Offense, mit rund 223 All-Purpose-Yards pro Spiel führt er laut NCAA die gesamte Division II an. West Liberty nominierte ihn für die Harlon Hill Trophy. Der Senior aus Chester, West Virginia, ist bei 5'11\" und 205 Pfund ein Dreifach-Back, der laufen, fangen und über die volle Last eines Spiels tragen kann. Harlon-Hill-Finalist 2026: Am 2. Dezember 2026 wählten ihn die Sports Information Directors seiner Super Region unter die acht Finalisten der Harlon Hill Trophy; den Sieger bestimmen alle 176 SIDs der Division II, bekanntgegeben wird er am 18. Dezember.",
       "sources": [
         "hilltoppersports.com",
         "d2football.com",
-        "ncaa.com"
+        "ncaa.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "hilltoppersports.com": "https://hilltoppersports.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/20"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/20",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },
@@ -2417,16 +2423,18 @@
       "height": "5'10\"",
       "weight": "175 lbs",
       "highlight": "25 Touchdown-Fänge in zwölf Spielen – Bestwert der Division II 2026, dazu 1.422 Receiving-Yards.",
-      "report_de": "Kellen Reed hat sich 2026 vom Nebenmann zur Nummer eins der Division II entwickelt: 87 Receptions für 1.422 Yards (16,3 pro Fang) und 25 Touchdowns in zwölf Spielen, dazu ein Kickoff-Return-Touchdown über 98 Yards. Mit den 25 Receiving-Touchdowns führt er laut NCAA-Statistik die Division an, bei den Receiving-Yards liegt er auf Rang zwei. 2025 war er mit 36 Fängen für 612 Yards noch zweite Option und wurde ins All-GLIAC First Team gewählt. Grand Valley State nominierte ihn für die Harlon Hill Trophy. Der Senior aus Holt, Michigan, ist mit 5'10\" und 175 Pfund ein schneller Slot- und Deep-Receiver mit Return-Erfahrung.",
+      "report_de": "Kellen Reed hat sich 2026 vom Nebenmann zur Nummer eins der Division II entwickelt: 87 Receptions für 1.422 Yards (16,3 pro Fang) und 25 Touchdowns in zwölf Spielen, dazu ein Kickoff-Return-Touchdown über 98 Yards. Mit den 25 Receiving-Touchdowns führt er laut NCAA-Statistik die Division an, bei den Receiving-Yards liegt er auf Rang zwei. 2025 war er mit 36 Fängen für 612 Yards noch zweite Option und wurde ins All-GLIAC First Team gewählt. Grand Valley State nominierte ihn für die Harlon Hill Trophy. Der Senior aus Holt, Michigan, ist mit 5'10\" und 175 Pfund ein schneller Slot- und Deep-Receiver mit Return-Erfahrung. Harlon-Hill-Regionalkandidat 2026: Bei der Regionalwahl am 2. Dezember 2026 kam er unter die sechs Kandidaten seiner Super Region, nicht aber unter die acht Finalisten der Harlon Hill Trophy.",
       "sources": [
         "gvsulakers.com",
         "d2football.com",
-        "ncaa.com"
+        "ncaa.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "gvsulakers.com": "https://gvsulakers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/752"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/752",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },
@@ -2439,16 +2447,18 @@
       "height": "5'8\"",
       "weight": "210 lbs",
       "highlight": "2.074 Rushing-Yards und 27 Touchdowns in elf Spielen – meiste Rushing-Yards der Division II 2026.",
-      "report_de": "Cephus Harris führt die Division II 2026 bei den Rushing-Yards an: 279 Läufe für 2.074 Yards (7,4 pro Lauf) und 27 Touchdowns in elf Spielen, dazu 13 Receptions für 146 Yards und einen weiteren Touchdown. Gleich zu Saisonbeginn stellte er mit 351 Yards bei 26 Läufen gegen Gannon einen Davenport-Rekord für ein einzelnes Spiel auf und wurde als erster Spieler seiner Hochschule zum nationalen Offensive Player of the Week von D2Football.com gewählt. Davenport nominierte ihn für die Harlon Hill Trophy. Der Senior aus Clinton Township, Michigan, kam laut Kaderliste von Youngstown State (FCS); mit 5'8\" und 210 Pfund ist er ein kompakter, schwer zu stoppender Lauftyp.",
+      "report_de": "Cephus Harris führt die Division II 2026 bei den Rushing-Yards an: 279 Läufe für 2.074 Yards (7,4 pro Lauf) und 27 Touchdowns in elf Spielen, dazu 13 Receptions für 146 Yards und einen weiteren Touchdown. Gleich zu Saisonbeginn stellte er mit 351 Yards bei 26 Läufen gegen Gannon einen Davenport-Rekord für ein einzelnes Spiel auf und wurde als erster Spieler seiner Hochschule zum nationalen Offensive Player of the Week von D2Football.com gewählt. Davenport nominierte ihn für die Harlon Hill Trophy. Der Senior aus Clinton Township, Michigan, kam laut Kaderliste von Youngstown State (FCS); mit 5'8\" und 210 Pfund ist er ein kompakter, schwer zu stoppender Lauftyp. Harlon-Hill-Finalist 2026: Am 2. Dezember 2026 wählten ihn die Sports Information Directors seiner Super Region unter die acht Finalisten der Harlon Hill Trophy; den Sieger bestimmen alle 176 SIDs der Division II, bekanntgegeben wird er am 18. Dezember.",
       "sources": [
         "dupanthers.com",
         "d2football.com",
-        "ncaa.com"
+        "ncaa.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "dupanthers.com": "https://dupanthers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/469"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/469",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },
@@ -2461,16 +2471,18 @@
       "height": "5'9\"",
       "weight": "215 lbs",
       "highlight": "Später Durchbruch im fünften Jahr: 1.845 Rushing-Yards bei 8,3 Yards pro Lauf, dazu der Rushing-Rekord von Northern State für ein einzelnes Spiel.",
-      "report_de": "Hank Kraft war vor 2026 nie über 620 Rushing-Yards in einer Saison gekommen, in seinem fünften Jahr lief er für 1.845 Yards bei 8,3 Yards pro Lauf und 17 Touchdowns, dazu kamen 33 Receptions für 225 Yards und drei Touchdowns. Ende Oktober stellte er gegen Augustana mit über 300 Yards den Schulrekord für ein einzelnes Spiel auf, zum Saisonstart wurde er nationaler Offensive Player of the Week von D2Football.com. Northern State nominierte ihn für die Harlon Hill Trophy. Der Senior aus Timber Lake, South Dakota, ist mit 5'9\" und 215 Pfund ein kräftiger Downhill-Runner. Da es sich um eine einzelne Ausnahmesaison handelt, lohnt bei ihm der Blick auf Spielvideos besonders.",
+      "report_de": "Hank Kraft war vor 2026 nie über 620 Rushing-Yards in einer Saison gekommen, in seinem fünften Jahr lief er für 1.845 Yards bei 8,3 Yards pro Lauf und 17 Touchdowns, dazu kamen 33 Receptions für 225 Yards und drei Touchdowns. Ende Oktober stellte er gegen Augustana mit über 300 Yards den Schulrekord für ein einzelnes Spiel auf, zum Saisonstart wurde er nationaler Offensive Player of the Week von D2Football.com. Northern State nominierte ihn für die Harlon Hill Trophy. Der Senior aus Timber Lake, South Dakota, ist mit 5'9\" und 215 Pfund ein kräftiger Downhill-Runner. Da es sich um eine einzelne Ausnahmesaison handelt, lohnt bei ihm der Blick auf Spielvideos besonders. Harlon-Hill-Regionalkandidat 2026: Bei der Regionalwahl am 2. Dezember 2026 kam er unter die sechs Kandidaten seiner Super Region, nicht aber unter die acht Finalisten der Harlon Hill Trophy.",
       "sources": [
         "nsuwolves.com",
         "d2football.com",
-        "bvmsports.com"
+        "bvmsports.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "nsuwolves.com": "https://nsuwolves.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "bvmsports.com": "https://bvmsports.com/2026/10/31/hank-kraft-sets-northern-state-rushing-record-in-loss-to-augustana/"
+        "bvmsports.com": "https://bvmsports.com/2026/10/31/hank-kraft-sets-northern-state-rushing-record-in-loss-to-augustana/",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },
@@ -2482,17 +2494,19 @@
       "class_year": "Senior",
       "height": "5'11\"",
       "weight": "190 lbs",
-      "highlight": "33 Touchdowns in zwölf Spielen, davon 28 als Läufer (Bestwert der Division II) und drei als Punt-Returner – Harlon-Hill-Nominee 2026.",
-      "report_de": "JayJay Jordan hat nach seiner AP-First-Team-All-America-Saison 2025 noch einmal zugelegt: 216 Läufe für 1.579 Yards (7,3 pro Lauf) und 28 Rushing-Touchdowns, mit denen er laut NCAA die Division II anführt, dazu 34 Receptions für 351 Yards und zwei Touchdowns. Als Punt-Returner brachte er 14 Returns für 313 Yards und drei Touchdowns zurück, insgesamt stehen 33 Touchdowns und 198 Punkte. 2025 war er Offensive Player of the Year der PSAC West, im November 2026 nominierte ihn Slippery Rock für die Harlon Hill Trophy. Der Senior aus Reading, Pennsylvania, begann seine Laufbahn bei Wilkes in der Division III und ist bei 5'11\" und 190 Pfund ein vielseitiger Back für Lauf-, Pass- und Return-Spiel.",
+      "highlight": "33 Touchdowns in zwölf Spielen, davon 28 als Läufer (Bestwert der Division II) und drei als Punt-Returner – Harlon-Hill-Finalist 2026.",
+      "report_de": "JayJay Jordan hat nach seiner AP-First-Team-All-America-Saison 2025 noch einmal zugelegt: 216 Läufe für 1.579 Yards (7,3 pro Lauf) und 28 Rushing-Touchdowns, mit denen er laut NCAA die Division II anführt, dazu 34 Receptions für 351 Yards und zwei Touchdowns. Als Punt-Returner brachte er 14 Returns für 313 Yards und drei Touchdowns zurück, insgesamt stehen 33 Touchdowns und 198 Punkte. 2025 war er Offensive Player of the Year der PSAC West, im November 2026 nominierte ihn Slippery Rock für die Harlon Hill Trophy. Der Senior aus Reading, Pennsylvania, begann seine Laufbahn bei Wilkes in der Division III und ist bei 5'11\" und 190 Pfund ein vielseitiger Back für Lauf-, Pass- und Return-Spiel. Harlon-Hill-Finalist 2026: Am 2. Dezember 2026 wählten ihn die Sports Information Directors seiner Super Region unter die acht Finalisten der Harlon Hill Trophy; den Sieger bestimmen alle 176 SIDs der Division II, bekanntgegeben wird er am 18. Dezember.",
       "sources": [
         "rockathletics.com",
         "d2football.com",
-        "afca.com"
+        "afca.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "rockathletics.com": "https://rockathletics.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },
@@ -2571,16 +2585,18 @@
       "height": "6'2\"",
       "weight": "205 lbs",
       "highlight": "3.830 Passing-Yards und meiste Total-Offense-Yards der Division II 2026 – mit FCS-Erfahrung aus Missouri State.",
-      "report_de": "Jordan Pachot hat einen langen Weg hinter sich: Ventura College, Missouri State in der FCS (2023 mit 2.285 Passing-Yards und 19 Touchdowns), Southern Utah und seit 2025 Central Missouri. In seinem fünften Jahr 2026 brachte er 341 von 492 Pässen für 3.830 Yards und 27 Touchdowns an, bei allerdings zwölf Interceptions; mit 3.876 Yards Total Offense führt er laut NCAA die Division II an. Die MIAA wählte ihn im September zum Offensive Athlete of the Week, Central Missouri nominierte ihn für die Harlon Hill Trophy. Der Quarterback aus Highland, Kalifornien, misst 6'2\" bei 205 Pfund. Volumen und FCS-Erfahrung sprechen für ihn, die Interception-Quote ist der Punkt, den Klubs im Video prüfen sollten.",
+      "report_de": "Jordan Pachot hat einen langen Weg hinter sich: Ventura College, Missouri State in der FCS (2023 mit 2.285 Passing-Yards und 19 Touchdowns), Southern Utah und seit 2025 Central Missouri. In seinem fünften Jahr 2026 brachte er 341 von 492 Pässen für 3.830 Yards und 27 Touchdowns an, bei allerdings zwölf Interceptions; mit 3.876 Yards Total Offense führt er laut NCAA die Division II an. Die MIAA wählte ihn im September zum Offensive Athlete of the Week, Central Missouri nominierte ihn für die Harlon Hill Trophy. Der Quarterback aus Highland, Kalifornien, misst 6'2\" bei 205 Pfund. Volumen und FCS-Erfahrung sprechen für ihn, die Interception-Quote ist der Punkt, den Klubs im Video prüfen sollten. Harlon-Hill-Regionalkandidat 2026: Bei der Regionalwahl am 2. Dezember 2026 kam er unter die sechs Kandidaten seiner Super Region, nicht aber unter die acht Finalisten der Harlon Hill Trophy.",
       "sources": [
         "ucmathletics.com",
         "d2football.com",
-        "ncaa.com"
+        "ncaa.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "ucmathletics.com": "https://ucmathletics.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/11"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/11",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },
@@ -2677,16 +2693,18 @@
       "height": "6'1\"",
       "weight": "200 lbs",
       "highlight": "Harlon-Hill-Finalist 2025 und erneut Nominee 2026: 2.729 Passing-Yards und 29 Touchdowns in seiner Abschlusssaison, Kutztown 12-1.",
-      "report_de": "Judd Novak führte Kutztown 2025 zu Vereinsrekorden von 14 Siegen und 645 Punkten und kam dabei auf 3.070 Passing-Yards, 31 Touchdowns bei nur einer Interception sowie 547 Rushing-Yards; dafür stand er unter den acht Finalisten der Harlon Hill Trophy. In seinem fünften Jahr 2026 brachte er in 13 Spielen 192 von 303 Pässen für 2.729 Yards, 29 Touchdowns und sieben Interceptions an und lief für 391 Yards und vier Touchdowns (Stand 28.11.2026). Kutztown nominierte ihn erneut für die Harlon Hill Trophy. Der Quarterback aus Manheim, Pennsylvania, misst 6'1\" bei 200 Pfund und ist ein Dual-Threat-Quarterback mit zwei Jahren Starter-Erfahrung auf Harlon-Hill-Niveau.",
+      "report_de": "Judd Novak führte Kutztown 2025 zu Vereinsrekorden von 14 Siegen und 645 Punkten und kam dabei auf 3.070 Passing-Yards, 31 Touchdowns bei nur einer Interception sowie 547 Rushing-Yards; dafür stand er unter den acht Finalisten der Harlon Hill Trophy. In seinem fünften Jahr 2026 brachte er in 13 Spielen 192 von 303 Pässen für 2.729 Yards, 29 Touchdowns und sieben Interceptions an und lief für 391 Yards und vier Touchdowns (Stand 28.11.2026). Kutztown nominierte ihn erneut für die Harlon Hill Trophy. Der Quarterback aus Manheim, Pennsylvania, misst 6'1\" bei 200 Pfund und ist ein Dual-Threat-Quarterback mit zwei Jahren Starter-Erfahrung auf Harlon-Hill-Niveau. Harlon-Hill-Regionalkandidat 2026: Bei der Regionalwahl am 2. Dezember 2026 kam er unter die sechs Kandidaten seiner Super Region, nicht aber unter die acht Finalisten der Harlon Hill Trophy.",
       "sources": [
         "kubears.com",
         "d2football.com",
-        "ncaa.com"
+        "ncaa.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "kubears.com": "https://kubears.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025"
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },
@@ -2699,16 +2717,18 @@
       "height": "6'1\"",
       "weight": "225 lbs",
       "highlight": "Zweiter der Harlon-Hill-Wahl 2025 mit 2.048 Rushing-Yards, 2026 erneut nominiert: 1.464 Yards und 24 Touchdowns im fünften Jahr.",
-      "report_de": "Andrew Miller war 2025 der Hauptgrund für Hardings Laufspiel: 2.048 Rushing-Yards, 28 Touchdowns und 7,2 Yards pro Lauf, 14 Spiele mit mehr als 100 Yards, dazu der Vereinsrekord von 298 Yards gegen Henderson State. In der Wahl zur Harlon Hill Trophy wurde er Zweiter, außerdem erhielt er den Darren McFadden Award. 2026 kam er in 13 Spielen auf 262 Läufe für 1.464 Yards und 24 Touchdowns (Stand 28.11.2026) und wurde erneut für die Harlon Hill Trophy nominiert. Mit 6'1\" und 225 Pfund ist der Fifth-Year-Spieler aus Searcy, Arkansas, ein großer, kraftvoller Back, der über zwei Jahre mehr als 450 Läufe getragen hat.",
+      "report_de": "Andrew Miller war 2025 der Hauptgrund für Hardings Laufspiel: 2.048 Rushing-Yards, 28 Touchdowns und 7,2 Yards pro Lauf, 14 Spiele mit mehr als 100 Yards, dazu der Vereinsrekord von 298 Yards gegen Henderson State. In der Wahl zur Harlon Hill Trophy wurde er Zweiter, außerdem erhielt er den Darren McFadden Award. 2026 kam er in 13 Spielen auf 262 Läufe für 1.464 Yards und 24 Touchdowns (Stand 28.11.2026) und wurde erneut für die Harlon Hill Trophy nominiert. Mit 6'1\" und 225 Pfund ist der Fifth-Year-Spieler aus Searcy, Arkansas, ein großer, kraftvoller Back, der über zwei Jahre mehr als 450 Läufe getragen hat. Harlon-Hill-Finalist 2026: Am 2. Dezember 2026 wählten ihn die Sports Information Directors seiner Super Region unter die acht Finalisten der Harlon Hill Trophy; den Sieger bestimmen alle 176 SIDs der Division II, bekanntgegeben wird er am 18. Dezember.",
       "sources": [
         "hardingsports.com",
         "d2football.com",
-        "ncaa.com"
+        "ncaa.com",
+        "greatamericanconference.com"
       ],
       "source_urls": {
         "hardingsports.com": "https://hardingsports.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025"
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "passport": null
     },

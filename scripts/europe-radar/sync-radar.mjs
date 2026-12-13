@@ -26,9 +26,9 @@ const vorhanden = new Set(radar.players.map((p) => key(p.name, p.division)));
 // Auszeichnungen aus dem Profiltext lesen, statt sie zu behaupten. Erkannt
 // werden die Formulierungen, die die Profile tatsaechlich benutzen.
 const AWARD_MUSTER = [
-  /Harlon-Hill-(?:Nominee|Finalist|Gewinner)(?:\s*20\d\d)?/g,
+  /Harlon-Hill-(?:Nominee|Regionalkandidat|Finalist|Gewinner)(?:\s*20\d\d)?/g,
   /Gene-Upshaw-(?:Nominee|Finalist|Gewinner)\s*20\d\d/g,
-  /Gagliardi-(?:Nominee|Finalist|Gewinner)\s*20\d\d/g,
+  /Gagliardi-(?:Nominee|Halbfinalist|Finalist|Gewinner)\s*20\d\d/g,
   /Cliff-Harris-(?:Nominee|Finalist|Gewinner)\s*20\d\d/g,
   /Offensive Player of the Year der [A-Za-zÄÖÜäöüß\- ]+Conference/g,
 ];
@@ -56,6 +56,12 @@ const honorsVon = (p) => {
   // die unbestimmte Form fliegt raus, wenn die datierte vorhanden ist.
   for (const h of [...out]) {
     if (/ 20\d\d$/.test(h)) out.delete(h.replace(/ 20\d\d$/, ""));
+  }
+  // Die Vereinsnominierung geht in der hoeheren Stufe derselben Saison auf
+  // (Regionalkandidat, Finalist, Gewinner) - sonst stuende sie doppelt da.
+  for (const h of [...out]) {
+    const m = h.match(/^Harlon-Hill-(?:Regionalkandidat|Finalist|Gewinner) (20\d\d)$/);
+    if (m) out.delete(`Harlon-Hill-Nominee ${m[1]}`);
   }
   return [...out];
 };

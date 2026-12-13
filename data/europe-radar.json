@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-13",
   "note": "Zwei Zugänge in dieselbe Liste: alle All-America-Auswahlen der Saison 2025 aus NCAA Division II, Division III und NAIA, die sich mit mindestens zwei unabhängigen Quellen belegen lassen (ausgewertet wurden die Teams von Associated Press, AFCA und D3football.com sowie die Einzelauszeichnungen Harlon Hill Trophy, Gene Upshaw Award, Gagliardi Trophy und Cliff Harris Award) – dazu die Statistikführer der laufenden Saison 2026, die über Produktion statt über eine Auswahl auffallen. Europlayers- und Hudl-Links erscheinen nur, wenn dort wirklich ein Profil existiert und eindeutig diesem Spieler zugeordnet werden konnte. Körpermaße stammen, wo sie fehlten, aus den offiziellen College-Kadern; drei Hochschulen veröffentlichen keine. Spieler mit europäischem Pass sind als „Kein Importplatz\" markiert – sie brauchen nach § 68 BSO keine A-Kennzeichnung.",
   "players": [
     {
@@ -76,12 +76,13 @@
       "weight": "206 lbs",
       "hometown": "Carlsbad, California",
       "honors": [
-        "Harlon-Hill-Nominee 2026"
+        "Harlon-Hill-Finalist 2026"
       ],
       "sources": {
         "goaugie.com": "https://goaugie.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/"
+        "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -94,7 +95,7 @@
       "has_detail": true,
       "stats_2025": null,
       "stats_source": null,
-      "stats_2026": "Harlon-Hill-Nominee 2026: 4.095 Passing-Yards und 33 Touchdowns – meiste Passing-Yards der Division II, NSIC-Meister.",
+      "stats_2026": "Harlon-Hill-Finalist 2026: 4.095 Passing-Yards und 33 Touchdowns – meiste Passing-Yards der Division II, NSIC-Meister.",
       "pro_note": null,
       "passport": null,
       "from_detail": true
@@ -145,12 +146,13 @@
       "weight": "205 lbs",
       "hometown": "Highland, California",
       "honors": [
-        "Harlon-Hill-Nominee 2026"
+        "Harlon-Hill-Regionalkandidat 2026"
       ],
       "sources": {
         "ucmathletics.com": "https://ucmathletics.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/11"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/11",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -169,6 +171,39 @@
       "from_detail": true
     },
     {
+      "name": "Josh Ehrlich",
+      "position": "QB",
+      "college": "UNC Pembroke",
+      "division": "NCAA Division II",
+      "class_year": "Fifth-Year Senior",
+      "height": "6'1\"",
+      "weight": "205 lbs",
+      "hometown": "Annapolis, Maryland",
+      "honors": [
+        "Harlon-Hill-Finalist 2026"
+      ],
+      "sources": {
+        "uncpbraves.com": "https://uncpbraves.com/sports/football/stats/2026",
+        "uncpbraves.com Kader": "https://uncpbraves.com/sports/football/roster/josh-ehrlich/15018",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "robesonian.com": "https://www.robesonian.com/sports/430343/braves-ehrlich-named-finalist-for-harlon-hill-trophy"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": false,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im fünften Jahr – für die europäische Saison 2027 zu haben.",
+      "stats_2026": "15 Spiele, 249/397 Pässe (62,7 %), 3.629 Yards, 34 TD, 6 INT; 238 Läufe, 1.058 Yards, 14 TD (College-Statistik, Stand 13.12.2026)"
+    },
+    {
       "name": "Judd Novak",
       "position": "QB",
       "college": "Kutztown",
@@ -178,7 +213,7 @@
       "weight": "200 lbs",
       "hometown": "Manheim, Pennsylvania",
       "honors": [
-        "Harlon-Hill-Nominee 2026",
+        "Harlon-Hill-Regionalkandidat 2026",
         "Harlon-Hill-Finalist 2025",
         "D2CCA Second Team All-America"
       ],
@@ -186,7 +221,8 @@
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2025/12/3/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025",
-        "kubears.com": "https://kubears.com/news/2026/7/30/football-novak-led-kutztown-to-new-heights-picked-as-ku-2025-26-male-athlete-of-the-year.aspx"
+        "kubears.com": "https://kubears.com/news/2026/7/30/football-novak-led-kutztown-to-new-heights-picked-as-ku-2025-26-male-athlete-of-the-year.aspx",
+        "greatamericanconference.com 2026": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -201,6 +237,38 @@
       "stats_source": "kubears.com",
       "stats_2026": "13 Spiele, 192/303 Pässe, 2.729 Yards, 29 TD, 7 INT; 70 Läufe, 391 Yards, 4 TD (Stand 28.11.)",
       "passport": null
+    },
+    {
+      "name": "Navi Bruzon",
+      "position": "QB",
+      "college": "CSU Pueblo",
+      "division": "NCAA Division II",
+      "class_year": "Sophomore",
+      "height": "5'10\"",
+      "weight": "195 lbs",
+      "hometown": "Peoria, Arizona",
+      "honors": [
+        "Harlon-Hill-Finalist 2026"
+      ],
+      "sources": {
+        "gothunderwolves.com": "https://gothunderwolves.com/sports/football/stats/2026",
+        "gothunderwolves.com Kader": "https://gothunderwolves.com/sports/football/roster/navi-bruzon/10269",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": false,
+      "availability": "gebunden",
+      "eligibility_note": "Laut Kader 2026 Sophomore (2024 Redshirt an Arizona State, 2025 Highland CC) – noch College-Eligibility. Die Harlon-Hill-Meldung führt ihn als Senior; maßgeblich bleibt bis zur Klärung die Kaderangabe.",
+      "stats_2026": "14 Spiele, 218/354 Pässe (61,6 %), 3.487 Yards, 37 TD, 11 INT; 131 Läufe, 354 Yards, 6 TD (College-Statistik, Stand 13.12.2026)"
     },
     {
       "name": "Reed Charpia",
@@ -243,7 +311,7 @@
       "weight": "225 lbs",
       "hometown": "Searcy, Arkansas",
       "honors": [
-        "Harlon-Hill-Nominee 2026",
+        "Harlon-Hill-Finalist 2026",
         "Harlon-Hill-Finalist 2025",
         "AP First Team All-America",
         "AFCA Coaches All-America",
@@ -256,7 +324,8 @@
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2025/12/3/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025",
-        "hardingsports.com": "https://hardingsports.com/news/2026/1/24/football-miller-selected-as-darren-mcfadden-award-winner.aspx"
+        "hardingsports.com": "https://hardingsports.com/news/2026/1/24/football-miller-selected-as-darren-mcfadden-award-winner.aspx",
+        "greatamericanconference.com 2026": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17859210/andrew-miller",
@@ -282,12 +351,13 @@
       "weight": "210 lbs",
       "hometown": "Clinton Twp., Michigan",
       "honors": [
-        "Harlon-Hill-Nominee 2026"
+        "Harlon-Hill-Finalist 2026"
       ],
       "sources": {
         "dupanthers.com": "https://dupanthers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/469"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/469",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -352,12 +422,13 @@
       "weight": "215 lbs",
       "hometown": "Timber Lake, South Dakota",
       "honors": [
-        "Harlon-Hill-Nominee 2026"
+        "Harlon-Hill-Regionalkandidat 2026"
       ],
       "sources": {
         "nsuwolves.com": "https://nsuwolves.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "bvmsports.com": "https://bvmsports.com/2026/10/31/hank-kraft-sets-northern-state-rushing-record-in-loss-to-augustana/"
+        "bvmsports.com": "https://bvmsports.com/2026/10/31/hank-kraft-sets-northern-state-rushing-record-in-loss-to-augustana/",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -385,13 +456,14 @@
       "weight": "205 lbs",
       "hometown": "Chester, West Virginia",
       "honors": [
-        "Offensive Player of the Year der Mountain East Conference",
-        "Harlon-Hill-Nominee 2026"
+        "Harlon-Hill-Finalist 2026",
+        "Offensive Player of the Year der Mountain East Conference"
       ],
       "sources": {
         "hilltoppersports.com": "https://hilltoppersports.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/20"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/20",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -419,14 +491,15 @@
       "weight": "180 lbs",
       "hometown": "Reading, Pennsylvania",
       "honors": [
-        "Harlon-Hill-Nominee 2026",
+        "Harlon-Hill-Finalist 2026",
         "AP First Team All-America",
         "AFCA Coaches All-America"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/21801399/jayjay-jordan",
@@ -604,12 +677,13 @@
       "weight": "175 lbs",
       "hometown": "Holt, Michigan",
       "honors": [
-        "Harlon-Hill-Nominee 2026"
+        "Harlon-Hill-Regionalkandidat 2026"
       ],
       "sources": {
         "gvsulakers.com": "https://gvsulakers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/752"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/752",
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1909,6 +1983,38 @@
       }
     },
     {
+      "name": "Charlie Bubonics",
+      "position": "QB",
+      "college": "Baldwin Wallace",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "185 lbs",
+      "hometown": "Solon, Ohio",
+      "honors": [
+        "Gagliardi-Halbfinalist 2026"
+      ],
+      "sources": {
+        "bwyellowjackets.com": "https://bwyellowjackets.com/sports/football/stats/2026",
+        "bwyellowjackets.com Kader": "https://bwyellowjackets.com/sports/football/roster/charlie-bubonics/12796",
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": false,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "stats_2026": "13 Spiele, 226/364 Pässe (62,1 %), 3.040 Yards, 46 TD, 5 INT; 89 Läufe, 321 Yards, 6 TD (College-Statistik, Zwischenstand 13.12.2026 während der D3-Playoffs)"
+    },
+    {
       "name": "Garret Wilson",
       "position": "QB",
       "college": "North Central (Ill.)",
@@ -2006,6 +2112,38 @@
       "passport": null
     },
     {
+      "name": "Mark Forcucci",
+      "position": "QB",
+      "college": "Wheaton (Ill.)",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "189 lbs",
+      "hometown": "Winfield, Illinois",
+      "honors": [
+        "Gagliardi-Halbfinalist 2026"
+      ],
+      "sources": {
+        "athletics.wheaton.edu": "https://athletics.wheaton.edu/sports/football/stats/2026",
+        "athletics.wheaton.edu Kader": "https://athletics.wheaton.edu/sports/football/roster/mark-forcucci/11950",
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": false,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "stats_2026": "11 Spiele, 219/329 Pässe (66,6 %), 2.692 Yards, 29 TD, 7 INT; 70 Läufe, 240 Yards, 4 TD (College-Statistik, Zwischenstand 13.12.2026 während der D3-Playoffs)"
+    },
+    {
       "name": "Trey Feeney",
       "position": "QB",
       "college": "Saint John's (Minn.)",
@@ -2014,11 +2152,14 @@
       "height": "6'3\"",
       "weight": "205 lbs",
       "hometown": "Moorhead, Minnesota",
-      "honors": [],
+      "honors": [
+        "Gagliardi-Halbfinalist 2026"
+      ],
       "sources": {
         "gojohnnies.com": "https://gojohnnies.com/sports/football/stats/2026",
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/453",
-        "d3football.com": "https://d3football.com/columns/features/2025/st-johns-settles-on-a-quarterback"
+        "d3football.com": "https://d3football.com/columns/features/2025/st-johns-settles-on-a-quarterback",
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2192,6 +2333,38 @@
       "from_detail": true
     },
     {
+      "name": "Terry Hicks",
+      "position": "RB",
+      "college": "Hampden-Sydney",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "205 lbs",
+      "hometown": "Clayton, North Carolina",
+      "honors": [
+        "Gagliardi-Halbfinalist 2026"
+      ],
+      "sources": {
+        "hscathletics.com": "https://hscathletics.com/sports/football/stats/2026",
+        "hscathletics.com Kader": "https://hscathletics.com/sports/football/roster/terry-hicks/6797",
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": false,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "stats_2026": "11 Spiele, 268 Läufe, 1.555 Yards (5,8 pro Lauf), 14 TD; 19 Receptions, 108 Yards, 1 TD (College-Statistik, Zwischenstand 13.12.2026 während der D3-Playoffs)"
+    },
+    {
       "name": "Albert Rundell",
       "position": "WR",
       "college": "Bethel (MN)",
@@ -2267,11 +2440,14 @@
       "height": "5'9\"",
       "weight": "175 lbs",
       "hometown": "Queen Creek, Arizona",
-      "honors": [],
+      "honors": [
+        "Gagliardi-Halbfinalist 2026"
+      ],
       "sources": {
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/455",
         "midwestconference.org": "https://midwestconference.org/news/2026/10/12/lake-forest-football-cracks-afca-top-25-for-first-time-in-2026.aspx",
-        "goforesters.com": "https://goforesters.com/sports/football/roster/dom-esposito/8371"
+        "goforesters.com": "https://goforesters.com/sports/football/roster/dom-esposito/8371",
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3450,6 +3626,38 @@
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "TJ Scannell",
+      "position": "LB",
+      "college": "Trinity (Texas)",
+      "division": "NCAA Division III",
+      "class_year": "Graduate",
+      "height": "5'11\"",
+      "weight": "215 lbs",
+      "hometown": "San Antonio, Texas",
+      "honors": [
+        "Gagliardi-Halbfinalist 2026"
+      ],
+      "sources": {
+        "trinitytigers.com": "https://trinitytigers.com/sports/football/stats/2026",
+        "trinitytigers.com Kader": "https://trinitytigers.com/sports/football/roster/tj-scannell/10251",
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "has_detail": false,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe Graduate Student – für die europäische Saison 2027 zu haben.",
+      "stats_2026": "11 Spiele, 114 Tackles (68 solo), 15 TFL, 9 Sacks, 4 erzwungene Fumbles, 3 abgewehrte Pässe (College-Statistik, Zwischenstand 13.12.2026 während der D3-Playoffs)"
     },
     {
       "name": "Carson Bourdo",
