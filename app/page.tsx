@@ -40,7 +40,7 @@ function germanDate(iso: string): string {
 export function generateMetadata(): Metadata {
   const meta = getBoardMeta();
   return pageMetadata({
-    title: `NFL Draft ${meta.draftYear}: Big Board & Mock Draft | Forstner Scouting`,
+    title: `Deutsches Big Board NFL Draft ${meta.draftYear} & Mock Draft | Forstner Scouting`,
     absoluteTitle: true,
     description:
       `Das deutsche Big Board zum NFL Draft ${meta.draftYear} (Stand ${germanDate(meta.updated)}): ` +
@@ -174,13 +174,18 @@ export default function Home() {
             Saison 2026 · Stand {stand}
           </p>
           <h1 className="max-w-4xl font-display text-5xl font-bold uppercase leading-[0.95] tracking-tight text-foreground sm:text-7xl lg:text-8xl">
-            NFL Draft {meta.draftYear}{" "}
-            <span className="bg-gradient-to-r from-primary to-amber-600 bg-clip-text text-transparent">Big Board</span>
+            <span className="block text-2xl tracking-wide text-foreground/70 sm:text-3xl lg:text-4xl">Deutsches Big Board</span>
+            NFL Draft{" "}
+            <span className="bg-gradient-to-r from-primary to-amber-600 bg-clip-text text-transparent">{meta.draftYear}</span>
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-foreground/80 sm:text-lg">
-            Die {ranked.length} besten Prospects der Draft-Klasse {meta.draftYear} – gereiht nach dem Consensus
-            aus {meta.consensus.boards} Big Boards, mit deutschem Scouting-Report, Saisonzahlen bis {through} und einem Mock Draft nach
-            aktuellem NFL-Tabellenstand.
+            Das deutsche Big Board zum NFL Draft {meta.draftYear}: die {ranked.length} besten Prospects der Draft-Klasse –
+            gereiht nach dem Consensus aus {meta.consensus.boards} Big Boards, mit deutschem Scouting-Report, Saisonzahlen
+            bis {through} und einem Mock Draft nach aktuellem NFL-Tabellenstand. Alle{" "}
+            <Link href="/deutsche-prospects" className="font-semibold text-primary underline-offset-4 hover:underline">
+              deutschen Spieler mit Chancen im Draft {meta.draftYear}
+            </Link>{" "}
+            stehen gebündelt auf einer Seite.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a

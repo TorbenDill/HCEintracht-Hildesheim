@@ -14,9 +14,9 @@ import { pageMetadata } from "@/lib/seo";
 import { formatDateDe } from "@/lib/experts";
 
 export const metadata = pageMetadata({
-  title: "Deutsche NFL-Draft-Prospects 2027",
+  title: "Deutsche Spieler im NFL Draft 2027: alle Prospects",
   description:
-    "Deutsche Talente im College Football (D1) mit Kurs auf den NFL Draft 2027: Hero Kanu, Bruno Dall, Issa Ouattara und weitere – mit Scouting-Profil und Draft-Aussicht.",
+    "Welche deutschen Spieler haben Chancen im NFL Draft 2027? Alle deutschen D1-Prospects mit Position, College, Board-Rang und Draft-Prognose – Hero Kanu, Justin Okoronkwo, Alexander Honig, Issa Ouattara und weitere.",
   path: "/deutsche-prospects",
   type: "article",
   kicker: "Deutsche im College Football",
@@ -24,6 +24,10 @@ export const metadata = pageMetadata({
 
 export default function DeutscheProspectsPage() {
   const prospects = getGermanProspects();
+  // Direktantwort oben: dieselben Spieler in Board-Reihenfolge.
+  const byBoard = [...prospects].sort(
+    (a, b) => (a.ranking_overall ?? 999) - (b.ranking_overall ?? 999),
+  );
   const nextGen = getGermanNextGen();
   const meta = getBoardMeta();
 
@@ -82,6 +86,38 @@ export default function DeutscheProspectsPage() {
             Positionsrankings, damit niemand sie für diesen Jahrgang hält.
           </p>
         </div>
+
+        <section aria-labelledby="direktantwort" className="mb-12 overflow-hidden rounded-xl border border-border bg-surface">
+          <h2 id="direktantwort" className="border-b border-border px-5 py-3 text-xs font-black uppercase tracking-widest text-primary">
+            Deutsche Spieler mit Chancen im NFL Draft {meta.draftYear} – nach Board-Rang
+          </h2>
+          <ol className="divide-y divide-border">
+            {byBoard.map((p) => (
+              <li key={getPlayerSlug(p.name)} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 px-5 py-2.5 text-sm">
+                <span className="w-12 flex-shrink-0 font-mono text-xs text-muted">
+                  {p.ranking_overall != null ? `#${p.ranking_overall}` : "–"}
+                </span>
+                <Link
+                  href={`/player/${getPlayerSlug(p.name)}`}
+                  className="font-bold text-foreground hover:text-primary"
+                >
+                  {p.name}
+                </Link>
+                <span className="text-muted">
+                  {p.position} · {p.college}
+                </span>
+                {p.projection && (
+                  <span className="ml-auto text-xs text-foreground/75">{p.projection}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+          <p className="border-t border-border px-5 py-3 text-[11px] leading-relaxed text-muted">
+            Rang = Platz im Big Board {meta.draftYear}, Stand {formatDateDe(meta.updated)}. Jeder
+            Spieler ist mit mindestens zwei unabhängigen Quellen belegt; die Quellen stehen im
+            jeweiligen Profil.
+          </p>
+        </section>
 
         <Reveal className="grid gap-4 sm:grid-cols-2">
           {prospects.map((p) => (
