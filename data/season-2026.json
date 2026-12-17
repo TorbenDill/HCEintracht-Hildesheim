@@ -2,8 +2,8 @@
   "meta": {
     "source": "cfbstats.com",
     "season": 2026,
-    "through": "11/28/2026",
-    "generated": "2026-12-03"
+    "through": "12/15/2026",
+    "generated": "2026-12-17"
   },
   "board": {
     "jeremiah-smith": {
@@ -10430,6 +10430,346 @@
           "kickoff-touchback-pct": 16.67,
           "kickoff-out-of-bounds": 0,
           "kickoff-onside": 0
+        }
+      },
+      "games": 12
+    },
+    "ify-obidegwu": {
+      "team": "oregon",
+      "roster_name": "Ify Obidegwu",
+      "number": "7",
+      "pos": "DB",
+      "yr": "JR",
+      "ht": "6-1",
+      "wt": "201",
+      "hometown": "Baltimore, MD",
+      "url": "https://cfbstats.com/2026/player/529/50312254/index.html",
+      "stats": {
+        "all-purpose running": {
+          "g": 12,
+          "all-purpose-rush": 0,
+          "all-purpose-recv": 0,
+          "all-purpose-punt-ret": 0,
+          "all-purpose-kick-ret": 0,
+          "all-purpose-int-ret": 0,
+          "all-purpose-plays": 1,
+          "all-purpose-total-yard": 0,
+          "all-purpose-yard-play": 0,
+          "all-purpose-yard-g": 0
+        },
+        "interceptions": {
+          "g": 12,
+          "int-ret": 1,
+          "int-ret-yard": 0,
+          "int-ret-td": 0,
+          "int-ret-g": 0.08
+        },
+        "tackles": {
+          "g": 12,
+          "tackle-solo": 25,
+          "tackle-assist": 15,
+          "tackle-total": 40,
+          "tackle-total-g": 3.33
+        },
+        "tackles for loss": {
+          "g": 12,
+          "tfl": 2.5,
+          "tfl-yard": 3,
+          "tfl-g": 0.21
+        },
+        "misc. defense": {
+          "g": 12,
+          "pass-broken-up": 10,
+          "qb-hurry": 0,
+          "fumble-forced": 0,
+          "blocked": 0
+        }
+      },
+      "games": 12
+    },
+    "sebastian-cheeks": {
+      "team": "wisconsin",
+      "roster_name": "Sebastian Cheeks",
+      "number": "15",
+      "pos": "OLB",
+      "yr": "SR",
+      "ht": "6-3",
+      "wt": "243",
+      "hometown": "Skokie, IL",
+      "url": "https://cfbstats.com/2026/player/796/1174937/index.html",
+      "stats": {
+        "tackles": {
+          "g": 11,
+          "tackle-solo": 27,
+          "tackle-assist": 13,
+          "tackle-total": 40,
+          "tackle-total-g": 3.64
+        },
+        "tackles for loss": {
+          "g": 11,
+          "tfl": 11.5,
+          "tfl-yard": 73,
+          "tfl-g": 1.05
+        },
+        "sacks": {
+          "g": 11,
+          "sack": 7,
+          "sack-yard": 64,
+          "sack-g": 0.64
+        },
+        "misc. defense": {
+          "g": 11,
+          "pass-broken-up": 2,
+          "qb-hurry": 10,
+          "fumble-forced": 2,
+          "blocked": 0
+        }
+      },
+      "games": 11
+    },
+    "earnest-greene-iii": {
+      "team": "georgia",
+      "roster_name": "Earnest Greene, III",
+      "number": "71",
+      "pos": "OL",
+      "yr": "SR",
+      "ht": "6-4",
+      "wt": "320",
+      "hometown": "Los Angeles, CA",
+      "url": "https://cfbstats.com/2026/team/257/roster.html",
+      "stats": null,
+      "games": null
+    },
+    "gio-lopez": {
+      "team": "wake forest",
+      "roster_name": "Gio Lopez",
+      "number": "3",
+      "pos": "QB",
+      "yr": "JR",
+      "ht": "6-0",
+      "wt": "220",
+      "hometown": "Madison, AL",
+      "url": "https://cfbstats.com/2026/player/749/2001667/index.html",
+      "stats": {
+        "passing": {
+          "g": 12,
+          "pass-att": 316,
+          "pass-comp": 210,
+          "pass-pct": 66.5,
+          "pass-yard": 3123,
+          "pass-yard-att": 9.9,
+          "pass-td": 25,
+          "pass-int": 2,
+          "pass-rating": 174.32,
+          "pass-att-g": 26.3,
+          "pass-yard-g": 260.3
+        },
+        "rushing": {
+          "g": 12,
+          "rush-att": 118,
+          "rush-yard": 490,
+          "rush-avg": 4.15,
+          "rush-td": 12,
+          "rush-att-g": 9.83,
+          "rush-yard-g": 40.83
+        },
+        "scoring": {
+          "g": 12,
+          "scoring-td": 12,
+          "scoring-fg": 0,
+          "scoring-one-pt": 0,
+          "scoring-two-pt": 1,
+          "scoring-safety": 0,
+          "scoring-pt": 74,
+          "scoring-pt-g": 6.2
+        },
+        "total offense": {
+          "g": 12,
+          "total-off-rush": 490,
+          "total-off-pass": 3123,
+          "total-off-play": 434,
+          "total-off-yard": 3613,
+          "total-off-yard-play": 8.32,
+          "total-off-yard-g": 301.1
+        },
+        "all-purpose running": {
+          "g": 12,
+          "all-purpose-rush": 490,
+          "all-purpose-recv": 0,
+          "all-purpose-punt-ret": 0,
+          "all-purpose-kick-ret": 0,
+          "all-purpose-int-ret": 0,
+          "all-purpose-plays": 118,
+          "all-purpose-total-yard": 490,
+          "all-purpose-yard-play": 4.2,
+          "all-purpose-yard-g": 40.8
+        },
+        "yards from scrimmage": {
+          "g": 12,
+          "yards-from-scrimmage-rush": 490,
+          "yards-from-scrimmage-recv": 0,
+          "yards-from-scrimmage-td": 12,
+          "yards-from-scrimmage-play": 118,
+          "yards-from-scrimmage-total-yard": 490,
+          "yards-from-scrimmage-yard-play": 4.2,
+          "yards-from-scrimmage-yard-g": 40.8
+        }
+      },
+      "games": 12
+    },
+    "adam-trick": {
+      "team": "texas tech",
+      "roster_name": "Adam Trick",
+      "number": "20",
+      "pos": "OLB",
+      "yr": "SR",
+      "ht": "6-4",
+      "wt": "250",
+      "hometown": "Dayton, OH",
+      "url": "https://cfbstats.com/2026/player/700/1177596/index.html",
+      "stats": {
+        "tackles": {
+          "g": 13,
+          "tackle-solo": 15,
+          "tackle-assist": 16,
+          "tackle-total": 31,
+          "tackle-total-g": 2.38
+        },
+        "tackles for loss": {
+          "g": 13,
+          "tfl": 4,
+          "tfl-yard": 4,
+          "tfl-g": 0.31
+        },
+        "sacks": {
+          "g": 13,
+          "sack": 2,
+          "sack-yard": 2,
+          "sack-g": 0.15
+        },
+        "misc. defense": {
+          "g": 13,
+          "pass-broken-up": 2,
+          "qb-hurry": 10,
+          "fumble-forced": 2,
+          "blocked": 0
+        }
+      },
+      "games": 13
+    },
+    "tobi-osunsanmi": {
+      "team": "indiana",
+      "roster_name": "Tobi Osunsanmi",
+      "number": "12",
+      "pos": "DL",
+      "yr": "SR",
+      "ht": "6-2",
+      "wt": "250",
+      "hometown": "Wichita, KS",
+      "url": "https://cfbstats.com/2026/player/306/1177504/index.html",
+      "stats": {
+        "tackles": {
+          "g": 13,
+          "tackle-solo": 23,
+          "tackle-assist": 14,
+          "tackle-total": 37,
+          "tackle-total-g": 2.85
+        },
+        "tackles for loss": {
+          "g": 13,
+          "tfl": 16.5,
+          "tfl-yard": 84,
+          "tfl-g": 1.27
+        },
+        "sacks": {
+          "g": 13,
+          "sack": 10,
+          "sack-yard": 71,
+          "sack-g": 0.77
+        },
+        "misc. defense": {
+          "g": 13,
+          "pass-broken-up": 0,
+          "qb-hurry": 6,
+          "fumble-forced": 1,
+          "blocked": 1
+        }
+      },
+      "games": 13
+    },
+    "josh-hoover": {
+      "team": "indiana",
+      "roster_name": "Josh Hoover",
+      "number": "10",
+      "pos": "QB",
+      "yr": "SR",
+      "ht": "6-2",
+      "wt": "205",
+      "hometown": "Heath, TX",
+      "url": "https://cfbstats.com/2026/player/306/1175417/index.html",
+      "stats": {
+        "passing": {
+          "g": 12,
+          "pass-att": 254,
+          "pass-comp": 156,
+          "pass-pct": 61.4,
+          "pass-yard": 2380,
+          "pass-yard-att": 9.4,
+          "pass-td": 25,
+          "pass-int": 2,
+          "pass-rating": 171.04,
+          "pass-att-g": 21.2,
+          "pass-yard-g": 198.3
+        },
+        "rushing": {
+          "g": 12,
+          "rush-att": 49,
+          "rush-yard": 52,
+          "rush-avg": 1.06,
+          "rush-td": 2,
+          "rush-att-g": 4.08,
+          "rush-yard-g": 4.33
+        },
+        "scoring": {
+          "g": 12,
+          "scoring-td": 2,
+          "scoring-fg": 0,
+          "scoring-one-pt": 0,
+          "scoring-two-pt": 1,
+          "scoring-safety": 0,
+          "scoring-pt": 14,
+          "scoring-pt-g": 1.2
+        },
+        "total offense": {
+          "g": 12,
+          "total-off-rush": 52,
+          "total-off-pass": 2380,
+          "total-off-play": 303,
+          "total-off-yard": 2432,
+          "total-off-yard-play": 8.03,
+          "total-off-yard-g": 202.7
+        },
+        "all-purpose running": {
+          "g": 12,
+          "all-purpose-rush": 52,
+          "all-purpose-recv": 0,
+          "all-purpose-punt-ret": 0,
+          "all-purpose-kick-ret": 0,
+          "all-purpose-int-ret": 0,
+          "all-purpose-plays": 49,
+          "all-purpose-total-yard": 52,
+          "all-purpose-yard-play": 1.1,
+          "all-purpose-yard-g": 4.3
+        },
+        "yards from scrimmage": {
+          "g": 12,
+          "yards-from-scrimmage-rush": 52,
+          "yards-from-scrimmage-recv": 0,
+          "yards-from-scrimmage-td": 2,
+          "yards-from-scrimmage-play": 49,
+          "yards-from-scrimmage-total-yard": 52,
+          "yards-from-scrimmage-yard-play": 1.1,
+          "yards-from-scrimmage-yard-g": 4.3
         }
       },
       "games": 12
