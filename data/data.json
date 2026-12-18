@@ -152,6 +152,12 @@
     },
     "podcast_stimmen": [
       {
+        "folge": "2026-12-12",
+        "minute": "14:53",
+        "sprecher": "forstner",
+        "text": "Forstner sieht Simmons als möglichen Top-5-, vielleicht sogar Top-3-Pick. Gerade deshalb erwartet er, dass er gegen Boise State von Beginn an den Ton angibt und weder Lauf- noch Passspiel zur Entfaltung kommen lässt."
+      },
+      {
         "folge": "2026-12-02",
         "minute": "46:08",
         "sprecher": "leinweber",
@@ -887,6 +893,12 @@
     },
     "podcast_stimmen": [
       {
+        "folge": "2026-12-13",
+        "minute": "12:16",
+        "sprecher": "forstner",
+        "text": "Forstner sieht bei Mensah einen starken Saisonstart, in der zweiten Saisonhälfte hätten Gegner ihn mit mehr Tape besser lesen können: Tief schlage er eher selten, also verdichteten sie die Räume. Offen sei für ihn, ob Mensah früh gezogen wird oder eher ein besserer Backup ist; die Playoffs könnten sein Bild noch deutlich verändern."
+      },
+      {
         "folge": "2026-12-02",
         "minute": "29:53",
         "sprecher": "forstner",
@@ -903,12 +915,6 @@
         "minute": "61:56",
         "sprecher": "beide",
         "text": "Gehört zusammen mit Drew Mestemaker zu den Quarterbacks, die im Podcast aktuell als realistische Kandidaten für den ersten Quarterback des Drafts gesehen werden; CJ Carr gilt als möglicher nächster Name dahinter."
-      },
-      {
-        "folge": "2026-11-04",
-        "minute": "56:08",
-        "sprecher": "forstner",
-        "text": "Sehr gutes Ball Placement, hohes Selbstvertrauen, gutes Verständnis dafür, wohin der Ball muss, und stabil unter Druck; kann früh in der NFL spielen. Es fehlt das Arm Talent, daher sieht Forstner das Risiko eines soliden Quarterbacks um Position 20 ohne großes Upside. Für Teams auf Quarterback-Suche wäre er trotzdem ein brauchbarer Starter."
       }
     ]
   },
@@ -975,6 +981,12 @@
       "sports.yahoo.com": "https://sports.yahoo.com/college-football/articles/won-ncaa-college-football-awards-171955180.html"
     },
     "podcast_stimmen": [
+      {
+        "folge": "2026-12-11",
+        "minute": "09:49",
+        "sprecher": "forstner",
+        "text": "Für Forstner ist Gilliam eine Macht an der Front, der oft gedoppelt wird und dadurch Freiräume für die übrigen Passrusher von Tennessee schafft. Er betont die für einen Nose Tackle seltene Passrush-Upside und traut ihm auf dem nächsten Level sehr viel zu."
+      },
       {
         "folge": "2026-11-04",
         "minute": "38:40",
@@ -1350,6 +1362,12 @@
     },
     "podcast_stimmen": [
       {
+        "folge": "2026-12-11",
+        "minute": "09:02",
+        "sprecher": "forstner",
+        "text": "Forstner sieht im Duell von Iowas Center mit Xavier Gilliam den Schlüssel des Spiels: Je öfter Pieper ihn ohne Doppelteam vom Quarterback fernhält und das Laufspiel stabil hält, desto eher kann Iowa sein konservatives Spiel durchziehen. Für den Draft hält er das Matchup für besonders aufschlussreich, weil ein Center, der einen der besten Nose Tackles des Landes stoppt, für viele Teams interessant ist."
+      },
+      {
         "folge": "2026-10-21",
         "minute": "16:59",
         "sprecher": "forstner",
@@ -1648,6 +1666,18 @@
     },
     "podcast_stimmen": [
       {
+        "folge": "2026-12-12",
+        "minute": "02:55",
+        "sprecher": "forstner",
+        "text": "Forstner sieht bei Manning weiterhin einzelne starke Momente, aber keine Konstanz und hält ihn deshalb für schwer zu bewerten; der Name allein könne für NFL-Teams einen Reiz ausüben. Er sieht ihn nicht in der Lage, sich jetzt für den Draft zu bewerben, und erwartet weitere Entwicklungsschritte am College."
+      },
+      {
+        "folge": "2026-12-12",
+        "minute": "11:49",
+        "sprecher": "leinweber",
+        "text": "Leinweber hält Manning nicht für besonders schwer zu bewerten: guter, aber kein überragender Arm, athletisch, doch das Gespür dafür, wohin der Ball muss, sei noch nicht zu sehen. Nach zwei Jahren Tape gebe es genug Grundlage für ein Urteil; er würde ihm zur Rückkehr ans College raten."
+      },
+      {
         "folge": "2026-12-02",
         "minute": "54:07",
         "sprecher": "forstner",
@@ -1658,18 +1688,6 @@
         "minute": "40:55",
         "sprecher": "leinweber",
         "text": "Leinweber bewertet Mannings bisherige Zeit bei Texas unterm Strich als Enttäuschung; die Offense habe trotz hoch eingeschätzter Quarterbacks nicht wirklich funktioniert."
-      },
-      {
-        "folge": "2026-11-18",
-        "minute": "62:07",
-        "sprecher": "leinweber",
-        "text": "Anders als bei CJ Carr würde Leinweber Manning eher raten, noch ein Jahr bei Texas dranzuhängen, statt 2027 in den Draft zu gehen."
-      },
-      {
-        "folge": "2026-10-21",
-        "minute": "23:40",
-        "sprecher": "forstner",
-        "text": "Starker Arm und Zugriff auf alle Feldbereiche, pro Spiel zwei, drei Plays auf gewünschtem Niveau, daneben aber unsaubere und instabile Mechanics, geringe Genauigkeit und Probleme in der Spielverarbeitung. Forstner vermisst Spielvorbereitung und situatives Lesen vor dem Snap und sieht keine Entwicklungskurve; er sei vor allem ein guter Athlet, was zu wenig sei. Als Nummer 1 insgesamt sieht er ihn nicht mehr, Teams wie Titans oder Dolphins seien kein Thema mehr."
       }
     ]
   },
@@ -2311,7 +2329,14 @@
       "thescore.com": "https://www.thescore.com/ncaaf/news/3681720/2026-college-football-award-winners",
       "sports.yahoo.com": "https://sports.yahoo.com/college-football/articles/won-ncaa-college-football-awards-171955180.html"
     },
-    "podcast_stimmen": []
+    "podcast_stimmen": [
+      {
+        "folge": "2026-12-12",
+        "minute": "14:07",
+        "sprecher": "forstner",
+        "text": "Forstner hebt McDonalds Stärke im Tackling hervor. Gegen laufstarke Gegner werde der Safety nah an die Line of Scrimmage gezogen und sei dort eine wichtige Stütze der Longhorns-Defense, was er in solchen Spielen bereits gezeigt habe."
+      }
+    ]
   },
   {
     "name": "Trevor Goosby",
@@ -3062,7 +3087,14 @@
     "update_sources": {
       "cfbstats.com": "https://cfbstats.com/2026/player/415/1179981/index.html"
     },
-    "podcast_stimmen": []
+    "podcast_stimmen": [
+      {
+        "folge": "2026-12-13",
+        "minute": "16:15",
+        "sprecher": "leinweber",
+        "text": "Leinweber beschreibt Moten als gap-schießenden Defensive Tackle mit gutem Get-off, Quickness und Athletik. Der erwartete Durchbruch sei ausgeblieben, den Hype rechtfertige er für ihn nicht ganz; mit guten Testergebnissen sieht er ihn dennoch als möglichen Pick am zweiten Tag."
+      }
+    ]
   },
   {
     "name": "Ify Obidegwu",
@@ -4959,7 +4991,14 @@
       "sports.yahoo.com": "https://sports.yahoo.com/articles/longhorns-daily-news-texas-defensive-122100443.html",
       "thescore.com": "https://www.thescore.com/ncaaf/news/3681720/2026-college-football-award-winners"
     },
-    "podcast_stimmen": []
+    "podcast_stimmen": [
+      {
+        "folge": "2026-12-12",
+        "minute": "10:34",
+        "sprecher": "leinweber",
+        "text": "Leinweber sieht Biles auf dem nächsten Level eher als Weakside Linebacker mit guten Instinkten und Qualitäten als Blitzer. Das Lesen der Keys sei in Ordnung, seine Stärke liege aber im direkten Weg zum Ball; gegen einen geduldigen Zone Runner wie Dylan Riley sieht er das Duell deshalb leicht im Nachteil."
+      }
+    ]
   },
   {
     "name": "Jyaire Hill",
@@ -6279,6 +6318,12 @@
       "cfbstats.com": "https://cfbstats.com/2026/player/415/2000887/index.html"
     },
     "podcast_stimmen": [
+      {
+        "folge": "2026-12-13",
+        "minute": "20:07",
+        "sprecher": "forstner",
+        "text": "Forstner sieht in Fletcher einen Spieler für große Momente, der im letzten Playoff-Lauf wie geschaffen für diese Spiele wirkte, in der regulären Saison aber teils abtauchte. Die Frage nach der Konstanz bleibe, in entscheidenden Spielen müsse man aber mit ihm rechnen."
+      },
       {
         "folge": "2026-09-02",
         "minute": "14:51",
