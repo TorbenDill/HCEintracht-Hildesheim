@@ -253,8 +253,8 @@ export default function EuropaTalentePage() {
           </p>
           <p>
             <strong className="text-foreground/70">Wer ist überhaupt verfügbar?</strong>{" "}
-            Rund ein Drittel der Liste hatte 2025 noch College-Eligibility und ist
-            damit kein Kandidat für sofort – diese Spieler tragen einen Hinweis, ab
+            Wer 2027 voraussichtlich noch am College spielt, ist kein Kandidat für
+            sofort – diese Spieler tragen einen Hinweis, ab
             wann sie frühestens zu haben sind, und lassen sich über den Filter
             ausblenden. Ebenfalls markiert: wer bereits in Europa unterschrieben hat,
             wer an eine FBS- oder FCS-Hochschule gewechselt ist und wer in der NFL

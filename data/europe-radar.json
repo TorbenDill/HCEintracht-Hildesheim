@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "note": "Zwei Zugänge in dieselbe Liste: alle All-America-Auswahlen der Saison 2025 aus NCAA Division II, Division III und NAIA, die sich mit mindestens zwei unabhängigen Quellen belegen lassen (ausgewertet wurden die Teams von Associated Press, AFCA und D3football.com sowie die Einzelauszeichnungen Harlon Hill Trophy, Gene Upshaw Award, Gagliardi Trophy und Cliff Harris Award) – dazu die Statistikführer der laufenden Saison 2026, die über Produktion statt über eine Auswahl auffallen. Europlayers- und Hudl-Links erscheinen nur, wenn dort wirklich ein Profil existiert und eindeutig diesem Spieler zugeordnet werden konnte. Körpermaße stammen, wo sie fehlten, aus den offiziellen College-Kadern; drei Hochschulen veröffentlichen keine. Spieler mit europäischem Pass sind als „Kein Importplatz\" markiert – sie brauchen nach § 68 BSO keine A-Kennzeichnung.",
   "players": [
     {
@@ -13,7 +13,7 @@
       "hometown": "Torrance, California",
       "honors": [
         "Harlon-Hill-Finalist 2025",
-        "AP Second Team All-America"
+        "AP Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -43,8 +43,8 @@
       "hometown": "Seward, Nebraska",
       "honors": [
         "Harlon-Hill-Finalist 2025",
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -76,13 +76,16 @@
       "weight": "206 lbs",
       "hometown": "Carlsbad, California",
       "honors": [
-        "Harlon-Hill-Finalist 2026"
+        "Harlon-Hill-Finalist 2026",
+        "AP Second Team All-America 2026"
       ],
       "sources": {
         "goaugie.com": "https://goaugie.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/",
-        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -111,9 +114,9 @@
       "hometown": "Bloomer, Wisconsin",
       "honors": [
         "Harlon-Hill-Finalist 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -121,12 +124,13 @@
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2025/12/3/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
-        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025"
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025",
+        "amfoo.de": "https://amfoo.de/nfl/343-debakel-in-atlanta-falcons-debuetant-jack-strand-kassiert-pick-six-mit-seinem-allerersten-nfl-pass/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17761606/jack-strand",
       "instagram": null,
-      "nfl_note": "Unter Vertrag bei den Atlanta Falcons (ESPN-Status aktiv, Stand 28.11.2026) – kein Europa-Kandidat.",
+      "nfl_note": "Unter Vertrag bei den Atlanta Falcons, NFL-Debüt in der Saison 2026 im Heimspiel gegen Carolina – kein Europa-Kandidat.",
       "europe_note": null,
       "transfer_note": null,
       "availability": "verfuegbar",
@@ -165,7 +169,7 @@
       "has_detail": true,
       "stats_2025": null,
       "stats_source": null,
-      "stats_2026": "3.830 Passing-Yards und meiste Total-Offense-Yards der Division II 2026 – mit FCS-Erfahrung aus Missouri State.",
+      "stats_2026": "4.048 Passing-Yards und 29 Touchdowns in zwölf Spielen – mit FCS-Erfahrung aus Missouri State.",
       "pro_note": null,
       "passport": null,
       "from_detail": true
@@ -180,13 +184,16 @@
       "weight": "205 lbs",
       "hometown": "Annapolis, Maryland",
       "honors": [
+        "AP First Team All-America 2026",
         "Harlon-Hill-Finalist 2026"
       ],
       "sources": {
         "uncpbraves.com": "https://uncpbraves.com/sports/football/stats/2026",
         "uncpbraves.com Kader": "https://uncpbraves.com/sports/football/roster/josh-ehrlich/15018",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
-        "robesonian.com": "https://www.robesonian.com/sports/430343/braves-ehrlich-named-finalist-for-harlon-hill-trophy"
+        "robesonian.com": "https://www.robesonian.com/sports/430343/braves-ehrlich-named-finalist-for-harlon-hill-trophy",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -215,7 +222,7 @@
       "honors": [
         "Harlon-Hill-Regionalkandidat 2026",
         "Harlon-Hill-Finalist 2025",
-        "D2CCA Second Team All-America"
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
@@ -235,7 +242,7 @@
       "has_detail": true,
       "stats_2025": "215 von 328 Pässen für 3.070 Yards, 31 Touchdowns bei nur 1 Interception, dazu 547 Rushing-Yards (6,9 pro Lauf) und 7 Lauf-Touchdowns; führte Kutztown zu Vereinsrekorden von 14 Siegen und 645 Punkten",
       "stats_source": "kubears.com",
-      "stats_2026": "13 Spiele, 192/303 Pässe, 2.729 Yards, 29 TD, 7 INT; 70 Läufe, 391 Yards, 4 TD (Stand 28.11.)",
+      "stats_2026": "14 Spiele, 209/342 Pässe (61,1 %), 2.993 Yards, 31 TD, 7 INT; 83 Läufe, 451 Yards, 5 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -248,12 +255,15 @@
       "weight": "195 lbs",
       "hometown": "Peoria, Arizona",
       "honors": [
+        "AP First Team All-America 2026",
         "Harlon-Hill-Finalist 2026"
       ],
       "sources": {
         "gothunderwolves.com": "https://gothunderwolves.com/sports/football/stats/2026",
         "gothunderwolves.com Kader": "https://gothunderwolves.com/sports/football/roster/navi-bruzon/10269",
-        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -311,11 +321,12 @@
       "weight": "225 lbs",
       "hometown": "Searcy, Arkansas",
       "honors": [
+        "AP Second Team All-America 2026",
         "Harlon-Hill-Finalist 2026",
         "Harlon-Hill-Finalist 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -325,7 +336,9 @@
         "greatamericanconference.com": "https://greatamericanconference.com/news/2025/12/3/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025",
         "hardingsports.com": "https://hardingsports.com/news/2026/1/24/football-miller-selected-as-darren-mcfadden-award-winner.aspx",
-        "greatamericanconference.com 2026": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
+        "greatamericanconference.com 2026": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17859210/andrew-miller",
@@ -338,7 +351,7 @@
       "has_detail": true,
       "stats_2025": "2.048 Rushing-Yards, 28 Touchdowns, 7,2 Yards pro Lauf; 14 Spiele mit 100+ Yards, drei mit 200+, Vereinsrekord von 298 Yards und 4 Touchdowns gegen Henderson State. Zweiter in der Harlon-Hill-Wahl",
       "stats_source": "hardingsports.com",
-      "stats_2026": "13 Spiele, 262 Läufe, 1.464 Yards, 24 TD (Stand 28.11.)",
+      "stats_2026": "16 Spiele, 329 Läufe, 1.811 Yards (5,5 pro Lauf), 27 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -351,13 +364,16 @@
       "weight": "210 lbs",
       "hometown": "Clinton Twp., Michigan",
       "honors": [
-        "Harlon-Hill-Finalist 2026"
+        "Harlon-Hill-Finalist 2026",
+        "AP First Team All-America 2026"
       ],
       "sources": {
         "dupanthers.com": "https://dupanthers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/469",
-        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -386,9 +402,9 @@
       "hometown": "Petersburg, Virginia",
       "honors": [
         "Harlon-Hill-Trophy-Gewinner 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -457,13 +473,16 @@
       "hometown": "Chester, West Virginia",
       "honors": [
         "Harlon-Hill-Finalist 2026",
-        "Offensive Player of the Year der Mountain East Conference"
+        "Offensive Player of the Year der Mountain East Conference",
+        "AP Second Team All-America 2026"
       ],
       "sources": {
         "hilltoppersports.com": "https://hilltoppersports.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/20",
-        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -491,15 +510,18 @@
       "weight": "180 lbs",
       "hometown": "Reading, Pennsylvania",
       "honors": [
-        "Harlon-Hill-Finalist 2026",
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "Harlon-Hill-Trophy-Gewinner 2026",
+        "AP First Team All-America 2026",
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
-        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/21801399/jayjay-jordan",
@@ -510,7 +532,7 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Slippery Rock (Senior) – ab 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "12 Spiele, 216 Läufe, 1.579 Yards, 28 TD; 34 Receptions, 351 Yards, 2 TD; 14 Punt-Returns, 313 Yards, 3 TD",
+      "stats_2026": "15 Spiele, 281 Läufe, 1.923 Yards (6,8 pro Lauf), 31 TD; 45 Receptions, 473 Yards, 3 TD; 16 Punt-Returns, 320 Yards, 3 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -523,9 +545,9 @@
       "weight": "175 lbs",
       "hometown": "St. Petersburg, Florida",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -544,6 +566,37 @@
       "passport": null
     },
     {
+      "name": "Ryder Bumgarner",
+      "position": "RB",
+      "college": "Central Washington",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'10\"",
+      "weight": "195 lbs",
+      "hometown": "Stanwood, Washington",
+      "honors": [
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "wildcatsports.com": "https://wildcatsports.com/roster.aspx?rp_id=9330"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "13 Spiele, 277 Läufe, 1.559 Yards (5,6 pro Lauf), 24 TD; 13 Receptions, 122 Yards (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Christian Kretz",
       "position": "WR",
       "college": "Texas A&M-Kingsville",
@@ -553,12 +606,14 @@
       "weight": "182 lbs",
       "hometown": "Temecula, California",
       "honors": [
+        "AP Second Team All-America 2026",
         "Harlon-Hill-Nominee 2026"
       ],
       "sources": {
         "javelinaathletics.com": "https://javelinaathletics.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "bvmsports.com": "https://bvmsports.com/2026/10/13/christian-kretz-tabbed-d2football-player-of-the-week/"
+        "bvmsports.com": "https://bvmsports.com/2026/10/13/christian-kretz-tabbed-d2football-player-of-the-week/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -586,8 +641,8 @@
       "weight": "210 lbs",
       "hometown": "Elizabeth City, New Jersey",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -614,9 +669,9 @@
       "weight": "185 lbs",
       "hometown": "Sawyer, North Dakota",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -647,9 +702,9 @@
       "weight": "177 lbs",
       "hometown": "Statesville, North Carolina",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -677,13 +732,15 @@
       "weight": "175 lbs",
       "hometown": "Holt, Michigan",
       "honors": [
-        "Harlon-Hill-Regionalkandidat 2026"
+        "Harlon-Hill-Regionalkandidat 2026",
+        "AP First Team All-America 2026"
       ],
       "sources": {
         "gvsulakers.com": "https://gvsulakers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/752",
-        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
+        "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -696,7 +753,7 @@
       "has_detail": true,
       "stats_2025": null,
       "stats_source": null,
-      "stats_2026": "25 Touchdown-Fänge in zwölf Spielen – Bestwert der Division II 2026, dazu 1.422 Receiving-Yards.",
+      "stats_2026": "28 Touchdown-Fänge und 1.532 Receiving-Yards in 13 Spielen, dazu ein Kickoff-Return-Touchdown über 98 Yards.",
       "pro_note": null,
       "passport": null,
       "from_detail": true
@@ -711,9 +768,9 @@
       "weight": "215 lbs",
       "hometown": "Corona, California",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -742,13 +799,15 @@
       "weight": "185 lbs",
       "hometown": "Temperance, Michigan",
       "honors": [
+        "AP First Team All-America 2026",
         "Harlon-Hill-Nominee 2026",
-        "AP Second Team All-America",
-        "D2CCA First Team All-America"
+        "AP Second Team All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
-        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
+        "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -772,9 +831,9 @@
       "weight": "190 lbs",
       "hometown": "Arlington, Texas",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -803,8 +862,8 @@
       "weight": "240 lbs",
       "hometown": "Montezuma, Iowa",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -831,9 +890,9 @@
       "weight": "205 lbs",
       "hometown": "Andover, Minnesota",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -853,6 +912,37 @@
       "passport": null
     },
     {
+      "name": "Adam Conklin",
+      "position": "OL",
+      "college": "Kutztown",
+      "division": "NCAA Division II",
+      "class_year": "Fifth-Year Senior",
+      "height": "6'5\"",
+      "weight": "305 lbs",
+      "hometown": "Middletown, New Jersey",
+      "honors": [
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "kubears.com": "https://kubears.com/roster.aspx?rp_id=11609"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
       "name": "Avery Swinton",
       "position": "OL",
       "college": "Catawba",
@@ -863,8 +953,8 @@
       "hometown": "Jacksonville, Florida",
       "honors": [
         "Gene-Upshaw-Finalist 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -885,6 +975,103 @@
       "passport": null
     },
     {
+      "name": "Cobe Williams",
+      "position": "OL",
+      "college": "Harding",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "310 lbs",
+      "hometown": "The Woodlands, Texas",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "D2CCA First Team All-America 2025"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "hardingsports.com": "https://hardingsports.com/roster.aspx?rp_id=19947"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Die AP führt ihn als Senior, der Kader als „4th Year“ ohne Einsatz 2023 – vor einer Ansprache klären, ob er 2027 noch am College spielt.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
+      "name": "Isaac Gray",
+      "position": "OL",
+      "college": "Harding",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "280 lbs",
+      "hometown": "Brownwood, Texas",
+      "honors": [
+        "Gene-Upshaw-Finalist 2026",
+        "AP First Team All-America 2026"
+      ],
+      "sources": {
+        "d2football.com": "https://www.d2football.com/jarvis-windom-wins-upshaw-award/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "hardingsports.com": "https://hardingsports.com/roster.aspx?rp_id=19893"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "AP und Upshaw-Wahl führen ihn als Senior, der Kader als „4th Year“ ohne Einsatz 2023 – vor einer Ansprache klären, ob er 2027 noch am College spielt.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
+      "name": "Jarvis Windom",
+      "position": "OL",
+      "college": "Ferris State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "300 lbs",
+      "hometown": "Detroit, Michigan",
+      "honors": [
+        "Gene-Upshaw-Award-Gewinner 2026 (bester D2-Lineman)",
+        "AP First Team All-America 2026"
+      ],
+      "sources": {
+        "d2football.com": "https://www.d2football.com/jarvis-windom-wins-upshaw-award/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "Center beim Meister der Division II; 53 College-Spiele in vier Jahren, dreimal All-GLIAC (d2football.com, Stand 10.12.2026)"
+    },
+    {
       "name": "Joe Cooper",
       "position": "OL",
       "college": "Slippery Rock",
@@ -895,9 +1082,9 @@
       "hometown": "East Berlin, Pennsylvania",
       "honors": [
         "Gene-Upshaw-Finalist 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -928,8 +1115,8 @@
       "weight": "285 lbs",
       "hometown": "Del City, Oklahoma",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -957,9 +1144,9 @@
       "weight": "302 lbs",
       "hometown": "Decatur, Illinois",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -988,9 +1175,9 @@
       "hometown": "Hatboro, Pa",
       "honors": [
         "Gene-Upshaw-Finalist 2025",
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1021,8 +1208,8 @@
       "hometown": "Yelm, Washington",
       "honors": [
         "Gene-Upshaw-Finalist 2025",
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1052,8 +1239,8 @@
       "hometown": "Indian Trail, North Carolina",
       "honors": [
         "Gene-Upshaw-Finalist 2025",
-        "AP Second Team All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1074,6 +1261,39 @@
       "passport": null
     },
     {
+      "name": "Cameron Done",
+      "position": "DL",
+      "college": "Central Oklahoma",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'5\"",
+      "weight": "250 lbs",
+      "hometown": "Milwaukee, Wisconsin",
+      "honors": [
+        "Gene-Upshaw-Finalist 2026",
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "d2football.com": "https://www.d2football.com/jarvis-windom-wins-upshaw-award/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "bronchosports.com": "https://bronchosports.com/roster.aspx?rp_id=12326"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 46 Tackles, 12,5 TFL, 11 Sacks, 6 QB-Hurries (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Clayton Power",
       "position": "DL",
       "college": "Northwest Missouri State",
@@ -1083,9 +1303,9 @@
       "weight": "283 lbs",
       "hometown": "Stilwell, Kansas",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1113,8 +1333,8 @@
       "weight": "235 lbs",
       "hometown": "Glade Spring, Virginia",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1133,6 +1353,41 @@
       "passport": null
     },
     {
+      "name": "Fred Giles",
+      "position": "DL",
+      "college": "UNC Pembroke",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'4\"",
+      "weight": "250 lbs",
+      "hometown": "Jonesboro, Arkansas",
+      "honors": [
+        "Gene-Upshaw-Finalist 2026",
+        "AP First Team All-America 2026",
+        "Defensive Player of the Year der Conference Carolinas"
+      ],
+      "sources": {
+        "d2football.com": "https://www.d2football.com/jarvis-windom-wins-upshaw-award/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "uncpbraves.com": "https://uncpbraves.com/roster.aspx?rp_id=15028",
+        "robesonian.com": "https://www.robesonian.com/sports/430834/uncps-giles-named-d2cca-first-team-all-american"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Kader und AP führen ihn 2026 als Senior, seine Biografie nennt ihn 2025 bei Old Dominion noch Redshirt Sophomore – vor einer Ansprache klären, ob er 2027 noch am College spielt.",
+      "has_detail": false,
+      "stats_2026": "15 Spiele, 76 Tackles, 19,5 TFL, 10 Sacks, 5 erzwungene Fumbles, 11 QB-Hurries (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Israel Nwokocha",
       "position": "DL",
       "college": "Benedict",
@@ -1142,8 +1397,8 @@
       "weight": "250 lbs",
       "hometown": "Detroit",
       "honors": [
-        "AP First Team All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1171,12 +1426,14 @@
       "weight": "260 lbs",
       "hometown": "Frankfort, Illinois",
       "honors": [
+        "AP First Team All-America 2026",
         "Harlon-Hill-Nominee 2026"
       ],
       "sources": {
         "msumavericks.com": "https://msumavericks.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
-        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/36"
+        "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/36",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1204,8 +1461,8 @@
       "weight": "230 lbs",
       "hometown": "Okeechobee, Florida",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1236,8 +1493,8 @@
       "weight": "265 lbs",
       "hometown": "Chino, California",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1264,9 +1521,9 @@
       "weight": "250 lbs",
       "hometown": "Happy Valley, Oregon",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1295,9 +1552,9 @@
       "hometown": "North Canton, Ohio",
       "honors": [
         "Gene-Upshaw-Finalist 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1331,9 +1588,9 @@
       "weight": "225 lbs",
       "hometown": "Winfield, Pennsylvania",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1352,6 +1609,37 @@
       "passport": null
     },
     {
+      "name": "Chase Koch",
+      "position": "LB",
+      "college": "Michigan Tech",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "215 lbs",
+      "hometown": "Madison, Wisconsin",
+      "honors": [
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "michigantechhuskies.com": "https://michigantechhuskies.com/roster.aspx?rp_id=8341"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "14 Spiele, 134 Tackles (55 solo), 7 TFL, 2 INT, 7 QB-Hurries (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Clark Griffin",
       "position": "LB",
       "college": "Harding",
@@ -1361,9 +1649,9 @@
       "weight": "185 lbs",
       "hometown": "Mountain Brook, Alabama",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1391,9 +1679,9 @@
       "weight": "230 lbs",
       "hometown": "Sanford, Florida",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1422,12 +1710,14 @@
       "weight": null,
       "hometown": "Pulaski, Wisconsin",
       "honors": [
+        "AP First Team All-America 2026",
         "All-NSIC First Team 2026"
       ],
       "sources": {
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/34",
         "sdsportscene.com": "https://www.sdsportscene.com/2026/11/nsu-football-team-lands-dozen-on-nsic-all-conference-squads",
-        "nsuwolves.com": "https://nsuwolves.com/news/2025/12/29/football-adams-honored-on-d2football-com-elite-100-team.aspx"
+        "nsuwolves.com": "https://nsuwolves.com/news/2025/12/29/football-adams-honored-on-d2football-com-elite-100-team.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1454,16 +1744,18 @@
       "weight": "230 lbs",
       "hometown": "Osage City, Kansas",
       "honors": [
+        "AP Second Team All-America 2026",
         "Harlon-Hill-Nominee 2026",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19096156/landon-boss",
@@ -1478,6 +1770,39 @@
       "passport": null
     },
     {
+      "name": "Owen Fitzgerald",
+      "position": "LB",
+      "college": "Assumption",
+      "division": "NCAA Division II",
+      "class_year": "Graduate",
+      "height": "6'1\"",
+      "weight": "220 lbs",
+      "hometown": "Auburn, Massachusetts",
+      "honors": [
+        "Harlon-Hill-Nominee 2026",
+        "AP First Team All-America 2026",
+        "NE10 Most Valuable Player 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "assumptiongreyhounds.com": "https://assumptiongreyhounds.com/roster.aspx?rp_id=11276"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung Graduate – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 122 Tackles (48 solo), 14 TFL, 4,5 Sacks, 1 INT, 7 QB-Hurries (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Tristan Exline",
       "position": "LB",
       "college": "UT Permian Basin",
@@ -1487,9 +1812,9 @@
       "weight": "215 lbs",
       "hometown": "China Spring, Texas",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1509,6 +1834,68 @@
       "passport": null
     },
     {
+      "name": "Wilfredo Diaz",
+      "position": "LB",
+      "college": "California (Pa.)",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "215 lbs",
+      "hometown": "Miami, Florida",
+      "honors": [
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "calvulcans.com": "https://calvulcans.com/roster.aspx?rp_id=8452"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "13 Spiele, 140 Tackles (72 solo), 12 TFL, 3,5 Sacks, 3 INT, 2 erzwungene Fumbles (College-Statistik, Stand 20.12.2026)"
+    },
+    {
+      "name": "Cameron Watts",
+      "position": "DB",
+      "college": "Albany State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'9\"",
+      "weight": "170 lbs",
+      "hometown": "Tyrone, Georgia",
+      "honors": [
+        "AP First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "asugoldenrams.com": "https://asugoldenrams.com/roster.aspx?rp_id=4944"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 40 Tackles, 5 INT, 10 abgewehrte Pässe (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Darnell Stephens",
       "position": "DB",
       "college": "Fort Valley State",
@@ -1518,8 +1905,8 @@
       "weight": "186 lbs",
       "hometown": "Conyers, Georgia",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1547,9 +1934,9 @@
       "weight": "188 lbs",
       "hometown": "Bellmead, Texas",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1578,8 +1965,8 @@
       "weight": "185 lbs",
       "hometown": "Waldorf, Maryland",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1606,8 +1993,8 @@
       "weight": "195 lbs",
       "hometown": "Chico, California",
       "honors": [
-        "AP First Team All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1620,10 +2007,10 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Northeastern State (Senior) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Northeastern State gespielt (Kader: Senior) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
-      "stats_2026": "10 Spiele, 35 Tackles, 3 INT, 10 abgewehrte Pässe, 1 FF, 2 TD",
+      "stats_2026": "11 Spiele, 42 Tackles, 4 INT, 12 abgewehrte Pässe, 1 FF, 3 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -1636,9 +2023,9 @@
       "weight": "190 lbs",
       "hometown": "Miami",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1657,6 +2044,37 @@
       "passport": null
     },
     {
+      "name": "Tyler Schultze",
+      "position": "DB",
+      "college": "Emporia State",
+      "division": "NCAA Division II",
+      "class_year": "Redshirt Senior",
+      "height": "6'0\"",
+      "weight": "208 lbs",
+      "hometown": "DeSoto, Kansas",
+      "honors": [
+        "AP First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "esuhornets.com": "https://esuhornets.com/roster.aspx?rp_id=7290"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 57 Tackles (45 solo), 2 INT, 15 abgewehrte Pässe (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Xavier Walton",
       "position": "DB",
       "college": "Angelo State",
@@ -1666,8 +2084,8 @@
       "weight": "200 lbs",
       "hometown": "San Antonio",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1695,9 +2113,9 @@
       "hometown": "Miami Gardens, Florida",
       "honors": [
         "Cliff-Harris-Award 2025 (bester Small-College-Defensivspieler)",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1720,6 +2138,43 @@
       "passport": null
     },
     {
+      "name": "David Weber",
+      "position": "K",
+      "college": "Central Washington",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'10\"",
+      "weight": "175 lbs",
+      "hometown": "Sevelen, Switzerland",
+      "honors": [
+        "All-Lone-Star-Conference First Team 2025"
+      ],
+      "sources": {
+        "wildcatsports.com": "https://wildcatsports.com/roster.aspx?rp_id=9368",
+        "dailyrecordnews.com": "https://www.dailyrecordnews.com/sports/cwu-football-goes-back-to-back-in-special-teams-honorees/article_66ca612c-c013-430a-a193-ee0c8001b965.html"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": {
+        "status": "pruefen",
+        "label": "Pass prüfen – Heimatort in der Schweiz",
+        "note": "Der Kader von Central Washington nennt Sevelen in der Schweiz als Heimatort und die Calanda Broncos als frühere Station, dazu ein Gymnasium in Vaduz und ein Studium in Zürich. Die Staatsangehörigkeit ist nicht belegt. Mit Schweizer Pass bräuchte er nach § 68 BSO keine A-Kennzeichnung.",
+        "source": "https://wildcatsports.com/roster.aspx?rp_id=9368",
+        "route": null
+      },
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2026": "13 Spiele, FG 10/16 (längstes 47 Yards), PAT 61/65; 34 Punts, 38,8 Yards Schnitt; 84 Kickoffs, 61 Touchbacks (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Elijah Guyton",
       "position": "K",
       "college": "West Alabama",
@@ -1729,8 +2184,8 @@
       "weight": "185 lbs",
       "hometown": "Cullman, Alabama",
       "honors": [
-        "AP Second Team All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1758,9 +2213,9 @@
       "weight": "182 lbs",
       "hometown": "Novi, Michigan",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1780,6 +2235,37 @@
       "passport": null
     },
     {
+      "name": "Ty Quintois",
+      "position": "K",
+      "college": "East Stroudsburg",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "170 lbs",
+      "hometown": "Harleysville, Pennsylvania",
+      "honors": [
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "esuwarriors.com": "https://esuwarriors.com/roster.aspx?rp_id=13250"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "13 Spiele, FG 22/27 (längstes 55 Yards), PAT 49/49 (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Brodie Eisenbraun",
       "position": "P",
       "college": "Chadron State",
@@ -1789,9 +2275,9 @@
       "weight": "185 lbs",
       "hometown": "Sturgis, South Dakota",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1811,6 +2297,37 @@
       "passport": null
     },
     {
+      "name": "Zac Grable",
+      "position": "P",
+      "college": "Western Colorado",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'4\"",
+      "weight": "195 lbs",
+      "hometown": "Eaton, Colorado",
+      "honors": [
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "gomountaineers.com": "https://gomountaineers.com/roster.aspx?rp_id=11282"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "12 Spiele, 47 Punts, 45,2 Yards Schnitt (längster 76), 21 innerhalb der 20 (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Deontae Williams",
       "position": "RS",
       "college": "California (Pa.)",
@@ -1820,9 +2337,9 @@
       "weight": "180 lbs",
       "hometown": "Pittsburgh",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA Second Team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA Second Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1850,8 +2367,8 @@
       "weight": "185 lbs",
       "hometown": "Laurens, South Carolina",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1864,8 +2381,8 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Lenoir-Rhyne (Redshirt Senior) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Lenoir-Rhyne gespielt (Kader: Redshirt Senior) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
       "stats_2026": "11 Spiele, 20 Kickoff-Returns für 495 Yards, 7 Punt-Returns für 71 Yards, 1 Receiving-TD",
       "passport": null
@@ -1881,8 +2398,8 @@
       "hometown": "Greenhill, Alabama",
       "honors": [
         "Gene-Upshaw-Finalist 2025",
-        "AP First Team All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1916,9 +2433,9 @@
       "hometown": "Rochester, Michigan",
       "honors": [
         "Gene-Upshaw-Award-Gewinner 2025 (bester D2-Lineman)",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D2CCA First Team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
@@ -1952,8 +2469,8 @@
       "hometown": "Lenk, Switzerland",
       "honors": [
         "Gagliardi-Finalist 2025",
-        "AP Third Team All-America",
-        "D3football.com Second team All-America"
+        "AP Third Team All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -1992,12 +2509,14 @@
       "weight": "185 lbs",
       "hometown": "Solon, Ohio",
       "honors": [
+        "AP Third Team All-America 2026",
         "Gagliardi-Halbfinalist 2026"
       ],
       "sources": {
         "bwyellowjackets.com": "https://bwyellowjackets.com/sports/football/stats/2026",
         "bwyellowjackets.com Kader": "https://bwyellowjackets.com/sports/football/roster/charlie-bubonics/12796",
-        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2012,7 +2531,7 @@
       "has_detail": false,
       "availability": "verfuegbar",
       "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
-      "stats_2026": "13 Spiele, 226/364 Pässe (62,1 %), 3.040 Yards, 46 TD, 5 INT; 89 Läufe, 321 Yards, 6 TD (College-Statistik, Zwischenstand 13.12.2026 während der D3-Playoffs)"
+      "stats_2026": "14 Spiele, 258/412 Pässe (62,6 %), 3.403 Yards, 49 TD, 6 INT; 100 Läufe, 330 Yards, 6 TD (College-Statistik, Stand 20.12.2026)"
     },
     {
       "name": "Garret Wilson",
@@ -2024,8 +2543,8 @@
       "weight": "219 lbs",
       "hometown": "Edmond, Oklahoma",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com Third team All-America"
+        "AP Second Team All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2041,7 +2560,7 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Junior bei North Central (Ill.) – weiter gebunden, frühestens 2028 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 181/271 Pässe, 2.377 Yards, 21 TD, 6 INT; 286 Rushing-Yards",
+      "stats_2026": "11 Spiele, 202/305 Pässe (66,2 %), 2.543 Yards, 21 TD, 7 INT; 65 Läufe, 286 Yards, 2 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -2086,9 +2605,9 @@
       "hometown": "Coon Rapids, Minnesota",
       "honors": [
         "Gagliardi-Trophy-Gewinner 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2121,12 +2640,13 @@
       "weight": "189 lbs",
       "hometown": "Winfield, Illinois",
       "honors": [
-        "Gagliardi-Halbfinalist 2026"
+        "Gagliardi-Finalist 2026"
       ],
       "sources": {
         "athletics.wheaton.edu": "https://athletics.wheaton.edu/sports/football/stats/2026",
         "athletics.wheaton.edu Kader": "https://athletics.wheaton.edu/sports/football/roster/mark-forcucci/11950",
-        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "gojohnnies.com": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2141,7 +2661,40 @@
       "has_detail": false,
       "availability": "verfuegbar",
       "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
-      "stats_2026": "11 Spiele, 219/329 Pässe (66,6 %), 2.692 Yards, 29 TD, 7 INT; 70 Läufe, 240 Yards, 4 TD (College-Statistik, Zwischenstand 13.12.2026 während der D3-Playoffs)"
+      "stats_2026": "12 Spiele, 242/367 Pässe (65,9 %), 2.808 Yards, 29 TD, 9 INT; 80 Läufe, 253 Yards, 4 TD (College-Statistik, Stand 20.12.2026)"
+    },
+    {
+      "name": "Thomas Vaccaro",
+      "position": "QB",
+      "college": "Calvin",
+      "division": "NCAA Division III",
+      "class_year": "Junior",
+      "height": "6'2\"",
+      "weight": "215 lbs",
+      "hometown": "Franklin, Tennessee",
+      "honors": [
+        "Gagliardi-Finalist 2026",
+        "AFCA Second Team All-America 2026"
+      ],
+      "sources": {
+        "gojohnnies.com": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "calvinknights.com": "https://calvinknights.com/roster.aspx?rp_id=8029"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "gebunden",
+      "eligibility_note": "Kader und AFCA führen ihn 2026 als Junior (bereits im Masterstudium) – solange kein Abgang belegt ist, noch College-Eligibility.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 286/393 Pässe (72,8 %), 3.841 Yards, 49 TD, 6 INT; 86 Läufe, 456 Yards, 8 TD (College-Statistik, Stand 20.12.2026)"
     },
     {
       "name": "Trey Feeney",
@@ -2153,13 +2706,18 @@
       "weight": "205 lbs",
       "hometown": "Moorhead, Minnesota",
       "honors": [
-        "Gagliardi-Halbfinalist 2026"
+        "Gagliardi-Finalist 2026",
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
       ],
       "sources": {
         "gojohnnies.com": "https://gojohnnies.com/sports/football/stats/2026",
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/453",
         "d3football.com": "https://d3football.com/columns/features/2025/st-johns-settles-on-a-quarterback",
-        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "gojohnnies.com 2026": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2172,7 +2730,7 @@
       "has_detail": true,
       "stats_2025": null,
       "stats_source": null,
-      "stats_2026": "4.503 Passing-Yards und 53 Touchdown-Pässe in elf Spielen – Bestwerte der Division III 2026, bei 79,5 Prozent angekommenen Bällen (Stand 28.11.2026).",
+      "stats_2026": "5.354 Passing-Yards und 60 Touchdown-Pässe in 13 Spielen – Yards-Rekord der Division III für eine Saison, bei 79,7 Prozent angekommenen Bällen.",
       "pro_note": null,
       "passport": null,
       "from_detail": true
@@ -2187,9 +2745,9 @@
       "weight": "200 lbs",
       "hometown": "Eastpointe, Michigan",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2217,9 +2775,9 @@
       "weight": "176 lbs",
       "hometown": "Buffalo, New York",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Second team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2249,9 +2807,9 @@
       "hometown": "Goose Creek, South Carolina",
       "honors": [
         "Gagliardi-Finalist 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2283,8 +2841,8 @@
       "weight": "190 lbs",
       "hometown": "Southern Pines, North Carolina",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2310,11 +2868,16 @@
       "height": "5'10\"",
       "weight": "215 lbs",
       "hometown": "Lemont, Illinois",
-      "honors": [],
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA Second Team All-America 2026"
+      ],
       "sources": {
         "monmouthscots.com": "https://monmouthscots.com/sports/football/stats/2026",
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/469",
-        "midwestconference.org": "https://midwestconference.org/awards.aspx?aow=2208"
+        "midwestconference.org": "https://midwestconference.org/awards.aspx?aow=2208",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2342,12 +2905,16 @@
       "weight": "205 lbs",
       "hometown": "Clayton, North Carolina",
       "honors": [
+        "AP Second Team All-America 2026",
+        "AFCA First Team All-America 2026",
         "Gagliardi-Halbfinalist 2026"
       ],
       "sources": {
         "hscathletics.com": "https://hscathletics.com/sports/football/stats/2026",
         "hscathletics.com Kader": "https://hscathletics.com/sports/football/roster/terry-hicks/6797",
-        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2362,7 +2929,7 @@
       "has_detail": false,
       "availability": "verfuegbar",
       "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
-      "stats_2026": "11 Spiele, 268 Läufe, 1.555 Yards (5,8 pro Lauf), 14 TD; 19 Receptions, 108 Yards, 1 TD (College-Statistik, Zwischenstand 13.12.2026 während der D3-Playoffs)"
+      "stats_2026": "11 Spiele, 268 Läufe, 1.555 Yards (5,8 pro Lauf), 14 TD; 19 Receptions, 108 Yards, 1 TD (College-Statistik, Stand 20.12.2026)"
     },
     {
       "name": "Albert Rundell",
@@ -2375,9 +2942,9 @@
       "hometown": "Watertown, Minnesota",
       "honors": [
         "Gagliardi-Finalist 2025",
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2411,8 +2978,8 @@
       "weight": "185 lbs",
       "hometown": "Hermosa Beach, California",
       "honors": [
-        "AP Third Team All-America",
-        "D3football.com Third team All-America"
+        "AP Third Team All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2441,13 +3008,15 @@
       "weight": "175 lbs",
       "hometown": "Queen Creek, Arizona",
       "honors": [
+        "AFCA Second Team All-America 2026",
         "Gagliardi-Halbfinalist 2026"
       ],
       "sources": {
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/455",
         "midwestconference.org": "https://midwestconference.org/news/2026/10/12/lake-forest-football-cracks-afca-top-25-for-first-time-in-2026.aspx",
         "goforesters.com": "https://goforesters.com/sports/football/roster/dom-esposito/8371",
-        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2474,8 +3043,8 @@
       "weight": "195 lbs",
       "hometown": "St. Paul, Minnesota",
       "honors": [
-        "AP Third Team All-America",
-        "D3football.com Second team All-America"
+        "AP Third Team All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2503,14 +3072,18 @@
       "weight": "185 lbs",
       "hometown": "Cincinnati",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Fourth team All-America"
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Fourth team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com 2026": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19526044/eli-aston",
@@ -2525,6 +3098,41 @@
       "passport": null
     },
     {
+      "name": "Frederik Fjeldseth",
+      "position": "WR",
+      "college": "Dickinson",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "220 lbs",
+      "hometown": "Hokksund, Norway",
+      "honors": [],
+      "sources": {
+        "dickinsonathletics.com": "https://dickinsonathletics.com/roster.aspx?rp_id=9431",
+        "americanfootballinternational.com": "https://www.americanfootballinternational.com/ncaa-div-iii-trick-or-treat-as-dickinson-devils-snatch-halloween-thriller-in-overtime/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": {
+        "status": "europaeisch",
+        "label": "Norweger – nach Beleglage keine A-Kennzeichnung",
+        "note": "American Football International nennt ihn „Norwegian receiver“, laut seiner College-Biografie spielte er von 2017 bis 2021 für die norwegische Nationalmannschaft. Norwegen ist als EWR-Staat mit der EU assoziiert; nach § 68 BSO wäre er damit kein Ausländer und belegt keinen der zehn A-Pässe. Den Pass selbst sollte sich ein Klub vor der Lizenzierung vorlegen lassen.",
+        "source": "https://dickinsonathletics.com/roster.aspx?rp_id=9431",
+        "route": null
+      },
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2026": "11 Spiele, 33 Receptions, 370 Yards, 6 TD (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Gary Lewis",
       "position": "WR",
       "college": "Franklin and Marshall",
@@ -2534,8 +3142,8 @@
       "weight": "195 lbs",
       "hometown": "Summit, New Jersey",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2562,9 +3170,9 @@
       "weight": "200 lbs",
       "hometown": "Crown Point, Indiana",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Second team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2584,6 +3192,40 @@
       "passport": null
     },
     {
+      "name": "Seth Kortenhoeven",
+      "position": "WR",
+      "college": "Wheaton (Ill.)",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "206 lbs",
+      "hometown": "Wheaton, Illinois",
+      "honors": [
+        "AP Co-Special Teams Player of the Year 2026 (Division III)",
+        "AP First Team All-America 2026",
+        "AFCA Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "athletics.wheaton.edu": "https://athletics.wheaton.edu/roster.aspx?rp_id=11975"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "14 Spiele, 74 Receptions, 1.051 Yards (14,2 pro Fang), 11 TD; 36 Returns, 701 Yards, 3 TD (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Thomas Skokna",
       "position": "WR",
       "college": "North Central (Ill.)",
@@ -2593,9 +3235,9 @@
       "weight": "170 lbs",
       "hometown": "Hindsdale, Illinois",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Third team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2624,9 +3266,9 @@
       "weight": "190 lbs",
       "hometown": "The Woodlands, Texas",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2654,9 +3296,9 @@
       "weight": "230 lbs",
       "hometown": "Shorewood, Minnesota",
       "honors": [
-        "AP Third Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Second team All-America"
+        "AP Third Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2691,13 +3333,17 @@
       "weight": null,
       "hometown": "Little Falls, New York",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com Fourth team All-America"
+        "AP Second Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP Second Team All-America 2025",
+        "D3football.com Fourth team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "uticapioneers.com": "https://uticapioneers.com/roster.aspx?rp_id=16899"
+        "uticapioneers.com": "https://uticapioneers.com/roster.aspx?rp_id=16899",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19234973/logan-frederick",
@@ -2705,10 +3351,10 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Utica (Graduate Student) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Utica gespielt (Kader: Graduate Student) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
-      "stats_2026": "10 Spiele, 70 Receptions, 731 Yards, 8 TD",
+      "stats_2026": "11 Spiele, 75 Receptions, 811 Yards, 8 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -2721,8 +3367,8 @@
       "weight": "250 lbs",
       "hometown": "Hilbert, Wis",
       "honors": [
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
@@ -2741,6 +3387,47 @@
       "passport": null
     },
     {
+      "name": "Alexander Pellikka",
+      "position": "OL",
+      "college": "Dickinson",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'4\"",
+      "weight": "290 lbs",
+      "hometown": "Karlskoga, Sweden",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "AP Third Team All-America 2026"
+      ],
+      "sources": {
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "dickinsonathletics.com": "https://dickinsonathletics.com/roster.aspx?rp_id=9460",
+        "centennial.org": "https://centennial.org/news/2026/11/10/all-cc-football-2026-.aspx",
+        "swe3.se": "https://amerikanskfotboll.swe3.se/ulu-truppen-uttagen-till-nm/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": {
+        "status": "europaeisch",
+        "label": "Schwede – nach Beleglage keine A-Kennzeichnung",
+        "note": "American Football International nennt ihn „Swedish offensive lineman“, und der schwedische Verband SWE3 führte ihn 2019 im Kader der Nachwuchs-Nationalmannschaft für die Nordischen Meisterschaften. Als Staatsbürger eines EU-Staates wäre er nach § 68 BSO kein Ausländer und belegt keinen der zehn A-Pässe. Den Pass selbst sollte sich ein Klub vor der Lizenzierung vorlegen lassen.",
+        "source": "https://amerikanskfotboll.swe3.se/ulu-truppen-uttagen-till-nm/",
+        "route": null
+      },
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2026": "Stütze einer Offense mit 221,4 Rushing-Yards, 433,0 Gesamt-Yards und 32,0 Punkten pro Spiel (Dickinson, 15.12.2026)"
+    },
+    {
       "name": "Caleb Bayer",
       "position": "OL",
       "college": "Trinity (Texas)",
@@ -2750,9 +3437,9 @@
       "weight": "294 lbs",
       "hometown": "Grandview, Texas",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2781,8 +3468,8 @@
       "weight": "300 lbs",
       "hometown": "Ridgely, Md",
       "honors": [
-        "AFCA Coaches All-America",
-        "D3football.com Second team All-America"
+        "AFCA Coaches All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
@@ -2809,14 +3496,18 @@
       "weight": "296 lbs",
       "hometown": "Lansing, Illinois",
       "honors": [
-        "AP First Team All-America",
-        "D3football.com Second team All-America"
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP First Team All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
-        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=18117"
+        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=18117",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2839,9 +3530,9 @@
       "weight": "315 lbs",
       "hometown": "New Glarus, Wis",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2869,8 +3560,8 @@
       "weight": "285 lbs",
       "hometown": "Manahawkin, New Jersey",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2897,9 +3588,9 @@
       "weight": "275 lbs",
       "hometown": "Avon, Ohio",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2928,9 +3619,9 @@
       "weight": "300 lbs",
       "hometown": "Decatur, Texas",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Third team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2958,8 +3649,8 @@
       "weight": "260 lbs",
       "hometown": "Kenosha, Wisconsin",
       "honors": [
-        "AP Third Team All-America",
-        "AFCA Coaches All-America"
+        "AP Third Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -2986,8 +3677,8 @@
       "weight": "280 lbs",
       "hometown": "Perry Hall, Maryland",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3015,13 +3706,15 @@
       "weight": null,
       "hometown": "Dalton, Ohio",
       "honors": [
-        "AP First Team All-America",
-        "D3football.com Fourth team All-America"
+        "AP Third Team All-America 2026",
+        "AP First Team All-America 2025",
+        "D3football.com Fourth team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/12926095/quentin-lehman",
@@ -3044,8 +3737,8 @@
       "weight": null,
       "hometown": "Indianapolis, Indiana",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com Fourth team All-America"
+        "AP Second Team All-America 2025",
+        "D3football.com Fourth team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3073,8 +3766,8 @@
       "weight": "297 lbs",
       "hometown": "Powder Springs, Georgia",
       "honors": [
-        "AP Third Team All-America",
-        "AFCA Coaches All-America"
+        "AP Third Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3092,6 +3785,107 @@
       "passport": null
     },
     {
+      "name": "Toby Spalinger",
+      "position": "OL",
+      "college": "Lake Forest",
+      "division": "NCAA Division III",
+      "class_year": "Fifth-Year Senior",
+      "height": "6'7\"",
+      "weight": "330 lbs",
+      "hometown": "Chandler's Ford, England",
+      "honors": [],
+      "sources": {
+        "goforesters.com": "https://goforesters.com/roster.aspx?rp_id=8417",
+        "d3football.com": "https://www.d3football.com/columns/around-the-nation/2026/lake-forest-toby-spalinger-long-voyage-starting-lineup"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": {
+        "status": "pruefen",
+        "label": "Pass prüfen – Heimatort in England",
+        "note": "Laut D3football.com in Chandler's Ford aufgewachsen und über einen Klub in Hampshire und die NFL Academy ans College gekommen. Die Staatsangehörigkeit ist nicht belegt. § 68 BSO nennt Großbritannien ausdrücklich: Mit britischem Pass bräuchte er keine A-Kennzeichnung.",
+        "source": "https://www.d3football.com/columns/around-the-nation/2026/lake-forest-toby-spalinger-long-voyage-starting-lineup",
+        "route": null
+      },
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele 2026, in seinem fünften Jahr erstmals Starter als Right Tackle (D3football.com, 01.10.2026; College-Statistik, Stand 20.12.2026)"
+    },
+    {
+      "name": "Vincent Insinga",
+      "position": "OL",
+      "college": "Endicott",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "270 lbs",
+      "hometown": "Greenwich, Connecticut",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "bostonglobe.com": "https://www.bostonglobe.com/2026/12/17/sports/college-football-ap-all-american/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "Center ohne zugelassenen Sack in der gesamten Saison, Offense mit 49,3 Punkten pro Spiel (Boston Globe, 17.12.2026)"
+    },
+    {
+      "name": "Caleb Luz",
+      "position": "DL",
+      "college": "Endicott",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "230 lbs",
+      "hometown": "Hudson, Massachusetts",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "bostonglobe.com": "https://www.bostonglobe.com/2026/12/17/sports/college-football-ap-all-american/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "23,5 TFL (Schulrekord), 6,5 Sacks, 1 INT, 2 eroberte Fumbles (Boston Globe, 17.12.2026)"
+    },
+    {
       "name": "Dominick Williams",
       "position": "DL",
       "college": "East Texas Baptist",
@@ -3101,8 +3895,8 @@
       "weight": "232 lbs",
       "hometown": "Houston",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3129,13 +3923,17 @@
       "weight": "225 lbs",
       "hometown": "Durham, Pennsylvania",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com First team All-America"
+        "AP Second Team All-America 2026",
+        "AFCA Second Team All-America 2026",
+        "AP Second Team All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "suriverhawks.com": "https://suriverhawks.com/roster.aspx?rp_id=12280"
+        "suriverhawks.com": "https://suriverhawks.com/roster.aspx?rp_id=12280",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19514260/galen-limantour",
@@ -3143,10 +3941,11 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "War 2025 Junior – noch 1 Jahr College-Eligibility, frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Susquehanna gespielt (Kader: Senior) – für die europäische Saison 2027 zu haben.",
       "has_detail": false,
-      "passport": null
+      "passport": null,
+      "stats_2026": "12 Spiele, 54 Tackles, 17,5 TFL, 6 Sacks, 2 erzwungene Fumbles, 3 abgewehrte Pässe, 2 geblockte Kicks (College-Statistik, Stand 20.12.2026)"
     },
     {
       "name": "John Sullivan",
@@ -3159,8 +3958,8 @@
       "hometown": "Lake Villa, Illinois",
       "honors": [
         "Cliff-Harris-Award 2025 (bester Small-College-Defensivspieler)",
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3191,12 +3990,16 @@
       "weight": "225 lbs",
       "hometown": "Batavia, Illinois",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com Fourth team All-America"
+        "AP Second Team All-America 2026",
+        "AFCA Second Team All-America 2026",
+        "AP Second Team All-America 2025",
+        "D3football.com Fourth team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
+        "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19404568/jp-chaney",
@@ -3220,8 +4023,8 @@
       "weight": "220 lbs",
       "hometown": "La Plata, Md",
       "honors": [
-        "AFCA Coaches All-America",
-        "D3football.com Second team All-America"
+        "AFCA Coaches All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
@@ -3249,8 +4052,8 @@
       "weight": "227 lbs",
       "hometown": "West Branch, Michigan",
       "honors": [
-        "AP Third Team All-America",
-        "AFCA Coaches All-America"
+        "AP Third Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3277,8 +4080,8 @@
       "weight": "280 lbs",
       "hometown": "McDonough, Georgia",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3306,9 +4109,9 @@
       "weight": "230 lbs",
       "hometown": "West Chicago, Illinois",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3336,8 +4139,8 @@
       "weight": "230 lbs",
       "hometown": "Saint Francis, Minnesota",
       "honors": [
-        "AP Third Team All-America",
-        "D3football.com Second team All-America"
+        "AP Third Team All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3366,8 +4169,8 @@
       "weight": "265 lbs",
       "hometown": "Hull, Massachusetts",
       "honors": [
-        "AP Third Team All-America",
-        "AFCA Coaches All-America"
+        "AP Third Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3382,7 +4185,7 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Springfield (Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 43 Tackles, 9 TFL, 6 Sacks, 8 QB-Hurries",
+      "stats_2026": "12 Spiele, 51 Tackles, 10,5 TFL, 6,5 Sacks, 8 QB-Hurries (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -3395,9 +4198,9 @@
       "weight": "270 lbs",
       "hometown": "Lino Lakes, Minnesota",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Second team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3417,6 +4220,45 @@
       "passport": null
     },
     {
+      "name": "Joaquin Acuna",
+      "position": "DE",
+      "college": "Dickinson",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "220 lbs",
+      "hometown": "St. Leon, Germany",
+      "honors": [
+        "All-Centennial-Conference Second Team 2026"
+      ],
+      "sources": {
+        "dickinsonathletics.com": "https://dickinsonathletics.com/roster.aspx?rp_id=9417",
+        "centennial.org": "https://centennial.org/news/2026/11/10/all-cc-football-2026-.aspx",
+        "americanfootballinternational.com": "https://www.americanfootballinternational.com/ncaa-div-iii-trick-or-treat-as-dickinson-devils-snatch-halloween-thriller-in-overtime/",
+        "dickinsonathletics.com 2026": "https://dickinsonathletics.com/news/2026/10/5/football-fb-acuna-and-sorensen-named-cc-athletes-of-the-week.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": {
+        "status": "pruefen",
+        "label": "Pass prüfen – Heimatort in Deutschland",
+        "note": "Dickinson nennt ihn „native of St. Leon, Germany“. Ein Heimatort ist kein Pass, die Staatsangehörigkeit ist nicht belegt. Mit deutschem oder anderem EU-Pass bräuchte er keine A-Kennzeichnung – die Rückfrage lohnt sich.",
+        "source": "https://dickinsonathletics.com/news/2026/10/5/football-fb-acuna-and-sorensen-named-cc-athletes-of-the-week.aspx",
+        "route": null
+      },
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2026": "11 Spiele, 38 Tackles, 9 TFL, 5,5 Sacks, 2 erzwungene Fumbles, 6 QB-Hurries (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Aden Wiser",
       "position": "LB",
       "college": "Cortland",
@@ -3426,9 +4268,9 @@
       "weight": "240 lbs",
       "hometown": "Highland, New York",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Third team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3457,12 +4299,14 @@
       "weight": "205 lbs",
       "hometown": "Sellersburg, Indiana",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America"
+        "AFCA First Team All-America 2026",
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
+        "afca.com 2026": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/11425017/brian-wall",
@@ -3473,7 +4317,7 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Junior bei Hanover – weiter gebunden, frühestens 2028 verfügbar.",
       "has_detail": false,
-      "stats_2026": "11 Spiele, 56 Tackles, 9 abgewehrte Pässe",
+      "stats_2026": "12 Spiele, 67 Tackles, 3,5 TFL, 9 abgewehrte Pässe, 1 erzwungener Fumble (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -3486,8 +4330,8 @@
       "weight": null,
       "hometown": "Mechanicsburg, Pennsylvania",
       "honors": [
-        "AP Third Team All-America",
-        "D3football.com First team All-America"
+        "AP Third Team All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3515,8 +4359,8 @@
       "weight": "215 lbs",
       "hometown": "Midlothian, Virginia",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3544,9 +4388,9 @@
       "weight": "219 lbs",
       "hometown": "Shawano, Wisconsin",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3571,18 +4415,22 @@
       "position": "LB",
       "college": "Hardin-Simmons",
       "division": "NCAA Division III",
-      "class_year": "Junior",
+      "class_year": "Graduate",
       "height": "6'0\"",
       "weight": "225 lbs",
       "hometown": "Quinlan, Texas",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com Second team All-America"
+        "AP First Team All-America 2026",
+        "AFCA Second Team All-America 2026",
+        "AP Second Team All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=8443"
+        "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=8443",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/8595224/kaiden-roden",
@@ -3593,7 +4441,7 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Hardin-Simmons (Graduate Student) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 83 Tackles, 12 TFL, 6,5 Sacks, 2 FF",
+      "stats_2026": "12 Spiele, 111 Tackles, 14 TFL, 7,5 Sacks, 3 erzwungene Fumbles (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -3606,9 +4454,9 @@
       "weight": "222 lbs",
       "hometown": "Decorah, Iowa",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Second team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3637,12 +4485,18 @@
       "weight": "215 lbs",
       "hometown": "San Antonio, Texas",
       "honors": [
-        "Gagliardi-Halbfinalist 2026"
+        "Gagliardi-Finalist 2026",
+        "AP Co-Defensive Player of the Year 2026 (Division III)",
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
       ],
       "sources": {
         "trinitytigers.com": "https://trinitytigers.com/sports/football/stats/2026",
         "trinitytigers.com Kader": "https://trinitytigers.com/sports/football/roster/tj-scannell/10251",
-        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+        "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "gojohnnies.com": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3657,7 +4511,7 @@
       "has_detail": false,
       "availability": "verfuegbar",
       "eligibility_note": "Laut Kaderangabe Graduate Student – für die europäische Saison 2027 zu haben.",
-      "stats_2026": "11 Spiele, 114 Tackles (68 solo), 15 TFL, 9 Sacks, 4 erzwungene Fumbles, 3 abgewehrte Pässe (College-Statistik, Zwischenstand 13.12.2026 während der D3-Playoffs)"
+      "stats_2026": "11 Spiele, 114 Tackles (68 solo), 15 TFL, 9 Sacks, 4 erzwungene Fumbles, 3 abgewehrte Pässe (College-Statistik, Stand 20.12.2026)"
     },
     {
       "name": "Carson Bourdo",
@@ -3669,8 +4523,8 @@
       "weight": "195 lbs",
       "hometown": "Traverse City, Michigan",
       "honors": [
-        "AP First Team All-America",
-        "D3football.com First team All-America"
+        "AP First Team All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3699,8 +4553,8 @@
       "weight": "180 lbs",
       "hometown": "Avon, Ohio",
       "honors": [
-        "AP Third Team All-America",
-        "D3football.com Second team All-America"
+        "AP Third Team All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3728,9 +4582,9 @@
       "weight": "220 lbs",
       "hometown": "Fridley, Minnesota",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3759,8 +4613,8 @@
       "weight": "195 lbs",
       "hometown": "West Milford, New Jersey",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3788,9 +4642,9 @@
       "weight": "210 lbs",
       "hometown": "Essexville, Michigan",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Third team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3821,8 +4675,8 @@
       "weight": "190 lbs",
       "hometown": "Audubon, Iowa",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3850,8 +4704,8 @@
       "weight": "165 lbs",
       "hometown": "Miami, Fla",
       "honors": [
-        "AFCA Coaches All-America",
-        "D3football.com Fourth team All-America"
+        "AFCA Coaches All-America 2025",
+        "D3football.com Fourth team All-America 2025"
       ],
       "sources": {
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
@@ -3878,13 +4732,15 @@
       "weight": "225 lbs",
       "hometown": "Bridgewater, New Jersey",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com Fourth team All-America"
+        "AP Second Team All-America 2026",
+        "AP Second Team All-America 2025",
+        "D3football.com Fourth team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "athletics.ithaca.edu": "https://athletics.ithaca.edu/roster.aspx?rp_id=24260"
+        "athletics.ithaca.edu": "https://athletics.ithaca.edu/roster.aspx?rp_id=24260",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/22502417/joe-spirra",
@@ -3908,8 +4764,8 @@
       "weight": "155 lbs",
       "hometown": "North Ridgeville, Ohio",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com First team All-America"
+        "AP Second Team All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -3937,13 +4793,17 @@
       "weight": null,
       "hometown": "Freeport, New York",
       "honors": [
-        "AP Third Team All-America",
-        "D3football.com First team All-America"
+        "AP Second Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP Third Team All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "cortlandreddragons.com": "https://www.cortlandreddragons.com/roster.aspx?rp_id=15256"
+        "cortlandreddragons.com": "https://www.cortlandreddragons.com/roster.aspx?rp_id=15256",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19563632/nazair-jean-lubin",
@@ -3954,7 +4814,7 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Cortland (Senior) – ab 2027 verfügbar.",
       "has_detail": false,
-      "stats_2026": "10 Spiele, 23 Tackles, 3 INT, 7 abgewehrte Pässe, 1 TD",
+      "stats_2026": "14 Spiele, 34 Tackles, 3 INT, 10 abgewehrte Pässe, 1 TD; Zwischenstand, Cortland spielt noch den Stagg Bowl (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -3967,8 +4827,8 @@
       "weight": "190 lbs",
       "hometown": "Lena, Illinois",
       "honors": [
-        "AP First Team All-America",
-        "D3football.com Third team All-America"
+        "AP First Team All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -4004,12 +4864,16 @@
       "weight": "195 lbs",
       "hometown": "Trenton, New Jersey",
       "honors": [
+        "AP Second Team All-America 2026",
+        "AFCA First Team All-America 2026",
         "All-Liberty-League First Team 2026"
       ],
       "sources": {
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/14",
         "fingerlakes1.com": "https://www.fingerlakes1.com/2026/11/17/hobart-football-earns-three-major-liberty-league-awards-14-all-conference-selections/",
-        "hwsathletics.com": "https://hwsathletics.com/roster.aspx?rp_id=24457"
+        "hwsathletics.com": "https://hwsathletics.com/roster.aspx?rp_id=24457",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -4036,9 +4900,9 @@
       "weight": "189 lbs",
       "hometown": "Naperville, Illinois",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com First team All-America"
+        "AP Second Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com First team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -4066,9 +4930,9 @@
       "weight": "190 lbs",
       "hometown": "Baltimore",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Third team All-America"
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -4097,8 +4961,8 @@
       "weight": "195 lbs",
       "hometown": "Oshkosh, Wisconsin",
       "honors": [
-        "AP Third Team All-America",
-        "D3football.com Fourth team All-America"
+        "AP Third Team All-America 2025",
+        "D3football.com Fourth team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -4117,6 +4981,105 @@
       "passport": null
     },
     {
+      "name": "Pedro Altamirano",
+      "position": "K",
+      "college": "Hardin-Simmons",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'7\"",
+      "weight": "200 lbs",
+      "hometown": "Abilene, Texas",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=9099"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "12 Spiele, FG 19/21 (längstes 51 Yards), PAT 57/59; 89 Kickoffs, 64 Touchbacks (College-Statistik, Stand 20.12.2026)"
+    },
+    {
+      "name": "Sean Ryniec",
+      "position": "K",
+      "college": "North Central (Ill.)",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "202 lbs",
+      "hometown": "Downers Grove, Illinois",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "AFCA Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=19286"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, FG 16/21 (längstes 56 Yards), PAT 46/48 (College-Statistik, Stand 20.12.2026)"
+    },
+    {
+      "name": "Cade Johannsen",
+      "position": "P",
+      "college": "Linfield",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'8\"",
+      "weight": "235 lbs",
+      "hometown": "Eugene, Oregon",
+      "honors": [
+        "AFCA Second Team All-America 2026",
+        "AP Third Team All-America 2026"
+      ],
+      "sources": {
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "golinfieldwildcats.com": "https://golinfieldwildcats.com/roster.aspx?rp_id=19506"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 32 Punts, 45,6 Yards Schnitt (längster 72), 12 innerhalb der 20 (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Chase Lanham",
       "position": "P",
       "college": "Southwestern (Texas)",
@@ -4126,7 +5089,7 @@
       "weight": null,
       "hometown": "Frisco, Texas",
       "honors": [
-        "AP First Team All-America"
+        "AP First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -4145,6 +5108,39 @@
       "passport": null
     },
     {
+      "name": "Kyle Norris",
+      "position": "P",
+      "college": "Belhaven",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "183 lbs",
+      "hometown": "Gardendale, Alabama",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "blazers.belhaven.edu": "https://blazers.belhaven.edu/roster.aspx?rp_id=10379"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "10 Spiele, 47 Punts, 46,7 Yards Schnitt (längster 63), 14 innerhalb der 20; 36 Kickoffs, 14 Touchbacks (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Tanner Philpott",
       "position": "P",
       "college": "Simpson",
@@ -4154,8 +5150,8 @@
       "weight": "200 lbs",
       "hometown": "Waukee, Iowa",
       "honors": [
-        "AP Third Team All-America",
-        "AFCA Coaches All-America"
+        "AP Third Team All-America 2025",
+        "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -4182,8 +5178,8 @@
       "weight": "210 lbs",
       "hometown": "Yorktown Heights, New York",
       "honors": [
-        "AP Second Team All-America",
-        "D3football.com Third team All-America"
+        "AP Second Team All-America 2025",
+        "D3football.com Third team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -4196,8 +5192,8 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Hobart (Graduate Student) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Hobart gespielt (Kader: Graduate Student) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
       "stats_2026": "25 Punts, 41,2 Yards Schnitt, 11 innerhalb der 20",
       "passport": null
@@ -4212,7 +5208,7 @@
       "weight": "230 lbs",
       "hometown": "Holidaysburg, Pennsylvania",
       "honors": [
-        "AP First Team All-America"
+        "AP First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
@@ -4240,15 +5236,19 @@
       "weight": "155 lbs",
       "hometown": "Shreveport, Louisiana",
       "honors": [
-        "AP First Team All-America",
-        "AFCA Coaches All-America",
-        "D3football.com Second team All-America"
+        "AP Second Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP First Team All-America 2025",
+        "AFCA Coaches All-America 2025",
+        "D3football.com Second team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "afca.com 2026": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -4256,10 +5256,10 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Mary Hardin-Baylor (Senior (Kader schreibt BJ Stewart)) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Mary Hardin-Baylor gespielt (Kader: Senior) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
-      "stats_2026": "10 Spiele, 48 Receptions, 672 Yards, 10 TD; 12 Kickoff-Returns für 418 Yards (2 TD), 15 Punt-Returns für 192 Yards (1 TD)",
+      "stats_2026": "12 Spiele, 55 Receptions, 741 Yards, 10 TD; 14 Kickoff-Returns, 442 Yards, 2 TD; 19 Punt-Returns, 270 Yards, 1 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -4272,8 +5272,8 @@
       "weight": "225 lbs",
       "hometown": "Ankeny, Iowa",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4300,8 +5300,8 @@
       "weight": "205 lbs",
       "hometown": "Sioux City, Iowa",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4329,13 +5329,17 @@
       "weight": "205 lbs",
       "hometown": "Eminence, Kentucky",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -4346,7 +5350,7 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Lindsey Wilson (Ky.) (Senior) – ab 2027 verfügbar.",
       "has_detail": true,
-      "stats_2026": "11 Spiele, 185 Läufe, 1.566 Yards (8,5 Schnitt), 26 TD; 17 Receptions, 168 Yards, 3 TD",
+      "stats_2026": "14 Spiele, 246 Läufe, 1.970 Yards (8,0 pro Lauf), 31 TD; 25 Receptions, 367 Yards, 5 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -4359,8 +5363,8 @@
       "weight": "195 lbs",
       "hometown": "Charleston, South Carolina",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4382,6 +5386,72 @@
       "passport": null
     },
     {
+      "name": "Isaiah Lopez",
+      "position": "RB",
+      "college": "St. Thomas (Fla.)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "227 lbs",
+      "hometown": "Rancho Cucamonga, California",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "stubobcats.com": "https://stubobcats.com/roster.aspx?rp_id=13472"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "13 Spiele, 223 Läufe, 1.487 Yards (6,7 pro Lauf), 23 TD; 30 Receptions, 292 Yards, 6 TD (College-Statistik, Stand 20.12.2026)"
+    },
+    {
+      "name": "Jalil Brown",
+      "position": "RB",
+      "college": "McPherson (Kan.)",
+      "division": "NAIA",
+      "class_year": "Redshirt Senior",
+      "height": "5'10\"",
+      "weight": "175 lbs",
+      "hometown": "Seagoville, Texas",
+      "honors": [
+        "AFCA Second Team All-America 2026",
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "macbulldogs.com": "https://macbulldogs.com/roster.aspx?rp_id=11037"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "10 Spiele, 162 Läufe, 1.215 Yards (7,5 pro Lauf), 20 TD; 24 Receptions, 289 Yards, 1 TD (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Keagan La Belle",
       "position": "RB",
       "college": "Marian (Ind.)",
@@ -4391,8 +5461,8 @@
       "weight": "190 lbs",
       "hometown": "McCordsville, Indiana",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4410,6 +5480,42 @@
       "passport": null
     },
     {
+      "name": "Ryan Whitwell",
+      "position": "RB",
+      "college": "Indiana Wesleyan",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "215 lbs",
+      "hometown": "Batavia, Illinois",
+      "honors": [
+        "NAIA Player of the Year 2026",
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/18/indiana-wesleyans-ryan-whitwell-named-2026-naia-football-player-of-the-year/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12073",
+        "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
+        "sports.yahoo.com": "https://sports.yahoo.com/college-football/articles/indiana-wesleyan-wins-schools-first-215421302.html"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2026": "15 Spiele, 325 Läufe, 2.176 Yards (6,7 pro Lauf), 32 TD; 20 Receptions, 114 Yards, 1 TD (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Drew Sellon",
       "position": "WR",
       "college": "Morningside (Iowa)",
@@ -4419,13 +5525,18 @@
       "weight": "185 lbs",
       "hometown": "Fremont, Nebraska",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17925060/drew-sellon",
@@ -4436,7 +5547,8 @@
       "availability": "verfuegbar",
       "eligibility_note": "Abschlusssaison 2026 bei Morningside (Iowa) (im Kader 2026) – ab 2027 verfügbar.",
       "has_detail": false,
-      "passport": null
+      "passport": null,
+      "stats_2026": "114 Receptions, 1.551 Yards, 20 TD – in allen drei Werten Bestmarke der NAIA (NAIA, Stand 16.12.2026)"
     },
     {
       "name": "Eli Nourse",
@@ -4448,8 +5560,8 @@
       "weight": "170 lbs",
       "hometown": "Dillon, Montana",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4477,8 +5589,8 @@
       "weight": "180 lbs",
       "hometown": "Flat Rock, Michigan",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4506,8 +5618,8 @@
       "weight": "215 lbs",
       "hometown": "Carlinville, Illinois",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4534,8 +5646,8 @@
       "weight": "175 lbs",
       "hometown": "Wichita, Kansas",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4563,8 +5675,8 @@
       "weight": "240 lbs",
       "hometown": "Yorba Linda, California",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4592,8 +5704,8 @@
       "weight": "235 lbs",
       "hometown": "Olathe, Kansas",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4620,8 +5732,8 @@
       "weight": "315 lbs",
       "hometown": "Turlock, California",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4639,6 +5751,72 @@
       "passport": null
     },
     {
+      "name": "Dominic Dawson",
+      "position": "OL",
+      "college": "Evangel (Mo.)",
+      "division": "NAIA",
+      "class_year": "Redshirt Senior",
+      "height": "6'2\"",
+      "weight": "295 lbs",
+      "hometown": "Mount Vernon, Missouri",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "evangelathletics.com": "https://evangelathletics.com/roster.aspx?rp_id=9362"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
+      "name": "Drew Priddy",
+      "position": "OL",
+      "college": "Indiana Wesleyan",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'4\"",
+      "weight": "285 lbs",
+      "hometown": "Olivet, Michigan",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12040"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
       "name": "Ethan Hansen",
       "position": "OL",
       "college": "Dordt (Iowa)",
@@ -4648,8 +5826,8 @@
       "weight": "270 lbs",
       "hometown": "Appleton, Wisconsin",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4676,7 +5854,7 @@
       "weight": "295 lbs",
       "hometown": "Kuna, Idaho",
       "honors": [
-        "AP First Team All-America"
+        "AP First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4703,8 +5881,8 @@
       "weight": "275 lbs",
       "hometown": "Algona, Iowa",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4723,6 +5901,38 @@
       "passport": null
     },
     {
+      "name": "Jayden Calhoun",
+      "position": "OL",
+      "college": "Reinhardt (Ga.)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'4\"",
+      "weight": "311 lbs",
+      "hometown": "Dalton, Georgia",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
       "name": "Kyree Watkins",
       "position": "OL",
       "college": "Friends (Kan.)",
@@ -4732,13 +5942,15 @@
       "weight": "295 lbs",
       "hometown": "Atlanta",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2026",
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17329048/kyree-watkins",
@@ -4746,10 +5958,43 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Friends (Kan.) (Senior) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Friends (Kan.) gespielt (Kader: Senior) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Larry Montgomery",
+      "position": "OL",
+      "college": "Lindsey Wilson (Ky.)",
+      "division": "NAIA",
+      "class_year": "Graduate",
+      "height": "6'4\"",
+      "weight": "305 lbs",
+      "hometown": "Louisville, Kentucky",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "lindseyathletics.com": "https://lindseyathletics.com/roster.aspx?rp_id=28272"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
     },
     {
       "name": "Logan Penhollow",
@@ -4761,13 +6006,15 @@
       "weight": "270 lbs",
       "hometown": "Hendersonville, Tennessee",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2026",
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17730457/logan-penhollow",
@@ -4775,8 +6022,8 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Indiana Wesleyan (Graduate Student) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Indiana Wesleyan gespielt (Kader: Graduate Student) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
       "passport": null
     },
@@ -4790,8 +6037,8 @@
       "weight": "270 lbs",
       "hometown": "Oceanside, California",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4819,8 +6066,8 @@
       "weight": "285 lbs",
       "hometown": "Franklin, Indiana",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4847,8 +6094,8 @@
       "weight": "327 lbs",
       "hometown": "Key West, Florida",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4876,8 +6123,8 @@
       "weight": "230 lbs",
       "hometown": "Rochester, Michigan",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4905,8 +6152,8 @@
       "weight": "245 lbs",
       "hometown": "Des Moines, Iowa",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4924,6 +6171,41 @@
       "passport": null
     },
     {
+      "name": "Lance Mathews",
+      "position": "DL",
+      "college": "Cumberland (Tenn.)",
+      "division": "NAIA",
+      "class_year": "Graduate",
+      "height": "6'1\"",
+      "weight": "240 lbs",
+      "hometown": "Nashville, Tennessee",
+      "honors": [
+        "Cliff-Harris-Finalist 2026 (NAIA)",
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "gocumberlandathletics.com": "https://gocumberlandathletics.com/roster.aspx?rp_id=14366",
+        "montanasports.com": "https://www.montanasports.com/college/frontier-conference/montana-techs-trevor-miller-wins-2026-cliff-harris-award-for-naia"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AFCA Graduate – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 59 Tackles, 18 TFL, 12,5 Sacks, 5 QB-Hurries (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Tai Lologo",
       "position": "DL",
       "college": "Keiser (Fla.)",
@@ -4933,8 +6215,8 @@
       "weight": "324 lbs",
       "hometown": "Huntsville, Alabama",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4962,8 +6244,8 @@
       "hometown": "Ocoee, Florida",
       "honors": [
         "Cliff-Harris-Award 2025 (bester Small-College-Defensivspieler)",
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -4994,8 +6276,8 @@
       "weight": "265 lbs",
       "hometown": "Rogersville, Missouri",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5022,8 +6304,8 @@
       "weight": "250 lbs",
       "hometown": "Dillon, Montana",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5051,8 +6333,8 @@
       "weight": "225 lbs",
       "hometown": "Lee’s Summit, Missouri",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5080,8 +6362,8 @@
       "weight": "215 lbs",
       "hometown": "Jacksonville, Florida",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5108,8 +6390,8 @@
       "weight": "230 lbs",
       "hometown": "Arcadia, Florida",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5128,6 +6410,42 @@
       "passport": null
     },
     {
+      "name": "Isaac Kacmarynski",
+      "position": "LB",
+      "college": "Dordt (Iowa)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "218 lbs",
+      "hometown": "Pella, Iowa",
+      "honors": [
+        "Cliff-Harris-Finalist 2026 (NAIA)",
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "godordt.com": "https://godordt.com/roster.aspx?rp_id=14893",
+        "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
+        "montanasports.com": "https://www.montanasports.com/college/frontier-conference/montana-techs-trevor-miller-wins-2026-cliff-harris-award-for-naia"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "12 Spiele, 134 Tackles (59 solo), 7 TFL, 2 erzwungene Fumbles (College-Statistik, Stand 20.12.2026; die NAIA führt ihn mit 137 Tackles als Bestwert der Liga)"
+    },
+    {
       "name": "John Argo",
       "position": "LB",
       "college": "Grand View (Iowa)",
@@ -5137,8 +6455,8 @@
       "weight": "220 lbs",
       "hometown": "Davenport, Iowa",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5166,7 +6484,7 @@
       "weight": "195 lbs",
       "hometown": "Monee, Illinois",
       "honors": [
-        "AP First Team All-America"
+        "AP First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5194,8 +6512,8 @@
       "weight": "200 lbs",
       "hometown": "Valley Springs, California",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5223,8 +6541,8 @@
       "weight": "179 lbs",
       "hometown": "Maryville, Tennessee",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5252,13 +6570,17 @@
       "weight": "180 lbs",
       "hometown": "San Diego",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -5269,7 +6591,7 @@
       "availability": "gebunden",
       "eligibility_note": "Spielt 2026 als Junior bei Benedictine (Kan.) – weiter gebunden, frühestens 2028 verfügbar.",
       "has_detail": false,
-      "stats_2026": "11 Spiele, 28 Tackles, 5 INT; 12 Receptions, 196 Yards, 3 TD",
+      "stats_2026": "14 Spiele, 37 Tackles, 5 INT, 4 abgewehrte Pässe; 18 Receptions, 348 Yards, 5 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
     },
     {
@@ -5282,8 +6604,8 @@
       "weight": "180 lbs",
       "hometown": "Pearland, Texas",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5301,6 +6623,39 @@
       "passport": null
     },
     {
+      "name": "Kellen Moore",
+      "position": "DB",
+      "college": "Grand View (Iowa)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "195 lbs",
+      "hometown": "Forest City, Iowa",
+      "honors": [
+        "AFCA Second Team All-America 2026",
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "gvvikings.com": "https://gvvikings.com/roster.aspx?rp_id=15280"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "12 Spiele, 65 Tackles, 5 INT, 2 TD, 8 abgewehrte Pässe (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Kylon Polk",
       "position": "DB",
       "college": "Louisiana Christian",
@@ -5310,7 +6665,7 @@
       "weight": "170 lbs",
       "hometown": "Loreauville, Louisiana",
       "honors": [
-        "AP First Team All-America"
+        "AP First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5337,8 +6692,8 @@
       "weight": "180 lbs",
       "hometown": "Greencastle, Indiana",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5366,7 +6721,7 @@
       "weight": "188 lbs",
       "hometown": "Batavia, Illinois",
       "honors": [
-        "AP First Team All-America"
+        "AP First Team All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5384,6 +6739,39 @@
       "passport": null
     },
     {
+      "name": "Stephen Leinen",
+      "position": "K",
+      "college": "Dordt (Iowa)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "191 lbs",
+      "hometown": "Harlan, Iowa",
+      "honors": [
+        "AFCA Second Team All-America 2026",
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "godordt.com": "https://godordt.com/roster.aspx?rp_id=14898"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "12 Spiele, FG 11/12 (längstes 50 Yards), PAT 72/74; 88 Kickoffs, 41 Touchbacks (College-Statistik, Stand 20.12.2026)"
+    },
+    {
       "name": "Truitt Bosher",
       "position": "K",
       "college": "Friends (Kan.)",
@@ -5393,8 +6781,8 @@
       "weight": "205 lbs",
       "hometown": "Burleson, Texas",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5422,8 +6810,8 @@
       "weight": "175 lbs",
       "hometown": "Wooster, Ohio",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5451,8 +6839,8 @@
       "weight": "185 lbs",
       "hometown": "Eagle, Idaho",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5464,11 +6852,44 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Eastern Oregon (Redshirt Senior) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Eastern Oregon gespielt (Kader: Redshirt Senior) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
-      "stats_2026": "38 Punts, 37,6 Yards Schnitt; zusätzlich Kicker: FG 4/7, PAT 20/22",
+      "stats_2026": "11 Spiele, 43 Punts, 37,6 Yards Schnitt, 14 innerhalb der 20; zusätzlich Kicker: FG 4/7, PAT 20/22 (College-Statistik, Stand 20.12.2026)",
       "passport": null
+    },
+    {
+      "name": "Shea Yurkunas",
+      "position": "P",
+      "college": "Kansas Wesleyan",
+      "division": "NAIA",
+      "class_year": "Graduate",
+      "height": "6'7\"",
+      "weight": "260 lbs",
+      "hometown": "Lafayette, Colorado",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "kwucoyotes.com": "https://kwucoyotes.com/roster.aspx?rp_id=12718"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 49 Punts, 43,4 Yards Schnitt (längster 82), 25 innerhalb der 20 (College-Statistik, Stand 20.12.2026)"
     },
     {
       "name": "A.J. King",
@@ -5480,8 +6901,8 @@
       "weight": "170 lbs",
       "hometown": "Wichita, Kansas",
       "honors": [
-        "AP Second Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
@@ -5508,13 +6929,17 @@
       "weight": "170 lbs",
       "hometown": "Great Falls, Montana",
       "honors": [
-        "AP First Team All-America",
-        "AFCA NAIA Coaches All-America"
+        "AP Second Team All-America 2026",
+        "AFCA First Team All-America 2026",
+        "AP First Team All-America 2025",
+        "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19297497/levi-torgerson",
@@ -5522,10 +6947,10 @@
       "nfl_note": null,
       "europe_note": null,
       "transfer_note": null,
-      "availability": "gebunden",
-      "eligibility_note": "Spielt 2026 noch für Montana Tech (Senior) – frühestens 2027 verfügbar.",
+      "availability": "verfuegbar",
+      "eligibility_note": "Abschlusssaison 2026 bei Montana Tech gespielt (Kader: Senior) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
-      "stats_2026": "11 Spiele, 88 Receptions, 937 Yards, 9 TD; 19 Punt-Returns für 292 Yards",
+      "stats_2026": "15 Spiele, 118 Receptions, 1.154 Yards, 12 TD; 30 Punt-Returns, 428 Yards, 1 TD; 19 Kickoff-Returns, 507 Yards (College-Statistik, Stand 20.12.2026)",
       "passport": null
     }
   ]

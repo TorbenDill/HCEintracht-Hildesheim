@@ -145,6 +145,17 @@ const HOSTS = {
   "Cumberlands (Ky.)": "cumberlandspatriots.com",
   "Cumberland (Tenn.)": "gocumberlandathletics.com",
   "Southwestern (Kan.)": "buildersports.com",
+  "Dickinson": "dickinsonathletics.com",
+  "Calvin": "calvinknights.com",
+  "Belhaven": "blazers.belhaven.edu",
+  "Linfield": "golinfieldwildcats.com",
+  "St. Thomas (Fla.)": "stubobcats.com",
+  "Kansas Wesleyan": "kwucoyotes.com",
+  "McPherson (Kan.)": "macbulldogs.com",
+  "Assumption": "assumptiongreyhounds.com",
+  "Albany State": "asugoldenrams.com",
+  "Michigan Tech": "michigantechhuskies.com",
+  "East Stroudsburg": "esuwarriors.com",
 };
 
 const txt = (s) =>

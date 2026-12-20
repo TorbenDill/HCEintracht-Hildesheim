@@ -22,6 +22,41 @@
       "note": "Sein eigenes Europlayers-Profil nennt als Staatsangehörigkeit „United States“; damit greift die A-Kennzeichnung nach § 68 BSO.",
       "source": "https://www.europlayers.com/Profile/104332/rahmareon-roby",
       "host": "europlayers.com"
+    },
+    "Alexander Pellikka|NCAA Division III": {
+      "status": "europaeisch",
+      "label": "Schwede – nach Beleglage keine A-Kennzeichnung",
+      "note": "American Football International nennt ihn „Swedish offensive lineman“, und der schwedische Verband SWE3 führte ihn 2019 im Kader der Nachwuchs-Nationalmannschaft für die Nordischen Meisterschaften. Als Staatsbürger eines EU-Staates wäre er nach § 68 BSO kein Ausländer und belegt keinen der zehn A-Pässe. Den Pass selbst sollte sich ein Klub vor der Lizenzierung vorlegen lassen.",
+      "source": "https://amerikanskfotboll.swe3.se/ulu-truppen-uttagen-till-nm/",
+      "host": "swe3.se"
+    },
+    "Frederik Fjeldseth|NCAA Division III": {
+      "status": "europaeisch",
+      "label": "Norweger – nach Beleglage keine A-Kennzeichnung",
+      "note": "American Football International nennt ihn „Norwegian receiver“, laut seiner College-Biografie spielte er von 2017 bis 2021 für die norwegische Nationalmannschaft. Norwegen ist als EWR-Staat mit der EU assoziiert; nach § 68 BSO wäre er damit kein Ausländer und belegt keinen der zehn A-Pässe. Den Pass selbst sollte sich ein Klub vor der Lizenzierung vorlegen lassen.",
+      "source": "https://dickinsonathletics.com/roster.aspx?rp_id=9431",
+      "host": "dickinsonathletics.com"
+    },
+    "Joaquin Acuna|NCAA Division III": {
+      "status": "pruefen",
+      "label": "Pass prüfen – Heimatort in Deutschland",
+      "note": "Dickinson nennt ihn „native of St. Leon, Germany“. Ein Heimatort ist kein Pass, die Staatsangehörigkeit ist nicht belegt. Mit deutschem oder anderem EU-Pass bräuchte er keine A-Kennzeichnung – die Rückfrage lohnt sich.",
+      "source": "https://dickinsonathletics.com/news/2026/10/5/football-fb-acuna-and-sorensen-named-cc-athletes-of-the-week.aspx",
+      "host": "dickinsonathletics.com 2026"
+    },
+    "Toby Spalinger|NCAA Division III": {
+      "status": "pruefen",
+      "label": "Pass prüfen – Heimatort in England",
+      "note": "Laut D3football.com in Chandler's Ford aufgewachsen und über einen Klub in Hampshire und die NFL Academy ans College gekommen. Die Staatsangehörigkeit ist nicht belegt. § 68 BSO nennt Großbritannien ausdrücklich: Mit britischem Pass bräuchte er keine A-Kennzeichnung.",
+      "source": "https://www.d3football.com/columns/around-the-nation/2026/lake-forest-toby-spalinger-long-voyage-starting-lineup",
+      "host": "d3football.com"
+    },
+    "David Weber|NCAA Division II": {
+      "status": "pruefen",
+      "label": "Pass prüfen – Heimatort in der Schweiz",
+      "note": "Der Kader von Central Washington nennt Sevelen in der Schweiz als Heimatort und die Calanda Broncos als frühere Station, dazu ein Gymnasium in Vaduz und ein Studium in Zürich. Die Staatsangehörigkeit ist nicht belegt. Mit Schweizer Pass bräuchte er nach § 68 BSO keine A-Kennzeichnung.",
+      "source": "https://wildcatsports.com/roster.aspx?rp_id=9368",
+      "host": "wildcatsports.com"
     }
   },
   "_status": {

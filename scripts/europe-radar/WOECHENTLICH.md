@@ -72,6 +72,20 @@ Drei Signale, in dieser Reihenfolge belastbar:
 3. **Hometown aus dem College-Kader** – liegt sie außerhalb der USA, ist der
    Spieler Kandidat; `crawl-roster.mjs` holt sie mit.
 
+### 3a. Europäer in US-Kadern
+
+```
+node scripts/europe-radar/check-europakader.mjs
+```
+
+`check-passport.mjs` prüft nur, wer schon im Radar steht. Dieses Skript geht den
+umgekehrten Weg: Es liest die aktuellen Kader aller Hochschulen aus `HOSTS` und
+meldet Spieler im Abschlussjahr mit europäischem Heimatort (`--alle` zeigt auch
+die jüngeren Jahrgänge). Aufgenommen wird nur, wer Einsätze und eine zweite
+Quelle hat. Der Heimatort allein ergibt höchstens `pruefen`; `europaeisch`
+verlangt Nationalteam oder Fachpresse. Ergänzende Quelle für Schweden:
+rig.swe3.se („RIG alumni i USA“).
+
 ### 3b. Die europäische Großmutter
 
 Der Pass muss nicht vorhanden sein – es reicht, wenn er schnell zu holen ist.

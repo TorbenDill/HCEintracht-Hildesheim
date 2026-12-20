@@ -65,6 +65,7 @@ node crawl-stats.mjs <host> <saison> "<Nachname, Vorname>"   # Saisonzahlen
 node find-hosts.mjs         # Athletics-Domain einer Hochschule ermitteln
 node verify-hosts.mjs       # … und gegen den Kader prüfen, dann --schreiben
 node check-passport.mjs     # europäische Pässe (§ 68 BSO) suchen
+node check-europakader.mjs  # Europaeer in US-Kadern finden
 node check-abstammung.mjs   # Bios nach Abstammung und Instagram durchsuchen
 node apply-passport.mjs     # belegte Pass-Fälle eintragen
 node apply-bio.mjs          # belegte Instagram-Accounts eintragen
@@ -94,10 +95,13 @@ Unterschied zwischen „interessant" und „sofort anrufen". Belegte Fälle steh
 in `passport-status.json`, die Suche läuft über `check-passport.mjs`
 (Europlayers-Feld „Citizenship", Hometown außerhalb der USA, Fachpresse).
 
-Stand 28.11.2026 ist genau ein Fall belegt: Bay Harvey, Schweizer Staatsbürger,
-seit 2026 bei den Potsdam Royals und im GFL Bowl 2026. Zwei weitere Spieler
-sind als US-Pass belegt, 169 Einträge haben keinen belegten Status — und das
-steht auf der Seite auch so, weil „nicht belegt" nicht „US-Pass" heißt.
+Stand 20.12.2026 sind drei Fälle belegt: Bay Harvey (Schweiz), Alexander
+Pellikka (Schweden, Nachwuchs-Nationalkader 2019) und Frederik Fjeldseth
+(Norwegen, Nationalteam 2017 bis 2021). Drei weitere stehen auf `pruefen`
+(Acuna, Weber, Spalinger: europäischer Heimatort, aber kein Beleg für den
+Pass), zwei sind als US-Pass belegt. Alle übrigen Einträge haben keinen
+belegten Status — und das steht auf der Seite auch so, weil „nicht belegt"
+nicht „US-Pass" heißt.
 
 Der Pass muss aber nicht vorhanden sein, er muss erreichbar sein: Irland gibt
 die Staatsbürgerschaft über einen dort geborenen Großelternteil heraus (Foreign
