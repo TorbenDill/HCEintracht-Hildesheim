@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "note": "Zwei Zugänge in dieselbe Liste: alle All-America-Auswahlen der Saison 2025 aus NCAA Division II, Division III und NAIA, die sich mit mindestens zwei unabhängigen Quellen belegen lassen (ausgewertet wurden die Teams von Associated Press, AFCA und D3football.com sowie die Einzelauszeichnungen Harlon Hill Trophy, Gene Upshaw Award, Gagliardi Trophy und Cliff Harris Award) – dazu die Statistikführer der laufenden Saison 2026, die über Produktion statt über eine Auswahl auffallen. Europlayers- und Hudl-Links erscheinen nur, wenn dort wirklich ein Profil existiert und eindeutig diesem Spieler zugeordnet werden konnte. Körpermaße stammen, wo sie fehlten, aus den offiziellen College-Kadern; drei Hochschulen veröffentlichen keine. Spieler mit europäischem Pass sind als „Kein Importplatz\" markiert – sie brauchen nach § 68 BSO keine A-Kennzeichnung.",
   "players": [
     {
@@ -77,7 +77,8 @@
       "hometown": "Carlsbad, California",
       "honors": [
         "Harlon-Hill-Finalist 2026",
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "D2CCA Second Team All-America 2026"
       ],
       "sources": {
         "goaugie.com": "https://goaugie.com/sports/football/stats/2026",
@@ -85,7 +86,8 @@
         "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy",
+        "goaugie.com 2026": "https://goaugie.com/news/2026/12/15/football-sattler-and-hensley-garner-d2cca-all-american-honors.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -159,7 +161,7 @@
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/25461728/jordan-pachot",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -184,8 +186,8 @@
       "weight": "205 lbs",
       "hometown": "Annapolis, Maryland",
       "honors": [
-        "AP First Team All-America 2026",
-        "Harlon-Hill-Finalist 2026"
+        "Harlon-Hill-Finalist 2026",
+        "AP First Team All-America 2026"
       ],
       "sources": {
         "uncpbraves.com": "https://uncpbraves.com/sports/football/stats/2026",
@@ -196,7 +198,7 @@
         "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/10753078/josh-ehrlich",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -232,7 +234,7 @@
         "greatamericanconference.com 2026": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/12206510/judd-novak",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -255,8 +257,8 @@
       "weight": "195 lbs",
       "hometown": "Peoria, Arizona",
       "honors": [
-        "AP First Team All-America 2026",
-        "Harlon-Hill-Finalist 2026"
+        "Harlon-Hill-Finalist 2026",
+        "AP First Team All-America 2026"
       ],
       "sources": {
         "gothunderwolves.com": "https://gothunderwolves.com/sports/football/stats/2026",
@@ -266,7 +268,7 @@
         "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/14825913/navi-bruzon",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -321,8 +323,9 @@
       "weight": "225 lbs",
       "hometown": "Searcy, Arkansas",
       "honors": [
-        "AP Second Team All-America 2026",
         "Harlon-Hill-Finalist 2026",
+        "AP Second Team All-America 2026",
+        "D2CCA Second Team All-America 2026",
         "Harlon-Hill-Finalist 2025",
         "AP First Team All-America 2025",
         "AFCA Coaches All-America 2025",
@@ -338,7 +341,8 @@
         "hardingsports.com": "https://hardingsports.com/news/2026/1/24/football-miller-selected-as-darren-mcfadden-award-winner.aspx",
         "greatamericanconference.com 2026": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
+        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy",
+        "hardingsports.com 2026": "https://hardingsports.com/news/2026/12/15/williams-regan-and-miller-named-to-2026-d2cca-all-america-football-team.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17859210/andrew-miller",
@@ -447,7 +451,7 @@
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/17855665/hank-kraft",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -582,7 +586,7 @@
         "wildcatsports.com": "https://wildcatsports.com/roster.aspx?rp_id=9330"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/12690579/ryder-bumgarner",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -616,7 +620,7 @@
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/11843842/christian-kretz",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -799,8 +803,8 @@
       "weight": "185 lbs",
       "hometown": "Temperance, Michigan",
       "honors": [
-        "AP First Team All-America 2026",
         "Harlon-Hill-Nominee 2026",
+        "AP First Team All-America 2026",
         "AP Second Team All-America 2025",
         "D2CCA First Team All-America 2025"
       ],
@@ -810,7 +814,7 @@
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19409759/shea-ruddy",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -928,7 +932,7 @@
         "kubears.com": "https://kubears.com/roster.aspx?rp_id=11609"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/18007929/adam-conklin",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -985,14 +989,16 @@
       "hometown": "The Woodlands, Texas",
       "honors": [
         "AP Second Team All-America 2026",
+        "D2CCA First Team All-America 2026",
         "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "hardingsports.com": "https://hardingsports.com/roster.aspx?rp_id=19947"
+        "hardingsports.com": "https://hardingsports.com/roster.aspx?rp_id=19947",
+        "hardingsports.com 2026": "https://hardingsports.com/news/2026/12/15/williams-regan-and-miller-named-to-2026-d2cca-all-america-football-team.aspx"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/10873157/cobe-williams",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -1025,7 +1031,7 @@
         "hardingsports.com": "https://hardingsports.com/roster.aspx?rp_id=19893"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19693271/isaac-gray",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -1050,14 +1056,16 @@
       "hometown": "Detroit, Michigan",
       "honors": [
         "Gene-Upshaw-Award-Gewinner 2026 (bester D2-Lineman)",
-        "AP First Team All-America 2026"
+        "AP First Team All-America 2026",
+        "D2CCA First Team All-America 2026"
       ],
       "sources": {
         "d2football.com": "https://www.d2football.com/jarvis-windom-wins-upshaw-award/",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "hardingsports.com": "https://hardingsports.com/news/2026/12/15/williams-regan-and-miller-named-to-2026-d2cca-all-america-football-team.aspx"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/16280868/jarvis-windom",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -1250,7 +1258,7 @@
         "wingatebulldogs.com": "https://wingatebulldogs.com/roster.aspx?rp_id=13901"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/17952679/will-hart",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -1313,7 +1321,7 @@
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/16220356/clayton-power",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -1364,6 +1372,7 @@
       "honors": [
         "Gene-Upshaw-Finalist 2026",
         "AP First Team All-America 2026",
+        "D2CCA First Team All-America 2026",
         "Defensive Player of the Year der Conference Carolinas"
       ],
       "sources": {
@@ -1427,16 +1436,18 @@
       "hometown": "Frankfort, Illinois",
       "honors": [
         "AP First Team All-America 2026",
+        "D2CCA First Team All-America 2026",
         "Harlon-Hill-Nominee 2026"
       ],
       "sources": {
         "msumavericks.com": "https://msumavericks.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/36",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "msumavericks.com 2026": "https://msumavericks.com/news/2026/12/15/football-hawkinson-and-wright-add-d2cca-all-america-accolades.aspx"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/25603187/jack-hawkinson",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -1618,11 +1629,13 @@
       "weight": "215 lbs",
       "hometown": "Madison, Wisconsin",
       "honors": [
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "D2CCA Second Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "michigantechhuskies.com": "https://michigantechhuskies.com/roster.aspx?rp_id=8341"
+        "michigantechhuskies.com": "https://michigantechhuskies.com/roster.aspx?rp_id=8341",
+        "mininggazette.com": "https://www.mininggazette.com/sports/local-sports/2026/12/koch-and-devries-named-d2cca-second-team-all-americans/"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1720,7 +1733,7 @@
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19591423/jake-adams",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -1744,8 +1757,8 @@
       "weight": "230 lbs",
       "hometown": "Osage City, Kansas",
       "honors": [
-        "AP Second Team All-America 2026",
         "Harlon-Hill-Nominee 2026",
+        "AP Second Team All-America 2026",
         "AP First Team All-America 2025",
         "AFCA Coaches All-America 2025",
         "D2CCA First Team All-America 2025"
@@ -1780,15 +1793,15 @@
       "hometown": "Auburn, Massachusetts",
       "honors": [
         "Harlon-Hill-Nominee 2026",
-        "AP First Team All-America 2026",
-        "NE10 Most Valuable Player 2026"
+        "NE10 Most Valuable Player 2026",
+        "AP First Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
         "assumptiongreyhounds.com": "https://assumptiongreyhounds.com/roster.aspx?rp_id=11276"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/17737783/owen-fitzgerald",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -1850,7 +1863,7 @@
         "calvulcans.com": "https://calvulcans.com/roster.aspx?rp_id=8452"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/13037461/wilfredo-diaz",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -2060,7 +2073,7 @@
         "esuhornets.com": "https://esuhornets.com/roster.aspx?rp_id=7290"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/11094980/tyler-schultze",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -2151,7 +2164,7 @@
       ],
       "sources": {
         "wildcatsports.com": "https://wildcatsports.com/roster.aspx?rp_id=9368",
-        "dailyrecordnews.com": "https://www.dailyrecordnews.com/sports/cwu-football-goes-back-to-back-in-special-teams-honorees/article_66ca612c-c013-430a-a193-ee0c8001b965.html"
+        "sportsgrid.com": "https://www.sportsgrid.com/cfb/players/david-weber/98385"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2192,7 +2205,7 @@
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/15812248/elijah-guyton",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -2251,7 +2264,7 @@
         "esuwarriors.com": "https://esuwarriors.com/roster.aspx?rp_id=13250"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19124896/ty-quintois",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -2509,8 +2522,8 @@
       "weight": "185 lbs",
       "hometown": "Solon, Ohio",
       "honors": [
-        "AP Third Team All-America 2026",
-        "Gagliardi-Halbfinalist 2026"
+        "Gagliardi-Halbfinalist 2026",
+        "AP Third Team All-America 2026"
       ],
       "sources": {
         "bwyellowjackets.com": "https://bwyellowjackets.com/sports/football/stats/2026",
@@ -2519,7 +2532,7 @@
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19611929/charlie-bubonics",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -2582,7 +2595,7 @@
         "athletics.carleton.edu": "https://athletics.carleton.edu/roster.aspx?rp_id=3286"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/8049254/jack-curtis",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -2682,7 +2695,7 @@
         "calvinknights.com": "https://calvinknights.com/roster.aspx?rp_id=8029"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/9508939/thomas-vaccaro",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -2905,9 +2918,9 @@
       "weight": "205 lbs",
       "hometown": "Clayton, North Carolina",
       "honors": [
+        "Gagliardi-Halbfinalist 2026",
         "AP Second Team All-America 2026",
-        "AFCA First Team All-America 2026",
-        "Gagliardi-Halbfinalist 2026"
+        "AFCA First Team All-America 2026"
       ],
       "sources": {
         "hscathletics.com": "https://hscathletics.com/sports/football/stats/2026",
@@ -2917,7 +2930,7 @@
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19587168/terry-hicks",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -3008,8 +3021,8 @@
       "weight": "175 lbs",
       "hometown": "Queen Creek, Arizona",
       "honors": [
-        "AFCA Second Team All-America 2026",
-        "Gagliardi-Halbfinalist 2026"
+        "Gagliardi-Halbfinalist 2026",
+        "AFCA Second Team All-America 2026"
       ],
       "sources": {
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/455",
@@ -3112,7 +3125,7 @@
         "americanfootballinternational.com": "https://www.americanfootballinternational.com/ncaa-div-iii-trick-or-treat-as-dickinson-devils-snatch-halloween-thriller-in-overtime/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/9241555/frederik-fjeldseth",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -3407,7 +3420,7 @@
         "swe3.se": "https://amerikanskfotboll.swe3.se/ulu-truppen-uttagen-till-nm/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/10009146/alexander-pellikka",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -3799,7 +3812,7 @@
         "d3football.com": "https://www.d3football.com/columns/around-the-nation/2026/lake-forest-toby-spalinger-long-voyage-starting-lineup"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/17839584/toby-spalinger",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -3871,7 +3884,7 @@
         "bostonglobe.com": "https://www.bostonglobe.com/2026/12/17/sports/college-football-ap-all-american/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19766662/caleb-luz",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -4119,7 +4132,7 @@
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/11603315/peter-johanik",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -4238,7 +4251,7 @@
         "dickinsonathletics.com 2026": "https://dickinsonathletics.com/news/2026/10/5/football-fb-acuna-and-sorensen-named-cc-athletes-of-the-week.aspx"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19765691/joaquin-acuna",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -4499,7 +4512,7 @@
         "gojohnnies.com": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/17559025/tj-scannell",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -4876,7 +4889,7 @@
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19475266/zeshan-dixon",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -4999,7 +5012,7 @@
         "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=9099"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/23336328/pedro-altamirano",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -5065,7 +5078,7 @@
         "golinfieldwildcats.com": "https://golinfieldwildcats.com/roster.aspx?rp_id=19506"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/17813940/cade-johannsen",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -5126,7 +5139,7 @@
         "blazers.belhaven.edu": "https://blazers.belhaven.edu/roster.aspx?rp_id=10379"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/10057388/kyle-norris",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -5331,6 +5344,7 @@
       "honors": [
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026",
         "AP First Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
@@ -5339,7 +5353,8 @@
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -5396,15 +5411,17 @@
       "hometown": "Rancho Cucamonga, California",
       "honors": [
         "AFCA First Team All-America 2026",
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "VSN First Team All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "stubobcats.com": "https://stubobcats.com/roster.aspx?rp_id=13472"
+        "stubobcats.com": "https://stubobcats.com/roster.aspx?rp_id=13472",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/21108938/isaiah-lopez",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -5429,12 +5446,14 @@
       "hometown": "Seagoville, Texas",
       "honors": [
         "AFCA Second Team All-America 2026",
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "VSN Second Team All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "macbulldogs.com": "https://macbulldogs.com/roster.aspx?rp_id=11037"
+        "macbulldogs.com": "https://macbulldogs.com/roster.aspx?rp_id=11037",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -5491,17 +5510,19 @@
       "honors": [
         "NAIA Player of the Year 2026",
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/18/indiana-wesleyans-ryan-whitwell-named-2026-naia-football-player-of-the-year/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12073",
         "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
-        "sports.yahoo.com": "https://sports.yahoo.com/college-football/articles/indiana-wesleyan-wins-schools-first-215421302.html"
+        "sports.yahoo.com": "https://sports.yahoo.com/college-football/articles/indiana-wesleyan-wins-schools-first-215421302.html",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/21841231/ryan-whitwell",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -5527,6 +5548,7 @@
       "honors": [
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026",
         "AP First Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
@@ -5536,7 +5558,8 @@
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
-        "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/"
+        "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
+        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17925060/drew-sellon",
@@ -5560,12 +5583,14 @@
       "weight": "170 lbs",
       "hometown": "Dillon, Montana",
       "honors": [
+        "VSN Third Team All-America 2026",
         "AP Second Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -5761,15 +5786,17 @@
       "hometown": "Mount Vernon, Missouri",
       "honors": [
         "AFCA First Team All-America 2026",
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "VSN Third Team All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "evangelathletics.com": "https://evangelathletics.com/roster.aspx?rp_id=9362"
+        "evangelathletics.com": "https://evangelathletics.com/roster.aspx?rp_id=9362",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/11465604/dominic-dawson",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -5794,15 +5821,17 @@
       "hometown": "Olivet, Michigan",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA Second Team All-America 2026"
+        "AFCA Second Team All-America 2026",
+        "VSN First Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
-        "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12040"
+        "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12040",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19683699/drew-priddy",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -5911,14 +5940,16 @@
       "hometown": "Dalton, Georgia",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "VSN Third Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/13074743/jayden-calhoun",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -5943,6 +5974,7 @@
       "hometown": "Atlanta",
       "honors": [
         "AP First Team All-America 2026",
+        "VSN Second Team All-America 2026",
         "AP First Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
@@ -5950,7 +5982,8 @@
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17329048/kyree-watkins",
@@ -5974,12 +6007,14 @@
       "hometown": "Louisville, Kentucky",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA Second Team All-America 2026"
+        "AFCA Second Team All-America 2026",
+        "VSN First Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
-        "lindseyathletics.com": "https://lindseyathletics.com/roster.aspx?rp_id=28272"
+        "lindseyathletics.com": "https://lindseyathletics.com/roster.aspx?rp_id=28272",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -6066,12 +6101,14 @@
       "weight": "285 lbs",
       "hometown": "Franklin, Indiana",
       "honors": [
+        "VSN First Team All-America 2026",
         "AP Second Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19589938/reece-byerly",
@@ -6182,13 +6219,15 @@
       "honors": [
         "Cliff-Harris-Finalist 2026 (NAIA)",
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "gocumberlandathletics.com": "https://gocumberlandathletics.com/roster.aspx?rp_id=14366",
-        "montanasports.com": "https://www.montanasports.com/college/frontier-conference/montana-techs-trevor-miller-wins-2026-cliff-harris-award-for-naia"
+        "montanasports.com": "https://www.montanasports.com/college/frontier-conference/montana-techs-trevor-miller-wins-2026-cliff-harris-award-for-naia",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -6421,17 +6460,19 @@
       "honors": [
         "Cliff-Harris-Finalist 2026 (NAIA)",
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "godordt.com": "https://godordt.com/roster.aspx?rp_id=14893",
         "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
-        "montanasports.com": "https://www.montanasports.com/college/frontier-conference/montana-techs-trevor-miller-wins-2026-cliff-harris-award-for-naia"
+        "montanasports.com": "https://www.montanasports.com/college/frontier-conference/montana-techs-trevor-miller-wins-2026-cliff-harris-award-for-naia",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/13008754/isaac-kacmarynski",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -6541,12 +6582,14 @@
       "weight": "179 lbs",
       "hometown": "Maryville, Tennessee",
       "honors": [
+        "VSN Third Team All-America 2026",
         "AP Second Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
-        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/"
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19296715/cannon-johnson",
@@ -6572,6 +6615,7 @@
       "honors": [
         "AP Second Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026",
         "AP First Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
@@ -6580,7 +6624,8 @@
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -6633,15 +6678,17 @@
       "hometown": "Forest City, Iowa",
       "honors": [
         "AFCA Second Team All-America 2026",
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "VSN First Team All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "gvvikings.com": "https://gvvikings.com/roster.aspx?rp_id=15280"
+        "gvvikings.com": "https://gvvikings.com/roster.aspx?rp_id=15280",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
-      "hudl_url": null,
+      "hudl_url": "https://www.hudl.com/profile/19476875/kellen-moore",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -6749,12 +6796,14 @@
       "hometown": "Harlan, Iowa",
       "honors": [
         "AFCA Second Team All-America 2026",
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "VSN Third Team All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "godordt.com": "https://godordt.com/roster.aspx?rp_id=14898"
+        "godordt.com": "https://godordt.com/roster.aspx?rp_id=14898",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -6869,12 +6918,14 @@
       "hometown": "Lafayette, Colorado",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "VSN Second Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
-        "kwucoyotes.com": "https://kwucoyotes.com/roster.aspx?rp_id=12718"
+        "kwucoyotes.com": "https://kwucoyotes.com/roster.aspx?rp_id=12718",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -6931,6 +6982,7 @@
       "honors": [
         "AP Second Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026",
         "AP First Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
@@ -6939,7 +6991,8 @@
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19297497/levi-torgerson",

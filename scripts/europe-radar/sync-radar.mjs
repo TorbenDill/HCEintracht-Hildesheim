@@ -31,7 +31,7 @@ const AWARD_MUSTER = [
   /Gagliardi-(?:Nominee|Halbfinalist|Finalist|Gewinner)\s*20\d\d/g,
   /Cliff-Harris-(?:Nominee|Finalist|Gewinner)\s*20\d\d/g,
   /Offensive Player of the Year der [A-Za-zÄÖÜäöüß\- ]+Conference/g,
-  /(?:AP|AFCA) (?:First|Second|Third) Team All-America 20\d\d/g,
+  /(?:AP|AFCA|D2CCA|VSN) (?:First|Second|Third) Team All-America 20\d\d/g,
 ];
 // Dieselbe Auszeichnung steht in den Profilen mal als Etikett, mal im Satz
 // ("West Liberty nominierte ihn fuer die Harlon Hill Trophy"). Beides zaehlt,

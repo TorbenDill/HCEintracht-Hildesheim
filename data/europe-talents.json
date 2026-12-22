@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "intro": "Nicht jeder herausragende College-Football-Spieler geht in die NFL. In Division II und III (und teils NAIA) spielen jedes Jahr Athleten, deren Produktion und Physis für die GFL (German Football League) und die anderen europäischen Ligen sofortigen Star-Status bedeuten würde. Das Vorbild sind Karrieren wie die von AJ Wentland (McKendree, Division II), der als GFL-Rookie mit 206 Tackles einen Ligarekord aufstellte, Griffin Neal (Concordia-Moorhead, Division III), der bei den Hildesheim Invaders anfing und es bis ins NFL-Camp der Saints schaffte, oder Casey Therriault, der Braunschweig zu vier German Bowls und einem Eurobowl führte. Wie gut das funktioniert, zeigt der aktuellste Fall aus dieser Liste: Bay Harvey, im Dezember noch Gagliardi-Finalist in der Division III, führte die Potsdam Royals als Mid-Season-Verpflichtung bis in den GFL Bowl 2026. Diese Liste sammelt genau solche Talente. Sie ist bewusst KEIN Draft-Big-Board und folgt keiner NFL-Draft-Eligibility-Logik.",
   "players": [
     {
@@ -1947,18 +1947,20 @@
       "height": "6'0\"",
       "weight": "295 lbs",
       "highlight": "AP First Team All-America Offensive Lineman bei Friends (Kansas), NAIA.",
-      "report_de": "Kyree Watkins war 2025 einer der besten Offensive Linemen der gesamten NAIA und wurde von der AP ins First Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Bei 6'0\" und 250 Pfund ist der Senior aus Atlanta kompakt, aber technisch versiert. Er spielte seine Karriere für Friends (Kansas), ein NAIA-Programm im Kansas Collegiate Athletic Conference. 2026 spielte er als Senior ein weiteres Jahr für Friends. Für die Saison 2027 ist er zu haben. Zum Saisonende kam hinzu: AP First Team All-America 2026.",
+      "report_de": "Kyree Watkins war 2025 einer der besten Offensive Linemen der gesamten NAIA und wurde von der AP ins First Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Bei 6'0\" und 250 Pfund ist der Senior aus Atlanta kompakt, aber technisch versiert. Er spielte seine Karriere für Friends (Kansas), ein NAIA-Programm im Kansas Collegiate Athletic Conference. 2026 spielte er als Senior ein weiteres Jahr für Friends. Für die Saison 2027 ist er zu haben. Zum Saisonende kam hinzu: AP First Team All-America 2026. Dazu VSN Second Team All-America 2026.",
       "sources": [
         "apnews.com",
         "victorysportsnetwork.com",
         "friendsathletics.com",
-        "lethbridgeherald.com"
+        "lethbridgeherald.com",
+        "victorysportsnetwork.com 2026"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "friendsathletics.com": "https://friendsathletics.com/sports/football/roster/2026",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "passport": null
     },
@@ -2015,16 +2017,18 @@
       "height": "6'3\"",
       "weight": "285 lbs",
       "highlight": "AP Second Team All-America der NAIA in einer Offense, die 44,3 Punkte und 411 Yards pro Spiel produzierte – bei nur 15 abgegebenen Sacks in zwölf Spielen.",
-      "report_de": "Reece Byerly war 2025 Teil einer der produktivsten Offensive Lines der NAIA und wurde von der AP ins Second Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Die Zahlen hinter dieser Line sind der eigentliche Beleg: Marian kam in zwölf Spielen auf 44,25 Punkte und 411,1 Yards pro Spiel, lief 2.856 Yards bei 5,5 Yards pro Versuch und 46 Rushing-Touchdowns – und gab dabei nur 15 Sacks für 106 Yards ab, also 1,25 pro Spiel. Bei 6'3\" und 285 Pfund bringt der Guard aus Franklin, Indiana, einen Rahmen mit, der in europäischen Ligen sofort als Innenposten funktioniert. Wichtig vor jeder Kontaktaufnahme: Byerly steht auch im Kader 2026 von Marian und wird dort weiter als Redshirt Junior geführt – er ist also kein Kandidat für sofort, sondern erst nach seiner letzten College-Saison. Genau das sagt auch sein Eintrag im Scouting-Radar weiter unten.",
+      "report_de": "Reece Byerly war 2025 Teil einer der produktivsten Offensive Lines der NAIA und wurde von der AP ins Second Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Die Zahlen hinter dieser Line sind der eigentliche Beleg: Marian kam in zwölf Spielen auf 44,25 Punkte und 411,1 Yards pro Spiel, lief 2.856 Yards bei 5,5 Yards pro Versuch und 46 Rushing-Touchdowns – und gab dabei nur 15 Sacks für 106 Yards ab, also 1,25 pro Spiel. Bei 6'3\" und 285 Pfund bringt der Guard aus Franklin, Indiana, einen Rahmen mit, der in europäischen Ligen sofort als Innenposten funktioniert. Wichtig vor jeder Kontaktaufnahme: Byerly steht auch im Kader 2026 von Marian und wird dort weiter als Redshirt Junior geführt – er ist also kein Kandidat für sofort, sondern erst nach seiner letzten College-Saison. Genau das sagt auch sein Eintrag im Scouting-Radar weiter unten. Dazu VSN First Team All-America 2026.",
       "sources": [
         "apnews.com",
         "victorysportsnetwork.com",
-        "muknights.com"
+        "muknights.com",
+        "victorysportsnetwork.com 2026"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
-        "muknights.com": "https://muknights.com/sports/football/roster/2026"
+        "muknights.com": "https://muknights.com/sports/football/roster/2026",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "passport": null
     },
@@ -2321,20 +2325,22 @@
       "height": "5'9\"",
       "weight": "170 lbs",
       "highlight": "5'9\", 170 Pfund – AP First Team All-America Return-Specialist bei Montana Tech, NAIA.",
-      "report_de": "Levi Torgerson war 2025 einer der gefährlichsten Return-Specialists der gesamten NAIA und wurde von der AP ins First Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Bei 5'9\" und 170 Pfund ist er ein kompakter, extrem wendiger Spielertyp mit reiner Big-Play-Fähigkeit im offenen Feld. Der Senior aus Great Falls, Montana, spielte seine Karriere für Montana Tech. Für europäische Special Teams, wo ein einzelner Return-Touchdown ein Spiel entscheiden kann, wäre er ein sofortiger Gefahrenherd. 2026 spielte er ein weiteres Jahr für Montana Tech und kam in 15 Spielen bis ins NAIA-Finale auf 118 Receptions für 1.154 Yards und zwölf Touchdowns, dazu 428 Punt-Return-Yards. Für die Saison 2027 ist er zu haben. Zum Saisonende kam hinzu: AP Second Team All-America 2026 und AFCA First Team All-America 2026.",
+      "report_de": "Levi Torgerson war 2025 einer der gefährlichsten Return-Specialists der gesamten NAIA und wurde von der AP ins First Team All-America gewählt, die AFCA würdigte ihn zusätzlich. Bei 5'9\" und 170 Pfund ist er ein kompakter, extrem wendiger Spielertyp mit reiner Big-Play-Fähigkeit im offenen Feld. Der Senior aus Great Falls, Montana, spielte seine Karriere für Montana Tech. Für europäische Special Teams, wo ein einzelner Return-Touchdown ein Spiel entscheiden kann, wäre er ein sofortiger Gefahrenherd. 2026 spielte er ein weiteres Jahr für Montana Tech und kam in 15 Spielen bis ins NAIA-Finale auf 118 Receptions für 1.154 Yards und zwölf Touchdowns, dazu 428 Punt-Return-Yards. Für die Saison 2027 ist er zu haben. Zum Saisonende kam hinzu: AP Second Team All-America 2026 und AFCA First Team All-America 2026. Dazu VSN First Team All-America 2026.",
       "sources": [
         "apnews.com",
         "victorysportsnetwork.com",
         "godiggers.com",
         "lethbridgeherald.com",
-        "victorysportsnetwork.com 2026"
+        "victorysportsnetwork.com 2026",
+        "victorysportsnetwork.com 12/2026"
       ],
       "source_urls": {
         "apnews.com": "https://apnews.com/article/naia-football-allamerica-3388d1849dab57d2bac94a0a0b509e65",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "godiggers.com": "https://godiggers.com/sports/football/roster/2026",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "passport": null
     },
@@ -2397,14 +2403,15 @@
       "height": "6'2\"",
       "weight": "206 lbs",
       "highlight": "Harlon-Hill-Finalist 2026: 4.095 Passing-Yards und 33 Touchdowns – meiste Passing-Yards der Division II, NSIC-Meister.",
-      "report_de": "Gunnar Hensley ist nach einer weitgehend verletzungsbedingt verpassten Saison 2025 als bester Passer der Division II zurückgekehrt: 303 von 459 Pässen für 4.095 Yards, 33 Touchdowns und sieben Interceptions in zwölf Spielen. Mit diesem Yard-Wert führt er laut NCAA-Statistik die Division II an. Augustana beendete die reguläre Saison mit 9:2 Siegen, teilte sich den Titel der NSIC und zog in die NCAA-Playoffs ein; Hensley wurde im Saisonverlauf mehrfach zum Offensive Player of the Week der Conference gewählt. Im November nominierte ihn Augustana für die Harlon Hill Trophy. Der Senior aus Carlsbad, Kalifornien, misst 6'2\" bei 206 Pfund und ist damit ein Pocket-Passer mit dem Volumen, das in der GFL und den übrigen europäischen Ligen von einem Import-Quarterback erwartet wird. Harlon-Hill-Finalist 2026: Bei der Wahl am 18. Dezember 2026 kam er mit 44 Punkten auf Rang sieben. Zum Saisonende kam hinzu: AP Second Team All-America 2026.",
+      "report_de": "Gunnar Hensley ist nach einer weitgehend verletzungsbedingt verpassten Saison 2025 als bester Passer der Division II zurückgekehrt: 303 von 459 Pässen für 4.095 Yards, 33 Touchdowns und sieben Interceptions in zwölf Spielen. Mit diesem Yard-Wert führt er laut NCAA-Statistik die Division II an. Augustana beendete die reguläre Saison mit 9:2 Siegen, teilte sich den Titel der NSIC und zog in die NCAA-Playoffs ein; Hensley wurde im Saisonverlauf mehrfach zum Offensive Player of the Week der Conference gewählt. Im November nominierte ihn Augustana für die Harlon Hill Trophy. Der Senior aus Carlsbad, Kalifornien, misst 6'2\" bei 206 Pfund und ist damit ein Pocket-Passer mit dem Volumen, das in der GFL und den übrigen europäischen Ligen von einem Import-Quarterback erwartet wird. Harlon-Hill-Finalist 2026: Bei der Wahl am 18. Dezember 2026 kam er mit 44 Punkten auf Rang sieben. Zum Saisonende kam hinzu: AP Second Team All-America 2026. Dazu D2CCA Second Team All-America 2026.",
       "sources": [
         "goaugie.com",
         "d2football.com",
         "dakotanewsnow.com",
         "greatamericanconference.com",
         "lethbridgeherald.com",
-        "ncaa.com"
+        "ncaa.com",
+        "goaugie.com 2026"
       ],
       "source_urls": {
         "goaugie.com": "https://goaugie.com/sports/football/stats/2026",
@@ -2412,7 +2419,8 @@
         "dakotanewsnow.com": "https://www.dakotanewsnow.com/2026/11/15/augie-finishes-regular-season-9-2-hensley-throws-350-yards/",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy",
+        "goaugie.com 2026": "https://goaugie.com/news/2026/12/15/football-sattler-and-hensley-garner-d2cca-all-american-honors.aspx"
       },
       "passport": null
     },
@@ -2583,18 +2591,20 @@
       "height": "6'5\"",
       "weight": "260 lbs",
       "highlight": "11 Sacks und 16 Tackles for Loss in zwölf Spielen, dazu zwei geblockte Kicks – Harlon-Hill-Nominee nach dem Wechsel aus der Big Ten.",
-      "report_de": "Jack Hawkinson kam als Graduate-Transfer von Minnesota aus der Big Ten nach Mankato und wurde dort 2026 zum produktivsten Pass-Rusher seines Teams: 40 Tackles, 16 Tackles for Loss, 11 Sacks und sechs Quarterback-Hurries in zwölf Spielen, dazu zwei geblockte Kicks. Bei den Sacks gehört er laut NCAA zur Spitzengruppe der Division II. Minnesota State nominierte ihn als einen von nur zwei Defensive Linemen für die Harlon Hill Trophy. Mit 6'5\" und 260 Pfund aus Frankfort, Illinois, bringt er die Länge eines Edge-Spielers und Erfahrung aus einem Power-Four-Programm mit. Sein Weg weicht vom klassischen Kleine-Schule-Profil ab, für europäische Klubs ist das eher ein Vorteil. Zum Saisonende kam hinzu: AP First Team All-America 2026.",
+      "report_de": "Jack Hawkinson kam als Graduate-Transfer von Minnesota aus der Big Ten nach Mankato und wurde dort 2026 zum produktivsten Pass-Rusher seines Teams: 40 Tackles, 16 Tackles for Loss, 11 Sacks und sechs Quarterback-Hurries in zwölf Spielen, dazu zwei geblockte Kicks. Bei den Sacks gehört er laut NCAA zur Spitzengruppe der Division II. Minnesota State nominierte ihn als einen von nur zwei Defensive Linemen für die Harlon Hill Trophy. Mit 6'5\" und 260 Pfund aus Frankfort, Illinois, bringt er die Länge eines Edge-Spielers und Erfahrung aus einem Power-Four-Programm mit. Sein Weg weicht vom klassischen Kleine-Schule-Profil ab, für europäische Klubs ist das eher ein Vorteil. Zum Saisonende kam hinzu: AP First Team All-America 2026. Dazu D2CCA First Team All-America 2026.",
       "sources": [
         "msumavericks.com",
         "d2football.com",
         "ncaa.com",
-        "lethbridgeherald.com"
+        "lethbridgeherald.com",
+        "msumavericks.com 2026"
       ],
       "source_urls": {
         "msumavericks.com": "https://msumavericks.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/36",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "msumavericks.com 2026": "https://msumavericks.com/news/2026/12/15/football-hawkinson-and-wright-add-d2cca-all-america-accolades.aspx"
       },
       "passport": null
     },
@@ -2727,20 +2737,22 @@
       "height": "6'0\"",
       "weight": "205 lbs",
       "highlight": "1.970 Rushing-Yards bei 8,0 Yards pro Lauf und 36 Touchdowns in 14 Spielen, dazu zum zweiten Mal in Folge AP First Team All-America.",
-      "report_de": "Davontaye Saunders stand bereits 2025 im AP First Team All-America der NAIA und im All-America-Team der AFCA. In seiner Abschlusssaison 2026 lief er in 14 Spielen 246-mal für 1.970 Yards, im Schnitt 8,0 Yards pro Lauf, und 31 Touchdowns; dazu fing er 25 Pässe für 367 Yards und fünf weitere Touchdowns. Der Senior aus Eminence, Kentucky, misst 6'0\" bei 205 Pfund und verbindet Größe mit einer Effizienz, die auf NAIA-Niveau selten ist. Bei Rushing-Touchdowns und All-Purpose-Yards führte er laut NAIA Mitte Dezember die gesamte Liga an. Zum Saisonende kam hinzu: AP First Team All-America 2026 und AFCA First Team All-America 2026.",
+      "report_de": "Davontaye Saunders stand bereits 2025 im AP First Team All-America der NAIA und im All-America-Team der AFCA. In seiner Abschlusssaison 2026 lief er in 14 Spielen 246-mal für 1.970 Yards, im Schnitt 8,0 Yards pro Lauf, und 31 Touchdowns; dazu fing er 25 Pässe für 367 Yards und fünf weitere Touchdowns. Der Senior aus Eminence, Kentucky, misst 6'0\" bei 205 Pfund und verbindet Größe mit einer Effizienz, die auf NAIA-Niveau selten ist. Bei Rushing-Touchdowns und All-Purpose-Yards führte er laut NAIA Mitte Dezember die gesamte Liga an. Zum Saisonende kam hinzu: AP First Team All-America 2026 und AFCA First Team All-America 2026. Dazu VSN First Team All-America 2026.",
       "sources": [
         "lindseyathletics.com",
         "victorysportsnetwork.com",
         "lethbridgeherald.com",
         "victorysportsnetwork.com 2026",
-        "naia.org"
+        "naia.org",
+        "victorysportsnetwork.com 12/2026"
       ],
       "source_urls": {
         "lindseyathletics.com": "https://lindseyathletics.com/sports/football/stats/2026",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2025/12/11/2025-afca-naia-football-all-america-teams-announced/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
-        "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/"
+        "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
+        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "passport": null
     },
@@ -2777,14 +2789,15 @@
       "height": "6'1\"",
       "weight": "225 lbs",
       "highlight": "Zweiter der Harlon-Hill-Wahl 2025 mit 2.048 Rushing-Yards, Dritter 2026 mit 1.811 Yards und 27 Touchdowns in 16 Spielen.",
-      "report_de": "Andrew Miller war 2025 der Hauptgrund für Hardings Laufspiel: 2.048 Rushing-Yards, 28 Touchdowns und 7,2 Yards pro Lauf, 14 Spiele mit mehr als 100 Yards, dazu der Vereinsrekord von 298 Yards gegen Henderson State. In der Wahl zur Harlon Hill Trophy wurde er Zweiter, außerdem erhielt er den Darren McFadden Award. 2026 kam er in 16 Spielen bis ins Finale der Division II auf 329 Läufe für 1.811 Yards und 27 Touchdowns und wurde erneut für die Harlon Hill Trophy nominiert. Mit 6'1\" und 225 Pfund ist der Fifth-Year-Spieler aus Searcy, Arkansas, ein großer, kraftvoller Back, der über zwei Jahre mehr als 450 Läufe getragen hat. Harlon-Hill-Finalist 2026: Bei der Wahl am 18. Dezember 2026 wurde er mit 69 Punkten Dritter. Zum Saisonende kam hinzu: AP Second Team All-America 2026.",
+      "report_de": "Andrew Miller war 2025 der Hauptgrund für Hardings Laufspiel: 2.048 Rushing-Yards, 28 Touchdowns und 7,2 Yards pro Lauf, 14 Spiele mit mehr als 100 Yards, dazu der Vereinsrekord von 298 Yards gegen Henderson State. In der Wahl zur Harlon Hill Trophy wurde er Zweiter, außerdem erhielt er den Darren McFadden Award. 2026 kam er in 16 Spielen bis ins Finale der Division II auf 329 Läufe für 1.811 Yards und 27 Touchdowns und wurde erneut für die Harlon Hill Trophy nominiert. Mit 6'1\" und 225 Pfund ist der Fifth-Year-Spieler aus Searcy, Arkansas, ein großer, kraftvoller Back, der über zwei Jahre mehr als 450 Läufe getragen hat. Harlon-Hill-Finalist 2026: Bei der Wahl am 18. Dezember 2026 wurde er mit 69 Punkten Dritter. Zum Saisonende kam hinzu: AP Second Team All-America 2026. Dazu D2CCA Second Team All-America 2026.",
       "sources": [
         "hardingsports.com",
         "d2football.com",
         "ncaa.com",
         "greatamericanconference.com",
         "lethbridgeherald.com",
-        "ncaa.com 2026"
+        "ncaa.com 2026",
+        "hardingsports.com 2026"
       ],
       "source_urls": {
         "hardingsports.com": "https://hardingsports.com/sports/football/stats/2026",
@@ -2792,7 +2805,8 @@
         "ncaa.com": "https://www.ncaa.com/news/football/article/2025-12-03/here-are-8-dii-football-harlon-hill-trophy-finalists-2025",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
+        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy",
+        "hardingsports.com 2026": "https://hardingsports.com/news/2026/12/15/williams-regan-and-miller-named-to-2026-d2cca-all-america-football-team.aspx"
       },
       "passport": null
     },
@@ -2944,11 +2958,11 @@
       "report_de": "David Weber aus Sevelen in der Schweiz kam über einen ungewöhnlichen Weg in die Division II: Gymnasium in Vaduz, Studium in Zürich, eine Saison als Fußballtorwart an der Gannon University in Pennsylvania – und im Kader von Central Washington stehen als frühere Station die Calanda Broncos. 2025 traf er 14 von 17 Field Goals und 66 von 67 Extrapunkten und stand im First Team der Lone Star Conference. 2026 übernahm er zusätzlich die Punts: 10 von 16 Field Goals (längstes 47 Yards), 61 von 65 Extrapunkte, 34 Punts für 38,8 Yards im Schnitt. Bei den Kickoffs erzielte er 61 Touchbacks in 84 Versuchen, ein klarer Vorteil bei der Feldposition. Zur Einordnung gehört die Quote aus der Distanz: Aus 40 bis 49 Yards traf er 2026 nur drei von acht Versuchen. Ob er den Schweizer Pass besitzt, ist nicht belegt und sollte direkt erfragt werden.",
       "sources": [
         "wildcatsports.com",
-        "dailyrecordnews.com"
+        "sportsgrid.com"
       ],
       "source_urls": {
         "wildcatsports.com": "https://wildcatsports.com/roster.aspx?rp_id=9368",
-        "dailyrecordnews.com": "https://www.dailyrecordnews.com/sports/cwu-football-goes-back-to-back-in-special-teams-honorees/article_66ca612c-c013-430a-a193-ee0c8001b965.html"
+        "sportsgrid.com": "https://www.sportsgrid.com/cfb/players/david-weber/98385"
       },
       "passport": {
         "status": "pruefen",
@@ -2967,20 +2981,22 @@
       "height": "6'1\"",
       "weight": "215 lbs",
       "highlight": "NAIA Player of the Year 2026: 2.176 Rushing-Yards und 32 Rushing-Touchdowns in 15 Spielen, Meister mit Indiana Wesleyan.",
-      "report_de": "Ryan Whitwell hat die Saison 2026 der NAIA geprägt wie kein anderer Spieler. Der Running Back von Indiana Wesleyan lief 325-mal für 2.176 Yards (6,7 pro Lauf) und 32 Touchdowns, dazu kamen ein Receiving-Touchdown und sogar ein Touchdown-Pass. Am 18. Dezember wurde er zum NAIA Player of the Year gewählt, einen Tag später gewann er mit seiner Mannschaft das Finale gegen Montana Tech mit 31:27 und steuerte 142 Rushing-Yards und drei Touchdowns bei. Sein Saisonbestwert sind 243 Yards gegen Saint Xavier. Der Senior aus Batavia, Illinois, begann seine College-Laufbahn in Indianapolis in der Division II. Mit 6'1\" und 215 Pfund hat er den Rahmen für viele Läufe pro Spiel; nach 325 Läufen in einer Saison sollte ein Klub die körperliche Belastung ansprechen. AP First Team All-America 2026 und AFCA First Team All-America 2026.",
+      "report_de": "Ryan Whitwell hat die Saison 2026 der NAIA geprägt wie kein anderer Spieler. Der Running Back von Indiana Wesleyan lief 325-mal für 2.176 Yards (6,7 pro Lauf) und 32 Touchdowns, dazu kamen ein Receiving-Touchdown und sogar ein Touchdown-Pass. Am 18. Dezember wurde er zum NAIA Player of the Year gewählt, einen Tag später gewann er mit seiner Mannschaft das Finale gegen Montana Tech mit 31:27 und steuerte 142 Rushing-Yards und drei Touchdowns bei. Sein Saisonbestwert sind 243 Yards gegen Saint Xavier. Der Senior aus Batavia, Illinois, begann seine College-Laufbahn in Indianapolis in der Division II. Mit 6'1\" und 215 Pfund hat er den Rahmen für viele Läufe pro Spiel; nach 325 Läufen in einer Saison sollte ein Klub die körperliche Belastung ansprechen. AP First Team All-America 2026 und AFCA First Team All-America 2026. Dazu VSN First Team All-America 2026.",
       "sources": [
         "victorysportsnetwork.com",
         "lethbridgeherald.com",
         "iwuwildcats.com",
         "naia.org",
-        "sports.yahoo.com"
+        "sports.yahoo.com",
+        "victorysportsnetwork.com 2026"
       ],
       "source_urls": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/18/indiana-wesleyans-ryan-whitwell-named-2026-naia-football-player-of-the-year/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12073",
         "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
-        "sports.yahoo.com": "https://sports.yahoo.com/college-football/articles/indiana-wesleyan-wins-schools-first-215421302.html"
+        "sports.yahoo.com": "https://sports.yahoo.com/college-football/articles/indiana-wesleyan-wins-schools-first-215421302.html",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
       },
       "passport": null
     }
