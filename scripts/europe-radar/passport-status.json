@@ -57,6 +57,20 @@
       "note": "Der Kader von Central Washington nennt Sevelen in der Schweiz als Heimatort und die Calanda Broncos als frühere Station, dazu ein Gymnasium in Vaduz und ein Studium in Zürich. Die Staatsangehörigkeit ist nicht belegt. Mit Schweizer Pass bräuchte er nach § 68 BSO keine A-Kennzeichnung.",
       "source": "https://wildcatsports.com/roster.aspx?rp_id=9368",
       "host": "wildcatsports.com"
+    },
+    "Chuk Uwechue|NCAA Division III": {
+      "status": "pruefen",
+      "label": "Pass prüfen – Heimatort in Großbritannien",
+      "note": "Der Kader von Dickinson nennt London als Heimatort und die NFL Academy in Großbritannien als Schule. Die Staatsangehörigkeit ist nicht belegt. § 68 BSO nennt Großbritannien ausdrücklich: Mit britischem Pass bräuchte er keine A-Kennzeichnung.",
+      "source": "https://dickinsonathletics.com/roster.aspx?rp_id=9466",
+      "host": "dickinsonathletics.com"
+    },
+    "Nico Reitz|NCAA Division III": {
+      "status": "pruefen",
+      "label": "Pass prüfen – Heimatort in Deutschland",
+      "note": "Der Kader von Dickinson nennt Büren in Deutschland als Heimatort. Die Staatsangehörigkeit ist nicht belegt. Mit deutschem oder anderem EU-Pass bräuchte er keine A-Kennzeichnung.",
+      "source": "https://dickinsonathletics.com/roster.aspx?rp_id=9461",
+      "host": "dickinsonathletics.com"
     }
   },
   "_status": {

@@ -3119,10 +3119,13 @@
       "height": "6'3\"",
       "weight": "220 lbs",
       "hometown": "Hokksund, Norway",
-      "honors": [],
+      "honors": [
+        "All-Centennial-Conference Honorable Mention 2026"
+      ],
       "sources": {
         "dickinsonathletics.com": "https://dickinsonathletics.com/roster.aspx?rp_id=9431",
-        "americanfootballinternational.com": "https://www.americanfootballinternational.com/ncaa-div-iii-trick-or-treat-as-dickinson-devils-snatch-halloween-thriller-in-overtime/"
+        "americanfootballinternational.com": "https://www.americanfootballinternational.com/ncaa-div-iii-trick-or-treat-as-dickinson-devils-snatch-halloween-thriller-in-overtime/",
+        "centennial.org": "https://centennial.org/news/2026/11/10/all-cc-football-2026-.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/9241555/frederik-fjeldseth",
@@ -3500,6 +3503,44 @@
       "passport": null
     },
     {
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": {
+        "status": "pruefen",
+        "label": "Pass prüfen – Heimatort in Großbritannien",
+        "note": "Der Kader von Dickinson nennt London als Heimatort und die NFL Academy in Großbritannien als Schule. Die Staatsangehörigkeit ist nicht belegt. § 68 BSO nennt Großbritannien ausdrücklich: Mit britischem Pass bräuchte er keine A-Kennzeichnung.",
+        "source": "https://dickinsonathletics.com/roster.aspx?rp_id=9466",
+        "route": null
+      },
+      "has_detail": false,
+      "name": "Chuk Uwechue",
+      "position": "OL",
+      "college": "Dickinson",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'6\"",
+      "weight": "320 lbs",
+      "hometown": "London, United Kingdom",
+      "honors": [
+        "All-Centennial-Conference First Team 2026"
+      ],
+      "sources": {
+        "dickinsonathletics.com": "https://dickinsonathletics.com/roster.aspx?rp_id=9466",
+        "centennial.org": "https://centennial.org/news/2026/11/10/all-cc-football-2026-.aspx",
+        "americanfootballinternational.com": "https://www.americanfootballinternational.com/ncaa-div-iii-trick-or-treat-as-dickinson-devils-snatch-halloween-thriller-in-overtime/"
+      },
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "stats_2026": "Offensive Lineman neben Alexander Pellikka in einer Line mit 221,4 Rushing-Yards pro Spiel; über die NFL Academy in London ans College gekommen (Dickinson, Stand 20.12.2026)"
+    },
+    {
       "name": "Cortez Jones",
       "position": "OL",
       "college": "North Central (Ill.)",
@@ -3708,6 +3749,44 @@
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": {
+        "status": "pruefen",
+        "label": "Pass prüfen – Heimatort in Deutschland",
+        "note": "Der Kader von Dickinson nennt Büren in Deutschland als Heimatort. Die Staatsangehörigkeit ist nicht belegt. Mit deutschem oder anderem EU-Pass bräuchte er keine A-Kennzeichnung.",
+        "source": "https://dickinsonathletics.com/roster.aspx?rp_id=9461",
+        "route": null
+      },
+      "has_detail": false,
+      "name": "Nico Reitz",
+      "position": "OL",
+      "college": "Dickinson",
+      "division": "NCAA Division III",
+      "class_year": "Junior",
+      "height": "6'9\"",
+      "weight": "330 lbs",
+      "hometown": "Bueren, Germany",
+      "honors": [
+        "All-Centennial-Conference Honorable Mention 2026"
+      ],
+      "sources": {
+        "dickinsonathletics.com": "https://dickinsonathletics.com/roster.aspx?rp_id=9461",
+        "centennial.org": "https://centennial.org/news/2026/11/10/all-cc-football-2026-.aspx",
+        "americanfootballinternational.com": "https://www.americanfootballinternational.com/ncaa-div-iii-trick-or-treat-as-dickinson-devils-snatch-halloween-thriller-in-overtime/"
+      },
+      "availability": "gebunden",
+      "eligibility_note": "Spielt 2026 als Junior für Dickinson – voraussichtlich noch ein College-Jahr 2027, frühestens 2028 verfügbar.",
+      "stats_2026": "Offensive Lineman, keine Box-Score-Statistik (Stand 20.12.2026)"
     },
     {
       "name": "Quentin Lehman",
