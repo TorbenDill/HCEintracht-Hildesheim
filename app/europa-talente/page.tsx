@@ -61,7 +61,7 @@ export default function EuropaTalentePage() {
           <p className="max-w-2xl text-sm leading-relaxed text-muted">
             {meta.intro}
           </p>
-          <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary-glow px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-widest text-primary">
+          <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary-glow px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-widest text-primary-dark">
             Kein NFL-Draft-Board – eigenständige Kategorie
           </div>
         </div>
@@ -120,7 +120,7 @@ export default function EuropaTalentePage() {
                     {p.position} · {p.college}
                   </p>
                 </div>
-                <span className="flex-shrink-0 rounded bg-surface-light px-2 py-1 text-xs font-bold uppercase text-primary">
+                <span className="flex-shrink-0 rounded bg-surface-light px-2 py-1 text-xs font-bold uppercase text-primary-dark">
                   {p.position}
                 </span>
               </div>
@@ -129,7 +129,7 @@ export default function EuropaTalentePage() {
                 <span className="rounded-full border border-border bg-background px-2.5 py-1 text-muted">
                   {p.division}
                 </span>
-                <span className="rounded-full border border-primary/30 bg-primary-glow px-2.5 py-1 text-primary">
+                <span className="rounded-full border border-primary/30 bg-primary-glow px-2.5 py-1 text-primary-dark">
                   {p.class_year}
                 </span>
                 <span className="rounded-full border border-accent/40 bg-accent-glow px-2.5 py-1 text-accent">
@@ -213,7 +213,7 @@ export default function EuropaTalentePage() {
             <span className="rounded-full border border-border bg-surface px-2.5 py-1 text-muted">
               {radarMeta.counts.total} Spieler
             </span>
-            <span className="rounded-full border border-primary/30 bg-primary-glow px-2.5 py-1 text-primary">
+            <span className="rounded-full border border-primary/30 bg-primary-glow px-2.5 py-1 text-primary-dark">
               {radarMeta.counts.europlayers} mit Europlayers-Profil
             </span>
             <span className="rounded-full border border-accent/40 bg-accent-glow px-2.5 py-1 text-accent">

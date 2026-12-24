@@ -42,7 +42,7 @@ export default function ImpressumPage() {
               Telefon:{" "}
               <a
                 href="tel:+491724522519"
-                className="text-primary hover:underline"
+                className="text-primary underline"
               >
                 0172 4522519
               </a>
@@ -50,7 +50,7 @@ export default function ImpressumPage() {
               E-Mail:{" "}
               <a
                 href="mailto:info@marketingberatung-dill.de"
-                className="text-primary hover:underline"
+                className="text-primary underline"
               >
                 info@marketingberatung-dill.de
               </a>
@@ -77,7 +77,7 @@ export default function ImpressumPage() {
                 href="https://www.linkedin.com/in/torben-dill-6094251b8/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-primary hover:underline"
+                className="text-primary underline"
               >
                 linkedin.com/in/torben-dill-6094251b8
               </a>
@@ -184,7 +184,7 @@ export default function ImpressumPage() {
                 href="https://ec.europa.eu/consumers/odr/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-primary hover:underline"
+                className="text-primary underline"
               >
                 https://ec.europa.eu/consumers/odr/
               </a>

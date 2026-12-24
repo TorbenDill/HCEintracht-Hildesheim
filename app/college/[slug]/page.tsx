@@ -153,7 +153,7 @@ export default async function CollegePage({
                   <span className="font-bold text-foreground group-hover:text-primary">
                     {c.name}
                   </span>
-                  <span className="rounded-full bg-primary-glow px-1.5 font-mono text-[10px] font-bold text-primary">
+                  <span className="rounded-full bg-primary-glow px-1.5 font-mono text-[10px] font-bold text-primary-dark">
                     {c.players.length}
                   </span>
                 </Link>

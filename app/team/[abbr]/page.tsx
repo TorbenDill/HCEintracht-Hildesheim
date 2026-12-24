@@ -171,7 +171,7 @@ export default async function TeamPage({
             {fits.map(({ need, players }) => (
               <div key={need}>
                 <h3 className="mb-2 flex items-center gap-2 text-sm font-bold text-foreground">
-                  <span className="rounded bg-surface-light px-2 py-0.5 font-mono text-xs text-primary">
+                  <span className="rounded bg-surface-light px-2 py-0.5 font-mono text-xs text-primary-dark">
                     {need}
                   </span>
                 </h3>
@@ -218,7 +218,7 @@ export default async function TeamPage({
                   href={`/team/${teamSlug(t.teamAbbr)}`}
                   className="group flex items-center gap-2 rounded-full border border-border bg-surface px-3.5 py-1.5 text-xs transition-all hover:border-primary/50"
                 >
-                  <span className="rounded-full bg-primary-glow px-1.5 font-mono text-[10px] font-bold text-primary">
+                  <span className="rounded-full bg-primary-glow px-1.5 font-mono text-[10px] font-bold text-primary-dark">
                     {t.pick != null ? `#${t.pick}` : "–"}
                   </span>
                   <span className="font-bold text-foreground group-hover:text-primary">{t.team}</span>

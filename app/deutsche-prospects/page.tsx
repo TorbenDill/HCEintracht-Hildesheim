@@ -138,7 +138,7 @@ export default function DeutscheProspectsPage() {
                     {p.position} · {p.college}
                   </p>
                 </div>
-                <span className="flex-shrink-0 rounded bg-surface-light px-2 py-1 text-xs font-bold uppercase text-primary">
+                <span className="flex-shrink-0 rounded bg-surface-light px-2 py-1 text-xs font-bold uppercase text-primary-dark">
                   {p.position}
                 </span>
               </div>
@@ -150,7 +150,7 @@ export default function DeutscheProspectsPage() {
                   </span>
                 )}
                 {p.projection && (
-                  <span className="rounded-full border border-primary/30 bg-primary-glow px-2.5 py-1 text-primary">
+                  <span className="rounded-full border border-primary/30 bg-primary-glow px-2.5 py-1 text-primary-dark">
                     {p.projection}
                   </span>
                 )}
@@ -201,7 +201,7 @@ export default function DeutscheProspectsPage() {
                         {p.position} · {p.college}
                       </p>
                     </div>
-                    <span className="flex-shrink-0 rounded bg-surface-light px-2 py-1 text-xs font-bold uppercase text-primary">
+                    <span className="flex-shrink-0 rounded bg-surface-light px-2 py-1 text-xs font-bold uppercase text-primary-dark">
                       {p.position}
                     </span>
                   </div>
@@ -216,7 +216,7 @@ export default function DeutscheProspectsPage() {
                       Draft {meta.draftYear + 1}+
                     </span>
                     {p.class_year && (
-                      <span className="rounded-full border border-primary/30 bg-primary-glow px-2.5 py-1 text-primary">
+                      <span className="rounded-full border border-primary/30 bg-primary-glow px-2.5 py-1 text-primary-dark">
                         {p.class_year}
                       </span>
                     )}

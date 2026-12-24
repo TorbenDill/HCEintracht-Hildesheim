@@ -228,14 +228,14 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
                   <h3 className="text-sm font-bold text-foreground">{p.name}</h3>
-                  <span className="rounded bg-surface-light px-1.5 py-0.5 text-[10px] font-bold uppercase text-primary">
+                  <span className="rounded bg-surface-light px-1.5 py-0.5 text-[10px] font-bold uppercase text-primary-dark">
                     {p.position}
                   </span>
                   <span className="text-[11px] uppercase tracking-wider text-muted">
                     {p.college}
                   </span>
                   {p.has_detail && (
-                    <span className="rounded-full border border-primary/30 bg-primary-glow px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-primary">
+                    <span className="rounded-full border border-primary/30 bg-primary-glow px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-primary-dark">
                       Detailprofil oben
                     </span>
                   )}

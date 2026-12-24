@@ -38,7 +38,7 @@ export default function StarButton({
       className={cn(
         "inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-bold transition-all",
         active
-          ? "border-primary/40 bg-primary-glow text-primary"
+          ? "border-primary/40 bg-primary-glow text-primary-dark"
           : "border-border bg-surface text-muted hover:border-primary hover:text-primary",
         className
       )}

@@ -29,6 +29,7 @@ const ALL_POS = [
   "LB",
   "CB",
   "S",
+  "P",
 ];
 
 const SPEED_OPTIONS: { label: string; ms: number }[] = [
@@ -91,6 +92,8 @@ export default function MockSimulator() {
   const [clockLen, setClockLen] = useState(120); // Pick-Uhr in Sek. (GM-Modus)
   const [timeLeft, setTimeLeft] = useState(120);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const poolRef = useRef<HTMLDivElement | null>(null);
+  const boardRef = useRef<HTMLOListElement | null>(null);
 
   const pickedNames = useMemo(
     () => new Set(picks.filter(Boolean).map((p) => (p as Player).name)),
@@ -163,6 +166,41 @@ export default function MockSimulator() {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (available.length > 0) makePick(available[0]);
   }, [finished, mode, clockLen, timeLeft, available, makePick, isUserPick]);
+
+  // Draft-Board mitführen: der aktuelle Pick bleibt im Kasten sichtbar, ohne
+  // dass die Seite selbst springt.
+  useEffect(() => {
+    const box = boardRef.current;
+    const row = box?.children[Math.min(onClock, teams.length - 1)] as HTMLElement | undefined;
+    if (!box || !row) return;
+    const top = row.offsetTop - box.offsetTop;
+    if (top < box.scrollTop || top + row.offsetHeight > box.scrollTop + box.clientHeight)
+      box.scrollTop = Math.max(0, top - box.clientHeight / 2);
+  }, [onClock, teams.length]);
+
+  /** Eigener Pick: Der Knopf verschwindet danach, also den Fokus in der Liste halten. */
+  function pickByUser(p: Player) {
+    if (!isUserPick) return;
+    makePick(p);
+    poolRef.current?.focus({ preventScroll: true });
+  }
+
+  // Letzter eigener Pick; „Pick zurück“ setzt den Draft auf diesen Stand.
+  const isHumanSlot = (i: number) =>
+    mode === "gm" || (mode === "team" ? yourSlots.has(i) : assignments[i] !== undefined);
+  let lastHuman = -1;
+  for (let i = onClock - 1; i >= 0 && lastHuman < 0; i--) if (isHumanSlot(i)) lastHuman = i;
+  function undoPick() {
+    if (lastHuman < 0) return;
+    setPicks((prev) => prev.map((p, i) => (i >= lastHuman ? null : p)));
+    setOnClock(lastHuman);
+  }
+
+  const ansage = finished
+    ? "Draft komplett."
+    : isUserPick
+      ? `${mode === "party" ? `Spieler ${assignments[onClock]} ist dran` : "Du bist dran"}: Pick ${onClock + 1}, ${teams[onClock].team}.`
+      : "";
 
   function reset(toMode: Mode | null) {
     setMode(toMode);
@@ -359,9 +397,9 @@ export default function MockSimulator() {
     return (
       <div>
         <div className="mb-4 flex items-center justify-between">
-          <h3 className="text-sm font-bold uppercase tracking-widest text-primary">
+          <h2 className="text-sm font-bold uppercase tracking-widest text-primary">
             Party-Setup
-          </h3>
+          </h2>
           <button
             onClick={() => reset(null)}
             className="text-xs uppercase tracking-wider text-muted hover:text-primary"
@@ -376,6 +414,9 @@ export default function MockSimulator() {
           {[2, 3, 4, 5, 6].map((n) => (
             <button
               key={n}
+              type="button"
+              aria-pressed={humanCount === n}
+              aria-label={`${n} Personen`}
               onClick={() => {
                 setHumanCount(n);
                 setAssignments({});
@@ -392,7 +433,7 @@ export default function MockSimulator() {
             </button>
           ))}
         </div>
-        <p className="mb-3 text-sm font-bold text-foreground">
+        <p role="status" className="mb-3 text-sm font-bold text-foreground">
           Spieler {setupPlayer} von {humanCount}: Franchise wählen
         </p>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -440,9 +481,9 @@ export default function MockSimulator() {
     return (
       <div>
         <div className="mb-4 flex items-center justify-between">
-          <h3 className="text-sm font-bold uppercase tracking-widest text-primary">
+          <h2 className="text-sm font-bold uppercase tracking-widest text-primary">
             Wähle dein Team
-          </h3>
+          </h2>
           <button
             onClick={() => reset(null)}
             className="text-xs uppercase tracking-wider text-muted hover:text-primary"
@@ -473,6 +514,7 @@ export default function MockSimulator() {
 
   return (
     <div>
+      <p className="sr-only" role="status">{ansage}</p>
       {/* Statusleiste */}
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
         <div>
@@ -488,7 +530,7 @@ export default function MockSimulator() {
               Pick {onClock + 1} ·{" "}
               <span className="text-primary">{teams[onClock].team}</span>
               {isUserPick ? (
-                <span className="ml-2 rounded-full bg-primary px-2.5 py-0.5 text-[10px] text-background">
+                <span className="ml-2 inline-block whitespace-nowrap rounded-full bg-primary px-2.5 py-0.5 text-[10px] text-background">
                   {mode === "party"
                     ? `SPIELER ${assignments[onClock]} IST DRAN`
                     : "DU BIST DRAN"}
@@ -529,7 +571,17 @@ export default function MockSimulator() {
               </span>
             </div>
           )}
+          {lastHuman >= 0 && (
+            <button
+              type="button"
+              onClick={undoPick}
+              className="rounded-full border border-border bg-surface px-5 py-2 text-xs font-bold uppercase tracking-wider text-muted hover:border-primary hover:text-primary"
+            >
+              Pick zurück
+            </button>
+          )}
           <button
+            type="button"
             onClick={() => reset(mode)}
             className="rounded-full border border-border bg-surface px-5 py-2 text-xs font-bold uppercase tracking-wider text-muted hover:border-primary hover:text-primary"
           >
@@ -549,9 +601,12 @@ export default function MockSimulator() {
               {SPEED_OPTIONS.map((o) => (
                 <button
                   key={o.label}
+                  type="button"
+                  aria-pressed={cpuMs === o.ms}
+                  aria-label={`CPU-Tempo ${o.label}`}
                   onClick={() => setCpuMs(o.ms)}
                   className={cn(
-                    "rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider",
+                    "rounded-full px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider",
                     cpuMs === o.ms
                       ? "bg-primary text-background"
                       : "border border-border bg-surface text-muted hover:text-primary"
@@ -570,12 +625,15 @@ export default function MockSimulator() {
               {CLOCK_OPTIONS.map((o) => (
                 <button
                   key={o.label}
+                  type="button"
+                  aria-pressed={clockLen === o.s}
+                  aria-label={`Pick-Uhr ${o.label}`}
                   onClick={() => {
                     setClockLen(o.s);
                     setTimeLeft(o.s);
                   }}
                   className={cn(
-                    "rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider",
+                    "rounded-full px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider",
                     clockLen === o.s
                       ? "bg-primary text-background"
                       : "border border-border bg-surface text-muted hover:text-primary"
@@ -595,7 +653,7 @@ export default function MockSimulator() {
       {/* Download-Leiste bei Fertigstellung */}
       {finished && (
         <div className="mb-6 rounded-lg border border-primary/30 bg-primary-glow p-5">
-          <p className="mb-3 text-sm font-bold uppercase tracking-wider text-primary">
+          <p className="mb-3 text-sm font-bold uppercase tracking-wider text-primary-dark">
             Als Social-Media-Bild herunterladen
           </p>
           <div className="flex flex-wrap gap-3">
@@ -620,12 +678,18 @@ export default function MockSimulator() {
       )}
 
       <div className="grid gap-6 lg:grid-cols-[1fr_1fr]">
-        {/* Draft-Board */}
-        <div>
-          <h3 className="mb-3 text-xs font-bold uppercase tracking-widest text-muted">
+        {/* Draft-Board: auf dem Handy unter der Spielerliste, damit der eigene
+            Pick ohne langes Scrollen erreichbar ist. */}
+        <div className="order-2 lg:order-1">
+          <h2 id="sim-board" className="mb-3 text-xs font-bold uppercase tracking-widest text-muted">
             Draft-Board
-          </h3>
-          <div className="flex max-h-[70vh] flex-col gap-1 overflow-y-auto pr-1">
+          </h2>
+          <ol
+            ref={boardRef}
+            tabIndex={0}
+            aria-labelledby="sim-board"
+            className="flex max-h-[70vh] flex-col gap-1 overflow-y-auto pr-1"
+          >
             {teams.map((t, i) => {
               const p = picks[i];
               const current = i === onClock && !finished;
@@ -633,8 +697,9 @@ export default function MockSimulator() {
           (mode === "team" && yourSlots.has(i)) ||
           (mode === "party" && assignments[i] !== undefined);
               return (
-                <div
+                <li
                   key={t.pick}
+                  aria-current={current ? "step" : undefined}
                   className={cn(
                     "grid grid-cols-[32px_44px_1fr] items-center gap-2 rounded border px-3 py-2",
                     current
@@ -663,53 +728,63 @@ export default function MockSimulator() {
                       </span>
                     </span>
                   ) : (
-                    <span className="text-xs text-muted/50">
+                    <span className="text-xs text-muted">
                       {current ? "am Zug…" : "-"}
                     </span>
                   )}
-                </div>
+                </li>
               );
             })}
-          </div>
+          </ol>
         </div>
 
         {/* Verfügbare Spieler */}
-        <div>
-          <h3 className="mb-3 text-xs font-bold uppercase tracking-widest text-muted">
+        <div className="order-1 lg:order-2">
+          <h2 id="sim-pool" className="mb-3 text-xs font-bold uppercase tracking-widest text-muted">
             Verfügbare Spieler{" "}
             {isUserPick && (
-              <span className="text-primary">– klicke zum Picken</span>
+              <span className="text-primary">– antippen zum Picken</span>
             )}
-          </h3>
+          </h2>
           <input
-            type="text"
+            type="search"
+            aria-label="Verfügbare Spieler oder College suchen"
             placeholder="Spieler / College suchen…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="mb-2 w-full rounded border border-border bg-background px-3 py-2 text-sm text-foreground placeholder-muted/50 outline-none focus:border-primary"
+            className="mb-2 w-full rounded border border-border bg-background px-3 py-2 text-base text-foreground placeholder-muted outline-none focus:border-primary md:text-sm"
           />
-          <div className="mb-3 flex flex-wrap gap-1">
+          <div role="group" aria-label="Verfügbare Spieler nach Position filtern" className="mb-3 flex flex-wrap gap-1.5">
             {ALL_POS.map((pos) => (
               <button
                 key={pos}
+                type="button"
+                aria-pressed={filter === pos}
                 onClick={() => setFilter(pos)}
                 className={cn(
-                  "rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider",
+                  "rounded-full px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider",
                   filter === pos
                     ? "bg-primary text-background"
                     : "border border-border bg-surface text-muted hover:text-primary"
                 )}
               >
-                {pos}
+                {pos === "ALL" ? "Alle" : pos}
               </button>
             ))}
           </div>
-          <div className="flex max-h-[60vh] flex-col gap-1 overflow-y-auto pr-1">
+          <div
+            ref={poolRef}
+            tabIndex={0}
+            role="group"
+            aria-labelledby="sim-pool"
+            className="flex max-h-[60vh] flex-col gap-1 overflow-y-auto pr-1"
+          >
             {visibleAvailable.map((p) => (
               <button
                 key={p.name}
+                type="button"
                 disabled={!isUserPick}
-                onClick={() => isUserPick && makePick(p)}
+                onClick={() => pickByUser(p)}
                 className={cn(
                   "grid grid-cols-[36px_1fr_auto] items-center gap-2 rounded border px-3 py-2 text-left transition-all",
                   isUserPick
@@ -729,12 +804,13 @@ export default function MockSimulator() {
                   </span>
                 </span>
                 <span
-                  className="rounded px-1.5 py-0.5 text-[10px] font-bold"
-                  style={{
-                    color: positionColor(p.position),
-                    backgroundColor: "rgba(148,163,184,0.12)",
-                  }}
+                  className="flex items-center gap-1.5 rounded bg-surface-light px-1.5 py-0.5 text-[11px] font-bold text-foreground"
                 >
+                  <span
+                    aria-hidden="true"
+                    className="h-2 w-2 rounded-full"
+                    style={{ backgroundColor: positionColor(p.position) }}
+                  />
                   {p.position}
                 </span>
               </button>
@@ -750,7 +826,7 @@ export default function MockSimulator() {
 
       <p className="mt-6 text-center text-xs text-muted">
         Fertig? Zurück zum{" "}
-        <Link href="/" className="text-primary hover:underline">
+        <Link href="/" className="text-primary underline">
           Draft Board
         </Link>
         .

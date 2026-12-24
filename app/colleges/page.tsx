@@ -54,7 +54,7 @@ export default function CollegesPage() {
                   Top: {c.players[0].name} ({c.players[0].position})
                 </p>
               </div>
-              <span className="ml-3 flex-shrink-0 rounded-full bg-primary-glow px-3 py-1 font-mono text-sm font-bold text-primary">
+              <span className="ml-3 flex-shrink-0 rounded-full bg-primary-glow px-3 py-1 font-mono text-sm font-bold text-primary-dark">
                 {c.players.length}
               </span>
             </Link>

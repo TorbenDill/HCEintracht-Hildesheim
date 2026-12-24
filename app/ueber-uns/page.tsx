@@ -119,7 +119,7 @@ export default function UeberUnsPage() {
             wir das hin – samt Begründung. Für rechtliche Angaben, den
             Verantwortlichen im Sinne des Medienrechts und die Kontaktmöglichkeit
             siehe unser{" "}
-            <Link href="/impressum" className="text-primary hover:underline">
+            <Link href="/impressum" className="text-primary underline">
               Impressum
             </Link>
             .
@@ -155,7 +155,7 @@ export default function UeberUnsPage() {
               href={safeExternalUrl(PODCAST.showUrl)}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-primary hover:underline"
+              className="text-primary underline"
             >
               {PODCAST.reihe}
             </a>{" "}
@@ -194,19 +194,19 @@ export default function UeberUnsPage() {
             </p>
             <p>
               Ergänzend ordnen wir die Prospects nach{" "}
-              <Link href="/positionen" className="text-primary hover:underline">
+              <Link href="/positionen" className="text-primary underline">
                 Position
               </Link>{" "}
               und{" "}
-              <Link href="/colleges" className="text-primary hover:underline">
+              <Link href="/colleges" className="text-primary underline">
                 College
               </Link>{" "}
               und projizieren im{" "}
-              <Link href="/mock-draft" className="text-primary hover:underline">
+              <Link href="/mock-draft" className="text-primary underline">
                 Mock Draft
               </Link>
               , welcher Spieler zu welchem Team passen könnte. Der{" "}
-              <Link href="/simulator" className="text-primary hover:underline">
+              <Link href="/simulator" className="text-primary underline">
                 Draft-Simulator
               </Link>{" "}
               lässt dich die erste Runde selbst durchspielen.
@@ -244,7 +244,7 @@ export default function UeberUnsPage() {
                   href={safeExternalUrl(s.url)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-muted underline-offset-2 transition-colors hover:text-primary hover:underline"
+                  className="text-xs text-muted underline-offset-2 transition-colors hover:text-primary underline"
                 >
                   {s.name}
                 </a>
@@ -267,11 +267,11 @@ export default function UeberUnsPage() {
             <p className="text-sm leading-relaxed text-foreground/80">
               Fragen, Hinweise auf Fehler oder Korrekturwünsche? Die
               Kontaktdaten findest du im{" "}
-              <Link href="/impressum" className="text-primary hover:underline">
+              <Link href="/impressum" className="text-primary underline">
                 Impressum
               </Link>
               . Wie wir mit Daten umgehen, steht in der{" "}
-              <Link href="/datenschutz" className="text-primary hover:underline">
+              <Link href="/datenschutz" className="text-primary underline">
                 Datenschutzerklärung
               </Link>
               .

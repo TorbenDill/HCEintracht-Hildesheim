@@ -43,7 +43,7 @@ export default function DatenschutzPage() {
               E-Mail:{" "}
               <a
                 href="mailto:info@marketingberatung-dill.de"
-                className="text-primary hover:underline"
+                className="text-primary underline"
               >
                 info@marketingberatung-dill.de
               </a>
@@ -159,7 +159,7 @@ export default function DatenschutzPage() {
                 href="https://policies.google.com/privacy?hl=de"
                 rel="noopener noreferrer"
                 target="_blank"
-                className="text-primary hover:underline"
+                className="text-primary underline"
               >
                 policies.google.com/privacy
               </a>
