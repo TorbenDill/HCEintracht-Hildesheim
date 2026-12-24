@@ -55,11 +55,19 @@ export function speichereEinwilligung(statistik: boolean) {
 }
 
 /**
- * Beendet eine laufende Messung: Cookies weg, GA4 abschalten und Seite neu
- * laden. Ein bereits geladener Container lässt sich nicht entladen und würde
- * sonst bis zum nächsten Seitenaufruf weiter senden.
+ * Beendet eine laufende Messung: Versand sperren, Cookies weg, Seite neu laden.
+ * Ein geladener Container lässt sich nicht entladen, und GA4 schickt seine
+ * Warteschlange beim Verlassen der Seite trotz „ga-disable“ noch ab. Deshalb
+ * verbietet eine zusätzliche Richtlinie im Dokument bis zum Neuladen jede
+ * Verbindung zu fremden Adressen (fetch, Beacon, Zählpixel, Skripte).
  */
 function beendeMessung() {
+  if (window.__ndsAnalytics) {
+    const sperre = document.createElement("meta");
+    sperre.httpEquiv = "Content-Security-Policy";
+    sperre.content = "connect-src 'self'; img-src 'self' data: blob:; script-src 'self' 'unsafe-inline'";
+    document.head.appendChild(sperre);
+  }
   // GA-Cookies dieser Domain entfernen, damit der Widerruf sofort greift.
   for (const c of document.cookie.split(";")) {
     const name = c.split("=")[0].trim();
