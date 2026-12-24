@@ -73,6 +73,47 @@ input:focus-visible {
   border-radius: 4px;
 }
 
+/* Reveal: Block steigt beim Hereinscrollen 28 px auf. Nur Verschiebung, keine
+   Transparenz, damit Inhalte nie unsichtbar bleiben. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 180px;
+    }
+  }
+}
+@keyframes reveal-up {
+  from {
+    transform: translateY(28px);
+  }
+  to {
+    transform: none;
+  }
+}
+
+/* Lange Listen: Zeilen außerhalb des Bildschirms erst beim Scrollen
+   berechnen. Die Ersatzhöhe entspricht der echten Zeilenhöhe. */
+.board-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 63px;
+}
+@media (min-width: 640px) {
+  .board-row {
+    contain-intrinsic-size: auto 66px;
+  }
+}
+/* content-visibility schneidet am Zeilenrand ab, daher Fokusring nach innen. */
+.board-row a:focus-visible {
+  outline-offset: -2px;
+}
+@media print {
+  .board-row {
+    content-visibility: visible;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .card-lift,
   .card-lift:hover {

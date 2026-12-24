@@ -1,6 +1,8 @@
 import { getPlayers, getPlayerSlug, byOverallRank } from "@/lib/player-service";
 import { getMover } from "@/lib/movers";
 import { getSeasonSummary } from "@/lib/season";
+import { getAvatarData } from "@/components/PlayerAvatar";
+import type { AvatarData } from "@/components/AvatarView";
 
 /**
  * Schlanke Zeile für die Board-Ansichten. Wird auf dem Server gebaut und als
@@ -14,12 +16,12 @@ export type BoardRow = {
   college: string;
   rank: number;
   posRank: number;
-  projection: string | null;
   tags: string[];
   deutsch: boolean;
   season: string | null;
   hasNews: boolean;
   mover: { delta: number; isNew: boolean } | null;
+  avatar: AvatarData;
 };
 
 export function getBoardRows(): BoardRow[] {
@@ -35,12 +37,12 @@ export function getBoardRows(): BoardRow[] {
         college: p.college,
         rank: p.ranking_overall as number,
         posRank: p.ranking_pos,
-        projection: p.projection ?? null,
         tags: p.piktogramme.slice(0, 3),
         deutsch: !!p.deutsch,
         season: s?.hasStats ? s.line : null,
         hasNews: !!p.update_de,
         mover: getMover(p.name),
+        avatar: getAvatarData(p.name),
       };
     });
 }

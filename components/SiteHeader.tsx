@@ -1,25 +1,11 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import playersMin from "@/data/players-min.json";
-import boardMeta from "@/data/board-meta.json";
+import HeaderSearch from "@/components/HeaderSearch";
 import { useWatchlist } from "@/lib/useWatchlist";
-import PlayerAvatar from "@/components/PlayerAvatar";
 import { cn } from "@/lib/utils";
-
-type MinPlayer = {
-  name: string;
-  position: string;
-  college: string;
-  projection?: string | null;
-  ranking_overall: number | null;
-};
-const PLAYERS = Object.entries(playersMin as Record<string, MinPlayer>).map(([slug, p]) => ({
-  slug,
-  ...p,
-}));
 
 const NAV = [
   { href: "/", label: "Big Board" },
@@ -33,21 +19,16 @@ const NAV = [
   { href: "/lexikon", label: "Lexikon" },
 ];
 
-function germanDate(iso: string): string {
-  const [y, m, d] = iso.split("-");
-  return d ? `${d}.${m}.${y}` : iso;
-}
-
 function isActive(pathname: string, href: string): boolean {
   if (href === "/") return pathname === "/";
   const base = href.replace(/s$/, "");
   return pathname === href || pathname.startsWith(`${href}/`) || pathname.startsWith(`${base}/`);
 }
 
-export default function SiteHeader() {
+/** Jahr und Stand kommen vom Server, damit board-meta.json nicht ins Bundle wandert. */
+export default function SiteHeader({ draftYear, stand }: { draftYear: number; stand: string }) {
   const pathname = usePathname() ?? "/";
   const [open, setOpen] = useState(false);
-  const [query, setQuery] = useState("");
   const { list, ready } = useWatchlist();
 
   // Menü bei Seitenwechsel schließen (State-Anpassung beim Rendern statt
@@ -56,88 +37,13 @@ export default function SiteHeader() {
   if (pathname !== lastPath) {
     setLastPath(pathname);
     setOpen(false);
-    setQuery("");
   }
-  // Escape schließt Menü und Suche.
+  // Escape schließt das Menü (die Suche behandelt Escape selbst).
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && (setOpen(false), setQuery(""));
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, []);
-
-  const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (q.length < 2) return [];
-    return PLAYERS.filter(
-      (p) =>
-        p.name.toLowerCase().includes(q) ||
-        p.college.toLowerCase().includes(q) ||
-        p.position.toLowerCase() === q
-    )
-      .sort((a, b) => (a.ranking_overall ?? 999) - (b.ranking_overall ?? 999))
-      .slice(0, 8);
-  }, [query]);
-
-  const search = (id: string) => (
-    <div className="relative w-full">
-      <input
-        id={id}
-        type="search"
-        value={query}
-        onChange={(e) => setQuery(e.target.value)}
-        placeholder="Spieler, College oder Position …"
-        aria-label="Spieler, College oder Position suchen"
-        role="combobox"
-        aria-expanded={results.length > 0}
-        aria-controls={`${id}-results`}
-        aria-autocomplete="list"
-        autoComplete="off"
-        className="w-full rounded-full border border-border bg-background px-4 py-2 pl-9 text-sm text-foreground placeholder-muted/60 transition-colors focus:border-primary focus:outline-none"
-      />
-      <svg
-        aria-hidden="true"
-        className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth={2}
-      >
-        <circle cx="11" cy="11" r="8" />
-        <path d="m21 21-4.35-4.35" />
-      </svg>
-      <span className="sr-only" role="status" aria-live="polite">
-        {query.trim().length >= 2 ? `${results.length} Treffer` : ""}
-      </span>
-      {results.length > 0 && (
-        <ul
-          id={`${id}-results`}
-          className="absolute left-0 right-0 top-full z-50 mt-1 max-h-96 overflow-y-auto rounded-xl border border-border bg-surface shadow-2xl"
-        >
-          {results.map((p) => (
-            <li key={p.slug}>
-              <Link
-                href={`/player/${p.slug}`}
-                className="flex items-center gap-3 border-b border-border px-4 py-2.5 last:border-0 hover:bg-surface-light"
-              >
-                <span className="relative h-8 w-8 flex-shrink-0 overflow-hidden rounded-full border border-border">
-                  <PlayerAvatar name={p.name} size="sm" />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block truncate text-sm font-bold text-foreground">{p.name}</span>
-                  <span className="block truncate text-[11px] text-muted">
-                    {p.position} · {p.college}
-                  </span>
-                </span>
-                {p.ranking_overall != null && (
-                  <span className="font-mono text-xs font-bold text-primary">#{p.ranking_overall}</span>
-                )}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      )}
-    </div>
-  );
 
   const watchCount = ready ? list.length : 0;
 
@@ -156,11 +62,11 @@ export default function SiteHeader() {
             nicht neben der vollen Navigation (xl+). */}
         <Link href="/" className="shrink-0" title="Zur Startseite">
           <span className="block whitespace-nowrap font-display text-base font-semibold uppercase leading-tight tracking-wide text-foreground sm:text-lg">
-            NFL Draft <span className="text-primary">Board {boardMeta.draftYear}</span>
+            NFL Draft <span className="text-primary">Board {draftYear}</span>
           </span>
           <span className="block whitespace-nowrap text-[9px] uppercase tracking-[0.25em] text-muted">
             Forstner Scouting
-            <span className="hidden sm:inline xl:hidden"> · Stand {germanDate(boardMeta.updated)}</span>
+            <span className="hidden sm:inline xl:hidden"> · Stand {stand}</span>
           </span>
         </Link>
 
@@ -183,7 +89,7 @@ export default function SiteHeader() {
         </nav>
 
         <div className="ml-auto flex items-center gap-2">
-        <div className="hidden w-56 md:block xl:w-36 2xl:w-64">{search("suche-desktop")}</div>
+        <div className="hidden w-56 md:block xl:w-36 2xl:w-64"><HeaderSearch key={pathname} id="suche-desktop" /></div>
 
         <Link
           href="/merkliste"
@@ -218,7 +124,7 @@ export default function SiteHeader() {
       {open && (
         <div id="mobile-menu" className="border-t border-border bg-background xl:hidden">
           <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
-            <div className="mb-4 md:hidden">{search("suche-mobil")}</div>
+            <div className="mb-4 md:hidden"><HeaderSearch id="suche-mobil" /></div>
             <nav aria-label="Hauptnavigation mobil" className="grid grid-cols-2 gap-2 sm:grid-cols-4">
               {NAV.map((n) => (
                 <Link
@@ -228,7 +134,7 @@ export default function SiteHeader() {
                   className={cn(
                     "rounded-xl border px-4 py-3 text-sm font-bold transition-colors",
                     isActive(pathname, n.href)
-                      ? "border-primary bg-primary-glow text-primary"
+                      ? "border-primary bg-primary-glow text-primary-dark"
                       : "border-border bg-surface text-foreground hover:border-primary/50"
                   )}
                 >

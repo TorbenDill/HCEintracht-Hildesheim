@@ -160,7 +160,10 @@ export default function Home() {
               src={heroVisual.url}
               alt={heroVisual.alt}
               fill
-              preload
+              // LCP-Element: steht früh im HTML, braucht nur die hohe Priorität
+              // (laut Next-Doku nicht mit preload kombinieren).
+              loading="eager"
+              fetchPriority="high"
               sizes="100vw"
               className="object-cover"
               style={{ backgroundColor: heroVisual.avgColor }}

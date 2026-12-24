@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import PlayerAvatar from "@/components/PlayerAvatar";
+import AvatarView from "@/components/AvatarView";
 import { POSITION_ORDER } from "@/components/VerticalBoard";
 import type { BoardRow } from "@/lib/board-rows";
 import { cn } from "@/lib/utils";
@@ -69,7 +69,7 @@ export default function HorizontalBoard({ rows }: { rows: BoardRow[] }) {
                           {r.posRank}
                         </span>
                         <span className="relative h-8 w-8 overflow-hidden rounded-full border border-border">
-                          <PlayerAvatar name={r.name} size="sm" />
+                          <AvatarView name={r.name} size="sm" data={r.avatar} />
                         </span>
                         <span className="ml-auto font-mono text-[10px] text-muted">#{r.rank}</span>
                       </div>

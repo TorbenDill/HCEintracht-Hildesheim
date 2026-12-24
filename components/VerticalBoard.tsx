@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import PlayerAvatar from "@/components/PlayerAvatar";
+import AvatarView from "@/components/AvatarView";
 import type { BoardRow } from "@/lib/board-rows";
 import { cn } from "@/lib/utils";
 
@@ -64,7 +64,7 @@ export default function VerticalBoard({ rows }: { rows: BoardRow[] }) {
         {visible.map((r) => {
           const rank = byPosition ? r.posRank : r.rank;
           return (
-            <li key={r.slug}>
+            <li key={r.slug} className="board-row">
               <Link
                 href={`/player/${r.slug}`}
                 className="group grid grid-cols-[40px_36px_1fr_44px] items-center gap-2 rounded-xl border border-transparent bg-surface px-3 py-3 transition-all hover:border-primary/30 hover:bg-surface-light sm:grid-cols-[56px_44px_1fr_56px_120px] sm:gap-3 sm:px-4 lg:grid-cols-[56px_44px_1fr_56px_130px_190px]"
@@ -79,7 +79,7 @@ export default function VerticalBoard({ rows }: { rows: BoardRow[] }) {
                 </span>
 
                 <span className="relative h-8 w-8 overflow-hidden rounded-full border border-border bg-surface-light sm:h-10 sm:w-10">
-                  <PlayerAvatar name={r.name} size="sm" />
+                  <AvatarView name={r.name} size="sm" data={r.avatar} />
                 </span>
 
                 <span className="min-w-0">
@@ -107,7 +107,7 @@ export default function VerticalBoard({ rows }: { rows: BoardRow[] }) {
                   {r.tags.length > 0 && (
                     <span className="mt-0.5 hidden gap-1 sm:flex">
                       {r.tags.map((t) => (
-                        <span key={t} className="rounded bg-primary-glow px-1.5 py-0.5 text-[9px] font-medium text-primary">
+                        <span key={t} className="rounded bg-primary-glow px-1.5 py-0.5 text-[9px] font-medium text-primary-dark">
                           {t}
                         </span>
                       ))}
@@ -122,7 +122,7 @@ export default function VerticalBoard({ rows }: { rows: BoardRow[] }) {
                 <span className="hidden truncate text-xs text-muted sm:block">{r.college}</span>
 
                 <span className="hidden text-right font-mono text-[11px] text-foreground/80 lg:block">
-                  {r.season ?? <span className="text-muted/50">–</span>}
+                  {r.season ?? <span className="text-muted">–</span>}
                 </span>
               </Link>
             </li>
@@ -137,7 +137,7 @@ function MoverBadge({ mover }: { mover: BoardRow["mover"] }) {
   if (!mover) return null;
   if (mover.isNew) {
     return (
-      <span className="flex-shrink-0 rounded bg-primary/15 px-1 py-0.5 text-[8px] font-bold text-primary">NEU</span>
+      <span className="flex-shrink-0 rounded bg-primary/15 px-1 py-0.5 text-[8px] font-bold text-primary-dark">NEU</span>
     );
   }
   const up = mover.delta > 0;

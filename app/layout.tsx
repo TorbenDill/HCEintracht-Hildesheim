@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_URL, SITE_NAME } from "@/lib/site";
+import { getBoardMeta } from "@/lib/player-service";
 import SiteHeader from "@/components/SiteHeader";
 import Einwilligung, { EinwilligungOeffnen } from "@/components/Einwilligung";
 import "@fontsource-variable/archivo";
@@ -60,10 +61,12 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const meta = getBoardMeta();
+  const [y, m, d] = meta.updated.split("-");
   return (
     <html lang="de" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
-        <SiteHeader />
+        <SiteHeader draftYear={meta.draftYear} stand={`${d}.${m}.${y}`} />
         <div id="inhalt" className="flex-1">
           {children}
         </div>
@@ -72,6 +75,9 @@ export default function RootLayout({
             <span>
               © {new Date().getFullYear()} Marketingberatung Dill · NFL Draft
               Board 2027
+              <span className="mt-1 block">
+                Unabhängiges Angebot ohne Verbindung zur NFL, zu ihren Teams oder zu den genannten Colleges.
+              </span>
             </span>
             <nav className="flex flex-wrap gap-4">
               <Link href="/" className="hover:text-primary">
@@ -103,6 +109,9 @@ export default function RootLayout({
               </Link>
               <Link href="/ueber-uns" className="hover:text-primary">
                 Über uns
+              </Link>
+              <Link href="/bildnachweise" className="hover:text-primary">
+                Bildnachweise
               </Link>
               <Link href="/impressum" className="hover:text-primary">
                 Impressum
