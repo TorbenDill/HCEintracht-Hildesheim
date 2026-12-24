@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound, permanentRedirect } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import Link from "next/link";
 import {
   getColleges,
@@ -55,7 +55,8 @@ export default async function CollegePage({
   const meta = getBoardMeta();
   // Fällt ein College unter die Mindestzahl, führt seine alte Adresse zur
   // Übersicht. Steigt es wieder, gibt es die Seite von selbst zurück.
-  if (!college && getCollegeSlugsWithoutPage().includes(slug)) permanentRedirect("/colleges");
+  // Bewusst vorläufig (307): Eine 308 merken sich Browser dauerhaft.
+  if (!college && getCollegeSlugsWithoutPage().includes(slug)) redirect("/colleges");
   if (!college) notFound();
 
   const players = college.players;
