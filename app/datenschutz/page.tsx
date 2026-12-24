@@ -21,7 +21,7 @@ export default function DatenschutzPage() {
     <main className="min-h-screen bg-background">
 
       <div className="mx-auto max-w-3xl px-6 py-10">
-        <h1 className="mb-8 text-3xl font-black uppercase tracking-tight text-foreground lg:text-4xl">
+        <h1 className="mb-8 text-[clamp(1rem,5.6vw,1.875rem)] font-black uppercase leading-[1.2] tracking-tight text-foreground lg:text-4xl lg:leading-10">
           Datenschutzerklärung
         </h1>
 
