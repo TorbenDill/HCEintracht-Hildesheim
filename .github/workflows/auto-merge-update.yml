@@ -20,6 +20,11 @@ concurrency:
 permissions:
   contents: write
 
+# Branchnamen nie direkt in Skripte einsetzen (${{ }} in run: ist
+# Shell-Injektion), sondern nur als Umgebungsvariable verwenden.
+env:
+  BRANCH: ${{ github.ref_name }}
+
 jobs:
   build-and-merge:
     # Den alten, divergierten Setup-Branch NICHT automatisch mergen.
@@ -39,8 +44,8 @@ jobs:
 
       - name: Branch in main mergen
         run: |
-          git fetch origin "${{ github.ref_name }}"
-          if ! git merge --no-edit "origin/${{ github.ref_name }}"; then
+          git fetch origin "$BRANCH"
+          if ! git merge --no-edit "origin/$BRANCH"; then
             echo "::error::Merge-Konflikt – kein Auto-Merge, Branch bleibt für manuelle Prüfung."
             exit 1
           fi
@@ -58,7 +63,7 @@ jobs:
       - name: Build-Gate (Datengenerator + Next-Build)
         run: |
           python3 scripts/build_2027.py
-          npm install
+          npm ci
           npx next build
 
       - name: Neu gebaute Daten übernehmen (falls Abweichung)
@@ -72,4 +77,4 @@ jobs:
         run: git push origin HEAD:main
 
       - name: Arbeitsbranch aufräumen
-        run: git push origin --delete "${{ github.ref_name }}" || true
+        run: git push origin --delete "$BRANCH" || true
