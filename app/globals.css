@@ -20,11 +20,50 @@
   --color-surface-light: #ededec;
   --color-border: #e2e1df;
 
-  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, -apple-system,
+  --font-sans: "Archivo Variable", "Archivo Ersatz", ui-sans-serif, system-ui, -apple-system,
     sans-serif;
-  --font-display: "Oswald Variable", "Archivo Variable", ui-sans-serif,
+  --font-display: "Oswald Variable", "Oswald Ersatz", "Archivo Variable", ui-sans-serif,
     sans-serif;
   --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+/* Ersatzschriften mit den Maßen der Webfonts (Breite gegen Arial gemessen).
+   Beim Nachladen bricht dann nichts um: /simulator sprang vorher sichtbar. */
+@font-face {
+  font-family: "Oswald Ersatz";
+  font-weight: 200 500;
+  src: local("Arial"), local("ArialMT"), local("Roboto");
+  size-adjust: 81.4%;
+  ascent-override: 146.5%;
+  descent-override: 35.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Oswald Ersatz";
+  font-weight: 600 700;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold");
+  size-adjust: 78.2%;
+  ascent-override: 152.6%;
+  descent-override: 37%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Archivo Ersatz";
+  font-weight: 100 500;
+  src: local("Arial"), local("ArialMT"), local("Roboto");
+  size-adjust: 98.5%;
+  ascent-override: 89.1%;
+  descent-override: 21.3%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Archivo Ersatz";
+  font-weight: 600 900;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold");
+  size-adjust: 98.5%;
+  ascent-override: 89.1%;
+  descent-override: 21.3%;
+  line-gap-override: 0%;
 }
 
 body {
