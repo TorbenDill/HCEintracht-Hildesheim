@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
 import {
   getColleges,
   getCollegeBySlug,
   getRelatedColleges,
+  getCollegeSlugsWithoutPage,
 } from "@/lib/colleges";
 import { getBoardMeta, getPlayerSlug } from "@/lib/player-service";
 import { absoluteUrl } from "@/lib/site";
@@ -15,7 +16,8 @@ import { safeJsonLd } from "@/lib/security";
 import { pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
-  return getColleges().map((c) => ({ slug: c.slug }));
+  // Umleitungen (siehe unten) gleich mit erzeugen, nicht erst beim ersten Aufruf.
+  return [...getColleges().map((c) => c.slug), ...getCollegeSlugsWithoutPage()].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
@@ -51,6 +53,9 @@ export default async function CollegePage({
   const { slug } = await params;
   const college = getCollegeBySlug(slug);
   const meta = getBoardMeta();
+  // Fällt ein College unter die Mindestzahl, führt seine alte Adresse zur
+  // Übersicht. Steigt es wieder, gibt es die Seite von selbst zurück.
+  if (!college && getCollegeSlugsWithoutPage().includes(slug)) permanentRedirect("/colleges");
   if (!college) notFound();
 
   const players = college.players;

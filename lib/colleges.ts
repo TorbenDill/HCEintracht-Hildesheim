@@ -49,6 +49,13 @@ export function getCollegeBySlug(slug: string): College | null {
   return bySlug.get(slug) ?? null;
 }
 
+const bekannt = new Set(getPlayers().map((p) => collegeSlug(p.college || "")).filter(Boolean));
+
+/** Colleges mit Spielern im Bestand, aber (derzeit) ohne eigene Seite. */
+export function getCollegeSlugsWithoutPage(): string[] {
+  return [...bekannt].filter((slug) => !bySlug.has(slug));
+}
+
 /** Slug der College-Seite, falls es eine gibt (für Cross-Links). */
 export function getCollegeLink(name: string): string | null {
   return byName.get((name || "").trim())?.slug ?? null;
