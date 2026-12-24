@@ -28,6 +28,7 @@ declare global {
     dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
     __ndsAnalytics?: boolean;
+    [abschalter: `ga-disable-${string}`]: boolean | undefined;
   }
 }
 
@@ -49,15 +50,16 @@ export function speichereEinwilligung(statistik: boolean) {
   } catch {
     /* Speicher gesperrt: Entscheidung gilt nur für diese Seite */
   }
+  if (!statistik) beendeMessung();
   window.dispatchEvent(new CustomEvent("nds-einwilligung", { detail: e }));
 }
 
-export function widerrufeEinwilligung() {
-  try {
-    localStorage.removeItem(EINWILLIGUNG_KEY);
-  } catch {
-    /* ignorieren */
-  }
+/**
+ * Beendet eine laufende Messung: Cookies weg, GA4 abschalten und Seite neu
+ * laden. Ein bereits geladener Container lässt sich nicht entladen und würde
+ * sonst bis zum nächsten Seitenaufruf weiter senden.
+ */
+function beendeMessung() {
   // GA-Cookies dieser Domain entfernen, damit der Widerruf sofort greift.
   for (const c of document.cookie.split(";")) {
     const name = c.split("=")[0].trim();
@@ -67,6 +69,19 @@ export function widerrufeEinwilligung() {
       }
     }
   }
+  if (!window.__ndsAnalytics) return;
+  window[`ga-disable-${GA4_ID}`] = true;
+  window.__ndsAnalytics = false;
+  location.reload();
+}
+
+export function widerrufeEinwilligung() {
+  try {
+    localStorage.removeItem(EINWILLIGUNG_KEY);
+  } catch {
+    /* ignorieren */
+  }
+  beendeMessung();
   window.dispatchEvent(new CustomEvent("nds-einwilligung", { detail: null }));
 }
 
