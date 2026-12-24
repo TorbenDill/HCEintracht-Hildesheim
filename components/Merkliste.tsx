@@ -52,8 +52,12 @@ export default function Merkliste({ movers }: { movers: Movers }) {
             key={p.name}
             className="group grid grid-cols-[44px_1fr_auto_auto] items-center gap-3 rounded-xl border border-border bg-surface px-3 py-3 sm:px-4"
           >
+            {/* Zweiter Weg zum selben Ziel, nur für Maus und Finger: Tastatur und
+                Screenreader nutzen den Namenslink daneben. */}
             <Link
               href={`/player/${getPlayerSlug(p.name)}`}
+              aria-hidden="true"
+              tabIndex={-1}
               className="relative h-9 w-9 overflow-hidden rounded-full border border-border bg-surface-light"
             >
               <PlayerAvatar name={p.name} size="sm" />
