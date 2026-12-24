@@ -17,6 +17,9 @@ export type College = { name: string; slug: string; players: Player[] };
 const colleges: College[] = (() => {
   const m = new Map<string, Player[]>();
   for (const p of getPlayers()) {
+    // Die Seiten heißen „NFL Draft 2027 Prospects“: Spieler, die erst später
+    // berechtigt sind oder ans College zurückkehren, zählen hier nicht mit.
+    if (p.naechste_generation) continue;
     const c = (p.college || "").trim();
     if (!c) continue;
     (m.get(c) ?? m.set(c, []).get(c)!).push(p);

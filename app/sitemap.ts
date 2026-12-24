@@ -54,26 +54,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: absoluteUrl("/impressum"),
-      lastModified,
       changeFrequency: "yearly" as const,
       priority: 0.2,
     },
     {
       url: absoluteUrl("/datenschutz"),
-      lastModified,
       changeFrequency: "yearly" as const,
       priority: 0.2,
     },
   ];
 
-  // Profile mit eigener Saison-Meldung tragen deren Datum – so sieht die
-  // Suchmaschine, welche Seiten sich zuletzt wirklich geändert haben.
+  // Profile mit eigener Saison-Meldung tragen deren Datum (gleich dem
+  // dateModified im JSON-LD). Früher bekam jedes Profil das Board-Datum, damit
+  // sagte lastmod nichts darüber, welche Seite sich wirklich geändert hat.
   const playerRoutes: MetadataRoute.Sitemap = getPlayers().map((p) => ({
     url: absoluteUrl(`/player/${getPlayerSlug(p.name)}`),
-    lastModified:
-      p.update_stand && p.update_stand > meta.updated
-        ? new Date(p.update_stand)
-        : lastModified,
+    lastModified: p.update_stand ? new Date(p.update_stand) : lastModified,
     changeFrequency: "weekly",
     priority: 0.7,
   }));
@@ -85,9 +81,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
-    ...(lexikon as { slug: string }[]).map((e) => ({
+    ...(lexikon as { slug: string; stand?: string }[]).map((e) => ({
       url: absoluteUrl(`/lexikon/${e.slug}`),
-      lastModified,
+      ...(e.stand ? { lastModified: new Date(e.stand) } : {}),
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),

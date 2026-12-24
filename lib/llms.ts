@@ -64,7 +64,7 @@ export function buildLlmsTxt(): string {
     `- [Draft-Simulator](${absoluteUrl("/simulator")}): eigene erste Runde gegen die CPU oder im GM-Modus.`,
     `- [Positionsrankings](${absoluteUrl("/positionen")}): beste Prospects je Position (QB, WR, EDGE, CB …).`,
     `- [Deutsche Prospects](${absoluteUrl("/deutsche-prospects")}): ${germans.length} deutsche Draft-Kandidaten ${year} im US-College-Football (Division I), dazu ${getGermanNextGen().length} Talente der „Nächsten Generation“.`,
-    `- [Europa-Talente](${absoluteUrl("/europa-talente")}): europäische Prospects außerhalb Deutschlands.`,
+    `- [Europa-Talente](${absoluteUrl("/europa-talente")}): Spieler der US-Colleges unterhalb der FBS (Division II, Division III, NAIA) für europäische Ligen, unabhängig vom Big Board.`,
     `- [NFL-Teams](${absoluteUrl("/teams")}): Draft-Position, Bilanz und Bedarf aller 32 Teams.`,
     `- [Colleges](${absoluteUrl("/colleges")}): Prospects nach Hochschule.`,
     `- [Draft-Lexikon](${absoluteUrl("/lexikon")}): Scouting-Begriffe auf Deutsch erklärt.`,

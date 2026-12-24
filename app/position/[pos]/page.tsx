@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getPlayersByPosition, getBoardMeta } from "@/lib/player-service";
+import { getPlayersByPosition, getBoardMeta, getDraftYear, getLaterDrafts } from "@/lib/player-service";
 import { getAllPositionKeys, getPositionInfo } from "@/lib/positions";
 import { getPlayerSlug } from "@/lib/player-service";
 import { absoluteUrl } from "@/lib/site";
@@ -47,6 +47,8 @@ export default async function PositionPage({
 
   const key = pos.toUpperCase();
   const players = getPlayersByPosition(key);
+  const spaeter = getLaterDrafts(key);
+  const andere = getAllPositionKeys().filter((k) => k !== key);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -142,8 +144,35 @@ export default async function PositionPage({
         </Reveal>
 
 
+        {spaeter.length > 0 && (
+          <section className="mt-10">
+            <h2 className="mb-2 text-lg font-black tracking-tight text-foreground">
+              Nicht im Draft {meta.draftYear}
+            </h2>
+            <p className="mb-3 max-w-2xl text-sm leading-relaxed text-muted">
+              Diese Spieler kehren ans College zurück oder sind erst später draft-berechtigt. Sie stehen deshalb
+              nicht im Ranking.
+            </p>
+            <ul className="flex flex-wrap gap-2">
+              {spaeter.map((p) => (
+                <li key={p.name}>
+                  <Link
+                    href={`/player/${getPlayerSlug(p.name)}`}
+                    className="block rounded-xl border border-border bg-surface px-3.5 py-2 text-sm font-bold text-foreground hover:border-primary hover:text-primary"
+                  >
+                    {p.name}
+                    <span className="block text-xs font-normal text-muted">
+                      {p.college} · Draft {getDraftYear(p)}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {/* FAQ */}
-        <section className="mb-10">
+        <section className="mb-10 mt-10">
           <h2 className="mb-4 text-lg font-black tracking-tight text-foreground">
             Häufige Fragen zu {info.label}
           </h2>
@@ -162,7 +191,29 @@ export default async function PositionPage({
           </div>
         </section>
 
+        <nav aria-label="Weitere Positionsrankings" className="mb-6">
+          <h2 className="mb-3 text-lg font-black tracking-tight text-foreground">Weitere Positionen</h2>
+          <ul className="flex flex-wrap gap-2">
+            {andere.map((k) => (
+              <li key={k}>
+                <Link
+                  href={`/position/${k.toLowerCase()}`}
+                  className="block rounded-full border border-border bg-surface px-3.5 py-2 text-xs font-bold text-foreground hover:border-primary hover:text-primary"
+                >
+                  {getPositionInfo(k)?.label ?? k}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
         <div className="flex flex-wrap gap-3 text-xs">
+          <Link
+            href="/mock-draft"
+            className="rounded-full border border-border bg-surface px-4 py-2 font-bold text-muted hover:border-primary hover:text-primary"
+          >
+            Mock Draft {meta.draftYear}
+          </Link>
           <Link
             href="/"
             className="rounded-full border border-border bg-surface px-4 py-2 font-bold text-muted hover:border-primary hover:text-primary"

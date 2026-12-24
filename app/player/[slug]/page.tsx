@@ -6,6 +6,8 @@ import {
   getPlayers,
   getPlayerSlug,
   getBoardMeta,
+  getDraftYear,
+  getMockDraft,
   getPositionPeers,
   getRankNeighbors,
   type Player,
@@ -45,7 +47,6 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const player = getPlayerBySlug(slug);
-  const meta = getBoardMeta();
 
   if (!player) {
     return { title: "Spieler nicht gefunden" };
@@ -54,9 +55,7 @@ export async function generateMetadata({
   const rankPart =
     player.ranking_overall != null ? `#${player.ranking_overall} · ` : "";
   // Die "Nächste Generation" ist erst einen Zyklus später draft-berechtigt.
-  const draftJahr = player.naechste_generation
-    ? meta.draftYear + 1
-    : meta.draftYear;
+  const draftJahr = getDraftYear(player);
   const title = `${player.name} – ${player.position}, ${player.college}`;
   // Datengetrieben statt Textbaustein: Rank, Saisonzahlen und die
   // Kernaussage des Profils – das, was in den Suchergebnissen den Klick
@@ -171,6 +170,8 @@ export default async function PlayerPage({
     (p) => !peerSlugs.has(getPlayerSlug(p.name))
   );
 
+  const mockPick = getMockDraft().find((m) => m.player === player.name);
+
   const breadcrumbItems = player.deutsch
     ? [
         { name: "Draft Board", href: "/" },
@@ -239,9 +240,7 @@ export default async function PlayerPage({
       "@type": "Person",
       name: player.name,
       url: profileUrl,
-      jobTitle: `${player.position} – NFL Draft ${
-        player.naechste_generation ? meta.draftYear + 1 : meta.draftYear
-      } Prospect`,
+      jobTitle: `${player.position} – NFL Draft ${getDraftYear(player)} Prospect`,
       affiliation: {
         "@type": "CollegeOrUniversity",
         name: player.college,
@@ -323,7 +322,7 @@ export default async function PlayerPage({
                 {player.deutsch && (
                   <Link
                     href="/deutsche-prospects"
-                    className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary-glow px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-primary transition-colors hover:bg-primary hover:text-background"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary-glow px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-primary-dark transition-colors hover:bg-primary hover:text-background"
                   >
                     <span aria-hidden="true">🇩🇪</span> Deutscher Prospect
                   </Link>
@@ -363,11 +362,31 @@ export default async function PlayerPage({
                 label="Draft"
                 value={
                   player.naechste_generation
-                    ? `${meta.draftYear + 1}+`
+                    ? `${getDraftYear(player)}+`
                     : `${meta.draftYear}`
                 }
               />
             </div>
+
+            {/* Einordnung: direkte Wege zu Ranking, Position, College und Mock */}
+            {!player.naechste_generation && (
+              <nav aria-label={`Einordnung von ${player.name}`} className="mb-6 flex flex-wrap gap-2">
+                <ContextLink href="/#board">
+                  {player.ranking_overall != null ? `Platz ${player.ranking_overall} im Big Board` : "Big Board"}
+                </ContextLink>
+                <ContextLink href={`/position/${player.position.toLowerCase()}`}>
+                  Alle {player.position} im Ranking
+                </ContextLink>
+                {mockPick && (
+                  <ContextLink href={`/mock-draft#pick-${mockPick.pick}`}>
+                    Mock Draft: Pick {mockPick.pick}, {mockPick.team}
+                  </ContextLink>
+                )}
+                {collegeLink && (
+                  <ContextLink href={`/college/${collegeLink}`}>Prospects von {player.college}</ContextLink>
+                )}
+              </nav>
+            )}
 
             {/* Piktogramme */}
             {player.piktogramme.length > 0 && (
@@ -443,7 +462,7 @@ export default async function PlayerPage({
             </h2>
             {player.update_de && (
               <div className="mb-4 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-5">
-                <p className="mb-2 text-[10px] font-bold uppercase tracking-widest text-amber-700">
+                <p className="mb-2 text-[10px] font-bold uppercase tracking-widest text-amber-800">
                   Aktuelle Lage
                   {player.update_stand && (
                     <span className="ml-2 font-normal normal-case tracking-normal text-muted">
@@ -542,7 +561,7 @@ export default async function PlayerPage({
                   className="min-w-0 rounded-2xl border border-border bg-surface p-5"
                 >
                   <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1">
-                    <span className="rounded bg-primary/15 px-2 py-0.5 text-[10px] font-black uppercase tracking-widest text-primary">
+                    <span className="rounded bg-primary/15 px-2 py-0.5 text-[10px] font-black uppercase tracking-widest text-primary-dark">
                       Experte
                     </span>
                     <span className="text-sm font-bold text-foreground">
@@ -653,7 +672,7 @@ export default async function PlayerPage({
                         title={
                           direkt
                             ? "Direkter Link zum Artikel"
-                            : `Kein Artikel-Link hinterlegt – fuehrt zur Startseite von ${s}`
+                            : `Kein Artikel-Link hinterlegt – führt zur Startseite von ${s}`
                         }
                         className={
                           direkt
@@ -696,7 +715,7 @@ export default async function PlayerPage({
             </details>
 
             <p className="mt-4 text-[10px] text-muted">
-              Spielerdarstellung: {meta.imageSource.name} · Stand: {meta.updated}{" "}
+              Spielerdarstellung: {meta.imageSource.name} · Stand: {formatDate(meta.updated)}{" "}
               · {meta.updateCycle}
             </p>
           </div>
@@ -704,6 +723,17 @@ export default async function PlayerPage({
 
       </div>
     </main>
+  );
+}
+
+function ContextLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <Link
+      href={href}
+      className="rounded-full border border-border bg-surface px-3.5 py-2 text-xs font-bold text-foreground transition-colors hover:border-primary hover:text-primary"
+    >
+      {children}
+    </Link>
   );
 }
 

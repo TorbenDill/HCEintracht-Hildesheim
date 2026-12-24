@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getMockDraft, getBoardMeta, getPlayerSlug } from "@/lib/player-service";
-import { getStandingsMeta, teamSlug } from "@/lib/teams";
+import { getStandingsMeta, getTeams, teamSlug } from "@/lib/teams";
 import { absoluteUrl } from "@/lib/site";
 import PlayerAvatar from "@/components/PlayerAvatar";
 import Reveal from "@/components/Reveal";
@@ -9,7 +9,7 @@ import { safeJsonLd } from "@/lib/security";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Mock Draft 2027: Runde 1 mit Begründung",
+  title: "NFL Mock Draft 2027 auf Deutsch: Runde 1",
   description:
     "NFL Mock Draft 2027: alle 32 Erstrunden-Picks nach aktueller Draft-Reihenfolge, inklusive getauschter Picks, Consensus-Anteil und deutscher Begründung je Pick.",
   path: "/mock-draft",
@@ -26,6 +26,22 @@ export default function MockDraftPage() {
   const picks = getMockDraft();
   const meta = getBoardMeta();
   const standings = getStandingsMeta();
+
+  // Pick-Verteilung aus den Daten statt fest im Text, damit sie nach jeder
+  // Aktualisierung der Draft-Reihenfolge stimmt.
+  const teams = getTeams();
+  const ohne = teams.filter((t) => t.picks.length === 0).map((t) => kurzname(t.team));
+  const mehrere = teams.filter((t) => t.picks.length > 1);
+  const verteilung = [
+    mehrere.length
+      ? `Mehrere Erstrundenpicks halten derzeit ${liste(
+          mehrere.map((t) => `die ${kurzname(t.team)} (${t.picks.join(", ")})`)
+        )}.`
+      : "",
+    ohne.length ? `Ohne eigenen Pick in Runde 1 stehen die ${liste(ohne)} da.` : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -57,10 +73,9 @@ export default function MockDraftPage() {
           </h1>
           <p className="max-w-3xl text-sm leading-relaxed text-foreground/85">
             Runde 1 nach dem aktuellen NFL-Tabellenstand (nach {standings.label}),
-            inklusive aller getauschten Picks – die Jets halten derzeit gleich drei
-            Erstrundenpicks, die Colts, Rams, Packers, Jaguars und Bears keinen. Pro
-            Pick steht der Spieler, den die meisten Mock Drafts der letzten zwei
-            Wochen an genau dieser Stelle sehen (Consensus der NFL Mock Draft
+            inklusive aller getauschten Picks. {verteilung} Pro
+            Pick steht der Spieler, den die meisten Mock Drafts der zwei Wochen vor
+            dem Stand an genau dieser Stelle sehen (Consensus der NFL Mock Draft
             Database); der Prozentwert zeigt, wie einig sich die Mocks sind. Ist die
             meistgenannte Wahl schon vergeben oder hat sie noch kein Profil in
             unserem Board, setzen wir den bestplatzierten verfügbaren Spieler unseres
@@ -70,12 +85,26 @@ export default function MockDraftPage() {
             Stand {germanDate(standings.stand)} · Draft-Reihenfolge: Tankathon ·
             Picks: NFL Mock Draft Database
           </p>
+          <div className="mt-5 flex flex-wrap gap-2">
+            <Link
+              href="/simulator"
+              className="rounded-full bg-primary px-5 py-2.5 text-xs font-bold text-background hover:brightness-110"
+            >
+              Eigenen Mock Draft im Simulator
+            </Link>
+            <Link
+              href="/positionen"
+              className="rounded-full border border-border bg-surface px-5 py-2.5 text-xs font-bold text-foreground hover:border-primary hover:text-primary"
+            >
+              Rankings nach Position
+            </Link>
+          </div>
         </div>
 
         <Reveal>
           <ol className="flex flex-col gap-3">
             {picks.map((pick) => (
-              <li key={pick.pick}>
+              <li key={pick.pick} id={`pick-${pick.pick}`} className="scroll-mt-24">
                 <PickRow pick={pick} />
               </li>
             ))}
@@ -93,7 +122,7 @@ export default function MockDraftPage() {
                 href="https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-muted underline-offset-2 hover:text-primary hover:underline"
+                className="inline-block py-1 text-muted underline underline-offset-2 hover:text-primary"
               >
                 NFL Mock Draft Database – Consensus Mock Draft 2027
               </a>
@@ -103,7 +132,7 @@ export default function MockDraftPage() {
                 href="https://www.tankathon.com/nfl/full-draft"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-muted underline-offset-2 hover:text-primary hover:underline"
+                className="inline-block py-1 text-muted underline underline-offset-2 hover:text-primary"
               >
                 Tankathon – NFL Draft Order 2027
               </a>
@@ -113,7 +142,7 @@ export default function MockDraftPage() {
                 href="https://cfbstats.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-muted underline-offset-2 hover:text-primary hover:underline"
+                className="inline-block py-1 text-muted underline underline-offset-2 hover:text-primary"
               >
                 cfbstats.com – Saisonstatistiken 2026
               </a>
@@ -123,6 +152,15 @@ export default function MockDraftPage() {
       </div>
     </main>
   );
+}
+
+/** „New York Jets“ -> „Jets“, „San Francisco 49ers“ -> „49ers“. */
+function kurzname(team: string): string {
+  return team.split(" ").pop() ?? team;
+}
+
+function liste(teile: string[]): string {
+  return teile.length < 2 ? teile.join("") : `${teile.slice(0, -1).join(", ")} und ${teile[teile.length - 1]}`;
 }
 
 type Pick = ReturnType<typeof getMockDraft>[number];
@@ -137,14 +175,14 @@ function PickRow({ pick }: { pick: Pick }) {
         </div>
         <div className="min-w-0">
           <p className="text-[10px] font-bold uppercase tracking-widest text-muted">
-            <Link href={`/team/${teamSlug(pick.teamAbbr)}`} className="hover:text-primary">
+            <Link href={`/team/${teamSlug(pick.teamAbbr)}`} className="inline-block py-1.5 hover:text-primary">
               {pick.team}
             </Link>
             {pick.viaTeam && <span className="normal-case tracking-normal"> · via {pick.viaTeam}</span>}
           </p>
           <Link
             href={`/player/${getPlayerSlug(pick.player)}`}
-            className="block truncate text-sm font-black uppercase tracking-wide text-foreground hover:text-primary sm:text-base"
+            className="block truncate text-sm font-black uppercase leading-6 tracking-wide text-foreground hover:text-primary sm:text-base"
           >
             {pick.player}
           </Link>
@@ -156,12 +194,12 @@ function PickRow({ pick }: { pick: Pick }) {
         {pick.consensus_pct != null ? (
           <span
             className="col-span-3 justify-self-start rounded-full border border-border bg-background px-2.5 py-1 text-[10px] font-bold text-muted sm:col-span-1 sm:justify-self-end"
-            title="Anteil der Mock Drafts der letzten zwei Wochen mit genau diesem Spieler an diesem Pick"
+            title="Anteil der ausgewerteten Mock Drafts mit genau diesem Spieler an diesem Pick"
           >
             {pick.consensus_pct} % der Mocks
           </span>
         ) : (
-          <span className="col-span-3 justify-self-start rounded-full border border-amber-500/40 bg-amber-500/10 px-2.5 py-1 text-[10px] font-bold text-amber-700 sm:col-span-1 sm:justify-self-end">
+          <span className="col-span-3 justify-self-start rounded-full border border-amber-500/40 bg-amber-500/10 px-2.5 py-1 text-[10px] font-bold text-amber-800 sm:col-span-1 sm:justify-self-end">
             Board-Pick
           </span>
         )}

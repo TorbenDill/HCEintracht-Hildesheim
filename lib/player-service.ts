@@ -180,6 +180,20 @@ export function getGermanNextGen(): Player[] {
     .sort((a, b) => a.name.localeCompare(b.name));
 }
 
+/** Draft-Jahr eines Profils; „Draft 2029 – …“ in der Projektion hat Vorrang. */
+export function getDraftYear(p: Player): number {
+  if (!p.naechste_generation) return boardMeta.draftYear;
+  const m = p.projection?.match(/^Draft (20\d{2})/);
+  return m ? Number(m[1]) : boardMeta.draftYear + 1;
+}
+
+/** Spieler einer Position, die nicht in den kommenden Draft gehen (Rückkehrer, Jüngere). */
+export function getLaterDrafts(position: string): Player[] {
+  return players
+    .filter((p) => p.naechste_generation && p.position.toUpperCase() === position.toUpperCase())
+    .sort((a, b) => a.name.localeCompare(b.name));
+}
+
 const overallSorted = players
   .filter((p) => p.ranking_overall !== null)
   .sort(byOverallRank);

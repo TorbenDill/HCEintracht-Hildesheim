@@ -4,9 +4,9 @@ import { pageMetadata } from "@/lib/seo";
 import ToolFaq from "@/components/ToolFaq";
 
 export const metadata = pageMetadata({
-  title: "Mock Draft Simulator 2027",
+  title: "NFL Mock Draft Simulator 2027 auf Deutsch",
   description:
-    "NFL Mock Draft Simulator 2027: Drafte für dein Team gegen die CPU, übernimm alle 32 Erstrunden-Picks im GM-Modus oder spiel mit Freunden – Ergebnis als Bild.",
+    "Kostenloser NFL Mock Draft Simulator 2027 auf Deutsch: Drafte für dein Team gegen die CPU, übernimm im GM-Modus alle 32 Erstrunden-Picks oder spiel mit Freunden.",
   path: "/simulator",
   kicker: "Simulator",
 });
