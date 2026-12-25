@@ -973,6 +973,18 @@
     },
     "podcast_stimmen": [
       {
+        "folge": "2026-12-24",
+        "minute": "06:29",
+        "sprecher": "leinweber",
+        "text": "Leinweber sieht in Mensah einen sehr genauen Ballverteiler, der wenige Fehlwürfe produziert und eine Offense im Rhythmus hält. Auch nach dem Playoff-Sieg gegen Texas Tech überzeugt er ihn aber nicht als Franchise Quarterback, für den man viel Draftkapital ausgibt: Ihm fehlen explosive Plays und das besondere Armtalent eines möglichen ersten Picks."
+      },
+      {
+        "folge": "2026-12-24",
+        "minute": "18:10",
+        "sprecher": "forstner",
+        "text": "Forstner würde Mensah aktuell eher an Tag 2 draften und sieht Chancen für ihn vor allem in einer sehr guten Teamsituation. Er schätzt das solide, saubere Spiel und das Comeback gegen Texas Tech; gegen Utah müsse der Quarterback aus der Komfortzone heraus und das Heft in die Hand nehmen, das könne seine Bewertung noch einmal deutlich verändern."
+      },
+      {
         "folge": "2026-12-13",
         "minute": "12:16",
         "sprecher": "forstner",
@@ -983,18 +995,6 @@
         "minute": "29:53",
         "sprecher": "forstner",
         "text": "Forstner sieht eine ordentliche bis gute Saison und zählt Mensah neben Mestemaker zu den Quarterbacks mit Argumenten, als erster Quarterback gezogen zu werden. Stark sind für ihn präzise Würfe, Timing, Rhythmus und schnelle Entscheidungen; Fragezeichen setzt er hinter Armstärke und den schmalen Körperbau, ob das für tiefe Würfe in der NFL reicht, müssen die Teams bewerten."
-      },
-      {
-        "folge": "2026-12-02",
-        "minute": "26:33",
-        "sprecher": "leinweber",
-        "text": "Leinweber sieht eine gute Saison von Mensah, der zum Ende hin aber nicht mehr so überragend spielte wie zu Beginn; für ihn bleibt er trotzdem ein sehr guter Quarterback."
-      },
-      {
-        "folge": "2026-11-18",
-        "minute": "61:56",
-        "sprecher": "beide",
-        "text": "Gehört zusammen mit Drew Mestemaker zu den Quarterbacks, die im Podcast aktuell als realistische Kandidaten für den ersten Quarterback des Drafts gesehen werden; CJ Carr gilt als möglicher nächster Name dahinter."
       }
     ]
   },
@@ -1202,6 +1202,18 @@
       "heavy.com": "https://heavy.com/sports/college-football/2026-ap-all-america-teams-announced/"
     },
     "podcast_stimmen": [
+      {
+        "folge": "2026-12-24",
+        "minute": "11:23",
+        "sprecher": "leinweber",
+        "text": "Leinweber hält Williams für einen wahrscheinlich sicheren Erstrundenpick im Rennen um den ersten Tackle des Boards: sehr groß, lang, athletisch und flüssig in seinen Pass Sets. Als kleine Schwäche nennt er die Tendenz, sich in der Hüfte nach vorn zu beugen und zu früh zu weit auszugreifen; zudem habe er in der Big 12 nicht viele NFL-taugliche Passrusher gesehen."
+      },
+      {
+        "folge": "2026-12-24",
+        "minute": "16:58",
+        "sprecher": "forstner",
+        "text": "Forstner sieht in den Playoff-Spielen das Tape, mit dem sich Williams klar in der ersten Runde etablieren und weiter nach vorne schieben kann. Offen ist für ihn, wie schnell er in der NFL einsetzbar ist: ob als sofortiger Starter oder als Nachfolger, der hinter einem erfahrenen Tackle noch bis zu ein Jahr lernt."
+      },
       {
         "folge": "2026-12-02",
         "minute": "14:22",
@@ -10954,6 +10966,65 @@
     ]
   },
   {
+    "name": "Marquise Lightfoot",
+    "position": "EDGE",
+    "college": "Miami",
+    "height": "6'5\"",
+    "weight": "235 lbs",
+    "ranking_pos": 25,
+    "ranking_overall": 190,
+    "forstner_statement": "11,5 Sacks im ersten Jahr als Starter und zwei davon gleich im ersten Playoff-Spiel – an Lightfoot kommt man bei Miami gerade nicht vorbei. Die Boards sehen ihn trotzdem erst an Tag 3, und bei 235 Pfund ist klar, warum: Gegen den Lauf muss er mehr zeigen. Das Viertelfinale gegen Utah und Left Tackle Zereoue Williams ist dafür eine richtig gute Prüfung.",
+    "piktogramme": [
+      "Speed Rush",
+      "Biegsamkeit",
+      "Produktion"
+    ],
+    "scouting_report_de": "Marquise Lightfoot kommt von der Kenwood Academy in Chicago und gehörte im Jahrgang 2024 zu den begehrtesten Passrushern des Landes; On3 und die 247Sports-Composite-Wertung führten ihn als Fünf-Sterne-Recruit. Er entschied sich für Miami, unter anderem gegen Alabama, Georgia und Ohio State. Als Freshman kam er 2024 in neun Spielen vor allem in den Special Teams zum Einsatz. 2025 war er in allen 16 Partien Teil der Rotation hinter Rueben Bain Jr. und Akheem Mesidor und verbuchte bei einem Start 25 Tackles, 5,5 Tackles for Loss und 2,5 Sacks. Mit dem Abgang der beiden übernahm er 2026 eine Starterrolle: In 14 Spielen sammelte er 54 Tackles, 13,5 Tackles for Loss, 11,5 Sacks, vier abgewehrte Pässe und zwei Forced Fumbles und wurde ins All-ACC Second Team gewählt. Pro Football Focus zählt laut Miami Herald 56 Pressures, den fünfthöchsten Wert des Landes. Beim 35:33 gegen Texas Tech in der ersten Playoff-Runde kam er auf neun Tackles, drei Tackles for Loss und zwei Sacks. Sein Spiel lebt vom ersten Schritt, von der Biegsamkeit um die Kante und vom Tempo auf den letzten Metern zum Quarterback; dazu kommen Länge und ein Motor, der Plays spät im Down am Leben hält. Die Fragezeichen betreffen den Körper: Mit rund 235 Pfund ist er für einen Defensive End leicht, und NFL Draft Buzz bemängelt neben der Arbeit gegen den Lauf auch zwölf verpasste Tackles. In der NFL dürfte er deshalb als Passrusher für klare Passsituationen beginnen und muss sich Snaps bei frühen Downs über mehr Masse und Technik erarbeiten.",
+    "kurzprofil": "Stick to the Model führt ihn im Consensus auf Rang 112, Tankathon auf Rang 126, CBS Sports auf Rang 101 (Stand 24./25.12.2026). 2026 stehen nach 14 Spielen 54 Tackles, 13,5 Tackles for Loss und 11,5 Sacks zu Buche; ob er sich für den Draft 2027 anmeldet, hat er noch nicht bekannt gegeben.",
+    "best_case_nfl": "Brian Burns (Giants) – ebenfalls ein langer, leichter Edge, der über Antritt und Biegsamkeit gewinnt und daraus konstante Sack-Produktion gemacht hat.",
+    "worst_case_nfl": "Josh Uche (Dolphins) – Speed Rusher, der seine Rolle in der NFL vor allem in Passsituationen gefunden hat.",
+    "class_year": "Junior",
+    "projection": "Day 3 (Declare 2027 offen)",
+    "sources": [
+      "cfbstats.com",
+      "miamihurricanes.com",
+      "sticktothemodel.com",
+      "tankathon.com",
+      "nfldraftbuzz.com",
+      "profootballnetwork.com",
+      "yahoo.com",
+      "theacc.com",
+      "si.com"
+    ],
+    "source_urls": {
+      "cfbstats.com": "https://cfbstats.com/2026/player/415/50312160/index.html",
+      "miamihurricanes.com": "https://miamihurricanes.com/roster/marquise-lightfoot/",
+      "sticktothemodel.com": "https://sticktothemodel.com/player/marquise-lightfoot",
+      "tankathon.com": "https://www.tankathon.com/nfl/players/marquise-lightfoot",
+      "nfldraftbuzz.com": "https://nfldraftbuzz.com/Player/Marquise-Lightfoot-DL-Miami",
+      "profootballnetwork.com": "https://www.profootballnetwork.com/players/marquise-lightfoot/draft",
+      "yahoo.com": "https://sports.yahoo.com/college-football/articles/lightfoot-starred-vs-texas-tech-161002847.html",
+      "theacc.com": "https://theacc.com/news/2026/12/4/acc-announces-2026-all-acc-football-teams.aspx",
+      "si.com": "https://www.si.com/college/miami/football/marquise-lightfoot-delivers-dominant-game-wrecking-performance-as-miami-survives-texas-tech-in-double-ot-thriller"
+    },
+    "quellen_anzahl": 9,
+    "qualitaet": "geprueft",
+    "deutsch": false,
+    "herkunft": "",
+    "naechste_generation": false,
+    "update_de": null,
+    "update_stand": null,
+    "update_sources": {},
+    "podcast_stimmen": [
+      {
+        "folge": "2026-12-24",
+        "minute": "14:27",
+        "sprecher": "leinweber",
+        "text": "Leinweber beschreibt Lightfoot als relativ leicht gebauten, langen Speed Rusher mit gutem Get-off und Explosivität, der seine Länge auf dem äußeren Weg zum Quarterback gut einsetzt. Als Drei-Down-Verteidiger sieht er ihn vielleicht nicht, mit einem starken Playoff-Lauf könne die Bewertung aber von Tag 3 Richtung Tag 2 steigen."
+      }
+    ]
+  },
+  {
     "name": "Dante Moore",
     "position": "QB",
     "college": "Oregon",
@@ -11177,7 +11248,7 @@
     "college": "Arkansas",
     "height": "6'6\"",
     "weight": "273 lbs",
-    "ranking_pos": 25,
+    "ranking_pos": 26,
     "ranking_overall": null,
     "forstner_statement": "Rhodes' Bull Rush ist bei dieser Länge schon jetzt brutal - der fährt Tackles einfach in den Quarterback rein. Ich brauche nur noch einen Plan B und C im Pass Rush; kommt der, ist Spagnuolos Front der perfekte Landeplatz.",
     "piktogramme": [
@@ -12040,6 +12111,12 @@
       "cbssports.com": "https://www.cbssports.com/college-football/news/2026-ap-all-america-team-jeremiah-smith-acc/"
     },
     "podcast_stimmen": [
+      {
+        "folge": "2026-12-24",
+        "minute": "22:27",
+        "sprecher": "leinweber",
+        "text": "Leinweber zählt Dampier zu den besten Quarterbacks der College-Saison, sieht mit NFL-Brille bei ihm aber noch mehr Defizite als bei Darian Mensah. Seine Stärke als Läufer und Playmaker könne Miamis Defense wehtun und in einem engen Viertelfinale den Unterschied für Utah machen."
+      },
       {
         "folge": "2026-12-02",
         "minute": "10:16",
