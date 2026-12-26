@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19",
+ "stand": "2026-12-26",
  "notes": {
   "ahmad-hardy": [
    {
@@ -131,6 +131,18 @@
     "begruendung": "Einordnung von Position und Draftstatus, Fanseite."
    }
   ],
+  "anthony-boswell": [
+   {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-meat-potatoes",
+    "titel": "Cardinals 7-Round Mock Draft: It's Time for Meat and Potatoes",
+    "datum": "2026-12-24",
+    "text": "Boswell ist in Druins Mock der Pick an Position 69. Am College spielte er nur Center, Arizona würde ihn auch als Guard schulen; als Run Blocker sei er dominant. Der Pick zahle sich vielleicht nicht sofort aus, langfristig könne Boswell Hjalte Froholdt ablösen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Kaderbezug und Entwicklungsprognose."
+   }
+  ],
   "anto-saka": [
    {
     "writer": "ari-druin",
@@ -144,6 +156,16 @@
    }
   ],
   "arch-manning": [
+   {
+    "writer": "cle-mueller",
+    "team": "CLE",
+    "url": "https://www.dawgsbynature.com/cleveland-browns-nfl-draft/141617/2027-browns-mock-draft-shedeur-sanders-arch-manning",
+    "titel": "2027 Browns mock draft if Shedeur Sanders is unable to lock down “QB of the Future”",
+    "datum": "2026-12-21",
+    "text": "Mueller spielt den Fall durch, dass Shedeur Sanders sich in Cleveland nicht durchsetzt, und nimmt Manning im Mock-Simulator mit dem Erstrundenpick der Rams. Arm und Kreativität seien hochklassig, die starken Phasen aber 2026 seltener geworden als 2025. Er gelte als Erstrundenpick, nicht aber als Kandidat für die ersten Plätze.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Kaderbezug, Stärken und Schwäche."
+   },
    {
     "writer": "phi-kempski",
     "team": "PHI",
@@ -215,6 +237,16 @@
   ],
   "austin-simmons": [
    {
+    "writer": "mia-poupart",
+    "team": "MIA",
+    "url": "https://www.si.com/nfl/dolphins/onsi/dolphins-game-day-mailbag-j-rod-grant-2027-draft-and-more-01ma9vv9dse4",
+    "titel": "Dolphins Game-Day Mailbag: J-Rod, Grant, 2027 Draft, and More",
+    "datum": "2026-12-20",
+    "text": "Im Mailbag zählt Poupart Simmons nach aktuellem Stand zu den Quarterbacks, die er in Runde 1 sieht, neben Mestemaker und Carr.",
+    "wert": "gering",
+    "begruendung": "Aufzählung ohne nähere Begründung."
+   },
+   {
     "writer": "ari-druin",
     "team": "ARI",
     "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-go-all-in-blockbuster-7-round-mock-draft",
@@ -283,6 +315,16 @@
   ],
   "boubacar-traore": [
    {
+    "writer": "dal-sanchez",
+    "team": "DAL",
+    "url": "https://www.si.com/nfl/cowboys/onsi/new-dallas-cowboys-2027-nfl-mock-draft-addresses-biggest-inconsistency-refined-edge",
+    "titel": "New Cowboys 2027 NFL Mock Draft Addresses Biggest Inconsistency With Refined EDGE",
+    "datum": "2026-12-23",
+    "text": "Im Mock von Garrett Podell (CBS Sports) geht Traore an Position 17 nach Dallas. Sanchez verweist auf sein Repertoire im Pass Rush und die erzwungenen Ballverluste.",
+    "wert": "gering",
+    "begruendung": "Wiedergabe eines fremden Mocks mit kurzem Kommentar."
+   },
+   {
     "writer": "cle-mueller",
     "team": "CLE",
     "url": "https://www.dawgsbynature.com/cleveland-browns-nfl-draft/24480884/browns-mock-draft-field-yates-shedeur-sanders-kade-pieper-boubacar-traore",
@@ -311,6 +353,18 @@
     "text": "Nelson sieht Traore, lange als Tag-2-Pick gehandelt, inzwischen auf dem Weg in Runde 1 und könnte sich ihn dort auch für Seattle vorstellen, weil er zur Defense passe. Zuletzt fünf Tackles, zwei für Raumverlust inklusive Sack, ein abgewehrter Pass und ein Forced Fumble.",
     "wert": "mittel",
     "begruendung": "Einordnung mit Teamfit."
+   }
+  ],
+  "braden-pegan": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/chiefs-draft-targets-to-watch-in-the-college-football-playoff-quarterfinals-01mab7g5q3c4",
+    "titel": "Chiefs draft targets to watch in the College Football Playoff quarterfinals",
+    "datum": "2026-12-23",
+    "text": "Chabot führt Pegan als großen, physischen Receiver, den viele Scouts wegen Kraft und sicherer Hände schätzten.",
+    "wert": "gering",
+    "begruendung": "Kurze Nennung, Einschätzung Dritter."
    }
   ],
   "bryant-wesco-jr": [
@@ -402,6 +456,16 @@
    }
   ],
   "chris-cole": [
+   {
+    "writer": "dal-sanchez",
+    "team": "DAL",
+    "url": "https://www.si.com/nfl/cowboys/onsi/new-dallas-cowboys-2027-nfl-mock-draft-stud-linebacker-jerry-jones-backflips",
+    "titel": "New Cowboys 2027 Mock Draft Lands Stud LB Who Would Have 'Jerry Jones Doing Backflips'",
+    "datum": "2026-12-20",
+    "text": "Im Mock von Cody Williams (FanSided) fällt Cole bis Position 16 zu den Cowboys. Sanchez hielte das für den besten denkbaren Pick, weil Dallas Off-Ball-Linebacker mit Wirkung fehlen.",
+    "wert": "gering",
+    "begruendung": "Wiedergabe eines fremden Mocks mit kurzem Kommentar."
+   },
    {
     "writer": "det-rogers",
     "team": "DET",
@@ -559,6 +623,18 @@
     "begruendung": "Mock-Pick mit Kaderbegründung."
    }
   ],
+  "damon-wilson-ii": [
+   {
+    "writer": "den-hart",
+    "team": "DEN",
+    "url": "https://www.milehighreport.com/denver-broncos-draft/196202/future-broncos-3-prospects-to-watch-in-first-round-of-college-football-playoffs",
+    "titel": "Future Broncos: 3 Prospects to Watch in First Round of College Football Playoffs",
+    "datum": "2026-12-18",
+    "text": "Nach neun Sacks 2025 bei Missouri ist Wilson in Miami laut Hart mit fünf Sacks deutlich weniger produktiv. Gegen Clemson habe er mit 2,5 Sacks und elf Pressures aber wie ein Top-50-Pick ausgesehen; für Denver wäre er an Tag 2 interessant.",
+    "wert": "mittel",
+    "begruendung": "Einordnung der Saison mit Stärke, Schwäche und Teambezug."
+   }
+  ],
   "dante-moore": [
    {
     "writer": "pit-saunders",
@@ -699,6 +775,16 @@
   ],
   "dj-mckinney": [
    {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/chiefs-draft-targets-to-watch-in-the-college-football-playoff-quarterfinals-01mab7g5q3c4",
+    "titel": "Chiefs draft targets to watch in the College Football Playoff quarterfinals",
+    "datum": "2026-12-23",
+    "text": "Weil Leonard Moore für Kansas City außer Reichweite sei, rechnet Chabot mit Interesse der Chiefs an McKinney.",
+    "wert": "gering",
+    "begruendung": "Bloße Nennung."
+   },
+   {
     "writer": "phi-kempski",
     "team": "PHI",
     "url": "https://www.phillyvoice.com/five-college-prospects-eagles-2027-nfl-draft-brady-small-dante-moore-trevor-goosby-dj-mckinney-brendan-sorsby/",
@@ -710,6 +796,16 @@
    }
   ],
   "drew-mestemaker": [
+   {
+    "writer": "mia-poupart",
+    "team": "MIA",
+    "url": "https://www.si.com/nfl/dolphins/onsi/ranking-the-biggest-draft-mistakes-the-dolphins-could-make-01mahp0vkade",
+    "titel": "Ranking the Biggest Draft Mistakes the Dolphins Could Make",
+    "datum": "2026-12-23",
+    "text": "Für Poupart wäre der größte Draft-Fehler der Dolphins, den Pick an die Jets abzugeben und ihnen damit zu Mestemaker oder einem anderen Franchise-Quarterback zu verhelfen. Mestemaker hält er derzeit für den gefragtesten Quarterback; auf Malik Willis als Lösung will er sich nicht verlassen.",
+    "wert": "mittel",
+    "begruendung": "Eigene Rangfolge der Draft-Fehler mit Begründung und Kaderbezug."
+   },
    {
     "writer": "mia-poupart",
     "team": "MIA",
@@ -759,16 +855,18 @@
     "text": "Rooney lässt die Jets Mestemaker an Position 4 nehmen und hält ihn nach dem Durchbruch bei North Texas für eine solide, weiter verbesserte Option, zieht selbst aber Carr vor.",
     "wert": "mittel",
     "begruendung": "Mock-Pick des Autors mit Begründung."
-   },
+   }
+  ],
+  "duce-robinson": [
    {
-    "writer": "mia-poupart",
-    "team": "MIA",
-    "url": "https://www.si.com/nfl/dolphins/onsi/dolphins-sunday-mailbag-douglas-uche-brewer-and-more-01m81ysx1grp",
-    "titel": "Dolphins Sunday Mailbag: Douglas, Uche, Brewer, and More",
-    "datum": "2026-11-22",
-    "text": "Sollten die Dolphins den ersten Pick bekommen, rät Poupart zu Mestemaker – vorausgesetzt, Miami ist überzeugt, dass er ein Elite-Quarterback werden kann; andernfalls solle das Team nach unten traden.",
+    "writer": "sea-nelson",
+    "team": "SEA",
+    "url": "https://www.si.com/nfl/seahawks/onsi/3-wide-receivers-the-seahawks-should-target-in-the-2027-draft",
+    "titel": "3 Wide Receivers the Seahawks Should Target in the 2027 Draft",
+    "datum": "2026-12-23",
+    "text": "Nelson sieht Robinson als Pick für Tag 3 und als Possession-Receiver für die Red Zone, den Seattle neben Jaxon Smith-Njigba brauchen könne. Trotz geringer Endgeschwindigkeit bedrohe er mit langen Schritten auch die Tiefe; Separation und Verletzungen seien die Fragezeichen.",
     "wert": "mittel",
-    "begruendung": "Eigene Empfehlung mit Begründung und Teambezug."
+    "begruendung": "Eigene Einordnung mit Stärken, Schwächen und Teamfit."
    }
   ],
   "dylan-raiola": [
@@ -833,6 +931,18 @@
     "text": "Stewarts Produktion von 13 Sacks und neun Forced Fumbles in 29 Spielen reicht laut Kempski nicht an Colin Simmons heran. Seine Anlagen machten ihn trotzdem zum Top-10-Kandidaten, und manche Analysten ziehen ihn Simmons sogar vor.",
     "wert": "mittel",
     "begruendung": "Vergleichende Einordnung mit Zahlen."
+   }
+  ],
+  "earnest-greene-iii": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/chiefs-draft-targets-to-watch-in-the-college-football-playoff-quarterfinals-01mab7g5q3c4",
+    "titel": "Chiefs draft targets to watch in the College Football Playoff quarterfinals",
+    "datum": "2026-12-23",
+    "text": "Chabot nennt Greene als mögliches Ziel der Chiefs für die mittleren Runden.",
+    "wert": "gering",
+    "begruendung": "Bloße Nennung."
    }
   ],
   "elijah-paige": [
@@ -993,6 +1103,16 @@
   ],
   "jadan-baugh": [
    {
+    "writer": "nyg-dabate",
+    "team": "NYG",
+    "url": "https://www.si.com/nfl/giants/onsi/giants-mock-draft-jadan-baugh-florida-running-back-01ma5ftpevvy",
+    "titel": "Giants Land Draft's Top Running Back in Latest SI Mock Draft",
+    "datum": "2026-12-19",
+    "text": "D’Abate rät den Giants, Baugh genau zu prüfen: ein kräftiger Back für alle Downs mit Größe, Tempo und hoher Ballsicherheit, während Cam Skattebo in dieser Saison fünfmal fumbelte. Mit Baugh könnte Skattebo in eine Rolle als Power Back rücken. Anlass ist der Mock von Justin Melo mit Baugh an Position 20.",
+    "wert": "mittel",
+    "begruendung": "Anlass ist ein fremder Mock, die Einordnung mit Kaderbezug stammt vom Autor."
+   },
+   {
     "writer": "sea-nelson",
     "team": "SEA",
     "url": "https://www.si.com/nfl/seahawks/onsi/3-2027-draft-running-backs-consider-after-jadarian-price-injury",
@@ -1080,6 +1200,16 @@
    }
   ],
   "jelani-mcdonald": [
+   {
+    "writer": "ten-melo",
+    "team": "TEN",
+    "url": "https://www.musiccitymiracles.com/tennessee-titans-news/68593/the-titans-should-find-their-amani-hooker-replacement-in-the-2027-nfl-draft",
+    "titel": "The Titans should find their Amani Hooker replacement in the 2027 NFL Draft",
+    "datum": "2026-12-22",
+    "text": "Melo führt McDonald unter den Safeties auf, die am Rand der ersten Runde für die Titans infrage kämen.",
+    "wert": "gering",
+    "begruendung": "Nennung ohne eigene Analyse."
+   },
    {
     "writer": "kc-chabot",
     "team": "KC",
@@ -1299,6 +1429,26 @@
   ],
   "kingston-lopa": [
    {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-meat-potatoes",
+    "titel": "Cardinals 7-Round Mock Draft: It's Time for Meat and Potatoes",
+    "datum": "2026-12-24",
+    "text": "An Position 46 gibt Druin Arizona erneut Lopa. Dem Team fehle ein Safety für die Tiefe mit Zugriff auf den Ball; Lopa bringe ungewöhnliche Größe, fünf Interceptions in dieser Saison und Einsätze auf fast jeder Position der Secondary mit und könne später Budda Baker beerben.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Kaderbezug."
+   },
+   {
+    "writer": "ten-melo",
+    "team": "TEN",
+    "url": "https://www.musiccitymiracles.com/tennessee-titans-news/68593/the-titans-should-find-their-amani-hooker-replacement-in-the-2027-nfl-draft",
+    "titel": "The Titans should find their Amani Hooker replacement in the 2027 NFL Draft",
+    "datum": "2026-12-22",
+    "text": "Melo zählt Lopa zu den Safeties, die in den Top 100 eine Option für die Titans wären.",
+    "wert": "gering",
+    "begruendung": "Nennung ohne eigene Analyse."
+   },
+   {
     "writer": "cle-mueller",
     "team": "CLE",
     "url": "https://www.dawgsbynature.com/cleveland-browns-nfl-draft/140500/browns-2027-mock-draft-shedeur-sanders-roster-boubacar-traore-brendan-sorsby-jamari-johnson",
@@ -1331,6 +1481,16 @@
   ],
   "kj-bolden": [
    {
+    "writer": "ten-melo",
+    "team": "TEN",
+    "url": "https://www.musiccitymiracles.com/tennessee-titans-news/68593/the-titans-should-find-their-amani-hooker-replacement-in-the-2027-nfl-draft",
+    "titel": "The Titans should find their Amani Hooker replacement in the 2027 NFL Draft",
+    "datum": "2026-12-22",
+    "text": "Melo führt Bolden unter den Safeties auf, die am Rand der ersten Runde für die Titans infrage kämen.",
+    "wert": "gering",
+    "begruendung": "Nennung ohne eigene Analyse."
+   },
+   {
     "writer": "chi-rooney",
     "team": "CHI",
     "url": "https://www.bleachernation.com/bears/2026/12/02/2027-nfl-mock-draft-2/",
@@ -1351,7 +1511,29 @@
     "begruendung": "Positionsranking mit Spielbeleg."
    }
   ],
+  "kj-duff": [
+   {
+    "writer": "sea-nelson",
+    "team": "SEA",
+    "url": "https://www.si.com/nfl/seahawks/onsi/3-wide-receivers-the-seahawks-should-target-in-the-2027-draft",
+    "titel": "3 Wide Receivers the Seahawks Should Target in the 2027 Draft",
+    "datum": "2026-12-23",
+    "text": "Mit geschätzt 6 Fuß 6 und 225 Pfund gewinne Duff umkämpfte Bälle und sei in der Red Zone kaum zu halten, schreibt Nelson. Er sei aber eher langsam und werde gegen Manndeckung Mühe haben, solange er sich nicht besser aus der Press löst. Als großer Körper könne er Seattles Receiver gut ergänzen.",
+    "wert": "mittel",
+    "begruendung": "Eigene Einordnung mit Stärken, Schwächen und Teamfit."
+   }
+  ],
   "kyngstonn-viliamu-asa": [
+   {
+    "writer": "dal-sanchez",
+    "team": "DAL",
+    "url": "https://www.si.com/nfl/cowboys/onsi/new-dallas-cowboys-2027-nfl-mock-draft-perfect-christmas-gift-defense",
+    "titel": "New Dallas Cowboys 2027 NFL Mock Draft Lands Perfect Christmas Gift For Defense",
+    "datum": "2026-12-25",
+    "text": "Sanchez gibt den Mock von Nate Tice (Yahoo Sports) wieder, in dem Dallas Viliamu-Asa an Position 18 nimmt. Er sieht ihn als passenden Off-Ball-Linebacker, verweist aber auf Verletzungssorgen.",
+    "wert": "gering",
+    "begruendung": "Wiedergabe eines fremden Mocks mit kurzem Kommentar."
+   },
    {
     "writer": "chi-rooney",
     "team": "CHI",
@@ -1438,6 +1620,16 @@
    }
   ],
   "lawson-luckie": [
+   {
+    "writer": "kc-chabot",
+    "team": "KC",
+    "url": "https://arrowheadaddict.com/chiefs-draft-targets-to-watch-in-the-college-football-playoff-quarterfinals-01mab7g5q3c4",
+    "titel": "Chiefs draft targets to watch in the College Football Playoff quarterfinals",
+    "datum": "2026-12-23",
+    "text": "Chabot nennt Luckie als mögliches Ziel der Chiefs für die mittleren Runden.",
+    "wert": "gering",
+    "begruendung": "Bloße Nennung."
+   },
    {
     "writer": "phi-kempski",
     "team": "PHI",
@@ -1637,6 +1829,16 @@
   ],
   "nick-marsh": [
    {
+    "writer": "sea-nelson",
+    "team": "SEA",
+    "url": "https://www.si.com/nfl/seahawks/onsi/3-wide-receivers-the-seahawks-should-target-in-the-2027-draft",
+    "titel": "3 Wide Receivers the Seahawks Should Target in the 2027 Draft",
+    "datum": "2026-12-23",
+    "text": "Nelson setzt Marsh auf Platz eins seiner Receiver für Seattle: Größe und Tempo in seltener Kombination, stark bei umkämpften Bällen, gute Routen und ein williger Blocker. Die Schwächen seien eher fehlender Reife geschuldet; gegen einen Erstrundenpick wäre schwer etwas einzuwenden.",
+    "wert": "mittel",
+    "begruendung": "Eigene Einordnung mit Stärken, Schwächen und Teambezug."
+   },
+   {
     "writer": "kc-chabot",
     "team": "KC",
     "url": "https://arrowheadaddict.com/chiefs-7-round-mock-draft-shows-path-rebuilding-mahomes-supporting-cast",
@@ -1724,6 +1926,16 @@
    }
   ],
   "reed-harris": [
+   {
+    "writer": "dal-sanchez",
+    "team": "DAL",
+    "url": "https://www.si.com/nfl/cowboys/onsi/new-dallas-cowboys-2027-nfl-mock-draft-lands-massive-wr-george-pickens-insurance-plan",
+    "titel": "New Cowboys 2027 Mock Draft Lands Massive WR, George Pickens Insurance Plan",
+    "datum": "2026-12-19",
+    "text": "Im Mock von Michael Middlehurst-Schwartz (USA Today) nimmt Dallas Harris an Position 16. Sanchez sieht ihn als Absicherung, falls George Pickens nicht langfristig bleibt.",
+    "wert": "gering",
+    "begruendung": "Wiedergabe eines fremden Mocks mit kurzem Kommentar."
+   },
    {
     "writer": "pit-saunders",
     "team": "PIT",
@@ -1923,6 +2135,16 @@
     "begruendung": "Beobachtungsliste, kurzer Bedarfsbezug."
    },
    {
+    "writer": "den-hart",
+    "team": "DEN",
+    "url": "https://www.milehighreport.com/denver-broncos-draft/196202/future-broncos-3-prospects-to-watch-in-first-round-of-college-football-playoffs",
+    "titel": "Future Broncos: 3 Prospects to Watch in First Round of College Football Playoffs",
+    "datum": "2026-12-18",
+    "text": "Hart lobt Laucks Kraft am Point of Attack, die saubere Technik im Run Blocking und den kräftigen Handeinsatz in Pass Protection, gibt aber zu bedenken, dass Iowas Offense Tackles weniger fordert als passlastige Teams. Er rechnet fest mit Runde 1; für Denver käme Lauck auch auf Left Guard infrage.",
+    "wert": "mittel",
+    "begruendung": "Eigene Tape-Einordnung mit Einschränkung und Kaderbezug, Fanseite."
+   },
+   {
     "writer": "kc-chabot",
     "team": "KC",
     "url": "https://arrowheadaddict.com/chiefs-7-round-mock-draft-rebuilds-the-supporting-cast-around-patrick-mahomes",
@@ -1977,6 +2199,16 @@
   ],
   "trinidad-chambliss": [
    {
+    "writer": "mia-poupart",
+    "team": "MIA",
+    "url": "https://www.si.com/nfl/dolphins/onsi/dolphins-game-day-mailbag-j-rod-grant-2027-draft-and-more-01ma9vv9dse4",
+    "titel": "Dolphins Game-Day Mailbag: J-Rod, Grant, 2027 Draft, and More",
+    "datum": "2026-12-20",
+    "text": "Poupart nennt Chambliss im Mailbag als möglichen, aber nicht sicheren Erstrunden-Quarterback.",
+    "wert": "gering",
+    "begruendung": "Aufzählung ohne nähere Begründung."
+   },
+   {
     "writer": "atl-mixson",
     "team": "ATL",
     "url": "https://www.thefalcoholic.com/atlanta-falcons-draft/98780/falcons-draft-2027-way-too-early-nfl-mock-draft-3-0-trinidad-chambliss-melvin-siani",
@@ -1988,6 +2220,16 @@
    }
   ],
   "ty-benefield": [
+   {
+    "writer": "ten-melo",
+    "team": "TEN",
+    "url": "https://www.musiccitymiracles.com/tennessee-titans-news/68593/the-titans-should-find-their-amani-hooker-replacement-in-the-2027-nfl-draft",
+    "titel": "The Titans should find their Amani Hooker replacement in the 2027 NFL Draft",
+    "datum": "2026-12-22",
+    "text": "Seit dem Trade von Amani Hooker fehlt den Titans laut Melo ein Safety, der Bälle erobert. Benefield sei ein möglicher Erstrundenpick, sehr physisch und vielseitig und offenbar auch in Coverage einsetzbar.",
+    "wert": "mittel",
+    "begruendung": "Bedarf mit Kaderbezug und kurzer Profileinordnung."
+   },
    {
     "writer": "atl-mixson",
     "team": "ATL",
@@ -2123,6 +2365,26 @@
   ],
   "yhonzae-pierre": [
    {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-meat-potatoes",
+    "titel": "Cardinals 7-Round Mock Draft: It's Time for Meat and Potatoes",
+    "datum": "2026-12-24",
+    "text": "Druin tradet für Pierre auf Position 27 zurück in Runde 1. An Colin Simmons oder Dylan Stewart reiche sein Profil nicht heran, und die Maße seien unauffällig, doch Einsatz, Vielseitigkeit und 14,5 Sacks in zwei Jahren überzeugen ihn.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Stärken und Schwächen."
+   },
+   {
+    "writer": "cle-mueller",
+    "team": "CLE",
+    "url": "https://www.dawgsbynature.com/cleveland-browns-nfl-draft/141617/2027-browns-mock-draft-shedeur-sanders-arch-manning",
+    "titel": "2027 Browns mock draft if Shedeur Sanders is unable to lock down “QB of the Future”",
+    "datum": "2026-12-21",
+    "text": "Zweiter Erstrundenpick im selben Browns-Mock von Mueller ist Pierre: von den Maßen her nicht überragend, dafür explosiv und beweglich auf kurzem Raum und mit der Biegsamkeit, eng um Blocker herumzukommen.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Stärkenprofil und Einschränkung, ohne Kaderbezug."
+   },
+   {
     "writer": "car-belton",
     "team": "CAR",
     "url": "https://www.catscratchreader.com/carolina-panthers-draft/62214/carolina-panthers-2027-nfl-draft-prospect-profile-yhonzae-pierre",
@@ -2156,6 +2418,16 @@
    }
   ],
   "zereoue-williams": [
+   {
+    "writer": "ari-druin",
+    "team": "ARI",
+    "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-7-round-mock-draft-meat-potatoes",
+    "titel": "Cardinals 7-Round Mock Draft: It's Time for Meat and Potatoes",
+    "datum": "2026-12-24",
+    "text": "Druin nimmt Williams nach einem Trade-down an Position 13 und spricht ihm das vielleicht größte Potenzial aller Tackles zu. Mit 6 Fuß 8 und 305 Pfund sei er vor allem in Pass Protection stark; er könne den oft verletzten Paris Johnson Jr. ersetzen oder mit ihm das Tackle-Duo bilden.",
+    "wert": "mittel",
+    "begruendung": "Mock-Pick des Autors mit Begründung und Kaderbezug."
+   },
    {
     "writer": "pit-saunders",
     "team": "PIT",
