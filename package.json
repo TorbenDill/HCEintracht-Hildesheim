@@ -12,6 +12,7 @@
     "images:commons": "node scripts/fetch-player-images.mjs --commons",
     "stats:season": "node scripts/season-stats/fetch-season-stats.mjs",
     "data:build": "python -X utf8 scripts/build_2027.py",
+    "data:order": "node scripts/draft-order/abzug.mjs",
     "data:check": "node scripts/datenpruefung/pruefe-daten.mjs --alle"
   },
   "dependencies": {

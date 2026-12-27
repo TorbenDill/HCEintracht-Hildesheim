@@ -1,12 +1,12 @@
 [
   {
     "pick": 1,
-    "team": "Tennessee Titans",
-    "teamAbbr": "TEN",
+    "team": "Miami Dolphins",
+    "teamAbbr": "MIA",
     "needs": [
+      "QB",
       "EDGE",
-      "WR",
-      "OT"
+      "CB"
     ]
   },
   {
@@ -21,12 +21,12 @@
   },
   {
     "pick": 3,
-    "team": "Miami Dolphins",
-    "teamAbbr": "MIA",
+    "team": "Tennessee Titans",
+    "teamAbbr": "TEN",
     "needs": [
-      "QB",
       "EDGE",
-      "CB"
+      "WR",
+      "OT"
     ]
   },
   {
@@ -41,36 +41,6 @@
   },
   {
     "pick": 5,
-    "team": "New York Jets",
-    "teamAbbr": "NYJ",
-    "needs": [
-      "QB",
-      "CB",
-      "DT"
-    ]
-  },
-  {
-    "pick": 6,
-    "team": "Arizona Cardinals",
-    "teamAbbr": "ARI",
-    "needs": [
-      "QB",
-      "OT",
-      "WR"
-    ]
-  },
-  {
-    "pick": 7,
-    "team": "Tampa Bay Buccaneers",
-    "teamAbbr": "TB",
-    "needs": [
-      "WR",
-      "LB",
-      "EDGE"
-    ]
-  },
-  {
-    "pick": 8,
     "team": "New Orleans Saints",
     "teamAbbr": "NO",
     "needs": [
@@ -80,37 +50,7 @@
     ]
   },
   {
-    "pick": 9,
-    "team": "Atlanta Falcons",
-    "teamAbbr": "ATL",
-    "needs": [
-      "OT",
-      "WR",
-      "QB"
-    ]
-  },
-  {
-    "pick": 10,
-    "team": "Baltimore Ravens",
-    "teamAbbr": "BAL",
-    "needs": [
-      "CB",
-      "DT",
-      "OT"
-    ]
-  },
-  {
-    "pick": 11,
-    "team": "Las Vegas Raiders",
-    "teamAbbr": "LV",
-    "needs": [
-      "WR",
-      "DT",
-      "OT"
-    ]
-  },
-  {
-    "pick": 12,
+    "pick": 6,
     "team": "Philadelphia Eagles",
     "teamAbbr": "PHI",
     "needs": [
@@ -120,13 +60,73 @@
     ]
   },
   {
-    "pick": 13,
+    "pick": 7,
+    "team": "Arizona Cardinals",
+    "teamAbbr": "ARI",
+    "needs": [
+      "QB",
+      "OT",
+      "WR"
+    ]
+  },
+  {
+    "pick": 8,
+    "team": "Atlanta Falcons",
+    "teamAbbr": "ATL",
+    "needs": [
+      "OT",
+      "WR",
+      "QB"
+    ]
+  },
+  {
+    "pick": 9,
+    "team": "Baltimore Ravens",
+    "teamAbbr": "BAL",
+    "needs": [
+      "CB",
+      "DT",
+      "OT"
+    ]
+  },
+  {
+    "pick": 10,
     "team": "Houston Texans",
     "teamAbbr": "HOU",
     "needs": [
       "OT",
       "DT",
       "LB"
+    ]
+  },
+  {
+    "pick": 11,
+    "team": "New York Jets",
+    "teamAbbr": "NYJ",
+    "needs": [
+      "QB",
+      "CB",
+      "DT"
+    ]
+  },
+  {
+    "pick": 12,
+    "team": "Tampa Bay Buccaneers",
+    "teamAbbr": "TB",
+    "needs": [
+      "WR",
+      "LB",
+      "EDGE"
+    ]
+  },
+  {
+    "pick": 13,
+    "team": "Las Vegas Raiders",
+    "teamAbbr": "LV",
+    "needs": [
+      "WR",
+      "DT",
+      "OT"
     ]
   },
   {
@@ -151,32 +151,32 @@
   },
   {
     "pick": 16,
-    "team": "New England Patriots",
-    "teamAbbr": "NE",
+    "team": "Cleveland Browns",
+    "teamAbbr": "CLE",
     "needs": [
-      "S",
-      "WR",
-      "LB"
+      "QB",
+      "EDGE",
+      "DT"
     ]
   },
   {
     "pick": 17,
+    "team": "Cleveland Browns",
+    "teamAbbr": "CLE",
+    "needs": [
+      "QB",
+      "EDGE",
+      "DT"
+    ]
+  },
+  {
+    "pick": 18,
     "team": "Dallas Cowboys",
     "teamAbbr": "DAL",
     "needs": [
       "CB",
       "DT",
       "EDGE"
-    ]
-  },
-  {
-    "pick": 18,
-    "team": "Seattle Seahawks",
-    "teamAbbr": "SEA",
-    "needs": [
-      "WR",
-      "EDGE",
-      "DT"
     ]
   },
   {
@@ -191,12 +191,12 @@
   },
   {
     "pick": 20,
-    "team": "Cleveland Browns",
-    "teamAbbr": "CLE",
+    "team": "New England Patriots",
+    "teamAbbr": "NE",
     "needs": [
-      "QB",
-      "EDGE",
-      "DT"
+      "S",
+      "WR",
+      "LB"
     ]
   },
   {
@@ -211,16 +211,6 @@
   },
   {
     "pick": 22,
-    "team": "Cleveland Browns",
-    "teamAbbr": "CLE",
-    "needs": [
-      "QB",
-      "EDGE",
-      "DT"
-    ]
-  },
-  {
-    "pick": 23,
     "team": "New York Giants",
     "teamAbbr": "NYG",
     "needs": [
@@ -230,7 +220,27 @@
     ]
   },
   {
+    "pick": 23,
+    "team": "Kansas City Chiefs",
+    "teamAbbr": "KC",
+    "needs": [
+      "WR",
+      "OT",
+      "TE"
+    ]
+  },
+  {
     "pick": 24,
+    "team": "Seattle Seahawks",
+    "teamAbbr": "SEA",
+    "needs": [
+      "WR",
+      "EDGE",
+      "DT"
+    ]
+  },
+  {
+    "pick": 25,
     "team": "Cincinnati Bengals",
     "teamAbbr": "CIN",
     "needs": [
@@ -240,7 +250,7 @@
     ]
   },
   {
-    "pick": 25,
+    "pick": 26,
     "team": "Philadelphia Eagles",
     "teamAbbr": "PHI",
     "needs": [
@@ -250,23 +260,13 @@
     ]
   },
   {
-    "pick": 26,
+    "pick": 27,
     "team": "Minnesota Vikings",
     "teamAbbr": "MIN",
     "needs": [
       "QB",
       "S",
       "RB"
-    ]
-  },
-  {
-    "pick": 27,
-    "team": "Kansas City Chiefs",
-    "teamAbbr": "KC",
-    "needs": [
-      "WR",
-      "OT",
-      "TE"
     ]
   },
   {
@@ -301,21 +301,21 @@
   },
   {
     "pick": 31,
-    "team": "San Francisco 49ers",
-    "teamAbbr": "SF",
-    "needs": [
-      "OT",
-      "WR",
-      "IOL"
-    ]
-  },
-  {
-    "pick": 32,
     "team": "Buffalo Bills",
     "teamAbbr": "BUF",
     "needs": [
       "WR",
       "LB",
+      "IOL"
+    ]
+  },
+  {
+    "pick": 32,
+    "team": "San Francisco 49ers",
+    "teamAbbr": "SF",
+    "needs": [
+      "OT",
+      "WR",
       "IOL"
     ]
   }

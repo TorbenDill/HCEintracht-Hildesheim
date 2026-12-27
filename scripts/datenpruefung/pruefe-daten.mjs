@@ -15,6 +15,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { abzug, pickListe, reihenfolgeFehler, veraltetSeit } from "../draft-order/reihenfolge.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const lade = (f) => JSON.parse(readFileSync(path.join(ROOT, "data", f), "utf8"));
@@ -39,7 +40,6 @@ const POSITIONEN = new Set(["QB", "RB", "WR", "TE", "OT", "IOL", "EDGE", "DT", "
 const GEWICHT_TOLERANZ = 10; // lbs
 const GROESSE_TOLERANZ = 1; // Zoll
 const UPDATE_MAX_TAGE = 28;
-const MOCK_MAX_TAGE = 14;
 
 // Identisch zu lib/slug.ts und scripts/build_2027.py.
 const slugOf = (n) =>
@@ -198,14 +198,22 @@ mock.forEach((m, i) => {
     if (p.naechste_generation) fehler("Mock-Spieler geht nicht in den Draft 2027", wer, `${m.player}: ${p.projection}`);
     else if (p.ranking_overall > 64) hinweis("Mock Runde 1, Board hinter 64", wer, `${m.player}, Rang ${p.ranking_overall}`);
   }
-  const t = draftTeams[i];
-  if (t && (t.teamAbbr !== m.teamAbbr || t.pick !== m.pick)) fehler("Simulator und Mock verschieden", wer, `${t.teamAbbr} / ${m.teamAbbr}`);
 });
-for (const t of nflTeams.teams) for (const nr of t.picks)
-  if (mock[nr - 1]?.teamAbbr !== t.teamAbbr) fehler("Team-Seite und Mock verschieden", `Pick ${nr}`, `${t.teamAbbr} / ${mock[nr - 1]?.teamAbbr}`);
+
+// ---------- Draft-Reihenfolge (Quelle: nfl-teams.json) ----------
+for (const f of reihenfolgeFehler(nflTeams.teams)) fehler("Draft-Reihenfolge widersprüchlich", "nfl-teams.json", f);
+if (JSON.stringify(draftTeams) !== JSON.stringify(abzug(nflTeams.teams)))
+  fehler("draft-teams.json passt nicht zu nfl-teams.json", "Abzug", "npm run data:order ausführen");
+const anders = pickListe(nflTeams.teams).filter((e) => mock[e.pick - 1]?.teamAbbr !== e.team.teamAbbr);
+if (anders.length) {
+  // Ein älterer Mock ist erlaubt, wenn sein Datum genannt ist; die Seiten kennzeichnen ihn dann.
+  if (istDatum(nflTeams.mockStand) && nflTeams.mockStand < nflTeams.stand)
+    hinweis("Mock Draft beruht auf älterer Reihenfolge", "Mock Draft", `Mock ${nflTeams.mockStand}, Reihenfolge ${nflTeams.stand}, ${anders.length} Picks bei anderem Team`);
+  else for (const e of anders) fehler("Reihenfolge und Mock verschieden", `Pick ${e.pick}`, `${e.team.teamAbbr} / ${mock[e.pick - 1]?.teamAbbr}; mockStand fehlt oder ist nicht älter`);
+}
 for (const p of board.slice(0, 20)) if (!gezogen.has(p.name)) hinweis("Top 20 im Board, nicht im Mock", p.name, `Rang ${p.ranking_overall}`);
-if (tage(nflTeams.stand, HEUTE) > MOCK_MAX_TAGE)
-  hinweis("Draft-Reihenfolge veraltet", "Mock Draft, Simulator, Teams", `Stand ${nflTeams.stand}, ${tage(nflTeams.stand, HEUTE)} Tage alt`);
+const alter = veraltetSeit(nflTeams.stand, HEUTE);
+if (alter) hinweis("Draft-Reihenfolge veraltet", "Mock Draft, Simulator, Teams", `Stand ${nflTeams.stand}, ${alter} Tage alt, siehe scripts/draft-order/ANLEITUNG.md`);
 if (tage(meta.updated, HEUTE) > 10) hinweis("Board-Stand veraltet", "board-meta.json", meta.updated);
 if (tage(meta.consensus.stand, HEUTE) > 14) hinweis("Consensus-Stand veraltet", "board-meta.json", meta.consensus.stand);
 

@@ -1,18 +1,34 @@
 {
-  "stand": "2026-11-28",
-  "recordAfterWeek": 11,
+  "stand": "2026-12-22",
+  "recordAfterWeek": 15,
+  "vorlaeufig": true,
+  "mockStand": "2026-11-28",
+  "quellen": [
+    {
+      "name": "CBS Sports: 2027 NFL Draft order after Week 15",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/"
+    },
+    {
+      "name": "NFL.com: Tabelle der Saison 2026",
+      "url": "https://www.nfl.com/standings/league/2026/REG"
+    },
+    {
+      "name": "Tankathon: NFL Draft Order 2027",
+      "url": "https://www.tankathon.com/nfl"
+    }
+  ],
   "teams": [
     {
       "team": "Tennessee Titans",
       "teamAbbr": "TEN",
-      "record": "1-9",
+      "record": "3-11",
       "needs": [
         "EDGE",
         "WR",
         "OT"
       ],
       "picks": [
-        1,
+        3,
         30
       ],
       "traded_away": []
@@ -20,7 +36,7 @@
     {
       "team": "Los Angeles Chargers",
       "teamAbbr": "LAC",
-      "record": "1-9",
+      "record": "2-12",
       "needs": [
         "WR",
         "EDGE",
@@ -34,21 +50,21 @@
     {
       "team": "Miami Dolphins",
       "teamAbbr": "MIA",
-      "record": "1-9",
+      "record": "1-13",
       "needs": [
         "QB",
         "EDGE",
         "CB"
       ],
       "picks": [
-        3
+        1
       ],
       "traded_away": []
     },
     {
       "team": "Indianapolis Colts",
       "teamAbbr": "IND",
-      "record": "3-8",
+      "record": "4-10",
       "needs": [
         "QB",
         "WR",
@@ -65,7 +81,7 @@
     {
       "team": "New York Jets",
       "teamAbbr": "NYJ",
-      "record": "3-8",
+      "record": "5-9",
       "needs": [
         "QB",
         "CB",
@@ -73,7 +89,7 @@
       ],
       "picks": [
         4,
-        5,
+        11,
         14
       ],
       "traded_away": []
@@ -81,25 +97,11 @@
     {
       "team": "Arizona Cardinals",
       "teamAbbr": "ARI",
-      "record": "3-8",
+      "record": "4-10",
       "needs": [
         "QB",
         "OT",
         "WR"
-      ],
-      "picks": [
-        6
-      ],
-      "traded_away": []
-    },
-    {
-      "team": "Tampa Bay Buccaneers",
-      "teamAbbr": "TB",
-      "record": "3-7",
-      "needs": [
-        "WR",
-        "LB",
-        "EDGE"
       ],
       "picks": [
         7
@@ -107,13 +109,41 @@
       "traded_away": []
     },
     {
+      "team": "Tampa Bay Buccaneers",
+      "teamAbbr": "TB",
+      "record": "5-9",
+      "needs": [
+        "WR",
+        "LB",
+        "EDGE"
+      ],
+      "picks": [
+        12
+      ],
+      "traded_away": []
+    },
+    {
       "team": "New Orleans Saints",
       "teamAbbr": "NO",
-      "record": "3-7",
+      "record": "4-10",
       "needs": [
         "DT",
         "EDGE",
         "CB"
+      ],
+      "picks": [
+        5
+      ],
+      "traded_away": []
+    },
+    {
+      "team": "Atlanta Falcons",
+      "teamAbbr": "ATL",
+      "record": "4-10",
+      "needs": [
+        "OT",
+        "WR",
+        "QB"
       ],
       "picks": [
         8
@@ -121,13 +151,13 @@
       "traded_away": []
     },
     {
-      "team": "Atlanta Falcons",
-      "teamAbbr": "ATL",
-      "record": "3-7",
+      "team": "Baltimore Ravens",
+      "teamAbbr": "BAL",
+      "record": "4-9-1",
       "needs": [
-        "OT",
-        "WR",
-        "QB"
+        "CB",
+        "DT",
+        "OT"
       ],
       "picks": [
         9
@@ -135,56 +165,13 @@
       "traded_away": []
     },
     {
-      "team": "Baltimore Ravens",
-      "teamAbbr": "BAL",
-      "record": "4-7",
-      "needs": [
-        "CB",
-        "DT",
-        "OT"
-      ],
-      "picks": [
-        10
-      ],
-      "traded_away": []
-    },
-    {
       "team": "Las Vegas Raiders",
       "teamAbbr": "LV",
-      "record": "4-7",
+      "record": "5-9",
       "needs": [
         "WR",
         "DT",
         "OT"
-      ],
-      "picks": [
-        11
-      ],
-      "traded_away": []
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "teamAbbr": "PHI",
-      "record": "4-7",
-      "needs": [
-        "OT",
-        "EDGE",
-        "WR"
-      ],
-      "picks": [
-        12,
-        25
-      ],
-      "traded_away": []
-    },
-    {
-      "team": "Houston Texans",
-      "teamAbbr": "HOU",
-      "record": "4-6",
-      "needs": [
-        "OT",
-        "DT",
-        "LB"
       ],
       "picks": [
         13
@@ -192,20 +179,49 @@
       "traded_away": []
     },
     {
+      "team": "Philadelphia Eagles",
+      "teamAbbr": "PHI",
+      "record": "4-10",
+      "needs": [
+        "OT",
+        "EDGE",
+        "WR"
+      ],
+      "picks": [
+        6,
+        26
+      ],
+      "traded_away": []
+    },
+    {
+      "team": "Houston Texans",
+      "teamAbbr": "HOU",
+      "record": "5-9",
+      "needs": [
+        "OT",
+        "DT",
+        "LB"
+      ],
+      "picks": [
+        10
+      ],
+      "traded_away": []
+    },
+    {
       "team": "Dallas Cowboys",
       "teamAbbr": "DAL",
-      "record": "5-7",
+      "record": "5-9",
       "needs": [
         "CB",
         "DT",
         "EDGE"
       ],
       "picks": [
-        17
+        18
       ],
       "traded_away": [
         {
-          "pick": 14,
+          "pick": 11,
           "to": "NYJ"
         }
       ]
@@ -213,7 +229,7 @@
     {
       "team": "Washington Commanders",
       "teamAbbr": "WAS",
-      "record": "4-5-1",
+      "record": "6-7-1",
       "needs": [
         "WR",
         "EDGE",
@@ -227,21 +243,21 @@
     {
       "team": "New England Patriots",
       "teamAbbr": "NE",
-      "record": "5-5",
+      "record": "8-6",
       "needs": [
         "S",
         "WR",
         "LB"
       ],
       "picks": [
-        16
+        20
       ],
       "traded_away": []
     },
     {
       "team": "Green Bay Packers",
       "teamAbbr": "GB",
-      "record": "6-5",
+      "record": "8-6",
       "needs": [
         "OT",
         "IOL",
@@ -250,7 +266,7 @@
       "picks": [],
       "traded_away": [
         {
-          "pick": 17,
+          "pick": 18,
           "to": "DAL"
         }
       ]
@@ -258,21 +274,21 @@
     {
       "team": "Seattle Seahawks",
       "teamAbbr": "SEA",
-      "record": "6-4",
+      "record": "9-5",
       "needs": [
         "WR",
         "EDGE",
         "DT"
       ],
       "picks": [
-        18
+        24
       ],
       "traded_away": []
     },
     {
       "team": "Carolina Panthers",
       "teamAbbr": "CAR",
-      "record": "5-5",
+      "record": "8-6",
       "needs": [
         "OT",
         "TE",
@@ -286,22 +302,22 @@
     {
       "team": "Cleveland Browns",
       "teamAbbr": "CLE",
-      "record": "6-4",
+      "record": "8-6",
       "needs": [
         "QB",
         "EDGE",
         "DT"
       ],
       "picks": [
-        20,
-        22
+        16,
+        17
       ],
       "traded_away": []
     },
     {
       "team": "Pittsburgh Steelers",
       "teamAbbr": "PIT",
-      "record": "7-4",
+      "record": "8-5-1",
       "needs": [
         "QB",
         "WR",
@@ -315,7 +331,7 @@
     {
       "team": "Los Angeles Rams",
       "teamAbbr": "LAR",
-      "record": "7-4",
+      "record": "8-6",
       "needs": [
         "WR",
         "OT",
@@ -324,7 +340,7 @@
       "picks": [],
       "traded_away": [
         {
-          "pick": 22,
+          "pick": 17,
           "to": "CLE"
         }
       ]
@@ -332,35 +348,35 @@
     {
       "team": "New York Giants",
       "teamAbbr": "NYG",
-      "record": "6-3-1",
+      "record": "8-5-1",
       "needs": [
         "DT",
         "WR",
         "RB"
       ],
       "picks": [
-        23
+        22
       ],
       "traded_away": []
     },
     {
       "team": "Cincinnati Bengals",
       "teamAbbr": "CIN",
-      "record": "7-3",
+      "record": "9-5",
       "needs": [
         "S",
         "CB",
         "LB"
       ],
       "picks": [
-        24
+        25
       ],
       "traded_away": []
     },
     {
       "team": "Jacksonville Jaguars",
       "teamAbbr": "JAX",
-      "record": "7-3",
+      "record": "10-4",
       "needs": [
         "DT",
         "RB",
@@ -369,7 +385,7 @@
       "picks": [],
       "traded_away": [
         {
-          "pick": 25,
+          "pick": 26,
           "to": "PHI"
         }
       ]
@@ -377,25 +393,11 @@
     {
       "team": "Minnesota Vikings",
       "teamAbbr": "MIN",
-      "record": "7-3",
+      "record": "10-4",
       "needs": [
         "QB",
         "S",
         "RB"
-      ],
-      "picks": [
-        26
-      ],
-      "traded_away": []
-    },
-    {
-      "team": "Kansas City Chiefs",
-      "teamAbbr": "KC",
-      "record": "8-3",
-      "needs": [
-        "WR",
-        "OT",
-        "TE"
       ],
       "picks": [
         27
@@ -403,9 +405,23 @@
       "traded_away": []
     },
     {
+      "team": "Kansas City Chiefs",
+      "teamAbbr": "KC",
+      "record": "9-5",
+      "needs": [
+        "WR",
+        "OT",
+        "TE"
+      ],
+      "picks": [
+        23
+      ],
+      "traded_away": []
+    },
+    {
       "team": "Detroit Lions",
       "teamAbbr": "DET",
-      "record": "8-3",
+      "record": "11-3",
       "needs": [
         "CB",
         "S",
@@ -419,7 +435,7 @@
     {
       "team": "Denver Broncos",
       "teamAbbr": "DEN",
-      "record": "8-3",
+      "record": "11-3",
       "needs": [
         "TE",
         "DT",
@@ -433,7 +449,7 @@
     {
       "team": "Chicago Bears",
       "teamAbbr": "CHI",
-      "record": "9-2",
+      "record": "11-3",
       "needs": [
         "EDGE",
         "CB",
@@ -450,31 +466,30 @@
     {
       "team": "San Francisco 49ers",
       "teamAbbr": "SF",
-      "record": "9-1",
+      "record": "13-1",
       "needs": [
         "OT",
         "WR",
         "IOL"
       ],
       "picks": [
-        31
+        32
       ],
       "traded_away": []
     },
     {
       "team": "Buffalo Bills",
       "teamAbbr": "BUF",
-      "record": "10-1",
+      "record": "12-2",
       "needs": [
         "WR",
         "LB",
         "IOL"
       ],
       "picks": [
-        32
+        31
       ],
       "traded_away": []
     }
-  ],
-  "weekLabel": "Woche 11 und Thanksgiving"
+  ]
 }
