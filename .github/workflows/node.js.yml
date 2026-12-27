@@ -1,4 +1,4 @@
-# Baut das Projekt bei jedem Push/PR auf main (Next.js benötigt Node >= 20.9).
+# Baut das Projekt bei jedem Push/PR auf main (die Tests brauchen Node >= 22).
 
 name: Node.js CI
 
@@ -18,7 +18,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [20.x, 22.x]
+        node-version: [22.x, 24.x]
 
     steps:
     - uses: actions/checkout@v4

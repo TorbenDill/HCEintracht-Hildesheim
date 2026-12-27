@@ -24,6 +24,7 @@ export default function MockDraftPage() {
   const order = getOrderMeta();
   const mock = getMockMeta();
   const tage = mock.quellen.map((q) => q.datum).sort();
+  const vorStand = mock.quellen.filter((q) => q.datum < mock.reihenfolgeStand).length;
 
   // Pick-Verteilung aus den Daten, damit sie nach jeder Aktualisierung stimmt.
   const teams = getTeams();
@@ -74,6 +75,7 @@ export default function MockDraftPage() {
               : `Runde 1 nach dem ${order.vorlaeufig ? "vorläufigen " : ""}NFL-Tabellenstand vom ${order.datum} (nach ${order.label}), inklusive aller getauschten Picks.`}{" "}
             Ausgewertet
             sind {mock.quellen.length} Mock Drafts vom {tagMonat(tage[0])} bis {deutschesDatum(tage[tage.length - 1])}.
+            {vorStand > 0 && ` ${vorStand} davon ${vorStand === 1 ? "erschien" : "erschienen"} vor dem Tabellenstand vom ${mock.reihenfolge}.`}{" "}
             Wir gehen die Picks der Reihe nach durch: Es zählt, welchen noch freien
             Spieler die meisten Mocks zu diesem Team schicken. Bei Gleichstand
             entscheidet die niedrigere mittlere Position über alle Mocks, danach der

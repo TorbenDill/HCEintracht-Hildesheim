@@ -62,6 +62,7 @@ export function getMockMeta() {
     veraltet: mockMeta.reihenfolgeStand < getOrderMeta().stand,
     stand: mockMeta.stand,
     datum: deutschesDatum(mockMeta.stand),
+    reihenfolgeStand: mockMeta.reihenfolgeStand,
     reihenfolge: deutschesDatum(mockMeta.reihenfolgeStand),
     quellen: mockMeta.quellen,
   };

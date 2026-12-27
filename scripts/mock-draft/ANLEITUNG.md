@@ -3,7 +3,7 @@
 Der Mock entsteht aus mehreren öffentlich lesbaren Mock Drafts nach einer festen Regel. Gespeichert werden nur Fakten: Medium, Autor, Datum, Adresse sowie Pick, Team und Spieler. Texte und Begründungen der Quellen werden nicht übernommen.
 
 **Quellen auswählen**
-- vollständige erste Runde, nach dem letzten Spieltag der verwendeten Reihenfolge erschienen, mindestens vier, je Medium nur eine
+- vollständige erste Runde, möglichst nach dem letzten Spiel der verwendeten Reihenfolge erschienen (ältere aus derselben Woche sind zulässig, die Seite nennt ihre Zahl), mindestens vier, je Medium nur eine
 - keine reinen Simulatoren und keine Szenarien wie „Was, wenn Spieler X zurückkehrt“
 - lehnt eine Seite automatische Abrufe ab (z. B. NFL Mock Draft Database, Pro Football Network), wird sie nicht verwendet, auch nicht über Umwege
 - weniger als drei brauchbare Quellen: alten Mock stehen lassen
