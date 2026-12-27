@@ -77,7 +77,8 @@ export default function MockDraftPage() {
             Wir gehen die Picks der Reihe nach durch: Es zählt, welchen noch freien
             Spieler die meisten Mocks zu diesem Team schicken. Bei Gleichstand
             entscheidet die niedrigere mittlere Position über alle Mocks, danach der
-            Rang in unserem Board. Die Zahl am Pick zeigt, wie viele Mocks die Wahl
+            Rang in unserem Board. Hat ein Team mehrere Picks, geht von seinen
+            Favoriten zuerst der, den die Mocks im Schnitt früher sehen. Die Zahl am Pick zeigt, wie viele Mocks die Wahl
             stützen; bei nur einem ist sie farbig markiert.
           </p>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/85">

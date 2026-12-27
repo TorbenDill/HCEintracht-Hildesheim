@@ -1,5 +1,5 @@
 import mockMeta from "@/data/mock-meta.json";
-import { deutschesDatum, getDraftOrder, getTeamRows, type TeamRow } from "@/lib/draft-order";
+import { deutschesDatum, getOrderMeta, getTeamRows, type TeamRow } from "@/lib/draft-order";
 import {
   getMockDraft,
   getPlayersByPosition,
@@ -53,15 +53,13 @@ export function teamSlug(abbr: string): string {
 }
 
 /**
- * Stand und Quellen des Mock Drafts. Passen seine Teams nicht mehr zur
- * Reihenfolge, liefert `veraltet` true, und die Seiten nennen den Stand der
- * Reihenfolge, auf der er beruht (`reihenfolge`).
+ * Stand und Quellen des Mock Drafts. Gibt es eine neuere Reihenfolge als die,
+ * auf der er beruht (`reihenfolge`), liefert `veraltet` true, und die Seiten
+ * nennen deren Datum.
  */
 export function getMockMeta() {
-  const order = getDraftOrder();
-  const veraltet = getMockDraft().some((m, i) => m.teamAbbr !== order[i]?.teamAbbr);
   return {
-    veraltet,
+    veraltet: mockMeta.reihenfolgeStand < getOrderMeta().stand,
     stand: mockMeta.stand,
     datum: deutschesDatum(mockMeta.stand),
     reihenfolge: deutschesDatum(mockMeta.reihenfolgeStand),
