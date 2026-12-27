@@ -12,6 +12,7 @@ import {
   positionColor,
 } from "@/lib/simulator";
 import { SITE_URL } from "@/lib/site";
+import { suchtext, passt } from "@/lib/suche";
 import { cn } from "@/lib/utils";
 
 type Mode = "team" | "gm" | "party";
@@ -58,6 +59,10 @@ export default function MockSimulator() {
   // Nur draft-berechtigte, gerankte Spieler: Die "Nächste Generation"
   // (erst ab 2028 berechtigt) darf im Simulator nicht gedraftet werden.
   const pool = useMemo(() => getRankedMinPlayers(), []);
+  const suchtexte = useMemo(
+    () => new Map(pool.map((p) => [p.name, suchtext(p.name, p.college)])),
+    [pool]
+  );
 
   // Durch Trades kann ein Team mehrere Picks halten (Jets 2027: 9, 11, 12).
   // Für die Auswahl wird deshalb nach Team gruppiert; gewählt wird immer
@@ -216,12 +221,7 @@ export default function MockSimulator() {
 
   const visibleAvailable = available.filter((p) => {
     const okPos = filter === "ALL" || p.position === filter;
-    const q = query.trim().toLowerCase();
-    const okQ =
-      !q ||
-      p.name.toLowerCase().includes(q) ||
-      p.college.toLowerCase().includes(q);
-    return okPos && okQ;
+    return okPos && passt(query, suchtexte.get(p.name)!);
   });
 
   // ---------- PNG EXPORT ----------

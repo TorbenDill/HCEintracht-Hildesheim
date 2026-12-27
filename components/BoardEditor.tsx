@@ -25,12 +25,14 @@ import {
 } from "@/lib/my-board";
 import { renderBoardPdf, renderBoardPng, type PngFormat } from "@/lib/board-export";
 import PlayerAvatar from "@/components/PlayerAvatar";
+import { suchtext, passt } from "@/lib/suche";
 import { cn } from "@/lib/utils";
 
 // Positionsreihenfolge bewusst hier statt aus lib/positions (die zieht die
 // kompletten Positionstexte ins Client-Bundle).
 const POSITIONS = ["QB", "RB", "WR", "TE", "OT", "IOL", "EDGE", "DT", "LB", "CB", "S", "P"];
 const RANKED = getRankedMinPlayers();
+const SUCHTEXT = new Map(RANKED.map((p) => [p.slug, suchtext(p.name, p.college)]));
 const HISTORY_LIMIT = 50;
 
 type Snapshot = Pick<MyBoard, "name" | "items" | "notes">;
@@ -223,12 +225,11 @@ export default function BoardEditor() {
   const tierCount = view ? view.items.length - playerCount : 0;
 
   const pool = useMemo(() => {
-    const q = poolQuery.trim().toLowerCase();
     return RANKED.filter(
       (p) =>
         !onBoard.has(p.slug) &&
         (!poolPos || p.position === poolPos) &&
-        (!q || p.name.toLowerCase().includes(q) || p.college.toLowerCase().includes(q))
+        passt(poolQuery, SUCHTEXT.get(p.slug)!)
     );
   }, [onBoard, poolQuery, poolPos]);
 

@@ -142,16 +142,6 @@ export function getAllPositions(): string[] {
   return Array.from(positions);
 }
 
-export function searchPlayers(query: string): Player[] {
-  const q = query.toLowerCase();
-  return players.filter(
-    (p) =>
-      p.name.toLowerCase().includes(q) ||
-      p.college.toLowerCase().includes(q) ||
-      p.position.toLowerCase().includes(q)
-  );
-}
-
 export function getFeaturedProspect(): Player {
   return players.find((p) => p.ranking_overall === 1) ?? players[0];
 }

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import PlayerAvatar from "@/components/PlayerAvatar";
+import { suchtext, passt } from "@/lib/suche";
 import { cn } from "@/lib/utils";
 import type { EuropeRadarPlayer } from "@/lib/europe-talents";
 import { safeExternalUrl } from "@/lib/security";
@@ -76,8 +77,12 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
     [players],
   );
 
+  const suchtexte = useMemo(
+    () => new Map(players.map((p) => [p, suchtext(p.name, p.college, p.hometown)])),
+    [players],
+  );
+
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
     return players.filter((p) => {
       if (division !== "ALL" && p.division !== division) return false;
       if (posGroup !== "ALL" && groupOf(p.position) !== posGroup) return false;
@@ -90,14 +95,9 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
         p.passport?.status !== "pruefen"
       )
         return false;
-      if (!q) return true;
-      return (
-        p.name.toLowerCase().includes(q) ||
-        p.college.toLowerCase().includes(q) ||
-        (p.hometown ?? "").toLowerCase().includes(q)
-      );
+      return passt(query, suchtexte.get(p)!);
     });
-  }, [players, division, posGroup, awardsOnly, availableOnly, euPassOnly, euPassMoeglichOnly, query]);
+  }, [players, division, posGroup, awardsOnly, availableOnly, euPassOnly, euPassMoeglichOnly, query, suchtexte]);
 
   const linkClass =
     "rounded-full border px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider transition-colors";

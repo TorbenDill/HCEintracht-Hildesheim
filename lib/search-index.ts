@@ -1,5 +1,6 @@
 import { getMinPlayers, type MinPlayer } from "@/lib/players-min";
 import { getAvatarData } from "@/components/PlayerAvatar";
+import { suchtext, suchwoerter, wortPasst } from "@/lib/suche";
 import type { AvatarData } from "@/components/AvatarView";
 
 // Suchindex der Kopfzeile. Enthält Spielerliste und Bilddaten (rund 80 KB) und
@@ -8,32 +9,21 @@ import type { AvatarData } from "@/components/AvatarView";
 
 export type SearchHit = MinPlayer & { avatar: AvatarData };
 
-/** Kleinschreibung ohne Akzente, Punkte und Apostrophe: „cj“ findet „C.J.“. */
-function norm(s: string): string {
-  return s
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f.'’]/g, "")
-    .replace(/ß/g, "ss")
-    .trim();
-}
-
 const INDEX = getMinPlayers().map((p) => ({
   p,
-  name: norm(p.name),
-  college: norm(p.college),
+  text: suchtext(p.name, p.college),
   position: p.position.toLowerCase(),
 }));
 
 export function searchPlayers(query: string, limit = 8): SearchHit[] {
-  const q = norm(query);
+  const q = query.trim().toLowerCase();
   if (q.length < 2 && q !== "s" && q !== "p") return [];
   // „qb texas“: jedes Wort muss in Name, College oder Position vorkommen.
-  const words = q.split(/\s+/);
+  // Ein einzelner Buchstabe („s“, „p“) meint allein nur die Position.
+  const words = suchwoerter(q);
+  if (words.length === 0) return [];
   return INDEX.filter((e) =>
-    words.every((w) =>
-      e.position === w || (w.length > 1 && (e.name.includes(w) || e.college.includes(w)))
-    )
+    words.every((w) => w.includes(e.position) || (q.length > 1 && wortPasst(w, e.text)))
   )
     .map((e) => e.p)
     .sort((a, b) => (a.ranking_overall ?? 999) - (b.ranking_overall ?? 999))
