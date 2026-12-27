@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "note": "Zwei Zugänge in dieselbe Liste: alle All-America-Auswahlen der Saison 2025 aus NCAA Division II, Division III und NAIA, die sich mit mindestens zwei unabhängigen Quellen belegen lassen (ausgewertet wurden die Teams von Associated Press, AFCA und D3football.com sowie die Einzelauszeichnungen Harlon Hill Trophy, Gene Upshaw Award, Gagliardi Trophy und Cliff Harris Award) – dazu die Statistikführer der laufenden Saison 2026, die über Produktion statt über eine Auswahl auffallen. Europlayers- und Hudl-Links erscheinen nur, wenn dort wirklich ein Profil existiert und eindeutig diesem Spieler zugeordnet werden konnte. Körpermaße stammen, wo sie fehlten, aus den offiziellen College-Kadern; drei Hochschulen veröffentlichen keine. Spieler mit europäischem Pass sind als „Kein Importplatz\" markiert – sie brauchen nach § 68 BSO keine A-Kennzeichnung.",
   "players": [
     {
@@ -78,7 +78,8 @@
       "honors": [
         "Harlon-Hill-Finalist 2026",
         "AP Second Team All-America 2026",
-        "D2CCA Second Team All-America 2026"
+        "D2CCA Second Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "goaugie.com": "https://goaugie.com/sports/football/stats/2026",
@@ -87,7 +88,8 @@
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
         "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy",
-        "goaugie.com 2026": "https://goaugie.com/news/2026/12/15/football-sattler-and-hensley-garner-d2cca-all-american-honors.aspx"
+        "goaugie.com 2026": "https://goaugie.com/news/2026/12/15/football-sattler-and-hensley-garner-d2cca-all-american-honors.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -135,7 +137,7 @@
       "nfl_note": "Unter Vertrag bei den Atlanta Falcons, NFL-Debüt in der Saison 2026 im Heimspiel gegen Carolina – kein Europa-Kandidat.",
       "europe_note": null,
       "transfer_note": null,
-      "availability": "verfuegbar",
+      "availability": "gebunden",
       "eligibility_note": null,
       "has_detail": false,
       "stats_2025": "303 Completions für 3.546 Yards und 42 Touchdowns – Vereinsrekord bei den Touchdown-Pässen; Karriere: 13.161 Yards und 126 Touchdowns, Platz 10 der D2-Geschichte",
@@ -369,7 +371,9 @@
       "hometown": "Clinton Twp., Michigan",
       "honors": [
         "Harlon-Hill-Finalist 2026",
-        "AP First Team All-America 2026"
+        "AP First Team All-America 2026",
+        "D2CCA First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "dupanthers.com": "https://dupanthers.com/sports/football/stats/2026",
@@ -377,7 +381,9 @@
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/469",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
+        "ncaa.com 2026": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy",
+        "dupanthers.com 2026": "https://dupanthers.com/news/2026/12/16/football-harris-and-baskin-named-first-team-all-american.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -515,7 +521,10 @@
       "hometown": "Reading, Pennsylvania",
       "honors": [
         "Harlon-Hill-Trophy-Gewinner 2026",
+        "D2CCA National Offensive Player of the Year 2026",
         "AP First Team All-America 2026",
+        "D2CCA First Team All-America 2026",
+        "Walter Camp All-America 2026",
         "AP First Team All-America 2025",
         "AFCA Coaches All-America 2025"
       ],
@@ -525,7 +534,9 @@
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy"
+        "ncaa.com": "https://www.ncaa.com/news/football/article/2026-12-18/jayjay-jordan-wins-2026-harlon-hill-trophy",
+        "rockathletics.com": "https://rockathletics.com/news/2026/12/15/football-jordan-headlines-eight-sru-all-america-selections.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/21801399/jayjay-jordan",
@@ -611,13 +622,15 @@
       "hometown": "Temecula, California",
       "honors": [
         "AP Second Team All-America 2026",
+        "D2CCA Second Team All-America 2026",
         "Harlon-Hill-Nominee 2026"
       ],
       "sources": {
         "javelinaathletics.com": "https://javelinaathletics.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "bvmsports.com": "https://bvmsports.com/2026/10/13/christian-kretz-tabbed-d2football-player-of-the-week/",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "javelinaathletics.com 2026": "https://javelinaathletics.com/news/2026/12/15/football-christian-kretz-named-d2cca-second-team-all-american.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/11843842/christian-kretz",
@@ -737,14 +750,20 @@
       "hometown": "Holt, Michigan",
       "honors": [
         "Harlon-Hill-Regionalkandidat 2026",
-        "AP First Team All-America 2026"
+        "AP First Team All-America 2026",
+        "D2CCA First Team All-America 2026",
+        "Walter Camp All-America 2026",
+        "Walter Camp Player of the Year 2026 (Division II)"
       ],
       "sources": {
         "gvsulakers.com": "https://gvsulakers.com/sports/football/stats/2026",
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/752",
         "greatamericanconference.com": "https://greatamericanconference.com/news/2026/12/1/eight-named-as-finalists-for-harlon-hill-trophy-as-division-ii-football-player-of-the-year.aspx",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "waltercamp.org": "https://waltercamp.org/news/reed-grand-valley-state-and-annese-ferris-state-selected-as-walter-camp-division-ii-player-and",
+        "gvsulakers.com 2026": "https://gvsulakers.com/news/2026/12/16/football-three-lakers-earn-cca-all-america-honors.aspx",
+        "waltercamp.org 2026": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -990,12 +1009,14 @@
       "honors": [
         "AP Second Team All-America 2026",
         "D2CCA First Team All-America 2026",
+        "Walter Camp All-America 2026",
         "D2CCA First Team All-America 2025"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
         "hardingsports.com": "https://hardingsports.com/roster.aspx?rp_id=19947",
-        "hardingsports.com 2026": "https://hardingsports.com/news/2026/12/15/williams-regan-and-miller-named-to-2026-d2cca-all-america-football-team.aspx"
+        "hardingsports.com 2026": "https://hardingsports.com/news/2026/12/15/williams-regan-and-miller-named-to-2026-d2cca-all-america-football-team.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/10873157/cobe-williams",
@@ -1057,12 +1078,14 @@
       "honors": [
         "Gene-Upshaw-Award-Gewinner 2026 (bester D2-Lineman)",
         "AP First Team All-America 2026",
-        "D2CCA First Team All-America 2026"
+        "D2CCA First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "d2football.com": "https://www.d2football.com/jarvis-windom-wins-upshaw-award/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "hardingsports.com": "https://hardingsports.com/news/2026/12/15/williams-regan-and-miller-named-to-2026-d2cca-all-america-football-team.aspx"
+        "hardingsports.com": "https://hardingsports.com/news/2026/12/15/williams-regan-and-miller-named-to-2026-d2cca-all-america-football-team.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/16280868/jarvis-windom",
@@ -1246,6 +1269,8 @@
       "weight": "300 lbs",
       "hometown": "Indian Trail, North Carolina",
       "honors": [
+        "D2CCA Second Team All-America 2026",
+        "Walter Camp All-America 2026",
         "Gene-Upshaw-Finalist 2025",
         "AP Second Team All-America 2025",
         "D2CCA Second Team All-America 2025"
@@ -1255,7 +1280,9 @@
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
         "lancastersportshalloffame.com": "https://www.lancastersportshalloffame.com/noteworthy/upshaw-award-2025",
         "d2football.com": "https://www.d2football.com/gene-upshaw-award-finalists-announced17649639783017/",
-        "wingatebulldogs.com": "https://wingatebulldogs.com/roster.aspx?rp_id=13901"
+        "wingatebulldogs.com": "https://wingatebulldogs.com/roster.aspx?rp_id=13901",
+        "thesac.com": "https://thesac.com/news/2026/12/16/trio-of-sac-student-athletes-named-d2cca-football-all-americans.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17952679/will-hart",
@@ -1373,13 +1400,15 @@
         "Gene-Upshaw-Finalist 2026",
         "AP First Team All-America 2026",
         "D2CCA First Team All-America 2026",
+        "Walter Camp All-America 2026",
         "Defensive Player of the Year der Conference Carolinas"
       ],
       "sources": {
         "d2football.com": "https://www.d2football.com/jarvis-windom-wins-upshaw-award/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
         "uncpbraves.com": "https://uncpbraves.com/roster.aspx?rp_id=15028",
-        "robesonian.com": "https://www.robesonian.com/sports/430834/uncps-giles-named-d2cca-first-team-all-american"
+        "robesonian.com": "https://www.robesonian.com/sports/430834/uncps-giles-named-d2cca-first-team-all-american",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -1437,6 +1466,7 @@
       "honors": [
         "AP First Team All-America 2026",
         "D2CCA First Team All-America 2026",
+        "Walter Camp All-America 2026",
         "Harlon-Hill-Nominee 2026"
       ],
       "sources": {
@@ -1444,7 +1474,8 @@
         "d2football.com": "https://www.d2football.com/2026-harlon-hill-award-nominees/",
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/36",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "msumavericks.com 2026": "https://msumavericks.com/news/2026/12/15/football-hawkinson-and-wright-add-d2cca-all-america-accolades.aspx"
+        "msumavericks.com 2026": "https://msumavericks.com/news/2026/12/15/football-hawkinson-and-wright-add-d2cca-all-america-accolades.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/25603187/jack-hawkinson",
@@ -1521,6 +1552,40 @@
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Tim Allen",
+      "position": "DL",
+      "college": "Ferris State",
+      "division": "NCAA Division II",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "245 lbs",
+      "hometown": "Coopersville, Michigan",
+      "honors": [
+        "GLIAC Defensive Lineman of the Year 2026",
+        "AP Second Team All-America 2026",
+        "Walter Camp All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team",
+        "ferris.edu": "https://www.ferris.edu/news/archive/2026/ferris-state-football-tony-annese-named-2026-gliac-coach-of-the-year-among-other-bulldog-honors.htm"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AP-Meldung im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "40 Tackles, 2 Sacks, 2 erzwungene Fumbles nach 12 von 16 Spielen (Ferris State, Zwischenstand; Endstand nicht abrufbar)"
     },
     {
       "name": "Tyler King",
@@ -1708,7 +1773,7 @@
       "nfl_note": "CFL: Saskatchewan Roughriders (Practice Roster, erneut verpflichtet am 05.11.2026); zuvor ab Mai 2026 Winnipeg Blue Bombers (am 30.05. entlassen) – kein Europa-Kandidat, solange der CFL-Vertrag läuft.",
       "europe_note": null,
       "transfer_note": null,
-      "availability": "verfuegbar",
+      "availability": "gebunden",
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
@@ -1724,13 +1789,17 @@
       "hometown": "Pulaski, Wisconsin",
       "honors": [
         "AP First Team All-America 2026",
-        "All-NSIC First Team 2026"
+        "All-NSIC First Team 2026",
+        "D2CCA First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "ncaa.com": "https://www.ncaa.com/stats/football/d2/current/individual/34",
         "sdsportscene.com": "https://www.sdsportscene.com/2026/11/nsu-football-team-lands-dozen-on-nsic-all-conference-squads",
         "nsuwolves.com": "https://nsuwolves.com/news/2025/12/29/football-adams-honored-on-d2football-com-elite-100-team.aspx",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "northernsun.org": "https://northernsun.org/news/2026/12/15/five-from-nsic-earn-d2cca-football-all-america-accolades.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19591423/jake-adams",
@@ -1759,6 +1828,7 @@
       "honors": [
         "Harlon-Hill-Nominee 2026",
         "AP Second Team All-America 2026",
+        "D2CCA First Team All-America 2026",
         "AP First Team All-America 2025",
         "AFCA Coaches All-America 2025",
         "D2CCA First Team All-America 2025"
@@ -1768,7 +1838,8 @@
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
-        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/"
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
+        "esuhornets.com 2026": "https://esuhornets.com/news/2026/12/22/all-american-honors-continue-for-emporia-state-football.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19096156/landon-boss",
@@ -1794,11 +1865,13 @@
       "honors": [
         "Harlon-Hill-Nominee 2026",
         "NE10 Most Valuable Player 2026",
-        "AP First Team All-America 2026"
+        "AP First Team All-America 2026",
+        "D2CCA Second Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "assumptiongreyhounds.com": "https://assumptiongreyhounds.com/roster.aspx?rp_id=11276"
+        "assumptiongreyhounds.com": "https://assumptiongreyhounds.com/roster.aspx?rp_id=11276",
+        "assumptiongreyhounds.com 2026": "https://assumptiongreyhounds.com/news/2026/12/15/football-owen-fitzgerald-takes-home-d2cca-second-team-all-american-honors.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17737783/owen-fitzgerald",
@@ -1856,11 +1929,13 @@
       "weight": "215 lbs",
       "hometown": "Miami, Florida",
       "honors": [
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "D2CCA Second Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "calvulcans.com": "https://calvulcans.com/roster.aspx?rp_id=8452"
+        "calvulcans.com": "https://calvulcans.com/roster.aspx?rp_id=8452",
+        "calvulcans.com 2026": "https://calvulcans.com/news/2026/12/15/football-diaz-voted-d2cca-second-team-all-american.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/13037461/wilfredo-diaz",
@@ -1955,14 +2030,15 @@
         "apnews.com": "https://apnews.com/article/d2-allamerica-0ad6e7d6e3b0bf5023d6153c96d8f875",
         "afca.com": "https://www.afca.com/virginia-unions-curtis-allen-and-livingstones-kenyon-garner-headline-the-2025-afca-division-ii-coaches-all-america-teams/",
         "esuhornets.com": "https://esuhornets.com/documents/2025/12/17/2025-D2CCA-All-America-Team_.pdf",
-        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team"
+        "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
+        "texastech.com": "https://texastech.com/sports/football/roster/jordan-rogers/14462"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/9775074/jordan-rogers",
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
-      "transfer_note": "Zur Saison 2026 an Texas Tech (FBS) gewechselt – kein Europa-Kandidat, solange er dort spielt.",
+      "transfer_note": "Spielte 2026 per Ausnahmegenehmigung ein sechstes College-Jahr bei Texas Tech (FBS). Vor einer Ansprache klären, ob er einen Profivertrag anstrebt.",
       "availability": "verfuegbar",
       "eligibility_note": null,
       "has_detail": true,
@@ -2066,11 +2142,13 @@
       "weight": "208 lbs",
       "hometown": "DeSoto, Kansas",
       "honors": [
-        "AP First Team All-America 2026"
+        "AP First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "esuhornets.com": "https://esuhornets.com/roster.aspx?rp_id=7290"
+        "esuhornets.com": "https://esuhornets.com/roster.aspx?rp_id=7290",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/11094980/tyler-schultze",
@@ -2257,11 +2335,15 @@
       "weight": "170 lbs",
       "hometown": "Harleysville, Pennsylvania",
       "honors": [
-        "AP Second Team All-America 2026"
+        "AP Second Team All-America 2026",
+        "D2CCA Second Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/slippery-rocks-jayjay-jordan-davenports-cephus-harris-top-the-ap-division-ii-all-america-team/",
-        "esuwarriors.com": "https://esuwarriors.com/roster.aspx?rp_id=13250"
+        "esuwarriors.com": "https://esuwarriors.com/roster.aspx?rp_id=13250",
+        "esuwarriors.com 2026": "https://esuwarriors.com/news/2026/12/15/quintois-named-second-team-all-american-by-d2cca.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-division-ii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19124896/ty-quintois",
@@ -2497,7 +2579,7 @@
       "hudl_url": null,
       "instagram": null,
       "nfl_note": null,
-      "europe_note": "Potsdam Royals (GFL): als Mid-Season-Verpflichtung bis in den GFL Bowl 2026, 19 Touchdowns bei 1 Interception in fünf Einsätzen.",
+      "europe_note": "Potsdam Royals (GFL): als Mid-Season-Verpflichtung bis in den GFL Bowl 2026, 19 Touchdowns bei 1 Interception in fünf Einsätzen. Der Vertrag galt laut American Football International für den Rest der Saison 2026; zu 2027 lag am 27.12.2026 keine Meldung vor.",
       "transfer_note": null,
       "availability": "verfuegbar",
       "eligibility_note": null,
@@ -2687,12 +2769,14 @@
       "hometown": "Franklin, Tennessee",
       "honors": [
         "Gagliardi-Finalist 2026",
-        "AFCA Second Team All-America 2026"
+        "AFCA Second Team All-America 2026",
+        "D3football.com Second Team All-America 2026"
       ],
       "sources": {
         "gojohnnies.com": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "calvinknights.com": "https://calvinknights.com/roster.aspx?rp_id=8029"
+        "calvinknights.com": "https://calvinknights.com/roster.aspx?rp_id=8029",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/9508939/thomas-vaccaro",
@@ -2721,7 +2805,10 @@
       "honors": [
         "Gagliardi-Finalist 2026",
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "D3football.com First Team All-America 2026",
+        "Walter Camp All-America 2026",
+        "Walter Camp Player of the Year 2026 (Division III)"
       ],
       "sources": {
         "gojohnnies.com": "https://gojohnnies.com/sports/football/stats/2026",
@@ -2730,7 +2817,10 @@
         "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "gojohnnies.com 2026": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+        "gojohnnies.com 2026": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/feeney-st-john-s-and-blumenauer-suny-cortland-named-walter-camp-2026-ncaa-division-iii-player",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org 2026": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2883,14 +2973,18 @@
       "hometown": "Lemont, Illinois",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA Second Team All-America 2026"
+        "AFCA Second Team All-America 2026",
+        "D3football.com Second Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "monmouthscots.com": "https://monmouthscots.com/sports/football/stats/2026",
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/469",
         "midwestconference.org": "https://midwestconference.org/awards.aspx?aow=2208",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -2920,14 +3014,16 @@
       "honors": [
         "Gagliardi-Halbfinalist 2026",
         "AP Second Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "D3football.com First Team All-America 2026"
       ],
       "sources": {
         "hscathletics.com": "https://hscathletics.com/sports/football/stats/2026",
         "hscathletics.com Kader": "https://hscathletics.com/sports/football/roster/terry-hicks/6797",
         "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19587168/terry-hicks",
@@ -3022,14 +3118,18 @@
       "hometown": "Queen Creek, Arizona",
       "honors": [
         "Gagliardi-Halbfinalist 2026",
-        "AFCA Second Team All-America 2026"
+        "AFCA Second Team All-America 2026",
+        "D3football.com First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/455",
         "midwestconference.org": "https://midwestconference.org/news/2026/10/12/lake-forest-football-cracks-afca-top-25-for-first-time-in-2026.aspx",
         "goforesters.com": "https://goforesters.com/sports/football/roster/dom-esposito/8371",
         "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3087,6 +3187,7 @@
       "honors": [
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "D3football.com First Team All-America 2026",
         "AP Second Team All-America 2025",
         "AFCA Coaches All-America 2025",
         "D3football.com Fourth team All-America 2025"
@@ -3096,7 +3197,8 @@
         "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com 2026": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com 2026": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19526044/eli-aston",
@@ -3177,6 +3279,40 @@
       "passport": null
     },
     {
+      "name": "Riley Schwellenbach",
+      "position": "WR",
+      "college": "St. John’s",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'9\"",
+      "weight": "160 lbs",
+      "hometown": "Woodbury, Minnesota",
+      "honors": [
+        "AP First Team All-America 2026",
+        "D3football.com Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "gojohnnies.com": "https://gojohnnies.com/roster.aspx?rp_id=17515",
+        "gojohnnies.com 2026": "https://gojohnnies.com/news/2026/11/23/football-sjus-feeney-fasching-earn-2026-miac-awards-17-johnnies-named-all-miac.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2026": "13 Spiele, 100 Receptions, 1.447 Yards (14,5 pro Fang), 14 TD (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "Robby Ballentine",
       "position": "WR",
       "college": "DePauw",
@@ -3219,12 +3355,14 @@
       "honors": [
         "AP Co-Special Teams Player of the Year 2026 (Division III)",
         "AP First Team All-America 2026",
-        "AFCA Second Team All-America 2026"
+        "AFCA Second Team All-America 2026",
+        "D3football.com First Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "athletics.wheaton.edu": "https://athletics.wheaton.edu/roster.aspx?rp_id=11975"
+        "athletics.wheaton.edu": "https://athletics.wheaton.edu/roster.aspx?rp_id=11975",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3297,10 +3435,76 @@
       "nfl_note": "Seit April 2026 bei den Tennessee Titans (Undrafted Free Agent, seit 31.08.2026 Practice Squad) – kein Europa-Kandidat.",
       "europe_note": null,
       "transfer_note": null,
-      "availability": "verfuegbar",
+      "availability": "gebunden",
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Westin Bruce",
+      "position": "WR",
+      "college": "Hendrix",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "200 lbs",
+      "hometown": "Georgetown, Texas",
+      "honors": [
+        "AFCA Second Team All-America 2026",
+        "D3football.com Fourth Team All-America 2026"
+      ],
+      "sources": {
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "hendrixwarriors.com": "https://hendrixwarriors.com/roster.aspx?rp_id=9372"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "10 Spiele, 62 Receptions, 1.234 Yards (19,9 pro Fang), 10 TD (College-Statistik, Stand 27.12.2026)"
+    },
+    {
+      "name": "Charlie Plum",
+      "position": "TE",
+      "college": "St. John’s",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'4\"",
+      "weight": "240 lbs",
+      "hometown": "Inver Grove Heights, Minnesota",
+      "honors": [
+        "AP First Team All-America 2026",
+        "D3football.com Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "gojohnnies.com": "https://gojohnnies.com/roster.aspx?rp_id=17505"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "13 Spiele, 57 Receptions, 787 Yards (13,8 pro Fang), 7 TD (College-Statistik, Stand 27.12.2026)"
     },
     {
       "name": "Joey Gendreau",
@@ -3351,6 +3555,7 @@
       "honors": [
         "AP Second Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "D3football.com First Team All-America 2026",
         "AP Second Team All-America 2025",
         "D3football.com Fourth team All-America 2025"
       ],
@@ -3359,7 +3564,8 @@
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "uticapioneers.com": "https://uticapioneers.com/roster.aspx?rp_id=16899",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19234973/logan-frederick",
@@ -3413,14 +3619,16 @@
       "hometown": "Karlskoga, Sweden",
       "honors": [
         "AFCA First Team All-America 2026",
-        "AP Third Team All-America 2026"
+        "AP Third Team All-America 2026",
+        "D3football.com First Team All-America 2026"
       ],
       "sources": {
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "dickinsonathletics.com": "https://dickinsonathletics.com/roster.aspx?rp_id=9460",
         "centennial.org": "https://centennial.org/news/2026/11/10/all-cc-football-2026-.aspx",
-        "swe3.se": "https://amerikanskfotboll.swe3.se/ulu-truppen-uttagen-till-nm/"
+        "swe3.se": "https://amerikanskfotboll.swe3.se/ulu-truppen-uttagen-till-nm/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/10009146/alexander-pellikka",
@@ -3442,6 +3650,39 @@
       "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
       "stats_2026": "Stütze einer Offense mit 221,4 Rushing-Yards, 433,0 Gesamt-Yards und 32,0 Punkten pro Spiel (Dickinson, 15.12.2026)"
+    },
+    {
+      "name": "Andrew Belford",
+      "position": "OL",
+      "college": "Christopher Newport",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "305 lbs",
+      "hometown": "Chesapeake, Virginia",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "D3football.com Third Team All-America 2026"
+      ],
+      "sources": {
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "cnusports.com": "https://cnusports.com/roster.aspx?rp_id=21084"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
     },
     {
       "name": "Caleb Bayer",
@@ -3552,6 +3793,7 @@
       "honors": [
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "D3football.com First Team All-America 2026",
         "AP First Team All-America 2025",
         "D3football.com Second team All-America 2025"
       ],
@@ -3561,7 +3803,8 @@
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=18117",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3694,6 +3937,39 @@
       "passport": null
     },
     {
+      "name": "Jaegar Ash",
+      "position": "OL",
+      "college": "Bethel (MN)",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "280 lbs",
+      "hometown": "Milaca, Minnesota",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "D3football.com Third Team All-America 2026"
+      ],
+      "sources": {
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "athletics.bethel.edu": "https://athletics.bethel.edu/roster.aspx?rp_id=17230"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
       "name": "Luke Schumacher",
       "position": "OL",
       "college": "Coe",
@@ -3720,6 +3996,107 @@
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Mason Butchee",
+      "position": "OL",
+      "college": "Hardin-Simmons",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "270 lbs",
+      "hometown": "Stephenville, Texas",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "D3football.com Third Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=9116"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
+      "name": "Mason McNeill",
+      "position": "OL",
+      "college": "UW-Whitewater",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "294 lbs",
+      "hometown": "Bristol, Wisconsin",
+      "honors": [
+        "D3football.com First Team All-America 2026",
+        "AP Second Team All-America 2026"
+      ],
+      "sources": {
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "uwwsports.com": "https://uwwsports.com/roster.aspx?rp_id=19702"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
+      "name": "Michael Bougie",
+      "position": "OL",
+      "college": "St. John’s",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'5\"",
+      "weight": "310 lbs",
+      "hometown": "South St. Paul, Minnesota",
+      "honors": [
+        "AP First Team All-America 2026",
+        "D3football.com First Team All-America 2026",
+        "Walter Camp All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team",
+        "gojohnnies.com": "https://gojohnnies.com/roster.aspx?rp_id=17445"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
     },
     {
       "name": "Michael Nwosu",
@@ -3749,6 +4126,39 @@
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Nick Lulow",
+      "position": "OL",
+      "college": "Baldwin Wallace",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "255 lbs",
+      "hometown": "Painesville, Ohio",
+      "honors": [
+        "AP First Team All-America 2026",
+        "D3football.com Fourth Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "bwyellowjackets.com": "https://bwyellowjackets.com/roster.aspx?rp_id=12831"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
     },
     {
       "europlayers_url": null,
@@ -3922,12 +4332,16 @@
       "hometown": "Greenwich, Connecticut",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA Second Team All-America 2026"
+        "AFCA Second Team All-America 2026",
+        "D3football.com Fourth Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "bostonglobe.com": "https://www.bostonglobe.com/2026/12/17/sports/college-football-ap-all-american/"
+        "bostonglobe.com": "https://www.bostonglobe.com/2026/12/17/sports/college-football-ap-all-american/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -3955,12 +4369,16 @@
       "hometown": "Hudson, Massachusetts",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "D3football.com Fourth Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "bostonglobe.com": "https://www.bostonglobe.com/2026/12/17/sports/college-football-ap-all-american/"
+        "bostonglobe.com": "https://www.bostonglobe.com/2026/12/17/sports/college-football-ap-all-american/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19766662/caleb-luz",
@@ -4040,6 +4458,74 @@
       "stats_2026": "12 Spiele, 54 Tackles, 17,5 TFL, 6 Sacks, 2 erzwungene Fumbles, 3 abgewehrte Pässe, 2 geblockte Kicks (College-Statistik, Stand 20.12.2026)"
     },
     {
+      "name": "Jake Walker",
+      "position": "DL",
+      "college": "Wartburg",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "274 lbs",
+      "hometown": "Waverly, Iowa",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "AP Third Team All-America 2026",
+        "D3football.com Third Team All-America 2026"
+      ],
+      "sources": {
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "go-knights.net 2026": "https://go-knights.net/roster.aspx?rp_id=17895"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "13 Spiele, 58 Tackles, 17,5 TFL, 6,5 Sacks, 8 QB-Hurries (College-Statistik, Stand 27.12.2026)"
+    },
+    {
+      "name": "JD Crouse",
+      "position": "DL",
+      "college": "Baldwin Wallace",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "205 lbs",
+      "hometown": "North Lima, Ohio",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "Walter Camp All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team",
+        "bwyellowjackets.com": "https://bwyellowjackets.com/roster.aspx?rp_id=12806"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "13 Spiele, 49 Tackles, 13 TFL, 8,5 Sacks, 1 INT, 1 TD (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "John Sullivan",
       "position": "DL",
       "college": "North Central (Ill.)",
@@ -4084,6 +4570,8 @@
       "honors": [
         "AP Second Team All-America 2026",
         "AFCA Second Team All-America 2026",
+        "D3football.com First Team All-America 2026",
+        "Walter Camp All-America 2026",
         "AP Second Team All-America 2025",
         "D3football.com Fourth team All-America 2025"
       ],
@@ -4091,7 +4579,9 @@
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19404568/jp-chaney",
@@ -4261,12 +4751,14 @@
       "weight": "265 lbs",
       "hometown": "Hull, Massachusetts",
       "honors": [
+        "D3football.com First Team All-America 2026",
         "AP Third Team All-America 2025",
         "AFCA Coaches All-America 2025"
       ],
       "sources": {
         "apnews.com": "https://apnews.com/article/divisioniii-allamerica-1cf272bb511c074c02c1597d95c27239",
-        "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/currys-montie-quinn-and-adrians-ethan-burrows-headline-the-2025-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/13318777/tyler-sordillo",
@@ -4514,6 +5006,7 @@
       "honors": [
         "AP First Team All-America 2026",
         "AFCA Second Team All-America 2026",
+        "D3football.com Third Team All-America 2026",
         "AP Second Team All-America 2025",
         "D3football.com Second team All-America 2025"
       ],
@@ -4522,7 +5015,8 @@
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=8443",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/8595224/kaiden-roden",
@@ -4568,6 +5062,39 @@
       "passport": null
     },
     {
+      "name": "Nolan Hartsel",
+      "position": "LB",
+      "college": "Baldwin Wallace",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "200 lbs",
+      "hometown": "Lodi, Ohio",
+      "honors": [
+        "AP First Team All-America 2026",
+        "D3football.com Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "bwyellowjackets.com": "https://bwyellowjackets.com/roster.aspx?rp_id=12821"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "14 Spiele, 98 Tackles (51 solo), 9,5 TFL, 3 Sacks, 3 INT, 10 QB-Hurries (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "TJ Scannell",
       "position": "LB",
       "college": "Trinity (Texas)",
@@ -4580,7 +5107,9 @@
         "Gagliardi-Finalist 2026",
         "AP Co-Defensive Player of the Year 2026 (Division III)",
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "D3football.com First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "trinitytigers.com": "https://trinitytigers.com/sports/football/stats/2026",
@@ -4588,7 +5117,9 @@
         "dickinsonathletics.com": "https://dickinsonathletics.com/news/2026/12/4/football-fb-sorensen-named-semifinalist-for-the-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "gojohnnies.com": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx"
+        "gojohnnies.com": "https://gojohnnies.com/news/2026/12/17/the-gagliardi-trophy-finalists-for-2026-gagliardi-trophy-presented-by-stearns-bank.aspx",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17559025/tj-scannell",
@@ -4663,6 +5194,39 @@
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Colin Moore",
+      "position": "DB",
+      "college": "Wheaton (Ill.)",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "208 lbs",
+      "hometown": "Wheaton, Illinois",
+      "honors": [
+        "AP First Team All-America 2026",
+        "D3football.com First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "athletics.wheaton.edu": "https://athletics.wheaton.edu/roster.aspx?rp_id=11983"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "14 Spiele, 52 Tackles (36 solo), 7 TFL, 2 INT, 9 abgewehrte Pässe, 3 erzwungene Fumbles (College-Statistik, Stand 27.12.2026)"
     },
     {
       "name": "Devin Williams",
@@ -4815,6 +5379,39 @@
       "passport": null
     },
     {
+      "name": "Harrison Foster",
+      "position": "DB",
+      "college": "Hardin-Simmons",
+      "division": "NCAA Division III",
+      "class_year": "Graduate Student",
+      "height": "6'2\"",
+      "weight": "210 lbs",
+      "hometown": "Sweetwater, Texas",
+      "honors": [
+        "AP First Team All-America 2026",
+        "D3football.com Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=9137"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "12 Spiele, 97 Tackles (50 solo), 2 INT, 9 abgewehrte Pässe, 3 erzwungene Fumbles, 1 TD (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "Joe Spirra",
       "position": "DB",
       "college": "Ithaca",
@@ -4876,6 +5473,41 @@
       "passport": null
     },
     {
+      "name": "Lukas Ratliff",
+      "position": "DB",
+      "college": "Marietta",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "215 lbs",
+      "hometown": "New Lexington, Ohio",
+      "honors": [
+        "D3football.com First Team All-America 2026",
+        "Walter Camp All-America 2026",
+        "AP Third Team All-America 2026"
+      ],
+      "sources": {
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "pioneers.marietta.edu": "https://pioneers.marietta.edu/roster.aspx?rp_id=10557"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "10 Spiele, 33 Tackles, 6 TFL, 2 Sacks, 2 INT, 7 abgewehrte Pässe, 3 erzwungene Fumbles (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "Nazair Jean-Lubin",
       "position": "DB",
       "college": "Cortland",
@@ -4887,6 +5519,8 @@
       "honors": [
         "AP Second Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "D3football.com First Team All-America 2026",
+        "Walter Camp All-America 2026",
         "AP Third Team All-America 2025",
         "D3football.com First team All-America 2025"
       ],
@@ -4895,7 +5529,9 @@
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "cortlandreddragons.com": "https://www.cortlandreddragons.com/roster.aspx?rp_id=15256",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19563632/nazair-jean-lubin",
@@ -4908,6 +5544,39 @@
       "has_detail": false,
       "stats_2026": "14 Spiele, 34 Tackles, 3 INT, 10 abgewehrte Pässe, 1 TD; Zwischenstand, Cortland spielt noch den Stagg Bowl (College-Statistik, Stand 20.12.2026)",
       "passport": null
+    },
+    {
+      "name": "Noah Martin",
+      "position": "DB",
+      "college": "Christopher Newport",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'10\"",
+      "weight": "195 lbs",
+      "hometown": "Spotsylvania, Virginia",
+      "honors": [
+        "AP First Team All-America 2026",
+        "Walter Camp All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team",
+        "cnusports.com": "https://cnusports.com/roster.aspx?rp_id=21131"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "12 Spiele, 79 Tackles (40 solo), 4,5 TFL, 3 INT, 3 eroberte Fumbles; 15 Punt-Returns, 155 Yards (College-Statistik, Stand 27.12.2026)"
     },
     {
       "name": "Rahmareon Roby",
@@ -4958,14 +5627,16 @@
       "honors": [
         "AP Second Team All-America 2026",
         "AFCA First Team All-America 2026",
-        "All-Liberty-League First Team 2026"
+        "All-Liberty-League First Team 2026",
+        "D3football.com Second Team All-America 2026"
       ],
       "sources": {
         "ncaa.com": "https://www.ncaa.com/stats/football/d3/current/individual/14",
         "fingerlakes1.com": "https://www.fingerlakes1.com/2026/11/17/hobart-football-earns-three-major-liberty-league-awards-14-all-conference-selections/",
         "hwsathletics.com": "https://hwsathletics.com/roster.aspx?rp_id=24457",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19475266/zeshan-dixon",
@@ -5083,12 +5754,16 @@
       "hometown": "Abilene, Texas",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "D3football.com Third Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=9099"
+        "hsuathletics.com": "https://hsuathletics.com/roster.aspx?rp_id=9099",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/23336328/pedro-altamirano",
@@ -5116,12 +5791,14 @@
       "hometown": "Downers Grove, Illinois",
       "honors": [
         "AP Second Team All-America 2026",
-        "AFCA Second Team All-America 2026"
+        "AFCA Second Team All-America 2026",
+        "D3football.com Fourth Team All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=19286"
+        "northcentralcardinals.com": "https://northcentralcardinals.com/roster.aspx?rp_id=19286",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -5149,12 +5826,14 @@
       "hometown": "Eugene, Oregon",
       "honors": [
         "AFCA Second Team All-America 2026",
-        "AP Third Team All-America 2026"
+        "AP Third Team All-America 2026",
+        "D3football.com First Team All-America 2026"
       ],
       "sources": {
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "golinfieldwildcats.com": "https://golinfieldwildcats.com/roster.aspx?rp_id=19506"
+        "golinfieldwildcats.com": "https://golinfieldwildcats.com/roster.aspx?rp_id=19506",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17813940/cade-johannsen",
@@ -5210,12 +5889,16 @@
       "hometown": "Gardendale, Alabama",
       "honors": [
         "AP First Team All-America 2026",
-        "AFCA First Team All-America 2026"
+        "AFCA First Team All-America 2026",
+        "D3football.com Fourth Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
         "afca.com": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
-        "blazers.belhaven.edu": "https://blazers.belhaven.edu/roster.aspx?rp_id=10379"
+        "blazers.belhaven.edu": "https://blazers.belhaven.edu/roster.aspx?rp_id=10379",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/10057388/kyle-norris",
@@ -5291,6 +5974,40 @@
       "passport": null
     },
     {
+      "name": "CJ Schuster",
+      "position": "LS",
+      "college": "Chicago",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "195 lbs",
+      "hometown": "Groton, Massachusetts",
+      "honors": [
+        "D3football.com Second Team All-America 2026",
+        "AP Third Team All-America 2026"
+      ],
+      "sources": {
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "athletics.uchicago.edu": "https://athletics.uchicago.edu/roster.aspx?rp_id=10407",
+        "midwestconference.org": "https://midwestconference.org/news/2026/12/22/four-players-garner-d3football-com-all-american-honors.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "Kein einziger verunglückter Snap bei Punts, Field Goals und Extrapunkten 2026 (Midwest Conference, 22.12.2026)"
+    },
+    {
       "name": "PJ Pollock",
       "position": "LS",
       "college": "Susquehanna",
@@ -5319,6 +6036,72 @@
       "passport": null
     },
     {
+      "name": "Zach Hansen",
+      "position": "LS",
+      "college": "Illinois Wesleyan",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "250 lbs",
+      "hometown": "Manteno, Illinois",
+      "honors": [
+        "AP First Team All-America 2026",
+        "D3football.com Third Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx",
+        "iwusports.com": "https://iwusports.com/roster.aspx?rp_id=22522"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
+      "name": "KJ Bratton",
+      "position": "RS",
+      "college": "Roanoke",
+      "division": "NCAA Division III",
+      "class_year": "Senior",
+      "height": "5'10\"",
+      "weight": "180 lbs",
+      "hometown": "Roanoke, Virginia",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "Walter Camp All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-ncaa-division-iii-all-america-team",
+        "roanokemaroons.com": "https://roanokemaroons.com/roster.aspx?rp_id=11310"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "9 Spiele, 16 Kickoff-Returns, 558 Yards (34,9 pro Return), 2 TD; 11 Receptions, 164 Yards, 2 TD; 16 Läufe, 157 Yards, 2 TD (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "B.J. Stewart",
       "position": "APB",
       "college": "Mary Hardin-Baylor",
@@ -5330,6 +6113,7 @@
       "honors": [
         "AP Second Team All-America 2026",
         "AFCA First Team All-America 2026",
+        "D3football.com Second Team All-America 2026",
         "AP First Team All-America 2025",
         "AFCA Coaches All-America 2025",
         "D3football.com Second team All-America 2025"
@@ -5340,7 +6124,8 @@
         "d3football.com": "https://www.d3football.com/awards/all-americans/2025",
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/17/record-setting-saint-johns-qb-offensive-player-of-year-on-ap-division-iii-all-america-team/",
-        "afca.com 2026": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/"
+        "afca.com 2026": "https://www.afca.com/trey-feeney-from-st-johns-and-hobarts-zeshan-dixon-headline-the-2026-afca-division-iii-coaches-all-america-teams/",
+        "go-knights.net": "https://go-knights.net/news/2026/12/23/football-three-knights-earn-all-american-accolades-from-d3football-com.aspx"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -5353,6 +6138,75 @@
       "has_detail": true,
       "stats_2026": "12 Spiele, 55 Receptions, 741 Yards, 10 TD; 14 Kickoff-Returns, 442 Yards, 2 TD; 19 Punt-Returns, 270 Yards, 1 TD (College-Statistik, Stand 20.12.2026)",
       "passport": null
+    },
+    {
+      "name": "Arjun Lothe",
+      "position": "QB",
+      "college": "Indiana Wesleyan",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "215 lbs",
+      "hometown": "Greenwood, Indiana",
+      "honors": [
+        "AP First Team All-America 2026",
+        "VSN Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12022"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "14 Spiele, 241/360 Pässe (66,9 %), 3.718 Yards, 40 TD, 6 INT (College-Statistik, Stand 27.12.2026)"
+    },
+    {
+      "name": "Caden Young",
+      "position": "QB",
+      "college": "College of Idaho",
+      "division": "NAIA",
+      "class_year": "Redshirt Senior",
+      "height": "6'3\"",
+      "weight": "215 lbs",
+      "hometown": "Emmett, Idaho",
+      "honors": [
+        "Frontier Conference West Player of the Year 2026",
+        "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "yoteathletics.com": "https://yoteathletics.com/roster.aspx?rp_id=9095",
+        "montanasports.com": "https://www.montanasports.com/college/frontier-conference/frontier-conference-unveils-2026-all-west-division-teams-awards",
+        "yoteathletics.com 2026": "https://yoteathletics.com/news/2026/12/6/football-yotes-seasons-ends-in-the-naia-quarterfinal.aspx"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2026": "12 Spiele, 160/246 Pässe (65,0 %), 2.308 Yards, 19 TD, 5 INT; 149 Läufe, 1.255 Yards (8,4 pro Lauf), 13 TD (College-Statistik, Stand 27.12.2026)"
     },
     {
       "name": "Jackson Waring",
@@ -5381,6 +6235,43 @@
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Tray Hettick",
+      "position": "QB",
+      "college": "Dakota State",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "205 lbs",
+      "hometown": "Selby, South Dakota",
+      "honors": [
+        "Walter Camp Player of the Year 2026 (NAIA)",
+        "Walter Camp All-America 2026",
+        "AFCA Third Team All-America 2026"
+      ],
+      "sources": {
+        "waltercamp.org": "https://waltercamp.org/news/hettick-dakota-state-and-rode-indiana-wesleyan-named-walter-camp-2026-naia-player-and-coach-of",
+        "waltercamp.org 2026": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "dsuathletics.com": "https://dsuathletics.com/roster.aspx?rp_id=7056",
+        "dsuathletics.com 2026": "https://dsuathletics.com/sports/football/stats/2026",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2025/04/28/naia-athlete-profile-tray-hettick-dakota-state-university-football/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": true,
+      "stats_2026": "11 Spiele, 243/394 Pässe (61,7 %), 3.658 Yards, 36 TD, 12 INT; 62 Läufe, 110 Yards, 4 TD (College-Statistik, Stand 27.12.2026)"
     },
     {
       "name": "Zach Chevalier",
@@ -5491,13 +6382,15 @@
       "honors": [
         "AFCA First Team All-America 2026",
         "AP Second Team All-America 2026",
-        "VSN First Team All-America 2026"
+        "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "stubobcats.com": "https://stubobcats.com/roster.aspx?rp_id=13472",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/21108938/isaiah-lopez",
@@ -5590,7 +6483,8 @@
         "NAIA Player of the Year 2026",
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
-        "VSN First Team All-America 2026"
+        "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/18/indiana-wesleyans-ryan-whitwell-named-2026-naia-football-player-of-the-year/",
@@ -5598,7 +6492,8 @@
         "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12073",
         "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
         "sports.yahoo.com": "https://sports.yahoo.com/college-football/articles/indiana-wesleyan-wins-schools-first-215421302.html",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/21841231/ryan-whitwell",
@@ -5628,6 +6523,7 @@
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
         "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026",
         "AP First Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
@@ -5638,7 +6534,8 @@
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
-        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/17925060/drew-sellon",
@@ -5855,6 +6752,41 @@
       "passport": null
     },
     {
+      "name": "Ben Larsen",
+      "position": "OL",
+      "college": "Carroll (Mont.)",
+      "division": "NAIA",
+      "class_year": "Redshirt Senior",
+      "height": "6'7\"",
+      "weight": "300 lbs",
+      "hometown": "Washoe Valley, Nevada",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA Third Team All-America 2026",
+        "VSN Third Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "carrollathletics.com": "https://carrollathletics.com/roster.aspx?rp_id=5711"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Kader und VSN führen ihn als Redshirt Senior, die AFCA als Redshirt Junior – vor einer Ansprache klären, ob er 2027 noch am College spielt.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
       "name": "Dominic Dawson",
       "position": "OL",
       "college": "Evangel (Mo.)",
@@ -5866,13 +6798,15 @@
       "honors": [
         "AFCA First Team All-America 2026",
         "AP Second Team All-America 2026",
-        "VSN Third Team All-America 2026"
+        "VSN Third Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "evangelathletics.com": "https://evangelathletics.com/roster.aspx?rp_id=9362",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/11465604/dominic-dawson",
@@ -5901,16 +6835,53 @@
       "honors": [
         "AP First Team All-America 2026",
         "AFCA Second Team All-America 2026",
-        "VSN First Team All-America 2026"
+        "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12040",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19683699/drew-priddy",
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
+      "name": "Edward Swisloski",
+      "position": "OL",
+      "college": "Benedictine (Kan.)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'5\"",
+      "weight": "365 lbs",
+      "hometown": "Cabool, Missouri",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "AFCA Second Team All-America 2026",
+        "VSN Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "ravenathletics.com": "https://ravenathletics.com/roster.aspx?rp_id=12547"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
       "instagram": null,
       "nfl_note": null,
       "europe_note": null,
@@ -6087,13 +7058,15 @@
       "honors": [
         "AP First Team All-America 2026",
         "AFCA Second Team All-America 2026",
-        "VSN First Team All-America 2026"
+        "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lindseyathletics.com": "https://lindseyathletics.com/roster.aspx?rp_id=28272",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -6140,6 +7113,74 @@
       "eligibility_note": "Abschlusssaison 2026 bei Indiana Wesleyan gespielt (Kader: Graduate Student) – für die europäische Saison 2027 zu haben.",
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Payton McNealy",
+      "position": "OL",
+      "college": "Grand View (Iowa)",
+      "division": "NAIA",
+      "class_year": "Graduate Student",
+      "height": "6'5\"",
+      "weight": "325 lbs",
+      "hometown": "Hampton, Iowa",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "VSN Third Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "gvvikings.com": "https://gvvikings.com/roster.aspx?rp_id=15278"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
+    },
+    {
+      "name": "Quan Evans",
+      "position": "OL",
+      "college": "Campbellsville (Ky.)",
+      "division": "NAIA",
+      "class_year": "Graduate Student",
+      "height": "6'5\"",
+      "weight": "280 lbs",
+      "hometown": "Cincinnati, Ohio",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "Walter Camp All-America 2026",
+        "VSN Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "campbellsvilletigers.com": "https://campbellsvilletigers.com/roster.aspx?rp_id=20776"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": null
     },
     {
       "name": "Rashad Beckham",
@@ -6259,6 +7300,72 @@
       "passport": null
     },
     {
+      "name": "Darriene Gibbs",
+      "position": "DL",
+      "college": "Tabor (Kan.)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "230 lbs",
+      "hometown": "McPherson, Kansas",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "AFCA Third Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "taborbluejays.com": "https://taborbluejays.com/roster.aspx?rp_id=8608"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 67 Tackles (42 solo), 22 TFL, 8,5 Sacks, 2 erzwungene Fumbles (College-Statistik, Stand 27.12.2026)"
+    },
+    {
+      "name": "Garrett Hathaway",
+      "position": "DL",
+      "college": "Indiana Wesleyan",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'2\"",
+      "weight": "253 lbs",
+      "hometown": "Traverse City, Michigan",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "VSN Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12014"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "14 Spiele, 52 Tackles, 12,5 TFL, 7,5 Sacks, 2 erzwungene Fumbles (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "Jackson Filer",
       "position": "DL",
       "college": "Grand View (Iowa)",
@@ -6299,14 +7406,16 @@
         "Cliff-Harris-Finalist 2026 (NAIA)",
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
-        "VSN First Team All-America 2026"
+        "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "gocumberlandathletics.com": "https://gocumberlandathletics.com/roster.aspx?rp_id=14366",
         "montanasports.com": "https://www.montanasports.com/college/frontier-conference/montana-techs-trevor-miller-wins-2026-cliff-harris-award-for-naia",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -6322,6 +7431,72 @@
       "eligibility_note": "Laut AFCA Graduate – für die europäische Saison 2027 zu haben.",
       "has_detail": false,
       "stats_2026": "11 Spiele, 59 Tackles, 18 TFL, 12,5 Sacks, 5 QB-Hurries (College-Statistik, Stand 20.12.2026)"
+    },
+    {
+      "name": "Lester Amos",
+      "position": "DL",
+      "college": "McPherson (Kan.)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'3\"",
+      "weight": "300 lbs",
+      "hometown": "Alger, Ohio",
+      "honors": [
+        "VSN First Team All-America 2026",
+        "AFCA Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "macbulldogs.com": "https://macbulldogs.com/roster.aspx?rp_id=11031"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 36 Tackles, 13 TFL, 3,5 Sacks (College-Statistik, Stand 27.12.2026)"
+    },
+    {
+      "name": "Semaj Williams",
+      "position": "DL",
+      "college": "Saint Xavier (Ill.)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "260 lbs",
+      "hometown": "Chicago, Illinois",
+      "honors": [
+        "AFCA Second Team All-America 2026",
+        "VSN Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "sxucougars.com": "https://sxucougars.com/roster.aspx?rp_id=10021"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "11 Spiele, 56 Tackles, 16,5 TFL, 9 Sacks (College-Statistik, Stand 27.12.2026)"
     },
     {
       "name": "Tai Lologo",
@@ -6471,6 +7646,41 @@
       "passport": null
     },
     {
+      "name": "AJ Schafer",
+      "position": "LB",
+      "college": "Indiana Wesleyan",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "232 lbs",
+      "hometown": "Lima, Ohio",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "VSN Second Team All-America 2026",
+        "Walter Camp All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team",
+        "iwuwildcats.com": "https://iwuwildcats.com/roster.aspx?rp_id=12048"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "15 Spiele, 147 Tackles (53 solo), 9,5 TFL, 3 Sacks (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "Clarke Hamilton",
       "position": "LB",
       "college": "Siena Heights (Mich.)",
@@ -6540,7 +7750,8 @@
         "Cliff-Harris-Finalist 2026 (NAIA)",
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
-        "VSN First Team All-America 2026"
+        "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
@@ -6548,7 +7759,8 @@
         "godordt.com": "https://godordt.com/roster.aspx?rp_id=14893",
         "naia.org": "https://www.naia.org/news/football/afca-naia-announce-2026-football-seasons-all-america-teams/",
         "montanasports.com": "https://www.montanasports.com/college/frontier-conference/montana-techs-trevor-miller-wins-2026-cliff-harris-award-for-naia",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/13008754/isaac-kacmarynski",
@@ -6593,6 +7805,76 @@
       "eligibility_note": null,
       "has_detail": true,
       "passport": null
+    },
+    {
+      "name": "Kellan Beller",
+      "position": "LB",
+      "college": "Montana Tech",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'1\"",
+      "weight": "230 lbs",
+      "hometown": "Stevensville, Montana",
+      "honors": [
+        "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026",
+        "AFCA Second Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "godiggers.com": "https://godiggers.com/roster.aspx?rp_id=4566"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "15 Spiele, 105 Tackles (35 solo), 11 TFL, 1,5 Sacks, 2 INT (College-Statistik, Stand 27.12.2026)"
+    },
+    {
+      "name": "Nehemiah Medrano",
+      "position": "LB",
+      "college": "Eastern Oregon",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "211 lbs",
+      "hometown": "Prosser, Washington",
+      "honors": [
+        "AP First Team All-America 2026",
+        "AFCA Third Team All-America 2026",
+        "VSN Third Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "eousports.com": "https://eousports.com/roster.aspx?rp_id=11767"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "12 Spiele, 128 Tackles (64 solo), 14,5 TFL, 7,5 Sacks, 2 erzwungene Fumbles (College-Statistik, Stand 27.12.2026)"
     },
     {
       "name": "Terry Elias Jr.",
@@ -6683,6 +7965,41 @@
       "passport": null
     },
     {
+      "name": "Christian Hansen",
+      "position": "DB",
+      "college": "Montana Tech",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'4\"",
+      "weight": "200 lbs",
+      "hometown": "Butte, Montana",
+      "honors": [
+        "AP Second Team All-America 2026",
+        "AFCA Second Team All-America 2026",
+        "VSN Second Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "godiggers.com": "https://godiggers.com/roster.aspx?rp_id=4585"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "15 Spiele, 43 Tackles, 2 INT, 20 abgewehrte Pässe (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "Isaiah Hasten",
       "position": "DB",
       "college": "Benedictine (Kan.)",
@@ -6758,13 +8075,15 @@
       "honors": [
         "AFCA Second Team All-America 2026",
         "AP Second Team All-America 2026",
-        "VSN First Team All-America 2026"
+        "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "gvvikings.com": "https://gvvikings.com/roster.aspx?rp_id=15280",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19476875/kellen-moore",
@@ -6838,6 +8157,39 @@
       "passport": null
     },
     {
+      "name": "Reid Messer",
+      "position": "DB",
+      "college": "Taylor (Ind.)",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "6'0\"",
+      "weight": "195 lbs",
+      "hometown": "Greensburg, Indiana",
+      "honors": [
+        "AFCA First Team All-America 2026",
+        "VSN First Team All-America 2026"
+      ],
+      "sources": {
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "rrsn.com": "https://rrsn.com/messer-mcdonald-take-naia-all-american-honors/"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut AFCA und VSN im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "60 Tackles, 6 INT, 10 abgewehrte Pässe (Regional Radio Sports Network zur AFCA-Wahl vom 16.12.2026)"
+    },
+    {
       "name": "Vincie Solano",
       "position": "DB",
       "college": "Indiana Wesleyan",
@@ -6865,6 +8217,39 @@
       "passport": null
     },
     {
+      "name": "Casey Kautzman",
+      "position": "K",
+      "college": "Montana Tech",
+      "division": "NAIA",
+      "class_year": "Senior",
+      "height": "5'11\"",
+      "weight": "205 lbs",
+      "hometown": "Butte, Montana",
+      "honors": [
+        "AP First Team All-America 2026",
+        "VSN First Team All-America 2026"
+      ],
+      "sources": {
+        "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
+        "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "godiggers.com": "https://godiggers.com/roster.aspx?rp_id=4588"
+      },
+      "europlayers_url": null,
+      "hudl_url": null,
+      "instagram": null,
+      "nfl_note": null,
+      "europe_note": null,
+      "transfer_note": null,
+      "stats_2025": null,
+      "stats_source": null,
+      "pro_note": null,
+      "passport": null,
+      "availability": "verfuegbar",
+      "eligibility_note": "Laut Kaderangabe im Abschlussjahr – für die europäische Saison 2027 zu haben.",
+      "has_detail": false,
+      "stats_2026": "15 Spiele, FG 19/23 (längstes 50 Yards), PAT 73/76; 26 Punts, 39,8 Yards Schnitt (College-Statistik, Stand 27.12.2026)"
+    },
+    {
       "name": "Stephen Leinen",
       "position": "K",
       "college": "Dordt (Iowa)",
@@ -6876,13 +8261,15 @@
       "honors": [
         "AFCA Second Team All-America 2026",
         "AP Second Team All-America 2026",
-        "VSN Third Team All-America 2026"
+        "VSN Third Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "godordt.com": "https://godordt.com/roster.aspx?rp_id=14898",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -6998,13 +8385,15 @@
       "honors": [
         "AP First Team All-America 2026",
         "AFCA First Team All-America 2026",
-        "VSN Second Team All-America 2026"
+        "VSN Second Team All-America 2026",
+        "Walter Camp All-America 2026"
       ],
       "sources": {
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
         "kwucoyotes.com": "https://kwucoyotes.com/roster.aspx?rp_id=12718",
-        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": null,
@@ -7062,6 +8451,7 @@
         "AP Second Team All-America 2026",
         "AFCA First Team All-America 2026",
         "VSN First Team All-America 2026",
+        "Walter Camp All-America 2026",
         "AP First Team All-America 2025",
         "AFCA NAIA Coaches All-America 2025"
       ],
@@ -7071,7 +8461,8 @@
         "en.wikipedia.org": "https://en.wikipedia.org/wiki/2025_Little_All-America_college_football_team",
         "lethbridgeherald.com": "https://lethbridgeherald.com/sports/national-sports/2026/12/18/indiana-wesleyan-montana-tech-enter-title-game-with-3-players-each-on-ap-naia-all-america-1st-team/",
         "victorysportsnetwork.com 2026": "https://victorysportsnetwork.com/2026/12/16/lindsey-wilsons-saunders-and-friends-lopez-headline-the-2026-afca-naia-coaches-all-america-teams/",
-        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams"
+        "victorysportsnetwork.com 12/2026": "https://victorysportsnetwork.com/2026/12/20/whitwell-miller-and-rode-headline-vsns-2026-naia-football-awards-and-all-america-teams",
+        "waltercamp.org": "https://waltercamp.org/news/2026-walter-camp-naia-all-american-team"
       },
       "europlayers_url": null,
       "hudl_url": "https://www.hudl.com/profile/19297497/levi-torgerson",

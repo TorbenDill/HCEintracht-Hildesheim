@@ -146,7 +146,16 @@ Quellen für neue Spieler, jeweils mit mindestens zwei unabhängigen Belegen:
   D3football.com, D2CCA, Little All-America. Dafür liegen die Parser
   `parse-ap.mjs`, `parse-afca.mjs`, `parse-d3.mjs`, `parse-d2cca.mjs`,
   `parse-naia.mjs`, `parse-little.mjs` bereit; `merge.mjs` führt sie zusammen.
+- **Walter Camp All-America** (seit 2024 auch D2, D3 und NAIA): erscheint um den
+  23. Dezember auf `waltercamp.org/news`, eine Seite je Division, ohne Sperre
+  lesbar. Es gibt nur ein Team, keine zweite Auswahl.
 - **Conference-Auszeichnungen** (Player of the Year), wenn die Zahlen passen.
+
+`d3football.com` antwortet Skripten mit einer Bot-Abfrage (HTTP 202, leerer
+Inhalt). Das wird nicht umgangen: Hochschulen drucken die Auswahl nach, 2026
+Wartburg (`go-knights.net`) sogar die vollständige Liste. Aufgenommen wird, wer
+im Abschlussjahr steht und zwei unabhängige Auswahlen hat, davon eine im First
+oder Second Team.
 
 Vorbild für ein Detailprofil bleibt der Archetyp kleine Schule, riesige
 Produktion, kein NFL-Vertrag – AJ Wentland, Casey Therriault, Griffin Neal,

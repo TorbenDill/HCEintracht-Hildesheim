@@ -156,6 +156,15 @@ const HOSTS = {
   "Albany State": "asugoldenrams.com",
   "Michigan Tech": "michigantechhuskies.com",
   "East Stroudsburg": "esuwarriors.com",
+  "UW-Whitewater": "uwwsports.com",
+  "Christopher Newport": "cnusports.com",
+  "Marietta": "pioneers.marietta.edu",
+  "Roanoke": "roanokemaroons.com",
+  "Hendrix": "hendrixwarriors.com",
+  "Illinois Wesleyan": "iwusports.com",
+  "Chicago": "athletics.uchicago.edu",
+  "Dakota State": "dsuathletics.com",
+  "Campbellsville (Ky.)": "campbellsvilletigers.com",
 };
 
 const txt = (s) =>

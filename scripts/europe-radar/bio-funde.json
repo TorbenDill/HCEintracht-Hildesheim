@@ -12,12 +12,87 @@
       }
     ]
   },
+  "Cameron Watts": {
+    "college": "Albany State",
+    "url": "https://asugoldenrams.com/roster.aspx?rp_id=4944",
+    "season": "2026",
+    "laender": [],
+    "instagram": null,
+    "treffer": [
+      {
+        "muster": "native of ([A-Z][a-z]+(?:[ ,",
+        "stelle": "amed the State Champion in football and track in state, Athlete of the Year, and Offensive Player of the Year Personal: Native of Atlanta, GA… Major: Sports Medicine Fun Fact Nickname/Preferred Name: Cam Favorite Hobbies/Campus Activities: Working out, Taking walks, and Playing video games Favorite"
+      }
+    ]
+  },
+  "David Weber": {
+    "college": "Central Washington",
+    "url": "https://wildcatsports.com/roster.aspx?rp_id=9368",
+    "season": "2026",
+    "laender": [
+      "Switzerland"
+    ],
+    "instagram": null,
+    "treffer": []
+  },
   "Bay Harvey": {
     "college": "Johns Hopkins",
     "url": "https://hopkinssports.com/roster.aspx?rp_id=20331",
     "season": "2025",
     "laender": [
       "Switzerland"
+    ],
+    "instagram": null,
+    "treffer": []
+  },
+  "Thomas Vaccaro": {
+    "college": "Calvin",
+    "url": "https://calvinknights.com/roster.aspx?rp_id=8029",
+    "season": "2026",
+    "laender": [],
+    "instagram": null,
+    "treffer": [
+      {
+        "muster": "national team",
+        "stelle": "ek - 9/28/26 D3football Team of the Week - 9/29/26 MIAA Football Offensive Player of the Week - 10/19/26 D3football.com National Team of the Week - 10/20/26 MIAA Football Offensive Player of the Week - 11/9/26 All MIAA 1st Team - 2026"
+      }
+    ]
+  },
+  "Frederik Fjeldseth": {
+    "college": "Dickinson",
+    "url": "https://dickinsonathletics.com/roster.aspx?rp_id=9431",
+    "season": "2026",
+    "laender": [
+      "Norway",
+      "Norwegian"
+    ],
+    "instagram": null,
+    "treffer": [
+      {
+        "muster": "national team",
+        "stelle": "he Team Most Valuable Player and Offensive Most Valuable Player in 2021 and 2022 respectively. Played for the Norwegian National Team from 2017 to 2021. Family Info: Son of Liz and Jon Fjeldseth. Has one sibling, Joachim. Read Full Bio"
+      }
+    ]
+  },
+  "Andrew Belford": {
+    "college": "Christopher Newport",
+    "url": "https://www.cnusports.com/roster.aspx?rp_id=21084",
+    "season": "2026",
+    "laender": [],
+    "instagram": null,
+    "treffer": [
+      {
+        "muster": "born in ([A-Z][a-z]+(?:[ ,][",
+        "stelle": "eam captain ... Helped lead team to undefeated state championship season in 2021 Personal -- Andrew Stephen Belford was born in Michigan ... Son of Brent and Carissa Belford ... Has three sisters, Emma, Eden, and Chloe, and one brother, Levi ... Leader for Athletes in Action ... Member of SAAC ... F"
+      }
+    ]
+  },
+  "Chuk Uwechue": {
+    "college": "Dickinson",
+    "url": "https://dickinsonathletics.com/roster.aspx?rp_id=9466",
+    "season": "2026",
+    "laender": [
+      "United Kingdom"
     ],
     "instagram": null,
     "treffer": []
@@ -35,6 +110,19 @@
       }
     ]
   },
+  "Noah Martin": {
+    "college": "Christopher Newport",
+    "url": "https://www.cnusports.com/roster.aspx?rp_id=21131",
+    "season": "2026",
+    "laender": [],
+    "instagram": null,
+    "treffer": [
+      {
+        "muster": "born in ([A-Z][a-z]+(?:[ ,][",
+        "stelle": "total touchdowns ... Served as team captain ... Member of the National Honor Society Personal -- Noah Andrew Martin was born in Fredericksburg, Va. ... Son of Kyle and Joy Martin ... Has one brother, Eli, and one sister, Ava ... Favorite athlete is Ronnie Coleman ... Person in history he'd most like"
+      }
+    ]
+  },
   "Chase Lanham": {
     "college": "Southwestern (Texas)",
     "url": "https://southwesternpirates.com/roster.aspx?rp_id=7731",
@@ -42,5 +130,18 @@
     "laender": [],
     "instagram": "chase.lanham23",
     "treffer": []
+  },
+  "Nehemiah Medrano": {
+    "college": "Eastern Oregon",
+    "url": "https://eousports.com/roster.aspx?rp_id=11767",
+    "season": "2026",
+    "laender": [],
+    "instagram": null,
+    "treffer": [
+      {
+        "muster": "native of ([A-Z][a-z]+(?:[ ,",
+        "stelle": "for the Mounties... Recorded 78 tackles, 46 solo and 32 assisted... Forced 1 fumble. Personal: Son of Reyna Medrano... Native of Prosser, Wash. where he graduated from Prosser High School... Enjoys playing Madden against his brother... Majoring in Psychology. Ford of Prosser Prosser, Wash. David Go"
+      }
+    ]
   }
 }
