@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getMockDraft, getBoardMeta, getPlayerSlug } from "@/lib/player-service";
-import { getDraftOrder, getOrderMeta } from "@/lib/draft-order";
+import { deutschesDatum, getDraftOrder, getOrderMeta } from "@/lib/draft-order";
 import { getMockMeta, getTeams, teamSlug } from "@/lib/teams";
 import { absoluteUrl } from "@/lib/site";
 import PlayerAvatar from "@/components/PlayerAvatar";
@@ -12,7 +12,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "NFL Mock Draft 2027 auf Deutsch: Runde 1",
   description:
-    "NFL Mock Draft 2027: alle 32 Erstrunden-Picks mit Consensus-Anteil und deutscher Begründung, dazu die Draft-Reihenfolge mit Stand-Datum und getauschten Picks.",
+    "NFL Mock Draft 2027: alle 32 Erstrunden-Picks aus mehreren Mock Drafts ausgewertet, mit deutscher Begründung, dazu die Draft-Reihenfolge mit Stand-Datum und getauschten Picks.",
   path: "/mock-draft",
   type: "article",
   kicker: "Mock Draft · Runde 1",
@@ -23,6 +23,7 @@ export default function MockDraftPage() {
   const meta = getBoardMeta();
   const order = getOrderMeta();
   const mock = getMockMeta();
+  const tage = mock.quellen.map((q) => q.datum).sort();
 
   // Pick-Verteilung aus den Daten, damit sie nach jeder Aktualisierung stimmt.
   const teams = getTeams();
@@ -69,18 +70,22 @@ export default function MockDraftPage() {
           </h1>
           <p className="max-w-3xl text-sm leading-relaxed text-foreground/85">
             {mock.veraltet
-              ? `Runde 1, Stand ${mock.datum}. Der Mock folgt der Draft-Reihenfolge von diesem Tag; Bilanzen in den Begründungen sind ebenfalls von damals. Die neuere Reihenfolge nach ${order.label} steht unter dem Mock.`
+              ? `Runde 1, Stand ${mock.datum}. Der Mock folgt der Draft-Reihenfolge vom ${mock.reihenfolge}; Bilanzen in den Begründungen sind ebenfalls von damals. Die neuere Reihenfolge nach ${order.label} steht unter dem Mock.`
               : `Runde 1 nach dem ${order.vorlaeufig ? "vorläufigen " : ""}NFL-Tabellenstand vom ${order.datum} (nach ${order.label}), inklusive aller getauschten Picks.`}{" "}
-            Pro
-            Pick steht der Spieler, den die meisten Mock Drafts der zwei Wochen vor
-            dem Stand an genau dieser Stelle sehen (Consensus der NFL Mock Draft
-            Database); der Prozentwert zeigt, wie einig sich die Mocks sind. Ist die
-            meistgenannte Wahl schon vergeben oder hat sie noch kein Profil in
-            unserem Board, setzen wir den bestplatzierten verfügbaren Spieler unseres
-            Boards auf einer Bedarfsposition des Teams.
+            Ausgewertet
+            sind {mock.quellen.length} Mock Drafts vom {tagMonat(tage[0])} bis {deutschesDatum(tage[tage.length - 1])}.
+            Wir gehen die Picks der Reihe nach durch: Es zählt, welchen noch freien
+            Spieler die meisten Mocks zu diesem Team schicken. Bei Gleichstand
+            entscheidet die niedrigere mittlere Position über alle Mocks, danach der
+            Rang in unserem Board. Die Zahl am Pick zeigt, wie viele Mocks die Wahl
+            stützen; bei nur einem ist sie farbig markiert.
+          </p>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/85">
+            Noch nicht alle Spieler haben sich für den Draft angemeldet. Wer seine
+            Rückkehr ans College erklärt hat, ist nicht berücksichtigt.
           </p>
           <p className="mt-3 text-xs text-muted">
-            Mock Draft: Stand {mock.datum}, Picks nach NFL Mock Draft Database ·{" "}
+            Mock Draft: Stand {mock.datum}, <a href="#quellen" className="underline underline-offset-2 hover:text-primary">{mock.quellen.length} Quellen</a> ·{" "}
             <a href="#reihenfolge" className="underline underline-offset-2 hover:text-primary">
               {order.vorlaeufig ? "Vorläufige Draft-Reihenfolge" : "Draft-Reihenfolge"}, Stand {order.datum}
             </a>
@@ -137,22 +142,12 @@ export default function MockDraftPage() {
         </section>
 
         {/* Quellen */}
-        <div className="mt-10 rounded border border-border bg-surface p-5">
+        <div id="quellen" className="mt-10 scroll-mt-24 rounded border border-border bg-surface p-5">
           <h2 className="mb-3 text-[10px] font-bold uppercase tracking-[0.3em] text-muted">
             Quellen
           </h2>
           <ul className="flex flex-col gap-1 text-xs">
-            <li>
-              <a
-                href="https://www.nflmockdraftdatabase.com/mock-drafts/2027/consensus-mock-draft-2027"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block py-1 text-muted underline underline-offset-2 hover:text-primary"
-              >
-                NFL Mock Draft Database – Consensus Mock Draft 2027
-              </a>
-            </li>
-            {order.quellen.map((q) => (
+            {[...mock.quellen.map((q) => ({ ...q, name: `Mock Draft: ${q.name}` })), ...order.quellen].map((q) => (
               <li key={q.url}>
                 <a
                   href={q.url}
@@ -179,6 +174,11 @@ export default function MockDraftPage() {
       </div>
     </main>
   );
+}
+
+/** "2026-12-21" -> "21.12." */
+function tagMonat(iso: string): string {
+  return deutschesDatum(iso).slice(0, 6);
 }
 
 /** „New York Jets“ -> „Jets“, „San Francisco 49ers“ -> „49ers“. */
@@ -218,20 +218,18 @@ function PickRow({ pick }: { pick: Pick }) {
             <span className="ml-2 font-medium text-muted">{pick.college}</span>
           </p>
         </div>
-        {pick.consensus_pct != null ? (
-          <span
-            className="col-span-3 justify-self-start rounded-full border border-border bg-background px-2.5 py-1 text-[10px] font-bold text-muted sm:col-span-1 sm:justify-self-end"
-            title="Anteil der ausgewerteten Mock Drafts mit genau diesem Spieler an diesem Pick"
-          >
-            {pick.consensus_pct} % der Mocks
-          </span>
-        ) : (
-          <span className="col-span-3 justify-self-start rounded-full border border-amber-500/40 bg-amber-500/10 px-2.5 py-1 text-[10px] font-bold text-amber-800 sm:col-span-1 sm:justify-self-end">
-            Board-Pick
-          </span>
-        )}
+        <span
+          className={`col-span-3 justify-self-start rounded-full border px-2.5 py-1 text-[10px] font-bold sm:col-span-1 sm:justify-self-end ${
+            pick.stuetzen > 1
+              ? "border-border bg-background text-muted"
+              : "border-amber-500/40 bg-amber-500/10 text-amber-800"
+          }`}
+        >
+          {pick.stuetzen} von {pick.mocks} Mocks
+        </span>
       </div>
       <p className="mt-3 text-sm leading-relaxed text-foreground/80">{pick.reason_de}</p>
+      {pick.uneinig && <p className="mt-2 text-xs leading-relaxed text-muted">{pick.uneinig}</p>}
     </div>
   );
 }

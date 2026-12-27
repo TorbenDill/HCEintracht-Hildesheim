@@ -63,7 +63,7 @@ export function buildLlmsTxt(): string {
     "## Hauptseiten",
     "",
     `- [Big Board ${year}](${absoluteUrl("/")}): Gesamtranking, Riser & Faller, Saison-Leader, aktuelle Meldungen.`,
-    `- [Mock Draft ${year}](${absoluteUrl("/mock-draft")}): alle 32 Erstrunden-Picks mit Begründung und Consensus-Anteil (Stand ${getMockMeta().datum}).`,
+    `- [Mock Draft ${year}](${absoluteUrl("/mock-draft")}): alle 32 Erstrunden-Picks mit Begründung und Zahl der stützenden Mocks (Stand ${getMockMeta().datum}).`,
     `- [Draft-Simulator](${absoluteUrl("/simulator")}): eigene erste Runde gegen die CPU oder im GM-Modus.`,
     `- [Positionsrankings](${absoluteUrl("/positionen")}): beste Prospects je Position (QB, WR, EDGE, CB …).`,
     `- [Deutsche Prospects](${absoluteUrl("/deutsche-prospects")}): ${germans.length} deutsche Draft-Kandidaten ${year} im US-College-Football (Division I), dazu ${getGermanNextGen().length} Talente der „Nächsten Generation“.`,
@@ -150,14 +150,14 @@ export function buildLlmsFullTxt(): string {
     `## Mock Draft ${year} – Runde 1 (Stand ${mockMeta.datum})`,
     "",
     ...(mockMeta.veraltet
-      ? [`Picknummern und Bilanzen vom ${mockMeta.datum}; die Reihenfolge hat sich seitdem geändert.`, ""]
+      ? [`Picknummern und Bilanzen vom ${mockMeta.reihenfolge}; die Reihenfolge hat sich seitdem geändert.`, ""]
       : []),
     ...mock.map(
       (m) =>
         `${m.pick}. ${m.team}${m.viaTeam ? ` (via ${m.viaTeam})` : ""}: ${m.player} ` +
         `(${m.position}, ${m.college})` +
-        (m.consensus_pct != null ? ` – in ${m.consensus_pct} % der Mocks an diesem Pick` : "") +
-        `. ${m.reason_de}`
+        ` – ${m.stuetzen} von ${m.mocks} Mocks` +
+        `. ${m.reason_de}${m.uneinig ? ` ${m.uneinig}` : ""}`
     ),
     "",
     `## Big Board ${year} – alle Profile`,

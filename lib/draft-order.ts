@@ -20,8 +20,6 @@ type Source = {
   weekLabel?: string;
   /** true, solange Saison oder Playoffs laufen. */
   vorlaeufig?: boolean;
-  /** Stand des Mock Drafts, falls er auf einer älteren Reihenfolge beruht. */
-  mockStand?: string;
   quellen?: { name: string; url: string }[];
   teams: TeamRow[];
 };
@@ -69,6 +67,5 @@ export function getOrderMeta() {
     label: source.weekLabel ?? `Woche ${source.recordAfterWeek}`,
     vorlaeufig: source.vorlaeufig ?? true,
     quellen: source.quellen ?? [],
-    mockStand: source.mockStand,
   };
 }

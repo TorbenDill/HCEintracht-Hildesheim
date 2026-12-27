@@ -78,7 +78,7 @@ export default function Home() {
       q: `Wer ist der beste Prospect im NFL Draft ${meta.draftYear}?`,
       a: `Auf unserem Consensus-Board (Stand ${stand}) führt ${p1.position} ${p1.name} (${p1.college}) vor ${p2.position} ${p2.name} (${p2.college}) und ${p3.position} ${p3.name} (${p3.college}).${
         mock[0]
-          ? ` Im Consensus-Mock${mockMeta.veraltet ? ` vom ${mockMeta.datum}` : ""} geht ${mock[0].player} an Pick 1 zu den ${mock[0].team}${mock[0].consensus_pct ? ` (in ${mock[0].consensus_pct} Prozent der Mocks)` : ""}.`
+          ? ` In unserem Mock Draft vom ${mockMeta.datum} geht ${mock[0].player} an Pick 1 zu den ${mock[0].team} (${mock[0].stuetzen} von ${mock[0].mocks} ausgewerteten Mocks).`
           : ""
       }`,
     },

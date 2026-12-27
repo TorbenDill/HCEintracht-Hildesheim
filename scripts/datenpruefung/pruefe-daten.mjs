@@ -30,6 +30,7 @@ const min = lade("players-min.json");
 const mock = lade("mockdraft.json");
 const draftTeams = lade("draft-teams.json");
 const nflTeams = lade("nfl-teams.json");
+const mockMeta = lade("mock-meta.json");
 const season = lade("season-2026.json");
 const meta = lade("board-meta.json");
 const fotos = lade("player-images.json");
@@ -184,6 +185,8 @@ for (const r of research.players) {
 
 // ---------- Mock Draft ----------
 if (mock.length !== 32) fehler("Mock Draft unvollständig", "Mock Draft", `${mock.length} Picks`);
+if (JSON.stringify(mock) !== JSON.stringify(research.mockdraft)) fehler("mockdraft.json nicht neu gebaut", "Mock Draft", "weicht von research2027.json ab");
+if (!istDatum(mockMeta.stand) || !istDatum(mockMeta.reihenfolgeStand)) fehler("Mock Draft ohne Datum", "mock-meta.json", `${mockMeta.stand} / ${mockMeta.reihenfolgeStand}`);
 const gezogen = new Map();
 mock.forEach((m, i) => {
   const wer = `Pick ${m.pick}`;
@@ -191,6 +194,8 @@ mock.forEach((m, i) => {
   const p = bySlug.get(slugOf(m.player));
   if (gezogen.has(m.player)) fehler("Spieler doppelt gezogen", wer, `${m.player} auch Pick ${gezogen.get(m.player)}`);
   gezogen.set(m.player, m.pick);
+  if (!(m.stuetzen >= 1 && m.stuetzen <= m.mocks && m.mocks === mockMeta.quellen.length))
+    fehler("Zahl der Mocks unstimmig", wer, `${m.stuetzen} von ${m.mocks}, Quellen ${mockMeta.quellen.length}`);
   if (!p) fehler("Mock-Spieler ohne Profil", wer, m.player);
   else {
     if (p.position !== m.position) fehler("Position in Mock und Profil verschieden", wer, `${m.player}: ${m.position} / ${p.position}`);
@@ -206,10 +211,10 @@ if (JSON.stringify(draftTeams) !== JSON.stringify(abzug(nflTeams.teams)))
   fehler("draft-teams.json passt nicht zu nfl-teams.json", "Abzug", "npm run data:order ausführen");
 const anders = pickListe(nflTeams.teams).filter((e) => mock[e.pick - 1]?.teamAbbr !== e.team.teamAbbr);
 if (anders.length) {
-  // Ein älterer Mock ist erlaubt, wenn sein Datum genannt ist; die Seiten kennzeichnen ihn dann.
-  if (istDatum(nflTeams.mockStand) && nflTeams.mockStand < nflTeams.stand)
-    hinweis("Mock Draft beruht auf älterer Reihenfolge", "Mock Draft", `Mock ${nflTeams.mockStand}, Reihenfolge ${nflTeams.stand}, ${anders.length} Picks bei anderem Team`);
-  else for (const e of anders) fehler("Reihenfolge und Mock verschieden", `Pick ${e.pick}`, `${e.team.teamAbbr} / ${mock[e.pick - 1]?.teamAbbr}; mockStand fehlt oder ist nicht älter`);
+  // Ein Mock auf älterer Reihenfolge ist erlaubt; die Seiten kennzeichnen ihn dann.
+  if (mockMeta.reihenfolgeStand < nflTeams.stand)
+    hinweis("Mock Draft beruht auf älterer Reihenfolge", "Mock Draft", `Mock nach Reihenfolge vom ${mockMeta.reihenfolgeStand}, jetzt ${nflTeams.stand}, ${anders.length} Picks bei anderem Team`);
+  else for (const e of anders) fehler("Reihenfolge und Mock verschieden", `Pick ${e.pick}`, `${e.team.teamAbbr} / ${mock[e.pick - 1]?.teamAbbr}; der Mock soll auf dieser Reihenfolge beruhen`);
 }
 for (const p of board.slice(0, 20)) if (!gezogen.has(p.name)) hinweis("Top 20 im Board, nicht im Mock", p.name, `Rang ${p.ranking_overall}`);
 const alter = veraltetSeit(nflTeams.stand, HEUTE);

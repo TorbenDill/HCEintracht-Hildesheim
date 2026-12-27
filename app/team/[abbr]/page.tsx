@@ -76,7 +76,7 @@ export default async function TeamPage({
   const mockMeta = getMockMeta();
 
   const mockAnswer = mocks.length
-    ? ` In unserem Mock Draft${mockMeta.veraltet ? ` vom ${mockMeta.datum} (mit der damaligen Reihenfolge)` : ""} wählen sie ${mocks
+    ? ` In unserem Mock Draft${mockMeta.veraltet ? ` vom ${mockMeta.datum} (mit der Reihenfolge vom ${mockMeta.reihenfolge})` : ""} wählen sie ${mocks
         .map((m) => `an Pick ${m.pick} ${m.player} (${m.position}, ${m.college})`)
         .join(" und ")}.`
     : "";
@@ -140,7 +140,7 @@ export default async function TeamPage({
             </h2>
             {mockMeta.veraltet && (
               <p className="mb-3 text-xs leading-relaxed text-muted">
-                Picknummern und Bilanzen in diesem Mock stammen vom {mockMeta.datum}. Die
+                Picknummern und Bilanzen in diesem Mock stammen vom {mockMeta.reihenfolge}. Die
                 Reihenfolge hat sich seitdem geändert.
               </p>
             )}

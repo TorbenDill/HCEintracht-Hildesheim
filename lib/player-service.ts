@@ -1,6 +1,7 @@
 import data from "@/data/data.json";
 import boardMeta from "@/data/board-meta.json";
 import mockdraft from "@/data/mockdraft.json";
+import mockMeta from "@/data/mock-meta.json";
 import { getOrderMeta } from "@/lib/draft-order";
 import { getPlayerSlug } from "@/lib/slug";
 import type { PodcastStimme } from "@/lib/experts";
@@ -70,8 +71,12 @@ export type MockPick = {
   player: string;
   position: string;
   college: string;
-  /** Anteil der Mocks, die genau diesen Spieler an diesem Pick sehen. */
-  consensus_pct?: number | null;
+  /** Zahl der ausgewerteten Mocks, die diesen Spieler zu diesem Team schicken. */
+  stuetzen: number;
+  /** Zahl der ausgewerteten Mocks insgesamt. */
+  mocks: number;
+  /** Mindestens ebenso oft genannte Spieler, wenn die Quellen auseinandergehen. */
+  uneinig?: string;
   reason_de: string;
 };
 
@@ -90,12 +95,14 @@ export function getPlayers(): Player[] {
 }
 
 export function getBoardMeta(): BoardMeta {
-  // Quellen der Draft-Reihenfolge kommen mit ihrem Stand aus nfl-teams.json.
+  // Quellen der Draft-Reihenfolge kommen mit ihrem Stand aus nfl-teams.json,
+  // die des Mock Drafts aus mock-meta.json.
   const order = getOrderMeta();
   return {
     ...(boardMeta as BoardMeta),
     sources: [
       ...boardMeta.sources,
+      ...mockMeta.quellen.map((q) => ({ name: `Mock Draft: ${q.name}`, url: q.url })),
       ...order.quellen.slice(0, 1).map((q) => ({ name: `${q.name}, Stand ${order.datum} (nach ${order.label})`, url: q.url })),
     ],
   };

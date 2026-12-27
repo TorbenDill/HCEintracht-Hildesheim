@@ -1,4 +1,5 @@
-import { deutschesDatum, getDraftOrder, getOrderMeta, getTeamRows, type TeamRow } from "@/lib/draft-order";
+import mockMeta from "@/data/mock-meta.json";
+import { deutschesDatum, getDraftOrder, getTeamRows, type TeamRow } from "@/lib/draft-order";
 import {
   getMockDraft,
   getPlayersByPosition,
@@ -52,16 +53,20 @@ export function teamSlug(abbr: string): string {
 }
 
 /**
- * Stand des Mock Drafts. Solange seine Picks zur Reihenfolge passen, gilt deren
- * Stand. Ist die Reihenfolge neuer als der Mock, liefert `veraltet` true, und
- * die Seiten zeigen ihn mit eigenem Datum statt als Prognose zum jetzigen Stand.
+ * Stand und Quellen des Mock Drafts. Passen seine Teams nicht mehr zur
+ * Reihenfolge, liefert `veraltet` true, und die Seiten nennen den Stand der
+ * Reihenfolge, auf der er beruht (`reihenfolge`).
  */
-export function getMockMeta(): { veraltet: boolean; stand: string; datum: string } {
+export function getMockMeta() {
   const order = getDraftOrder();
-  const meta = getOrderMeta();
   const veraltet = getMockDraft().some((m, i) => m.teamAbbr !== order[i]?.teamAbbr);
-  const stand = (veraltet && meta.mockStand) || meta.stand;
-  return { veraltet, stand, datum: deutschesDatum(stand) };
+  return {
+    veraltet,
+    stand: mockMeta.stand,
+    datum: deutschesDatum(mockMeta.stand),
+    reihenfolge: deutschesDatum(mockMeta.reihenfolgeStand),
+    quellen: mockMeta.quellen,
+  };
 }
 
 export function getTeams(): DraftTeam[] {
