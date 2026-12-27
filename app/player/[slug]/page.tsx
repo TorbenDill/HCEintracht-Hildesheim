@@ -15,6 +15,7 @@ import {
 import { absoluteUrl, SITE_NAME } from "@/lib/site";
 import { getPlayerPhoto } from "@/lib/player-images";
 import { getCollegeLink } from "@/lib/colleges";
+import { getMockMeta } from "@/lib/teams";
 import { cn } from "@/lib/utils";
 import { getSeasonSummary, seasonLine } from "@/lib/season";
 import Reveal from "@/components/Reveal";
@@ -170,6 +171,7 @@ export default async function PlayerPage({
     (p) => !peerSlugs.has(getPlayerSlug(p.name))
   );
 
+  const mockMeta = getMockMeta();
   const mockPick = getMockDraft().find((m) => m.player === player.name);
 
   const breadcrumbItems = player.deutsch
@@ -379,7 +381,7 @@ export default async function PlayerPage({
                 </ContextLink>
                 {mockPick && (
                   <ContextLink href={`/mock-draft#pick-${mockPick.pick}`}>
-                    Mock Draft: Pick {mockPick.pick}, {mockPick.team}
+                    Mock Draft{mockMeta.veraltet ? ` vom ${mockMeta.datum}` : ""}: Pick {mockPick.pick}, {mockPick.team}
                   </ContextLink>
                 )}
                 {collegeLink && (

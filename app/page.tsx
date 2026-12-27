@@ -15,7 +15,8 @@ import { getVisual } from "@/lib/visuals";
 import { getRisers, getFallers, getNewcomers, hasMovement, type Mover } from "@/lib/movers";
 import { getSeasonLeaders, seasonThrough } from "@/lib/season";
 import { getBoardRows } from "@/lib/board-rows";
-import { getStandingsMeta } from "@/lib/teams";
+import { getDraftOrder, getOrderMeta } from "@/lib/draft-order";
+import { getMockMeta } from "@/lib/teams";
 import { cn } from "@/lib/utils";
 import Reveal from "@/components/Reveal";
 import PlayerAvatar from "@/components/PlayerAvatar";
@@ -62,7 +63,9 @@ export default function Home() {
   const mock = getMockDraft();
   const germans = getGermanProspects();
   const quality = getQualitySummary();
-  const standings = getStandingsMeta();
+  const order = getOrderMeta();
+  const erster = getDraftOrder()[0];
+  const mockMeta = getMockMeta();
   const through = seasonThrough();
   const stand = germanDate(meta.updated);
   const [p1, p2, p3] = ranked;
@@ -75,7 +78,7 @@ export default function Home() {
       q: `Wer ist der beste Prospect im NFL Draft ${meta.draftYear}?`,
       a: `Auf unserem Consensus-Board (Stand ${stand}) führt ${p1.position} ${p1.name} (${p1.college}) vor ${p2.position} ${p2.name} (${p2.college}) und ${p3.position} ${p3.name} (${p3.college}).${
         mock[0]
-          ? ` Im Consensus-Mock geht ${mock[0].player} an Pick 1 zu den ${mock[0].team}${mock[0].consensus_pct ? ` (in ${mock[0].consensus_pct} Prozent der Mocks)` : ""}.`
+          ? ` Im Consensus-Mock${mockMeta.veraltet ? ` vom ${mockMeta.datum}` : ""} geht ${mock[0].player} an Pick 1 zu den ${mock[0].team}${mock[0].consensus_pct ? ` (in ${mock[0].consensus_pct} Prozent der Mocks)` : ""}.`
           : ""
       }`,
     },
@@ -88,7 +91,7 @@ export default function Home() {
       a: `${
         DRAFT_TERMINE[meta.draftYear] ?? `Der NFL Draft ${meta.draftYear} findet traditionell Ende April statt.`
       } Die Draft-Reihenfolge ergibt sich aus der laufenden NFL-Saison ${meta.draftYear - 1} und steht noch nicht fest.${
-        mock[0] ? ` Nach dem Tabellenstand von ${standings.label}, den unser Mock Draft inklusive aller getauschten Picks nutzt, hätten die ${mock[0].team} den ersten Pick.` : ""
+        ` Nach ${order.label} (Stand ${order.datum}) hätten die ${erster.team} den ersten Pick.`
       }`,
     },
     {
@@ -184,7 +187,7 @@ export default function Home() {
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-foreground/80 sm:text-lg">
             Das deutsche Big Board zum NFL Draft {meta.draftYear}: die {ranked.length} besten Prospects der Draft-Klasse –
             gereiht nach dem Consensus aus {meta.consensus.boards} Big Boards, mit deutschem Scouting-Report, Saisonzahlen
-            bis {through} und einem Mock Draft nach aktuellem NFL-Tabellenstand. Alle{" "}
+            bis {through} und einem Mock Draft der ersten Runde (Stand {mockMeta.datum}). Alle{" "}
             <Link href="/deutsche-prospects" className="font-semibold text-primary underline-offset-4 hover:underline">
               deutschen Spieler mit Chancen im Draft {meta.draftYear}
             </Link>{" "}

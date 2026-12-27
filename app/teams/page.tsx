@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getTeams, teamSlug } from "@/lib/teams";
+import { getOrderMeta } from "@/lib/draft-order";
 import { getBoardMeta } from "@/lib/player-service";
 import Reveal from "@/components/Reveal";
 import { pageMetadata } from "@/lib/seo";
@@ -16,6 +17,7 @@ export const metadata = pageMetadata({
 export default function TeamsPage() {
   const teams = getTeams();
   const meta = getBoardMeta();
+  const order = getOrderMeta();
 
   return (
     <main className="min-h-screen bg-background">
@@ -36,6 +38,10 @@ export default function TeamsPage() {
             Franchise zeigen wir den projizierten Erstrundenpick, den größten
             Bedarf und die passenden verfügbaren Prospects aus unserem Big
             Board. Reihenfolge nach projizierter Draft-Position.
+          </p>
+          <p className="mt-3 text-xs text-muted">
+            {order.vorlaeufig ? "Vorläufige Draft-Reihenfolge" : "Draft-Reihenfolge"} und
+            Bilanzen: Stand {order.datum}, nach {order.label}
           </p>
         </div>
 

@@ -7,11 +7,12 @@ import {
   getMockPicks,
   getFitsForNeeds,
   getPickNeighbors,
-  getStandingsMeta,
+  getMockMeta,
   teamName,
   teamSlug,
   type DraftTeam,
 } from "@/lib/teams";
+import { getOrderMeta } from "@/lib/draft-order";
 import { getBoardMeta, getPlayerSlug } from "@/lib/player-service";
 import PlayerAvatar from "@/components/PlayerAvatar";
 import Reveal from "@/components/Reveal";
@@ -25,15 +26,17 @@ export function generateStaticParams() {
 
 /** Ein Satz zur Pick-Situation – berücksichtigt Trades (0, 1 oder mehrere Picks). */
 function pickSentence(team: DraftTeam): string {
+  const { datum, vorlaeufig } = getOrderMeta();
+  const stand = vorlaeufig ? `nach vorläufigem Stand vom ${datum}` : `nach dem Stand vom ${datum}`;
   if (team.picks.length === 0) {
     const t = team.traded_away[0];
-    return `Die ${team.team} (${team.record}) haben 2027 keinen eigenen Erstrundenpick – ihr Pick ${t.pick} gehört nach einem Trade den ${teamName(t.to)}.`;
+    return `Die ${team.team} (${team.record}) haben 2027 keinen eigenen Erstrundenpick – ihr Pick (${stand} an Position ${t.pick}) gehört nach einem Trade den ${teamName(t.to)}.`;
   }
   if (team.picks.length === 1) {
-    return `Die ${team.team} (${team.record}) picken nach aktuellem Tabellenstand an Position ${team.picks[0]}.`;
+    return `Die ${team.team} (${team.record}) picken ${stand} an Position ${team.picks[0]}.`;
   }
   const words = ["", "einen", "zwei", "drei", "vier"];
-  return `Die ${team.team} (${team.record}) halten gleich ${words[team.picks.length] ?? team.picks.length} Erstrundenpicks: ${team.picks.join(", ")}.`;
+  return `Die ${team.team} (${team.record}) halten ${stand} gleich ${words[team.picks.length] ?? team.picks.length} Erstrundenpicks: ${team.picks.join(", ")}.`;
 }
 
 export async function generateMetadata({
@@ -69,10 +72,11 @@ export default async function TeamPage({
   const mocks = getMockPicks(team);
   const fits = getFitsForNeeds(team.needs);
   const pickNeighbors = getPickNeighbors(team, 6);
-  const standings = getStandingsMeta();
+  const order = getOrderMeta();
+  const mockMeta = getMockMeta();
 
   const mockAnswer = mocks.length
-    ? ` In unserem Mock Draft wählen sie ${mocks
+    ? ` In unserem Mock Draft${mockMeta.veraltet ? ` vom ${mockMeta.datum} (mit der damaligen Reihenfolge)` : ""} wählen sie ${mocks
         .map((m) => `an Pick ${m.pick} ${m.player} (${m.position}, ${m.college})`)
         .join(" und ")}.`
     : "";
@@ -110,7 +114,7 @@ export default async function TeamPage({
         />
         <div className="mb-8">
           <p className="mb-2 font-mono text-xs font-bold uppercase tracking-widest text-muted">
-            {team.teamAbbr} · Bilanz {team.record} · Stand nach {standings.label}
+            {team.teamAbbr} · Bilanz {team.record} · Stand {order.datum} (nach {order.label})
           </p>
           <h1 className="mb-4 font-display text-3xl font-semibold uppercase leading-tight tracking-tight text-foreground sm:text-4xl lg:text-5xl">
             {team.team}
@@ -132,7 +136,14 @@ export default async function TeamPage({
           <Reveal className="mb-10">
             <h2 className="mb-3 text-xs font-bold uppercase tracking-[0.3em] text-muted">
               {mocks.length > 1 ? "Unsere Mock-Draft-Picks" : "Unser Mock-Draft-Pick"}
+              {mockMeta.veraltet && ` vom ${mockMeta.datum}`}
             </h2>
+            {mockMeta.veraltet && (
+              <p className="mb-3 text-xs leading-relaxed text-muted">
+                Picknummern und Bilanzen in diesem Mock stammen vom {mockMeta.datum}. Die
+                Reihenfolge hat sich seitdem geändert.
+              </p>
+            )}
             <div className="flex flex-col gap-3">
               {mocks.map((mock) => (
                 <Link

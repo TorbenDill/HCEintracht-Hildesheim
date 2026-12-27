@@ -1,4 +1,4 @@
-import teamsData from "@/data/nfl-teams.json";
+import { deutschesDatum, getDraftOrder, getOrderMeta, getTeamRows, type TeamRow } from "@/lib/draft-order";
 import {
   getMockDraft,
   getPlayersByPosition,
@@ -9,16 +9,7 @@ import {
 
 // Alle 32 NFL-Teams mit Bedarf, Bilanz und ihren Erstrundenpicks. Durch
 // Trades kann ein Team mehrere Picks haben (Jets 2027: drei) oder keinen
-// (sein Pick gehört dann einem anderen Team). Die Reihenfolge der Picks
-// selbst steht in data/draft-teams.json (Simulator).
-type TeamRow = {
-  team: string;
-  teamAbbr: string;
-  record: string;
-  needs: string[];
-  picks: number[];
-  traded_away: { pick: number; to: string }[];
-};
+// (sein Pick gehört dann einem anderen Team).
 
 export type DraftTeam = TeamRow & {
   /** Erster eigener Erstrundenpick oder null, wenn der Pick getauscht wurde. */
@@ -27,15 +18,7 @@ export type DraftTeam = TeamRow & {
   order: number;
 };
 
-const source = teamsData as {
-  stand: string;
-  recordAfterWeek: number;
-  /** Optional genauer Stand, z. B. "Woche 11 und den Thanksgiving-Spielen der Woche 12". */
-  weekLabel?: string;
-  teams: TeamRow[];
-};
-
-const teams: DraftTeam[] = source.teams
+const teams: DraftTeam[] = getTeamRows()
   .map((t) => {
     const own = [...t.picks].sort((a, b) => a - b);
     const order = own[0] ?? Math.min(...t.traded_away.map((x) => x.pick));
@@ -68,13 +51,17 @@ export function teamSlug(abbr: string): string {
   return abbr.toLowerCase();
 }
 
-/** Stand der Bilanzen, z. B. { stand: "2026-10-18", week: 5, label: "Woche 5" }. */
-export function getStandingsMeta(): { stand: string; week: number; label: string } {
-  return {
-    stand: source.stand,
-    week: source.recordAfterWeek,
-    label: source.weekLabel ?? `Woche ${source.recordAfterWeek}`,
-  };
+/**
+ * Stand des Mock Drafts. Solange seine Picks zur Reihenfolge passen, gilt deren
+ * Stand. Ist die Reihenfolge neuer als der Mock, liefert `veraltet` true, und
+ * die Seiten zeigen ihn mit eigenem Datum statt als Prognose zum jetzigen Stand.
+ */
+export function getMockMeta(): { veraltet: boolean; stand: string; datum: string } {
+  const order = getDraftOrder();
+  const meta = getOrderMeta();
+  const veraltet = getMockDraft().some((m, i) => m.teamAbbr !== order[i]?.teamAbbr);
+  const stand = (veraltet && meta.mockStand) || meta.stand;
+  return { veraltet, stand, datum: deutschesDatum(stand) };
 }
 
 export function getTeams(): DraftTeam[] {

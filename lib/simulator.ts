@@ -1,18 +1,3 @@
-import teams from "@/data/draft-teams.json";
-
-export type DraftTeam = {
-  pick: number;
-  team: string;
-  teamAbbr: string;
-  needs: string[];
-  /** Ursprünglicher Inhaber eines getauschten Picks (Kürzel). */
-  via?: string;
-};
-
-export function getDraftTeams(): DraftTeam[] {
-  return teams as DraftTeam[];
-}
-
 /**
  * CPU-Pick: bester verfügbarer Spieler, der einen Team-Bedarf trifft –
  * solange er nicht zu weit über dem besten verfügbaren Spieler (BPA) liegt.

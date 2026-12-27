@@ -9,6 +9,8 @@ import {
   type Player,
 } from "@/lib/player-service";
 import { getSeasonSummary, seasonLine, seasonThrough } from "@/lib/season";
+import { getOrderMeta } from "@/lib/draft-order";
+import { getMockMeta } from "@/lib/teams";
 import { absoluteUrl, SITE_NAME } from "@/lib/site";
 
 // llms.txt / llms-full.txt für KI-Suchmaschinen und Assistenten (GEO).
@@ -55,17 +57,18 @@ export function buildLlmsTxt(): string {
   const year = meta.draftYear;
   const board = ranked();
   const germans = getGermanProspects();
+  const order = getOrderMeta();
   const lines = [
     ...header(),
     "## Hauptseiten",
     "",
     `- [Big Board ${year}](${absoluteUrl("/")}): Gesamtranking, Riser & Faller, Saison-Leader, aktuelle Meldungen.`,
-    `- [Mock Draft ${year}](${absoluteUrl("/mock-draft")}): alle 32 Erstrunden-Picks mit Begründung und Consensus-Anteil.`,
+    `- [Mock Draft ${year}](${absoluteUrl("/mock-draft")}): alle 32 Erstrunden-Picks mit Begründung und Consensus-Anteil (Stand ${getMockMeta().datum}).`,
     `- [Draft-Simulator](${absoluteUrl("/simulator")}): eigene erste Runde gegen die CPU oder im GM-Modus.`,
     `- [Positionsrankings](${absoluteUrl("/positionen")}): beste Prospects je Position (QB, WR, EDGE, CB …).`,
     `- [Deutsche Prospects](${absoluteUrl("/deutsche-prospects")}): ${germans.length} deutsche Draft-Kandidaten ${year} im US-College-Football (Division I), dazu ${getGermanNextGen().length} Talente der „Nächsten Generation“.`,
     `- [Europa-Talente](${absoluteUrl("/europa-talente")}): Spieler der US-Colleges unterhalb der FBS (Division II, Division III, NAIA) für europäische Ligen, unabhängig vom Big Board.`,
-    `- [NFL-Teams](${absoluteUrl("/teams")}): Draft-Position, Bilanz und Bedarf aller 32 Teams.`,
+    `- [NFL-Teams](${absoluteUrl("/teams")}): Draft-Position, Bilanz und Bedarf aller 32 Teams, ${order.vorlaeufig ? "vorläufiger " : ""}Stand ${order.datum}.`,
     `- [Colleges](${absoluteUrl("/colleges")}): Prospects nach Hochschule.`,
     `- [Draft-Lexikon](${absoluteUrl("/lexikon")}): Scouting-Begriffe auf Deutsch erklärt.`,
     `- [Methodik](${absoluteUrl("/ueber-uns")}): Quellen, Consensus-Verfahren, Aktualisierung.`,
@@ -130,6 +133,7 @@ export function buildLlmsFullTxt(): string {
   );
   const nextGen = getGermanNextGen();
   const mock = getMockDraft();
+  const mockMeta = getMockMeta();
   const lines = [
     ...header(),
     "## Methodik",
@@ -143,8 +147,11 @@ export function buildLlmsFullTxt(): string {
       `stammen von cfbstats.com (Stand ${seasonThrough()}). Scouting-Texte und NFL-Vergleiche ` +
       "sind redaktionelle Einschätzungen.",
     "",
-    `## Mock Draft ${year} – Runde 1`,
+    `## Mock Draft ${year} – Runde 1 (Stand ${mockMeta.datum})`,
     "",
+    ...(mockMeta.veraltet
+      ? [`Picknummern und Bilanzen vom ${mockMeta.datum}; die Reihenfolge hat sich seitdem geändert.`, ""]
+      : []),
     ...mock.map(
       (m) =>
         `${m.pick}. ${m.team}${m.viaTeam ? ` (via ${m.viaTeam})` : ""}: ${m.player} ` +

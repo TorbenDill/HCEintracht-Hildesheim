@@ -7,11 +7,11 @@ import { getRankedMinPlayers, type MinPlayer } from "@/lib/players-min";
 // Im Simulator genügt die schlanke Spielerliste (Name, Position, College, Rang).
 type Player = MinPlayer;
 import {
-  getDraftTeams,
   cpuPick,
   positionColor,
 } from "@/lib/simulator";
 import { SITE_URL } from "@/lib/site";
+import { getDraftOrder, getOrderMeta } from "@/lib/draft-order";
 import { suchtext, passt } from "@/lib/suche";
 import { cn } from "@/lib/utils";
 
@@ -55,7 +55,7 @@ function fmtClock(sec: number): string {
 }
 
 export default function MockSimulator() {
-  const teams = useMemo(() => getDraftTeams(), []);
+  const teams = getDraftOrder();
   // Nur draft-berechtigte, gerankte Spieler: Die "Nächste Generation"
   // (erst ab 2028 berechtigt) darf im Simulator nicht gedraftet werden.
   const pool = useMemo(() => getRankedMinPlayers(), []);
@@ -64,7 +64,7 @@ export default function MockSimulator() {
     [pool]
   );
 
-  // Durch Trades kann ein Team mehrere Picks halten (Jets 2027: 9, 11, 12).
+  // Durch Trades kann ein Team mehrere Picks halten.
   // Für die Auswahl wird deshalb nach Team gruppiert; gewählt wird immer
   // das ganze Team mit all seinen Picks.
   const teamGroups = useMemo(() => {
@@ -326,7 +326,7 @@ export default function MockSimulator() {
       ctx.font = "600 22px Archivo, sans-serif";
       ctx.textBaseline = "middle";
       ctx.fillText(
-        SITE_URL.replace(/^https?:\/\//, ""),
+        `${SITE_URL.replace(/^https?:\/\//, "")} · Reihenfolge: Stand ${getOrderMeta().datum}`,
         pad,
         H - footerH / 2
       );

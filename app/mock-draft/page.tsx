@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getMockDraft, getBoardMeta, getPlayerSlug } from "@/lib/player-service";
-import { getStandingsMeta, getTeams, teamSlug } from "@/lib/teams";
+import { getDraftOrder, getOrderMeta } from "@/lib/draft-order";
+import { getMockMeta, getTeams, teamSlug } from "@/lib/teams";
 import { absoluteUrl } from "@/lib/site";
 import PlayerAvatar from "@/components/PlayerAvatar";
 import Reveal from "@/components/Reveal";
@@ -11,24 +12,19 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "NFL Mock Draft 2027 auf Deutsch: Runde 1",
   description:
-    "NFL Mock Draft 2027: alle 32 Erstrunden-Picks nach aktueller Draft-Reihenfolge, inklusive getauschter Picks, Consensus-Anteil und deutscher Begründung je Pick.",
+    "NFL Mock Draft 2027: alle 32 Erstrunden-Picks mit Consensus-Anteil und deutscher Begründung, dazu die Draft-Reihenfolge mit Stand-Datum und getauschten Picks.",
   path: "/mock-draft",
   type: "article",
   kicker: "Mock Draft · Runde 1",
 });
 
-function germanDate(iso: string): string {
-  const [y, m, d] = iso.split("-");
-  return `${d}.${m}.${y}`;
-}
-
 export default function MockDraftPage() {
   const picks = getMockDraft();
   const meta = getBoardMeta();
-  const standings = getStandingsMeta();
+  const order = getOrderMeta();
+  const mock = getMockMeta();
 
-  // Pick-Verteilung aus den Daten statt fest im Text, damit sie nach jeder
-  // Aktualisierung der Draft-Reihenfolge stimmt.
+  // Pick-Verteilung aus den Daten, damit sie nach jeder Aktualisierung stimmt.
   const teams = getTeams();
   const ohne = teams.filter((t) => t.picks.length === 0).map((t) => kurzname(t.team));
   const mehrere = teams.filter((t) => t.picks.length > 1);
@@ -47,7 +43,7 @@ export default function MockDraftPage() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: `NFL Mock Draft ${meta.draftYear} – Runde 1`,
-    dateModified: standings.stand,
+    dateModified: mock.stand,
     itemListElement: picks.map((p) => ({
       "@type": "ListItem",
       position: p.pick,
@@ -72,8 +68,10 @@ export default function MockDraftPage() {
             Mock Draft <span className="text-primary">{meta.draftYear}</span>
           </h1>
           <p className="max-w-3xl text-sm leading-relaxed text-foreground/85">
-            Runde 1 nach dem aktuellen NFL-Tabellenstand (nach {standings.label}),
-            inklusive aller getauschten Picks. {verteilung} Pro
+            {mock.veraltet
+              ? `Runde 1, Stand ${mock.datum}. Der Mock folgt der Draft-Reihenfolge von diesem Tag; Bilanzen in den Begründungen sind ebenfalls von damals. Die neuere Reihenfolge nach ${order.label} steht unter dem Mock.`
+              : `Runde 1 nach dem ${order.vorlaeufig ? "vorläufigen " : ""}NFL-Tabellenstand vom ${order.datum} (nach ${order.label}), inklusive aller getauschten Picks.`}{" "}
+            Pro
             Pick steht der Spieler, den die meisten Mock Drafts der zwei Wochen vor
             dem Stand an genau dieser Stelle sehen (Consensus der NFL Mock Draft
             Database); der Prozentwert zeigt, wie einig sich die Mocks sind. Ist die
@@ -82,8 +80,10 @@ export default function MockDraftPage() {
             Boards auf einer Bedarfsposition des Teams.
           </p>
           <p className="mt-3 text-xs text-muted">
-            Stand {germanDate(standings.stand)} · Draft-Reihenfolge: Tankathon ·
-            Picks: NFL Mock Draft Database
+            Mock Draft: Stand {mock.datum}, Picks nach NFL Mock Draft Database ·{" "}
+            <a href="#reihenfolge" className="underline underline-offset-2 hover:text-primary">
+              {order.vorlaeufig ? "Vorläufige Draft-Reihenfolge" : "Draft-Reihenfolge"}, Stand {order.datum}
+            </a>
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             <Link
@@ -111,6 +111,31 @@ export default function MockDraftPage() {
           </ol>
         </Reveal>
 
+        <section id="reihenfolge" className="mt-12 scroll-mt-24">
+          <h2 className="font-display text-2xl font-semibold uppercase tracking-tight text-foreground">
+            {order.vorlaeufig ? "Vorläufige Draft-Reihenfolge" : "Draft-Reihenfolge"}
+          </h2>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-foreground/85">
+            Stand {order.datum}, nach {order.label}. {verteilung}
+            {order.vorlaeufig &&
+              " Bei gleicher Bilanz pickt das Team mit dem leichteren Spielplan zuerst. Die Plätze 19 bis 32 entscheiden sich erst in den Playoffs und sind eine Projektion."}
+          </p>
+          <ol className="mt-4 grid gap-x-6 sm:grid-cols-2">
+            {getDraftOrder().map((s) => (
+              <li key={s.pick} className="flex items-baseline gap-3 border-b border-border py-2 text-sm">
+                <span className="w-6 flex-shrink-0 text-right font-mono font-bold text-primary">{s.pick}</span>
+                <span className="min-w-0 flex-1">
+                  <Link href={`/team/${teamSlug(s.teamAbbr)}`} className="font-bold text-foreground hover:text-primary">
+                    {s.team}
+                  </Link>
+                  {s.via && <span className="block text-xs text-muted">Pick der {s.via.team}</span>}
+                </span>
+                <span className="font-mono text-xs text-muted">{s.record}</span>
+              </li>
+            ))}
+          </ol>
+        </section>
+
         {/* Quellen */}
         <div className="mt-10 rounded border border-border bg-surface p-5">
           <h2 className="mb-3 text-[10px] font-bold uppercase tracking-[0.3em] text-muted">
@@ -127,16 +152,18 @@ export default function MockDraftPage() {
                 NFL Mock Draft Database – Consensus Mock Draft 2027
               </a>
             </li>
-            <li>
-              <a
-                href="https://www.tankathon.com/nfl/full-draft"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block py-1 text-muted underline underline-offset-2 hover:text-primary"
-              >
-                Tankathon – NFL Draft Order 2027
-              </a>
-            </li>
+            {order.quellen.map((q) => (
+              <li key={q.url}>
+                <a
+                  href={q.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block py-1 text-muted underline underline-offset-2 hover:text-primary"
+                >
+                  {q.name}
+                </a>
+              </li>
+            ))}
             <li>
               <a
                 href="https://cfbstats.com/"

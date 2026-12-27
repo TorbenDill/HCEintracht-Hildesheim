@@ -1,4 +1,5 @@
 import { getBoardMeta } from "@/lib/player-service";
+import { getOrderMeta } from "@/lib/draft-order";
 import MockSimulator from "@/components/MockSimulator";
 import { pageMetadata } from "@/lib/seo";
 import ToolFaq from "@/components/ToolFaq";
@@ -13,6 +14,8 @@ export const metadata = pageMetadata({
 
 export default function SimulatorPage() {
   const meta = getBoardMeta();
+  const order = getOrderMeta();
+  const art = order.vorlaeufig ? "vorläufigen " : "";
 
   return (
     <main className="min-h-screen bg-background">
@@ -23,8 +26,9 @@ export default function SimulatorPage() {
             Mock Draft <span className="text-primary">Simulator</span>
           </h1>
           <p className="text-sm text-muted">
-            Draft-Reihenfolge {meta.draftYear} · Wähle einen Modus und stelle
-            deine erste Runde zusammen.
+            {order.vorlaeufig ? "Vorläufige Draft-Reihenfolge" : "Draft-Reihenfolge"}{" "}
+            {meta.draftYear}, Stand {order.datum} (nach {order.label}). Wähle einen
+            Modus und stelle deine erste Runde zusammen.
           </p>
         </div>
 
@@ -34,11 +38,11 @@ export default function SimulatorPage() {
           name="Mock Draft Simulator 2027"
           path="/simulator"
           heading="Fragen zum Simulator"
-          description="Kostenloser NFL Mock Draft Simulator auf Deutsch: Team-, GM- und Party-Modus mit aktueller Draft-Reihenfolge und Download als Social-Media-Bild."
+          description="Kostenloser NFL Mock Draft Simulator auf Deutsch: Team-, GM- und Party-Modus mit datierter Draft-Reihenfolge und Download als Social-Media-Bild."
           items={[
             {
               q: "Wie funktioniert der NFL Mock Draft Simulator?",
-              a: `Du wählst einen Modus, die erste Runde läuft dann in der aktuellen Draft-Reihenfolge ${meta.draftYear}. Bei deinen Picks wählst du aus allen verfügbaren Prospects unseres Big Boards, die übrigen Picks übernimmt die CPU.`,
+              a: `Du wählst einen Modus, die erste Runde läuft dann in der ${art}Draft-Reihenfolge ${meta.draftYear} (Stand ${order.datum}, nach ${order.label}). Bei deinen Picks wählst du aus allen verfügbaren Prospects unseres Big Boards, die übrigen Picks übernimmt die CPU.`,
             },
             {
               q: "Welche Modi gibt es?",

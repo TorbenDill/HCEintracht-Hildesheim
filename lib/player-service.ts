@@ -1,6 +1,7 @@
 import data from "@/data/data.json";
 import boardMeta from "@/data/board-meta.json";
 import mockdraft from "@/data/mockdraft.json";
+import { getOrderMeta } from "@/lib/draft-order";
 import { getPlayerSlug } from "@/lib/slug";
 import type { PodcastStimme } from "@/lib/experts";
 
@@ -89,7 +90,15 @@ export function getPlayers(): Player[] {
 }
 
 export function getBoardMeta(): BoardMeta {
-  return boardMeta as BoardMeta;
+  // Quellen der Draft-Reihenfolge kommen mit ihrem Stand aus nfl-teams.json.
+  const order = getOrderMeta();
+  return {
+    ...(boardMeta as BoardMeta),
+    sources: [
+      ...boardMeta.sources,
+      ...order.quellen.slice(0, 1).map((q) => ({ name: `${q.name}, Stand ${order.datum} (nach ${order.label})`, url: q.url })),
+    ],
+  };
 }
 
 export function getMockDraft(): MockPick[] {
