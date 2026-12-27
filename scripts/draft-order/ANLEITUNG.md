@@ -13,7 +13,6 @@ Mock-Draft-Seite, Simulator, Team-Seiten, Startseite und llms.txt lesen Reihenfo
 | `stand` | Tag, an dem das letzte Spiel endete (JJJJ-MM-TT, deutsche Zeit) |
 | `recordAfterWeek` | letzte vollständige Woche |
 | `vorlaeufig` | `true` bis nach dem Super Bowl |
-| `mockStand` | Datum des Mock Drafts, nur mit ihm zusammen ändern |
 | `quellen` | Name und Adresse; der erste Eintrag muss die Reihenfolge belegen |
 | je Team `record` | Bilanz, Unentschieden als dritte Zahl (`6-7-1`) |
 | je Team `picks` | Picks, die das Team heute hält |
@@ -21,4 +20,4 @@ Mock-Draft-Seite, Simulator, Team-Seiten, Startseite und llms.txt lesen Reihenfo
 
 **Danach:** `npm run data:order` (schreibt `data/draft-teams.json` neu, nicht von Hand ändern), `npm run data:check`, `npm test`.
 
-**Mock Draft:** Er darf älter sein als die Reihenfolge. Die Seiten zeigen dann sein eigenes Datum, `data:check` gibt einen Hinweis. Wird er erneuert (`mockdraft` in `data/research2027.json`, dann `npm run data:build`), müssen die Teams je Pick zur Reihenfolge passen; `mockStand` auf das neue Datum setzen. Der Hinweis auf den Seiten verschwindet von selbst.
+**Mock Draft:** Er darf auf einer älteren Reihenfolge beruhen. Die Seiten nennen dann deren Datum, `data:check` gibt einen Hinweis. Erneuern: siehe `scripts/mock-draft/ANLEITUNG.md`.
