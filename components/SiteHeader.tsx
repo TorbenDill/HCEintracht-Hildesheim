@@ -63,7 +63,7 @@ export default function SiteHeader({ draftYear, stand }: { draftYear: number; st
       >
         Zum Inhalt springen
       </a>
-      <div className="mx-auto flex max-w-7xl items-center gap-2 px-4 py-3 sm:gap-4 sm:px-6 xl:gap-2 2xl:gap-4">
+      <div className="mx-auto flex max-w-7xl items-center gap-2 px-4 py-3 sm:gap-4 sm:px-6">
         {/* Das Logo schrumpft nie (sonst wurde es neben der Navigation gekuerzt).
             Damit der Header auf schmalen Geraeten nicht ueber den Rand ragt,
             zeigt die Unterzeile das Datum nur dort, wo Platz ist: ab sm, und
@@ -85,7 +85,7 @@ export default function SiteHeader({ draftYear, stand }: { draftYear: number; st
               href={n.href}
               aria-current={isActive(pathname, n.href) ? "page" : undefined}
               className={cn(
-                "whitespace-nowrap rounded-full px-1.5 py-1.5 text-[11px] font-bold uppercase transition-colors 2xl:px-2 2xl:tracking-wider",
+                "whitespace-nowrap rounded-full px-2 py-1.5 text-[11px] font-bold uppercase tracking-wider transition-colors",
                 isActive(pathname, n.href)
                   ? "bg-primary text-background"
                   : "text-muted hover:bg-surface hover:text-primary"
@@ -97,7 +97,7 @@ export default function SiteHeader({ draftYear, stand }: { draftYear: number; st
         </nav>
 
         <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
-        <div className="hidden w-56 md:block xl:w-36 2xl:w-64"><HeaderSearch key={pathname} id="suche-desktop" /></div>
+        <div className="hidden w-56 md:block xl:w-40 2xl:w-64"><HeaderSearch key={pathname} id="suche-desktop" /></div>
 
         <button
           id="suche-knopf"
