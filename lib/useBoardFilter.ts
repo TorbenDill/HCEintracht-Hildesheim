@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useMemo, useSyncExternalStore } from "react";
+import { ersetzeAdresseStill } from "@/lib/adresse";
 import { leseBoardFilter, schreibeBoardFilter, type BoardFilter } from "@/lib/board-filter";
 
 const EVENT = "board-filter";
@@ -35,7 +36,7 @@ export function useBoardFilter(positionen: readonly string[]) {
         { ...leseBoardFilter(window.location.search, positionen), ...neu }
       );
       // Ersetzen statt anhängen: „Zurück“ verlässt die Seite, statt Filter abzuspulen.
-      window.history.replaceState(null, "", window.location.pathname + s + window.location.hash);
+      ersetzeAdresseStill(window.location.pathname + s + window.location.hash);
       window.dispatchEvent(new Event(EVENT));
     },
     [positionen]
