@@ -44,7 +44,7 @@ export default function Breadcrumbs({
               {it.href && !last ? (
                 <Link
                   href={it.href}
-                  className="text-muted transition-colors hover:text-primary"
+                  className="-my-1 inline-block py-1 text-muted transition-colors hover:text-primary"
                 >
                   {it.name}
                 </Link>

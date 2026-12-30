@@ -11,7 +11,7 @@ import {
 } from "@/lib/draft-speicher";
 import type { DraftSlot } from "@/lib/draft-order";
 
-const MODUS: Record<DraftMode, string> = { team: "Ein Team draften", gm: "GM-Modus", party: "Party-Modus" };
+const MODUS: Record<DraftMode, string> = { team: "Team-Modus", gm: "GM-Modus", party: "Party-Modus" };
 
 const serverRoh = () => null;
 

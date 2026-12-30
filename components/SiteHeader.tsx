@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import AnkerLink from "@/components/AnkerLink";
 import HeaderSearch from "@/components/HeaderSearch";
 import { useWatchlist } from "@/lib/useWatchlist";
 import { cn } from "@/lib/utils";
@@ -62,7 +63,7 @@ export default function SiteHeader({ draftYear, stand }: { draftYear: number; st
       >
         Zum Inhalt springen
       </a>
-      <div className="mx-auto flex max-w-7xl items-center gap-2 px-4 py-3 sm:gap-4 sm:px-6">
+      <div className="mx-auto flex max-w-7xl items-center gap-2 px-4 py-3 sm:gap-4 sm:px-6 xl:gap-2 2xl:gap-4">
         {/* Das Logo schrumpft nie (sonst wurde es neben der Navigation gekuerzt).
             Damit der Header auf schmalen Geraeten nicht ueber den Rand ragt,
             zeigt die Unterzeile das Datum nur dort, wo Platz ist: ab sm, und
@@ -79,23 +80,23 @@ export default function SiteHeader({ draftYear, stand }: { draftYear: number; st
 
         <nav aria-label="Hauptnavigation" className="ml-1 hidden items-center gap-0.5 xl:flex">
           {NAV.map((n) => (
-            <Link
+            <AnkerLink
               key={n.href}
               href={n.href}
               aria-current={isActive(pathname, n.href) ? "page" : undefined}
               className={cn(
-                "whitespace-nowrap rounded-full px-2 py-1.5 text-[11px] font-bold uppercase tracking-wider transition-colors",
+                "whitespace-nowrap rounded-full px-1.5 py-1.5 text-[11px] font-bold uppercase transition-colors 2xl:px-2 2xl:tracking-wider",
                 isActive(pathname, n.href)
                   ? "bg-primary text-background"
                   : "text-muted hover:bg-surface hover:text-primary"
               )}
             >
               {n.label}
-            </Link>
+            </AnkerLink>
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
         <div className="hidden w-56 md:block xl:w-36 2xl:w-64"><HeaderSearch key={pathname} id="suche-desktop" /></div>
 
         <button
@@ -153,7 +154,7 @@ export default function SiteHeader({ draftYear, stand }: { draftYear: number; st
           <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
             <nav aria-label="Hauptnavigation mobil" className="grid grid-cols-2 gap-2 sm:grid-cols-4">
               {NAV.map((n) => (
-                <Link
+                <AnkerLink
                   key={n.href}
                   href={n.href}
                   onClick={() => setOpen(null)}
@@ -166,7 +167,7 @@ export default function SiteHeader({ draftYear, stand }: { draftYear: number; st
                   )}
                 >
                   {n.label}
-                </Link>
+                </AnkerLink>
               ))}
             </nav>
           </div>

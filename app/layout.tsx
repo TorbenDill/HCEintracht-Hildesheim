@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_URL, SITE_NAME } from "@/lib/site";
 import { getBoardMeta } from "@/lib/player-service";
+import AnkerLink from "@/components/AnkerLink";
 import SiteHeader from "@/components/SiteHeader";
 import Einwilligung, { EinwilligungOeffnen } from "@/components/Einwilligung";
 import "@fontsource-variable/archivo";
@@ -80,9 +81,9 @@ export default function RootLayout({
               </span>
             </span>
             <nav className="flex flex-wrap gap-x-4 gap-y-1">
-              <Link href="/#board" className="py-1 hover:text-primary">
+              <AnkerLink href="/#board" className="py-1 hover:text-primary">
                 Board
-              </Link>
+              </AnkerLink>
               <Link href="/mock-draft" className="py-1 hover:text-primary">
                 Mock Draft
               </Link>

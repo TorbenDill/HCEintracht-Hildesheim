@@ -91,7 +91,7 @@ export default function HeaderSearch({ id, autoFocus }: { id: string; autoFocus?
         aria-activedescendant={open && active >= 0 && results[active] ? `${id}-${results[active].slug}` : undefined}
         autoComplete="off"
         enterKeyHint="go"
-        className="w-full rounded-full border border-border bg-background px-4 py-2 pl-9 text-base text-foreground placeholder-muted transition-colors focus:border-primary focus:outline-none md:text-sm"
+        className="w-full rounded-full border border-border bg-background py-2 pl-9 pr-2 text-base text-foreground placeholder-muted transition-colors focus:border-primary focus:outline-none md:text-sm xl:text-xs 2xl:text-sm"
       />
       <svg
         aria-hidden="true"
