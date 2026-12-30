@@ -7,6 +7,7 @@ import {
   getPlayers,
   getPlayerSlug,
   getQualitySummary,
+  getDraftYear,
   getGermanProspects,
   byOverallRank,
 } from "@/lib/player-service";
@@ -63,6 +64,8 @@ export default function Home() {
   const mock = getMockDraft();
   const germans = getGermanProspects();
   const quality = getQualitySummary();
+  // Profile ohne Board-Rang: nur Spieler, die erst in einen späteren Draft gehen.
+  const spaeter = players.filter((p) => getDraftYear(p) > meta.draftYear).length;
   const order = getOrderMeta();
   const erster = getDraftOrder()[0];
   const mockMeta = getMockMeta();
@@ -226,6 +229,12 @@ export default function Home() {
               </div>
             ))}
           </dl>
+          {ranked.length + spaeter === quality.total && (
+            <p className="mt-3 max-w-3xl text-xs leading-relaxed text-muted">
+              {quality.total} Profile insgesamt: die {ranked.length} Prospects im Board und {spaeter} Spieler, die nach
+              aktuellem Stand erst {meta.draftYear + 1} oder später in den Draft gehen und deshalb keinen Board-Rang haben.
+            </p>
+          )}
           {heroVisual && (
             <p className="absolute bottom-3 right-4 text-[10px] text-muted">
               Foto:{" "}
@@ -398,7 +407,7 @@ export default function Home() {
                     href={safeExternalUrl(s.url)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs text-muted underline-offset-2 transition-colors hover:text-primary hover:underline"
+                    className="inline-block py-1 text-xs text-muted underline-offset-2 transition-colors hover:text-primary hover:underline"
                   >
                     {s.name}
                   </a>

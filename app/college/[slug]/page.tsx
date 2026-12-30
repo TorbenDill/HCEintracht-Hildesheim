@@ -125,7 +125,7 @@ export default async function CollegePage({
                   <PlayerAvatar name={p.name} size="sm" />
                 </div>
                 <div className="min-w-0">
-                  <p className="truncate text-sm font-bold uppercase tracking-wide text-foreground group-hover:text-primary">
+                  <p className="break-words leading-tight sm:truncate sm:leading-normal text-sm font-bold uppercase tracking-wide text-foreground group-hover:text-primary">
                     {p.name}
                   </p>
                   <p className="truncate text-[11px] text-muted">

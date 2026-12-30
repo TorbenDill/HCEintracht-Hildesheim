@@ -485,7 +485,7 @@ export default async function PlayerPage({
                           href={safeExternalUrl(url)}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="underline decoration-dotted hover:text-primary"
+                          className="-my-1 inline-block py-1 underline decoration-dotted hover:text-primary"
                         >
                           {d}
                         </a>
@@ -707,7 +707,7 @@ export default async function PlayerPage({
                       href={safeExternalUrl(s.url)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs text-muted underline-offset-2 transition-colors hover:text-primary hover:underline"
+                      className="inline-block py-1 text-xs text-muted underline-offset-2 transition-colors hover:text-primary hover:underline"
                     >
                       {s.name}
                     </a>

@@ -824,7 +824,7 @@ export default function BoardEditor() {
                       </span>
 
                       <Link href={`/player/${slug}`} className="min-w-0 flex-1 py-1" draggable={false}>
-                        <span className="block truncate text-sm font-bold uppercase tracking-wide text-foreground hover:text-primary">
+                        <span className="block break-words leading-tight sm:truncate sm:leading-normal text-sm font-bold uppercase tracking-wide text-foreground hover:text-primary">
                           {p.name}
                         </span>
                         <span className="block truncate text-[11px] text-muted">

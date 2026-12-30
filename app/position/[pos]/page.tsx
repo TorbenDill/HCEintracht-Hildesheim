@@ -116,8 +116,8 @@ export default async function PositionPage({
                   <PlayerAvatar name={p.name} size="sm" />
                 </div>
                 <div className="min-w-0">
-                  <p className="flex items-center gap-1.5 truncate text-sm font-bold uppercase tracking-wide text-foreground group-hover:text-primary">
-                    <span className="truncate">{p.name}</span>
+                  <p className="flex items-center gap-1.5 text-sm font-bold uppercase tracking-wide text-foreground group-hover:text-primary">
+                    <span className="min-w-0 break-words leading-tight sm:truncate sm:leading-normal">{p.name}</span>
                     {p.deutsch && (
                       <span
                         title="Deutscher Prospect"

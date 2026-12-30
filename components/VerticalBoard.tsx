@@ -82,7 +82,7 @@ export default function VerticalBoard({ rows, positions, filter, onFilter }: Boa
 
                 <span className="min-w-0">
                   <span className="flex items-center gap-1.5 text-sm font-bold uppercase tracking-wide text-foreground group-hover:text-primary">
-                    <span className="truncate">{r.name}</span>
+                    <span className="min-w-0 break-words leading-tight sm:truncate sm:leading-normal">{r.name}</span>
                     {r.deutsch && (
                       <span title="Deutscher Prospect" aria-label="Deutscher Prospect" className="flex-shrink-0 text-xs">
                         🇩🇪

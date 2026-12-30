@@ -375,7 +375,7 @@ export default function EuropeRadar({ players }: { players: EuropeRadarPlayer[] 
                         href={safeExternalUrl(url)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="rounded-full border border-border bg-background px-2 py-0.5 text-[10px] text-muted transition-colors hover:border-primary/40 hover:text-primary"
+                        className="rounded-full border border-border bg-background px-2 py-1 text-[10px] text-muted transition-colors hover:border-primary/40 hover:text-primary"
                       >
                         {host}
                       </a>

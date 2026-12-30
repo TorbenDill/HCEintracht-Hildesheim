@@ -244,7 +244,7 @@ export default function UeberUnsPage() {
                   href={safeExternalUrl(s.url)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-muted underline-offset-2 transition-colors hover:text-primary underline"
+                  className="inline-block py-1 text-xs text-muted underline-offset-2 transition-colors hover:text-primary underline"
                 >
                   {s.name}
                 </a>

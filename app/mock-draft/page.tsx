@@ -133,7 +133,7 @@ export default function MockDraftPage() {
               <li key={s.pick} className="flex items-baseline gap-3 border-b border-border py-2 text-sm">
                 <span className="w-6 flex-shrink-0 text-right font-mono font-bold text-primary">{s.pick}</span>
                 <span className="min-w-0 flex-1">
-                  <Link href={`/team/${teamSlug(s.teamAbbr)}`} className="font-bold text-foreground hover:text-primary">
+                  <Link href={`/team/${teamSlug(s.teamAbbr)}`} className="-my-0.5 inline-block py-0.5 font-bold text-foreground hover:text-primary">
                     {s.team}
                   </Link>
                   {s.via && <span className="block text-xs text-muted">Pick der {s.via.team}</span>}
@@ -212,7 +212,7 @@ function PickRow({ pick }: { pick: Pick }) {
           </p>
           <Link
             href={`/player/${getPlayerSlug(pick.player)}`}
-            className="block truncate text-sm font-black uppercase leading-6 tracking-wide text-foreground hover:text-primary sm:text-base"
+            className="block break-words text-sm font-black uppercase leading-6 sm:truncate tracking-wide text-foreground hover:text-primary sm:text-base"
           >
             {pick.player}
           </Link>
