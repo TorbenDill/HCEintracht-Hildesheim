@@ -101,11 +101,16 @@ export default function DatenschutzPage() {
               Merkliste setzen oder unter „Mein Board“ ein eigenes Big Board
               mit Notizen anlegen, wird das ausschließlich lokal im Speicher
               Ihres Browsers (localStorage) abgelegt und nicht an uns oder
-              Dritte übertragen. Auch Bild- und PDF-Downloads entstehen direkt
+              Dritte übertragen. Im Simulator wird Ihr Draft ebenso nur lokal
+              gespeichert, und zwar ab dem ersten Pick, auch wenn ihn der
+              Computer macht: Modus, gewählte Teams, alle bisherigen Picks
+              einschließlich der Computer-Picks und die Einstellungen. Ein neuer
+              Draft ersetzt diesen Stand mit seinem ersten Pick, „Neu starten“
+              im laufenden Draft löscht ihn. Auch Bild- und PDF-Downloads entstehen direkt
               in Ihrem Browser. Ein geteilter Board-Link enthält nur Reihenfolge,
               Tiers und Board-Namen im URL-Fragment (nach dem „#“), das Browser
               nicht an den Server senden; Notizen sind nie enthalten. Sie können
-              Merkliste und Board jederzeit durch Löschen der Website-Daten in
+              Merkliste, Board und Simulator-Stand jederzeit durch Löschen der Website-Daten in
               Ihrem Browser entfernen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG, da die
               Speicherung für die von Ihnen ausdrücklich gewünschte Funktion
               unbedingt erforderlich ist.
