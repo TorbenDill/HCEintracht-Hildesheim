@@ -1,23 +1,15 @@
 "use client";
 
-import { useMemo, useState } from "react";
 import Link from "next/link";
 import AvatarView from "@/components/AvatarView";
-import { POSITION_ORDER } from "@/components/VerticalBoard";
-import type { BoardRow } from "@/lib/board-rows";
+import type { BoardProps } from "@/components/VerticalBoard";
 import { cn } from "@/lib/utils";
 
 /** Positions-Matrix: je Position die zehn besten Prospects nebeneinander. */
-export default function HorizontalBoard({ rows }: { rows: BoardRow[] }) {
-  const [filter, setFilter] = useState<string>("ALL");
-  const positions = useMemo(() => {
-    const present = new Set(rows.map((r) => r.position));
-    return [
-      ...POSITION_ORDER.filter((p) => present.has(p)),
-      ...[...present].filter((p) => !POSITION_ORDER.includes(p)),
-    ];
-  }, [rows]);
-  const visiblePositions = filter === "ALL" ? positions : positions.filter((p) => p === filter);
+export default function HorizontalBoard({ rows, positions, filter, onFilter }: BoardProps) {
+  // „Top 100“ gibt es hier nicht; ohne gewählte Position stehen alle nebeneinander.
+  const active = positions.includes(filter) ? filter : "ALL";
+  const visiblePositions = active === "ALL" ? positions : [active];
 
   return (
     <div>
@@ -26,11 +18,11 @@ export default function HorizontalBoard({ rows }: { rows: BoardRow[] }) {
           <button
             key={pos}
             type="button"
-            onClick={() => setFilter(pos)}
-            aria-pressed={filter === pos}
+            onClick={() => onFilter(pos)}
+            aria-pressed={active === pos}
             className={cn(
               "rounded-full px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition-all",
-              filter === pos
+              active === pos
                 ? "bg-primary text-background glow-primary"
                 : "border border-border bg-surface text-muted hover:border-primary hover:text-primary"
             )}

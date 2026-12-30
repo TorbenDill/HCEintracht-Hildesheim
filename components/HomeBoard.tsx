@@ -1,20 +1,28 @@
 "use client";
 
-import { useState } from "react";
-import VerticalBoard from "@/components/VerticalBoard";
+import { useMemo } from "react";
+import VerticalBoard, { POSITION_ORDER } from "@/components/VerticalBoard";
 import HorizontalBoard from "@/components/HorizontalBoard";
 import type { BoardRow } from "@/lib/board-rows";
+import type { BoardView } from "@/lib/board-filter";
+import { useBoardFilter } from "@/lib/useBoardFilter";
 import { cn } from "@/lib/utils";
 
-type View = "vertical" | "horizontal";
-
-/** Board mit Umschalter Rangliste / Positions-Matrix. */
+/** Board mit Umschalter Rangliste / Positions-Matrix; der Stand steht in der Adresse. */
 export default function HomeBoard({ rows }: { rows: BoardRow[] }) {
-  const [view, setView] = useState<View>("vertical");
-  const btn = (v: View, label: string, icon: React.ReactNode) => (
+  const positions = useMemo(() => {
+    const present = new Set(rows.map((r) => r.position));
+    return [
+      ...POSITION_ORDER.filter((p) => present.has(p)),
+      ...[...present].filter((p) => !POSITION_ORDER.includes(p)),
+    ];
+  }, [rows]);
+  const { view, filter, setze } = useBoardFilter(positions);
+  const board = { rows, positions, filter, onFilter: (f: string) => setze({ filter: f }) };
+  const btn = (v: BoardView, label: string, icon: React.ReactNode) => (
     <button
       type="button"
-      onClick={() => setView(v)}
+      onClick={() => setze({ view: v })}
       aria-pressed={view === v}
       className={cn(
         "flex items-center gap-2 rounded-full px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition-all sm:px-6 sm:py-3 sm:text-sm",
@@ -46,7 +54,7 @@ export default function HomeBoard({ rows }: { rows: BoardRow[] }) {
           </svg>
         )}
       </div>
-      {view === "vertical" ? <VerticalBoard rows={rows} /> : <HorizontalBoard rows={rows} />}
+      {view === "vertical" ? <VerticalBoard {...board} /> : <HorizontalBoard {...board} />}
     </div>
   );
 }

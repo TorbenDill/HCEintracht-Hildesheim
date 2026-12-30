@@ -1,6 +1,5 @@
 "use client";
 
-import { useMemo, useState } from "react";
 import Link from "next/link";
 import AvatarView from "@/components/AvatarView";
 import type { BoardRow } from "@/lib/board-rows";
@@ -8,16 +7,15 @@ import { cn } from "@/lib/utils";
 
 export const POSITION_ORDER = ["QB", "RB", "WR", "TE", "OT", "IOL", "EDGE", "DT", "LB", "CB", "S", "P"];
 
-export default function VerticalBoard({ rows }: { rows: BoardRow[] }) {
-  const [filter, setFilter] = useState<string>("TOP");
-  const positions = useMemo(() => {
-    const present = new Set(rows.map((r) => r.position));
-    return [
-      ...POSITION_ORDER.filter((p) => present.has(p)),
-      ...[...present].filter((p) => !POSITION_ORDER.includes(p)),
-    ];
-  }, [rows]);
+export type BoardProps = {
+  rows: BoardRow[];
+  positions: string[];
+  /** "TOP", "ALL" oder eine Position. */
+  filter: string;
+  onFilter: (filter: string) => void;
+};
 
+export default function VerticalBoard({ rows, positions, filter, onFilter }: BoardProps) {
   const visible =
     filter === "TOP"
       ? rows.filter((r) => r.rank <= 100)
@@ -30,7 +28,7 @@ export default function VerticalBoard({ rows }: { rows: BoardRow[] }) {
     <button
       key={key}
       type="button"
-      onClick={() => setFilter(key)}
+      onClick={() => onFilter(key)}
       aria-pressed={filter === key}
       className={cn(
         "rounded-full px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition-all",
