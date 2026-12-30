@@ -13,7 +13,7 @@ type SearchIndex = typeof import("@/lib/search-index");
  * Fokus bekommt. Bedienung nach dem ARIA-Muster „Combobox mit Liste“:
  * Pfeiltasten wählen, Enter öffnet das Profil, Escape schließt.
  */
-export default function HeaderSearch({ id }: { id: string }) {
+export default function HeaderSearch({ id, autoFocus }: { id: string; autoFocus?: boolean }) {
   const router = useRouter();
   const [query, setQuery] = useState("");
   const [index, setIndex] = useState<SearchIndex | null>(null);
@@ -70,6 +70,7 @@ export default function HeaderSearch({ id }: { id: string }) {
       <input
         id={id}
         type="search"
+        autoFocus={autoFocus}
         value={query}
         onFocus={() => {
           load();
@@ -81,7 +82,7 @@ export default function HeaderSearch({ id }: { id: string }) {
           setClosed(false);
         }}
         onKeyDown={onKeyDown}
-        placeholder="Spieler, College oder Position …"
+        placeholder="Spieler suchen"
         aria-label="Spieler, College oder Position suchen"
         role="combobox"
         aria-expanded={open && results.length > 0}

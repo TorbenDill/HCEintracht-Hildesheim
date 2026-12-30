@@ -79,47 +79,47 @@ export default function RootLayout({
                 Unabhängiges Angebot ohne Verbindung zur NFL, zu ihren Teams oder zu den genannten Colleges.
               </span>
             </span>
-            <nav className="flex flex-wrap gap-4">
-              <Link href="/" className="hover:text-primary">
+            <nav className="flex flex-wrap gap-x-4 gap-y-1">
+              <Link href="/#board" className="py-1 hover:text-primary">
                 Board
               </Link>
-              <Link href="/mock-draft" className="hover:text-primary">
+              <Link href="/mock-draft" className="py-1 hover:text-primary">
                 Mock Draft
               </Link>
-              <Link href="/simulator" className="hover:text-primary">
+              <Link href="/simulator" className="py-1 hover:text-primary">
                 Simulator
               </Link>
-              <Link href="/mein-board" className="hover:text-primary">
+              <Link href="/mein-board" className="py-1 hover:text-primary">
                 Mein Board
               </Link>
-              <Link href="/positionen" className="hover:text-primary">
+              <Link href="/positionen" className="py-1 hover:text-primary">
                 Positionen
               </Link>
-              <Link href="/colleges" className="hover:text-primary">
+              <Link href="/colleges" className="py-1 hover:text-primary">
                 Colleges
               </Link>
-              <Link href="/teams" className="hover:text-primary">
+              <Link href="/teams" className="py-1 hover:text-primary">
                 Teams
               </Link>
-              <Link href="/merkliste" className="hover:text-primary">
+              <Link href="/merkliste" className="py-1 hover:text-primary">
                 Merkliste
               </Link>
-              <Link href="/lexikon" className="hover:text-primary">
+              <Link href="/lexikon" className="py-1 hover:text-primary">
                 Lexikon
               </Link>
-              <Link href="/ueber-uns" className="hover:text-primary">
+              <Link href="/ueber-uns" className="py-1 hover:text-primary">
                 Über uns
               </Link>
-              <Link href="/bildnachweise" className="hover:text-primary">
+              <Link href="/bildnachweise" className="py-1 hover:text-primary">
                 Bildnachweise
               </Link>
-              <Link href="/impressum" className="hover:text-primary">
+              <Link href="/impressum" className="py-1 hover:text-primary">
                 Impressum
               </Link>
-              <Link href="/datenschutz" className="hover:text-primary">
+              <Link href="/datenschutz" className="py-1 hover:text-primary">
                 Datenschutz
               </Link>
-              <EinwilligungOeffnen className="hover:text-primary" />
+              <EinwilligungOeffnen className="py-1 hover:text-primary" />
             </nav>
           </div>
         </footer>
