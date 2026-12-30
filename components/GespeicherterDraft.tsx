@@ -63,7 +63,8 @@ export default function GespeicherterDraft({
           {stand.mode === "party" && ` · ${stand.humanCount} Personen`} · {stand.picks.length} von {slots.length} Picks
         </p>
         <p className="mt-1 text-xs text-muted">
-          Nur in diesem Browser gespeichert. Ein neuer Draft ersetzt ihn mit dem ersten Pick.
+          Nur in diesem Browser gespeichert. Ein neuer Draft ersetzt ihn mit dem ersten Pick, auch
+          wenn die CPU ihn macht.
         </p>
       </div>
       <button

@@ -239,7 +239,8 @@ export default function MockSimulator() {
   }
 
   function neuStarten() {
-    speichereRoh(null);
+    // Vor dem ersten Pick liegt im Speicher noch der ältere Draft: stehen lassen.
+    if (onClock > 0) speichereRoh(null);
     reset(mode);
   }
 
@@ -584,7 +585,7 @@ export default function MockSimulator() {
           )}
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           {/* GM-Modus: Pick-Uhr */}
           {(mode === "gm" || (mode === "party" && isUserPick)) &&
             !finished &&

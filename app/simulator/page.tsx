@@ -58,7 +58,7 @@ export default function SimulatorPage() {
             },
             {
               q: "Kann ich mein Ergebnis teilen?",
-              a: "Nach dem Draft lädst du dein Ergebnis als Bild im Format 4:5 für den Feed oder 9:16 für Stories herunter. Gespeichert oder an uns gesendet wird dabei nichts.",
+              a: "Nach dem Draft lädst du dein Ergebnis als Bild im Format 4:5 für den Feed oder 9:16 für Stories herunter. An uns gesendet wird dabei nichts. Dein letzter Draft bleibt nur in diesem Browser gespeichert, damit du nach dem Neuladen weitermachen kannst.",
             },
           ]}
         />
