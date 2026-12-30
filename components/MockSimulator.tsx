@@ -13,9 +13,11 @@ import {
 import { SITE_URL } from "@/lib/site";
 import { getDraftOrder, getOrderMeta } from "@/lib/draft-order";
 import { suchtext, passt } from "@/lib/suche";
+import { packeDraft, speichereRoh, type DraftMode, type DraftStand } from "@/lib/draft-speicher";
+import GespeicherterDraft from "@/components/GespeicherterDraft";
 import { cn } from "@/lib/utils";
 
-type Mode = "team" | "gm" | "party";
+type Mode = DraftMode;
 
 const ALL_POS = [
   "ALL",
@@ -64,6 +66,9 @@ export default function MockSimulator() {
     [pool]
   );
 
+  const nachSlug = useMemo(() => new Map(pool.map((p) => [p.slug, p])), [pool]);
+  const bekannt = useCallback((slug: string) => nachSlug.has(slug), [nachSlug]);
+
   // Durch Trades kann ein Team mehrere Picks halten.
   // Für die Auswahl wird deshalb nach Team gruppiert; gewählt wird immer
   // das ganze Team mit all seinen Picks.
@@ -96,7 +101,9 @@ export default function MockSimulator() {
   const [setupPlayer, setSetupPlayer] = useState(1);
   const [clockLen, setClockLen] = useState(120); // Pick-Uhr in Sek. (GM-Modus)
   const [timeLeft, setTimeLeft] = useState(120);
+  const [fragtNeustart, setFragtNeustart] = useState(false);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const neustartRef = useRef<HTMLButtonElement | null>(null);
   const poolRef = useRef<HTMLDivElement | null>(null);
   const boardRef = useRef<HTMLOListElement | null>(null);
 
@@ -133,7 +140,7 @@ export default function MockSimulator() {
 
   // CPU rückt automatisch vor, wenn im Team-Modus ein fremdes Team dran ist.
   useEffect(() => {
-    if (finished || mode === null || mode === "gm") return;
+    if (finished || mode === null || mode === "gm" || fragtNeustart) return;
     if (mode === "team" && (yourTeam === null || yourSlots.has(onClock))) return;
     if (mode === "party" && (!partyReady || assignments[onClock] !== undefined))
       return;
@@ -143,7 +150,15 @@ export default function MockSimulator() {
       if (choice) makePick(choice);
     }, cpuMs);
     return () => clearTimeout(t);
-  }, [finished, mode, onClock, yourTeam, yourSlots, teams, available, makePick, cpuMs, partyReady, assignments]);
+  }, [finished, mode, onClock, yourTeam, yourSlots, teams, available, makePick, cpuMs, partyReady, assignments, fragtNeustart]);
+
+  // Stand nach jedem Pick sichern (nur in diesem Browser). Vor dem ersten Pick
+  // bleibt ein älterer Draft erhalten.
+  useEffect(() => {
+    if (mode === null || onClock === 0) return;
+    const slugs = picks.slice(0, onClock).map((p) => (p as Player).slug);
+    speichereRoh(packeDraft({ mode, yourTeam, picks: slugs, humanCount, assignments, cpuMs, clockLen }, teams));
+  }, [mode, yourTeam, picks, onClock, humanCount, assignments, cpuMs, clockLen, teams]);
 
   // Pick-Uhr (GM-Modus): bei jedem neuen Pick zurücksetzen. Als State-
   // Anpassung beim Rendern statt im Effekt (kein zusätzlicher Render-Durchlauf).
@@ -157,11 +172,11 @@ export default function MockSimulator() {
   // Countdown herunterzählen, solange der Nutzer am Zug ist.
   useEffect(() => {
     const clockActive = mode === "gm" || (mode === "party" && isUserPick);
-    if (finished || !clockActive || clockLen === 0) return;
+    if (finished || !clockActive || clockLen === 0 || fragtNeustart) return;
     if (timeLeft <= 0) return;
     const t = setTimeout(() => setTimeLeft((s) => s - 1), 1000);
     return () => clearTimeout(t);
-  }, [finished, mode, clockLen, timeLeft, isUserPick]);
+  }, [finished, mode, clockLen, timeLeft, isUserPick, fragtNeustart]);
 
   // Zeit abgelaufen -> automatisch den besten verfügbaren Spieler picken.
   useEffect(() => {
@@ -187,6 +202,7 @@ export default function MockSimulator() {
   function pickByUser(p: Player) {
     if (!isUserPick) return;
     makePick(p);
+    setFragtNeustart(false);
     poolRef.current?.focus({ preventScroll: true });
   }
 
@@ -197,6 +213,8 @@ export default function MockSimulator() {
   for (let i = onClock - 1; i >= 0 && lastHuman < 0; i--) if (isHumanSlot(i)) lastHuman = i;
   function undoPick() {
     if (lastHuman < 0) return;
+    if (lastHuman === 0) speichereRoh(null);
+    setFragtNeustart(false);
     setPicks((prev) => prev.map((p, i) => (i >= lastHuman ? null : p)));
     setOnClock(lastHuman);
   }
@@ -217,6 +235,23 @@ export default function MockSimulator() {
     setAssignments({});
     setSetupPlayer(1);
     setTimeLeft(clockLen);
+    setFragtNeustart(false);
+  }
+
+  function neuStarten() {
+    speichereRoh(null);
+    reset(mode);
+  }
+
+  function weitermachen(s: DraftStand) {
+    setMode(s.mode);
+    setYourTeam(s.yourTeam);
+    setPicks(teams.map((_, i) => nachSlug.get(s.picks[i]) ?? null));
+    setOnClock(s.picks.length);
+    setHumanCount(s.humanCount);
+    setAssignments(s.assignments);
+    setCpuMs(s.cpuMs);
+    setClockLen(s.clockLen);
   }
 
   const visibleAvailable = available.filter((p) => {
@@ -353,6 +388,7 @@ export default function MockSimulator() {
   if (mode === null) {
     return (
       <div className="grid gap-4 sm:grid-cols-3">
+        <GespeicherterDraft slots={teams} bekannt={bekannt} onWeiter={weitermachen} />
         <button
           onClick={() => reset("team")}
           className="card-lift group rounded-xl border border-border bg-surface p-8 text-left hover:border-primary/50"
@@ -581,14 +617,48 @@ export default function MockSimulator() {
             </button>
           )}
           <button
+            ref={neustartRef}
             type="button"
-            onClick={() => reset(mode)}
+            onClick={() => (lastHuman >= 0 ? setFragtNeustart((f) => !f) : neuStarten())}
+            aria-expanded={lastHuman >= 0 ? fragtNeustart : undefined}
             className="rounded-full border border-border bg-surface px-5 py-2 text-xs font-bold uppercase tracking-wider text-muted hover:border-primary hover:text-primary"
           >
             Neu starten
           </button>
         </div>
       </div>
+
+      {fragtNeustart && (
+        <div
+          role="group"
+          aria-labelledby="sim-neustart"
+          className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-primary/40 bg-primary-glow p-4"
+        >
+          <p id="sim-neustart" className="text-sm text-foreground">
+            Diesen Draft verwerfen und neu starten? Deine bisherigen Picks gehen verloren.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={neuStarten}
+              className="rounded-full bg-primary px-5 py-2 text-xs font-bold uppercase tracking-wider text-background hover:brightness-110"
+            >
+              Ja, verwerfen
+            </button>
+            <button
+              type="button"
+              autoFocus
+              onClick={() => {
+                setFragtNeustart(false);
+                neustartRef.current?.focus();
+              }}
+              className="rounded-full border border-border bg-surface px-5 py-2 text-xs font-bold uppercase tracking-wider text-muted hover:border-primary hover:text-primary"
+            >
+              Abbrechen
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Einstellungen: CPU-Tempo (Team) / Pick-Uhr (GM) */}
       {!finished && (
