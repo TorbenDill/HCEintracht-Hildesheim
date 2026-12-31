@@ -2,8 +2,8 @@
   "meta": {
     "source": "cfbstats.com",
     "season": 2026,
-    "through": "12/22/2026",
-    "generated": "2026-12-24"
+    "through": "12/29/2026",
+    "generated": "2026-12-31"
   },
   "board": {
     "jeremiah-smith": {
@@ -718,33 +718,33 @@
       "url": "https://cfbstats.com/2026/player/147/50304691/index.html",
       "stats": {
         "tackles": {
-          "g": 12,
-          "tackle-solo": 35,
-          "tackle-assist": 55,
-          "tackle-total": 90,
-          "tackle-total-g": 7.5
+          "g": 13,
+          "tackle-solo": 37,
+          "tackle-assist": 59,
+          "tackle-total": 96,
+          "tackle-total-g": 7.38
         },
         "tackles for loss": {
-          "g": 12,
-          "tfl": 5,
-          "tfl-yard": 24,
-          "tfl-g": 0.42
+          "g": 13,
+          "tfl": 6,
+          "tfl-yard": 29,
+          "tfl-g": 0.46
         },
         "sacks": {
-          "g": 12,
-          "sack": 2,
-          "sack-yard": 21,
-          "sack-g": 0.17
+          "g": 13,
+          "sack": 3,
+          "sack-yard": 26,
+          "sack-g": 0.23
         },
         "misc. defense": {
-          "g": 12,
-          "pass-broken-up": 2,
-          "qb-hurry": 5,
+          "g": 13,
+          "pass-broken-up": 3,
+          "qb-hurry": 6,
           "fumble-forced": 0,
           "blocked": 0
         }
       },
-      "games": 12
+      "games": 13
     },
     "lanorris-sellers": {
       "team": "south carolina",
@@ -758,79 +758,79 @@
       "url": "https://cfbstats.com/2026/player/648/2002443/index.html",
       "stats": {
         "passing": {
-          "g": 11,
-          "pass-att": 321,
-          "pass-comp": 199,
-          "pass-pct": 62,
-          "pass-yard": 2312,
-          "pass-yard-att": 7.2,
-          "pass-td": 18,
-          "pass-int": 8,
-          "pass-rating": 136.01,
-          "pass-att-g": 29.2,
-          "pass-yard-g": 210.2
+          "g": 12,
+          "pass-att": 352,
+          "pass-comp": 219,
+          "pass-pct": 62.2,
+          "pass-yard": 2570,
+          "pass-yard-att": 7.3,
+          "pass-td": 19,
+          "pass-int": 10,
+          "pass-rating": 135.68,
+          "pass-att-g": 29.3,
+          "pass-yard-g": 214.2
         },
         "rushing": {
-          "g": 11,
-          "rush-att": 132,
-          "rush-yard": 777,
-          "rush-avg": 5.89,
-          "rush-td": 8,
-          "rush-att-g": 12,
-          "rush-yard-g": 70.64
+          "g": 12,
+          "rush-att": 145,
+          "rush-yard": 862,
+          "rush-avg": 5.94,
+          "rush-td": 9,
+          "rush-att-g": 12.08,
+          "rush-yard-g": 71.83
         },
         "receiving": {
-          "g": 11,
+          "g": 12,
           "rec": 0,
           "rec-yard": -5,
           "rec-avg": "-",
           "rec-td": 0,
           "rec-g": 0,
-          "rec-yard-g": -0.5
+          "rec-yard-g": -0.4
         },
         "scoring": {
-          "g": 11,
-          "scoring-td": 8,
+          "g": 12,
+          "scoring-td": 9,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 1,
           "scoring-safety": 0,
-          "scoring-pt": 50,
-          "scoring-pt-g": 4.5
+          "scoring-pt": 56,
+          "scoring-pt-g": 4.7
         },
         "total offense": {
-          "g": 11,
-          "total-off-rush": 777,
-          "total-off-pass": 2312,
-          "total-off-play": 453,
-          "total-off-yard": 3089,
-          "total-off-yard-play": 6.82,
-          "total-off-yard-g": 280.8
+          "g": 12,
+          "total-off-rush": 862,
+          "total-off-pass": 2570,
+          "total-off-play": 497,
+          "total-off-yard": 3432,
+          "total-off-yard-play": 6.91,
+          "total-off-yard-g": 286
         },
         "all-purpose running": {
-          "g": 11,
-          "all-purpose-rush": 777,
+          "g": 12,
+          "all-purpose-rush": 862,
           "all-purpose-recv": -5,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 132,
-          "all-purpose-total-yard": 772,
-          "all-purpose-yard-play": 5.8,
-          "all-purpose-yard-g": 70.2
+          "all-purpose-plays": 145,
+          "all-purpose-total-yard": 857,
+          "all-purpose-yard-play": 5.9,
+          "all-purpose-yard-g": 71.4
         },
         "yards from scrimmage": {
-          "g": 11,
-          "yards-from-scrimmage-rush": 777,
+          "g": 12,
+          "yards-from-scrimmage-rush": 862,
           "yards-from-scrimmage-recv": -5,
-          "yards-from-scrimmage-td": 8,
-          "yards-from-scrimmage-play": 132,
-          "yards-from-scrimmage-total-yard": 772,
-          "yards-from-scrimmage-yard-play": 5.8,
-          "yards-from-scrimmage-yard-g": 70.2
+          "yards-from-scrimmage-td": 9,
+          "yards-from-scrimmage-play": 145,
+          "yards-from-scrimmage-total-yard": 857,
+          "yards-from-scrimmage-yard-play": 5.9,
+          "yards-from-scrimmage-yard-g": 71.4
         }
       },
-      "games": 11
+      "games": 12
     },
     "matayo-uiagalelei": {
       "team": "oregon",
@@ -844,16 +844,16 @@
       "url": "https://cfbstats.com/2026/player/529/2002224/index.html",
       "stats": {
         "receiving": {
-          "g": 12,
+          "g": 13,
           "rec": 1,
           "rec-yard": 30,
           "rec-avg": 30,
           "rec-td": 0,
           "rec-g": 0.1,
-          "rec-yard-g": 2.5
+          "rec-yard-g": 2.3
         },
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 0,
           "all-purpose-recv": 30,
           "all-purpose-punt-ret": 0,
@@ -862,59 +862,59 @@
           "all-purpose-plays": 4,
           "all-purpose-total-yard": 47,
           "all-purpose-yard-play": 11.8,
-          "all-purpose-yard-g": 3.9
+          "all-purpose-yard-g": 3.6
         },
         "yards from scrimmage": {
-          "g": 12,
+          "g": 13,
           "yards-from-scrimmage-rush": 0,
           "yards-from-scrimmage-recv": 30,
           "yards-from-scrimmage-td": 0,
           "yards-from-scrimmage-play": 1,
           "yards-from-scrimmage-total-yard": 30,
           "yards-from-scrimmage-yard-play": 30,
-          "yards-from-scrimmage-yard-g": 2.5
+          "yards-from-scrimmage-yard-g": 2.3
         },
         "interceptions": {
-          "g": 12,
+          "g": 13,
           "int-ret": 2,
           "int-ret-yard": 14,
           "int-ret-td": 0,
-          "int-ret-g": 0.17
+          "int-ret-g": 0.15
         },
         "fumble returns": {
-          "g": 12,
+          "g": 13,
           "fum-ret": 1,
           "fum-ret-yard": 3,
           "fum-ret-td": 0
         },
         "tackles": {
-          "g": 12,
-          "tackle-solo": 22,
+          "g": 13,
+          "tackle-solo": 23,
           "tackle-assist": 25,
-          "tackle-total": 47,
-          "tackle-total-g": 3.92
+          "tackle-total": 48,
+          "tackle-total-g": 3.69
         },
         "tackles for loss": {
-          "g": 12,
-          "tfl": 11.5,
-          "tfl-yard": 75,
+          "g": 13,
+          "tfl": 12.5,
+          "tfl-yard": 83,
           "tfl-g": 0.96
         },
         "sacks": {
-          "g": 12,
-          "sack": 10.5,
-          "sack-yard": 75,
-          "sack-g": 0.88
+          "g": 13,
+          "sack": 11.5,
+          "sack-yard": 83,
+          "sack-g": 0.89
         },
         "misc. defense": {
-          "g": 12,
+          "g": 13,
           "pass-broken-up": 1,
           "qb-hurry": 11,
           "fumble-forced": 0,
           "blocked": 1
         }
       },
-      "games": 12
+      "games": 13
     },
     "ellis-robinson-iv": {
       "team": "georgia",
@@ -975,7 +975,7 @@
       "url": "https://cfbstats.com/2026/player/529/50311212/index.html",
       "stats": {
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 0,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
@@ -987,34 +987,34 @@
           "all-purpose-yard-g": 0
         },
         "interceptions": {
-          "g": 12,
+          "g": 13,
           "int-ret": 2,
           "int-ret-yard": 0,
           "int-ret-td": 0,
-          "int-ret-g": 0.17
+          "int-ret-g": 0.15
         },
         "tackles": {
-          "g": 12,
-          "tackle-solo": 37,
-          "tackle-assist": 34,
-          "tackle-total": 71,
-          "tackle-total-g": 5.92
+          "g": 13,
+          "tackle-solo": 44,
+          "tackle-assist": 37,
+          "tackle-total": 81,
+          "tackle-total-g": 6.23
         },
         "tackles for loss": {
-          "g": 12,
-          "tfl": 1.5,
-          "tfl-yard": 3,
-          "tfl-g": 0.13
+          "g": 13,
+          "tfl": 2.5,
+          "tfl-yard": 6,
+          "tfl-g": 0.19
         },
         "misc. defense": {
-          "g": 12,
+          "g": 13,
           "pass-broken-up": 2,
           "qb-hurry": 0,
           "fumble-forced": 0,
           "blocked": 0
         }
       },
-      "games": 12
+      "games": 13
     },
     "david-stone": {
       "team": "oklahoma",
@@ -1305,25 +1305,25 @@
       "url": "https://cfbstats.com/2026/player/529/2002973/index.html",
       "stats": {
         "receiving": {
-          "g": 10,
+          "g": 11,
           "rec": 39,
           "rec-yard": 458,
           "rec-avg": 11.74,
           "rec-td": 4,
-          "rec-g": 3.9,
-          "rec-yard-g": 45.8
+          "rec-g": 3.5,
+          "rec-yard-g": 41.6
         },
         "rushing": {
-          "g": 10,
-          "rush-att": 1,
-          "rush-yard": 2,
-          "rush-avg": 2,
+          "g": 11,
+          "rush-att": 3,
+          "rush-yard": 1,
+          "rush-avg": 0.33,
           "rush-td": 1,
-          "rush-att-g": 0.1,
-          "rush-yard-g": 0.2
+          "rush-att-g": 0.27,
+          "rush-yard-g": 0.09
         },
         "passing": {
-          "g": 10,
+          "g": 11,
           "pass-att": 1,
           "pass-comp": 1,
           "pass-pct": 100,
@@ -1333,51 +1333,51 @@
           "pass-int": 0,
           "pass-rating": 514,
           "pass-att-g": 0.1,
-          "pass-yard-g": 1
+          "pass-yard-g": 0.9
         },
         "scoring": {
-          "g": 10,
+          "g": 11,
           "scoring-td": 5,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 0,
           "scoring-safety": 0,
           "scoring-pt": 30,
-          "scoring-pt-g": 3
+          "scoring-pt-g": 2.7
         },
         "total offense": {
-          "g": 10,
-          "total-off-rush": 2,
+          "g": 11,
+          "total-off-rush": 1,
           "total-off-pass": 10,
-          "total-off-play": 2,
-          "total-off-yard": 12,
-          "total-off-yard-play": 6,
-          "total-off-yard-g": 1.2
+          "total-off-play": 4,
+          "total-off-yard": 11,
+          "total-off-yard-play": 2.75,
+          "total-off-yard-g": 1
         },
         "all-purpose running": {
-          "g": 10,
-          "all-purpose-rush": 2,
+          "g": 11,
+          "all-purpose-rush": 1,
           "all-purpose-recv": 458,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 40,
-          "all-purpose-total-yard": 460,
-          "all-purpose-yard-play": 11.5,
-          "all-purpose-yard-g": 46
+          "all-purpose-plays": 42,
+          "all-purpose-total-yard": 459,
+          "all-purpose-yard-play": 10.9,
+          "all-purpose-yard-g": 41.7
         },
         "yards from scrimmage": {
-          "g": 10,
-          "yards-from-scrimmage-rush": 2,
+          "g": 11,
+          "yards-from-scrimmage-rush": 1,
           "yards-from-scrimmage-recv": 458,
           "yards-from-scrimmage-td": 5,
-          "yards-from-scrimmage-play": 40,
-          "yards-from-scrimmage-total-yard": 460,
-          "yards-from-scrimmage-yard-play": 11.5,
-          "yards-from-scrimmage-yard-g": 46
+          "yards-from-scrimmage-play": 42,
+          "yards-from-scrimmage-total-yard": 459,
+          "yards-from-scrimmage-yard-play": 10.9,
+          "yards-from-scrimmage-yard-g": 41.7
         }
       },
-      "games": 10
+      "games": 11
     },
     "kj-duff": {
       "team": "rutgers",
@@ -1659,29 +1659,29 @@
       "url": "https://cfbstats.com/2026/player/529/50310477/index.html",
       "stats": {
         "passing": {
-          "g": 10,
-          "pass-att": 282,
-          "pass-comp": 183,
-          "pass-pct": 64.9,
-          "pass-yard": 2143,
-          "pass-yard-att": 7.6,
-          "pass-td": 17,
+          "g": 11,
+          "pass-att": 318,
+          "pass-comp": 206,
+          "pass-pct": 64.8,
+          "pass-yard": 2435,
+          "pass-yard-att": 7.7,
+          "pass-td": 18,
           "pass-int": 2,
-          "pass-rating": 147.19,
-          "pass-att-g": 28.2,
-          "pass-yard-g": 214.3
+          "pass-rating": 146.52,
+          "pass-att-g": 28.9,
+          "pass-yard-g": 221.4
         },
         "rushing": {
-          "g": 10,
-          "rush-att": 21,
-          "rush-yard": -53,
-          "rush-avg": -2.52,
+          "g": 11,
+          "rush-att": 23,
+          "rush-yard": -59,
+          "rush-avg": -2.57,
           "rush-td": 0,
-          "rush-att-g": 2.1,
-          "rush-yard-g": -5.3
+          "rush-att-g": 2.09,
+          "rush-yard-g": -5.36
         },
         "scoring": {
-          "g": 10,
+          "g": 11,
           "scoring-td": 0,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
@@ -1691,38 +1691,38 @@
           "scoring-pt-g": 0.4
         },
         "total offense": {
-          "g": 10,
-          "total-off-rush": -53,
-          "total-off-pass": 2143,
-          "total-off-play": 303,
-          "total-off-yard": 2090,
-          "total-off-yard-play": 6.9,
-          "total-off-yard-g": 209
+          "g": 11,
+          "total-off-rush": -59,
+          "total-off-pass": 2435,
+          "total-off-play": 341,
+          "total-off-yard": 2376,
+          "total-off-yard-play": 6.97,
+          "total-off-yard-g": 216
         },
         "all-purpose running": {
-          "g": 10,
-          "all-purpose-rush": -53,
+          "g": 11,
+          "all-purpose-rush": -59,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 21,
-          "all-purpose-total-yard": -53,
-          "all-purpose-yard-play": -2.5,
-          "all-purpose-yard-g": -5.3
+          "all-purpose-plays": 23,
+          "all-purpose-total-yard": -59,
+          "all-purpose-yard-play": -2.6,
+          "all-purpose-yard-g": -5.4
         },
         "yards from scrimmage": {
-          "g": 10,
-          "yards-from-scrimmage-rush": -53,
+          "g": 11,
+          "yards-from-scrimmage-rush": -59,
           "yards-from-scrimmage-recv": 0,
           "yards-from-scrimmage-td": 0,
-          "yards-from-scrimmage-play": 21,
-          "yards-from-scrimmage-total-yard": -53,
-          "yards-from-scrimmage-yard-play": -2.5,
-          "yards-from-scrimmage-yard-g": -5.3
+          "yards-from-scrimmage-play": 23,
+          "yards-from-scrimmage-total-yard": -59,
+          "yards-from-scrimmage-yard-play": -2.6,
+          "yards-from-scrimmage-yard-g": -5.4
         }
       },
-      "games": 10
+      "games": 11
     },
     "kj-bolden": {
       "team": "georgia",
@@ -3213,21 +3213,21 @@
       "url": "https://cfbstats.com/2026/player/529/50310413/index.html",
       "stats": {
         "tackles": {
-          "g": 12,
-          "tackle-solo": 18,
-          "tackle-assist": 12,
-          "tackle-total": 30,
-          "tackle-total-g": 2.5
+          "g": 13,
+          "tackle-solo": 20,
+          "tackle-assist": 14,
+          "tackle-total": 34,
+          "tackle-total-g": 2.62
         },
         "misc. defense": {
-          "g": 12,
-          "pass-broken-up": 2,
+          "g": 13,
+          "pass-broken-up": 3,
           "qb-hurry": 0,
           "fumble-forced": 0,
           "blocked": 0
         }
       },
-      "games": 12
+      "games": 13
     },
     "nyckoles-harbor": {
       "team": "south carolina",
@@ -3387,34 +3387,34 @@
       "url": "https://cfbstats.com/2026/player/147/50312074/index.html",
       "stats": {
         "receiving": {
-          "g": 12,
-          "rec": 52,
-          "rec-yard": 573,
-          "rec-avg": 11.02,
+          "g": 13,
+          "rec": 58,
+          "rec-yard": 672,
+          "rec-avg": 11.59,
           "rec-td": 1,
-          "rec-g": 4.3,
-          "rec-yard-g": 47.8
+          "rec-g": 4.5,
+          "rec-yard-g": 51.7
         },
         "punt returns": {
-          "g": 12,
+          "g": 13,
           "punt-ret": 21,
           "punt-ret-yard": 210,
           "punt-ret-avg": 10,
           "punt-ret-td": 1,
-          "punt-ret-g": 1.8,
-          "punt-ret-yard-g": 17.5
+          "punt-ret-g": 1.6,
+          "punt-ret-yard-g": 16.2
         },
         "rushing": {
-          "g": 12,
+          "g": 13,
           "rush-att": 2,
           "rush-yard": -3,
           "rush-avg": -1.5,
           "rush-td": 0,
-          "rush-att-g": 0.17,
-          "rush-yard-g": -0.25
+          "rush-att-g": 0.15,
+          "rush-yard-g": -0.23
         },
         "passing": {
-          "g": 12,
+          "g": 13,
           "pass-att": 2,
           "pass-comp": 1,
           "pass-pct": 50,
@@ -3424,51 +3424,51 @@
           "pass-int": 1,
           "pass-rating": 101.2,
           "pass-att-g": 0.2,
-          "pass-yard-g": 3
+          "pass-yard-g": 2.8
         },
         "scoring": {
-          "g": 12,
+          "g": 13,
           "scoring-td": 2,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 0,
           "scoring-safety": 0,
           "scoring-pt": 12,
-          "scoring-pt-g": 1
+          "scoring-pt-g": 0.9
         },
         "total offense": {
-          "g": 12,
+          "g": 13,
           "total-off-rush": -3,
           "total-off-pass": 36,
           "total-off-play": 4,
           "total-off-yard": 33,
           "total-off-yard-play": 8.25,
-          "total-off-yard-g": 2.8
+          "total-off-yard-g": 2.5
         },
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": -3,
-          "all-purpose-recv": 573,
+          "all-purpose-recv": 672,
           "all-purpose-punt-ret": 210,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 75,
-          "all-purpose-total-yard": 780,
-          "all-purpose-yard-play": 10.4,
-          "all-purpose-yard-g": 65
+          "all-purpose-plays": 81,
+          "all-purpose-total-yard": 879,
+          "all-purpose-yard-play": 10.9,
+          "all-purpose-yard-g": 67.6
         },
         "yards from scrimmage": {
-          "g": 12,
+          "g": 13,
           "yards-from-scrimmage-rush": -3,
-          "yards-from-scrimmage-recv": 573,
+          "yards-from-scrimmage-recv": 672,
           "yards-from-scrimmage-td": 1,
-          "yards-from-scrimmage-play": 54,
-          "yards-from-scrimmage-total-yard": 570,
-          "yards-from-scrimmage-yard-play": 10.6,
-          "yards-from-scrimmage-yard-g": 47.5
+          "yards-from-scrimmage-play": 60,
+          "yards-from-scrimmage-total-yard": 669,
+          "yards-from-scrimmage-yard-play": 11.2,
+          "yards-from-scrimmage-yard-g": 51.5
         }
       },
-      "games": 12
+      "games": 13
     },
     "lawson-luckie": {
       "team": "georgia",
@@ -3636,7 +3636,7 @@
       "url": "https://cfbstats.com/2026/player/648/50210025/index.html",
       "stats": {
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 0,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
@@ -3648,40 +3648,40 @@
           "all-purpose-yard-g": 0
         },
         "interceptions": {
-          "g": 12,
+          "g": 13,
           "int-ret": 1,
           "int-ret-yard": 0,
           "int-ret-td": 0,
           "int-ret-g": 0.08
         },
         "tackles": {
-          "g": 12,
-          "tackle-solo": 50,
-          "tackle-assist": 43,
-          "tackle-total": 93,
-          "tackle-total-g": 7.75
+          "g": 13,
+          "tackle-solo": 57,
+          "tackle-assist": 46,
+          "tackle-total": 103,
+          "tackle-total-g": 7.92
         },
         "tackles for loss": {
-          "g": 12,
-          "tfl": 5.5,
-          "tfl-yard": 26,
+          "g": 13,
+          "tfl": 6,
+          "tfl-yard": 28,
           "tfl-g": 0.46
         },
         "sacks": {
-          "g": 12,
+          "g": 13,
           "sack": 2.5,
           "sack-yard": 19,
-          "sack-g": 0.21
+          "sack-g": 0.19
         },
         "misc. defense": {
-          "g": 12,
+          "g": 13,
           "pass-broken-up": 0,
           "qb-hurry": 0,
           "fumble-forced": 1,
           "blocked": 0
         }
       },
-      "games": 12
+      "games": 13
     },
     "linus-zunk": {
       "team": "washington state",
@@ -4929,7 +4929,7 @@
       "url": "https://cfbstats.com/2026/player/147/50303883/index.html",
       "stats": {
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 0,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
@@ -4941,40 +4941,40 @@
           "all-purpose-yard-g": 0.2
         },
         "interceptions": {
-          "g": 12,
+          "g": 13,
           "int-ret": 2,
           "int-ret-yard": 2,
           "int-ret-td": 0,
-          "int-ret-g": 0.17
+          "int-ret-g": 0.15
         },
         "tackles": {
-          "g": 12,
-          "tackle-solo": 47,
-          "tackle-assist": 39,
-          "tackle-total": 86,
-          "tackle-total-g": 7.17
+          "g": 13,
+          "tackle-solo": 59,
+          "tackle-assist": 41,
+          "tackle-total": 100,
+          "tackle-total-g": 7.69
         },
         "tackles for loss": {
-          "g": 12,
+          "g": 13,
           "tfl": 4,
           "tfl-yard": 11,
-          "tfl-g": 0.33
+          "tfl-g": 0.31
         },
         "sacks": {
-          "g": 12,
+          "g": 13,
           "sack": 0.5,
           "sack-yard": 0,
           "sack-g": 0.04
         },
         "misc. defense": {
-          "g": 12,
+          "g": 13,
           "pass-broken-up": 7,
           "qb-hurry": 0,
           "fumble-forced": 0,
           "blocked": 0
         }
       },
-      "games": 12
+      "games": 13
     },
     "chris-cole": {
       "team": "georgia",
@@ -6996,25 +6996,25 @@
       "url": "https://cfbstats.com/2026/player/742/50310486/index.html",
       "stats": {
         "receiving": {
-          "g": 12,
-          "rec": 75,
-          "rec-yard": 718,
-          "rec-avg": 9.57,
+          "g": 13,
+          "rec": 76,
+          "rec-yard": 735,
+          "rec-avg": 9.67,
           "rec-td": 7,
-          "rec-g": 6.3,
-          "rec-yard-g": 59.8
+          "rec-g": 5.8,
+          "rec-yard-g": 56.5
         },
         "rushing": {
-          "g": 12,
+          "g": 13,
           "rush-att": 2,
           "rush-yard": 1,
           "rush-avg": 0.5,
           "rush-td": 0,
-          "rush-att-g": 0.17,
+          "rush-att-g": 0.15,
           "rush-yard-g": 0.08
         },
         "passing": {
-          "g": 12,
+          "g": 13,
           "pass-att": 2,
           "pass-comp": 2,
           "pass-pct": 100,
@@ -7024,58 +7024,58 @@
           "pass-int": 0,
           "pass-rating": 175.6,
           "pass-att-g": 0.2,
-          "pass-yard-g": 1.5
+          "pass-yard-g": 1.4
         },
         "scoring": {
-          "g": 12,
+          "g": 13,
           "scoring-td": 7,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 0,
           "scoring-safety": 0,
           "scoring-pt": 42,
-          "scoring-pt-g": 3.5
+          "scoring-pt-g": 3.2
         },
         "total offense": {
-          "g": 12,
+          "g": 13,
           "total-off-rush": 1,
           "total-off-pass": 18,
           "total-off-play": 4,
           "total-off-yard": 19,
           "total-off-yard-play": 4.75,
-          "total-off-yard-g": 1.6
+          "total-off-yard-g": 1.5
         },
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 1,
-          "all-purpose-recv": 718,
+          "all-purpose-recv": 735,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 77,
-          "all-purpose-total-yard": 719,
-          "all-purpose-yard-play": 9.3,
-          "all-purpose-yard-g": 59.9
+          "all-purpose-plays": 78,
+          "all-purpose-total-yard": 736,
+          "all-purpose-yard-play": 9.4,
+          "all-purpose-yard-g": 56.6
         },
         "yards from scrimmage": {
-          "g": 12,
+          "g": 13,
           "yards-from-scrimmage-rush": 1,
-          "yards-from-scrimmage-recv": 718,
+          "yards-from-scrimmage-recv": 735,
           "yards-from-scrimmage-td": 7,
-          "yards-from-scrimmage-play": 77,
-          "yards-from-scrimmage-total-yard": 719,
-          "yards-from-scrimmage-yard-play": 9.3,
-          "yards-from-scrimmage-yard-g": 59.9
+          "yards-from-scrimmage-play": 78,
+          "yards-from-scrimmage-total-yard": 736,
+          "yards-from-scrimmage-yard-play": 9.4,
+          "yards-from-scrimmage-yard-g": 56.6
         },
         "tackles": {
-          "g": 12,
+          "g": 13,
           "tackle-solo": 1,
           "tackle-assist": 0,
           "tackle-total": 1,
           "tackle-total-g": 0.08
         }
       },
-      "games": 12
+      "games": 13
     },
     "zereoue-williams": {
       "team": "utah",
@@ -7233,33 +7233,33 @@
       "url": "https://cfbstats.com/2026/player/529/1174428/index.html",
       "stats": {
         "tackles": {
-          "g": 12,
-          "tackle-solo": 21,
+          "g": 13,
+          "tackle-solo": 24,
           "tackle-assist": 30,
-          "tackle-total": 51,
-          "tackle-total-g": 4.25
+          "tackle-total": 54,
+          "tackle-total-g": 4.15
         },
         "tackles for loss": {
-          "g": 12,
+          "g": 13,
           "tfl": 4.5,
           "tfl-yard": 12,
-          "tfl-g": 0.38
+          "tfl-g": 0.35
         },
         "sacks": {
-          "g": 12,
+          "g": 13,
           "sack": 3.5,
           "sack-yard": 10,
-          "sack-g": 0.29
+          "sack-g": 0.27
         },
         "misc. defense": {
-          "g": 12,
+          "g": 13,
           "pass-broken-up": 0,
           "qb-hurry": 2,
           "fumble-forced": 1,
           "blocked": 0
         }
       },
-      "games": 12
+      "games": 13
     },
     "jaylen-mcclain": {
       "team": "ohio state",
@@ -7441,14 +7441,14 @@
       "url": "https://cfbstats.com/2026/player/288/50315109/index.html",
       "stats": {
         "tackles": {
-          "g": 12,
+          "g": 13,
           "tackle-solo": 2,
           "tackle-assist": 0,
           "tackle-total": 2,
-          "tackle-total-g": 0.17
+          "tackle-total-g": 0.15
         }
       },
-      "games": 12
+      "games": 13
     },
     "jordan-ross": {
       "team": "lsu",
@@ -7675,25 +7675,25 @@
       "url": "https://cfbstats.com/2026/player/521/50212082/index.html",
       "stats": {
         "receiving": {
-          "g": 12,
-          "rec": 63,
-          "rec-yard": 964,
-          "rec-avg": 15.3,
-          "rec-td": 9,
-          "rec-g": 5.3,
-          "rec-yard-g": 80.3
+          "g": 13,
+          "rec": 67,
+          "rec-yard": 1002,
+          "rec-avg": 14.96,
+          "rec-td": 10,
+          "rec-g": 5.2,
+          "rec-yard-g": 77.1
         },
         "rushing": {
-          "g": 12,
-          "rush-att": 6,
-          "rush-yard": 15,
-          "rush-avg": 2.5,
+          "g": 13,
+          "rush-att": 7,
+          "rush-yard": 17,
+          "rush-avg": 2.43,
           "rush-td": 0,
-          "rush-att-g": 0.5,
-          "rush-yard-g": 1.25
+          "rush-att-g": 0.54,
+          "rush-yard-g": 1.31
         },
         "passing": {
-          "g": 12,
+          "g": 13,
           "pass-att": 1,
           "pass-comp": 1,
           "pass-pct": 100,
@@ -7706,48 +7706,48 @@
           "pass-yard-g": 0.4
         },
         "scoring": {
-          "g": 12,
-          "scoring-td": 9,
+          "g": 13,
+          "scoring-td": 10,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 0,
           "scoring-safety": 0,
-          "scoring-pt": 54,
-          "scoring-pt-g": 4.5
+          "scoring-pt": 60,
+          "scoring-pt-g": 4.6
         },
         "total offense": {
-          "g": 12,
-          "total-off-rush": 15,
+          "g": 13,
+          "total-off-rush": 17,
           "total-off-pass": 5,
-          "total-off-play": 7,
-          "total-off-yard": 20,
-          "total-off-yard-play": 2.86,
+          "total-off-play": 8,
+          "total-off-yard": 22,
+          "total-off-yard-play": 2.75,
           "total-off-yard-g": 1.7
         },
         "all-purpose running": {
-          "g": 12,
-          "all-purpose-rush": 15,
-          "all-purpose-recv": 964,
+          "g": 13,
+          "all-purpose-rush": 17,
+          "all-purpose-recv": 1002,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 69,
-          "all-purpose-total-yard": 979,
-          "all-purpose-yard-play": 14.2,
-          "all-purpose-yard-g": 81.6
+          "all-purpose-plays": 74,
+          "all-purpose-total-yard": 1019,
+          "all-purpose-yard-play": 13.8,
+          "all-purpose-yard-g": 78.4
         },
         "yards from scrimmage": {
-          "g": 12,
-          "yards-from-scrimmage-rush": 15,
-          "yards-from-scrimmage-recv": 964,
-          "yards-from-scrimmage-td": 9,
-          "yards-from-scrimmage-play": 69,
-          "yards-from-scrimmage-total-yard": 979,
-          "yards-from-scrimmage-yard-play": 14.2,
-          "yards-from-scrimmage-yard-g": 81.6
+          "g": 13,
+          "yards-from-scrimmage-rush": 17,
+          "yards-from-scrimmage-recv": 1002,
+          "yards-from-scrimmage-td": 10,
+          "yards-from-scrimmage-play": 74,
+          "yards-from-scrimmage-total-yard": 1019,
+          "yards-from-scrimmage-yard-play": 13.8,
+          "yards-from-scrimmage-yard-g": 78.4
         }
       },
-      "games": 12
+      "games": 13
     },
     "junior-sherrill": {
       "team": "vanderbilt",
@@ -7939,57 +7939,57 @@
       "url": "https://cfbstats.com/2026/player/288/2002206/index.html",
       "stats": {
         "receiving": {
-          "g": 12,
-          "rec": 66,
-          "rec-yard": 932,
-          "rec-avg": 14.12,
+          "g": 13,
+          "rec": 73,
+          "rec-yard": 971,
+          "rec-avg": 13.3,
           "rec-td": 10,
-          "rec-g": 5.5,
-          "rec-yard-g": 77.7
+          "rec-g": 5.6,
+          "rec-yard-g": 74.7
         },
         "kickoff returns": {
-          "g": 12,
+          "g": 13,
           "kick-ret": 1,
           "kick-ret-yard": 16,
           "kick-ret-avg": 16,
           "kick-ret-td": 0,
           "kick-ret-g": 0.1,
-          "kick-ret-yard-g": 1.3
+          "kick-ret-yard-g": 1.2
         },
         "scoring": {
-          "g": 12,
+          "g": 13,
           "scoring-td": 10,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 0,
           "scoring-safety": 0,
           "scoring-pt": 60,
-          "scoring-pt-g": 5
+          "scoring-pt-g": 4.6
         },
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 0,
-          "all-purpose-recv": 932,
+          "all-purpose-recv": 971,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 16,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 67,
-          "all-purpose-total-yard": 948,
-          "all-purpose-yard-play": 14.1,
-          "all-purpose-yard-g": 79
+          "all-purpose-plays": 74,
+          "all-purpose-total-yard": 987,
+          "all-purpose-yard-play": 13.3,
+          "all-purpose-yard-g": 75.9
         },
         "yards from scrimmage": {
-          "g": 12,
+          "g": 13,
           "yards-from-scrimmage-rush": 0,
-          "yards-from-scrimmage-recv": 932,
+          "yards-from-scrimmage-recv": 971,
           "yards-from-scrimmage-td": 10,
-          "yards-from-scrimmage-play": 66,
-          "yards-from-scrimmage-total-yard": 932,
-          "yards-from-scrimmage-yard-play": 14.1,
-          "yards-from-scrimmage-yard-g": 77.7
+          "yards-from-scrimmage-play": 73,
+          "yards-from-scrimmage-total-yard": 971,
+          "yards-from-scrimmage-yard-play": 13.3,
+          "yards-from-scrimmage-yard-g": 74.7
         }
       },
-      "games": 12
+      "games": 13
     },
     "jamari-sharpe": {
       "team": "indiana",
@@ -8182,7 +8182,7 @@
       "url": "https://cfbstats.com/2026/player/288/1187361/index.html",
       "stats": {
         "all-purpose running": {
-          "g": 11,
+          "g": 12,
           "all-purpose-rush": 0,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
@@ -8194,40 +8194,40 @@
           "all-purpose-yard-g": 0
         },
         "interceptions": {
-          "g": 11,
+          "g": 12,
           "int-ret": 2,
           "int-ret-yard": 0,
           "int-ret-td": 0,
-          "int-ret-g": 0.18
+          "int-ret-g": 0.17
         },
         "tackles": {
-          "g": 11,
-          "tackle-solo": 32,
-          "tackle-assist": 10,
-          "tackle-total": 42,
-          "tackle-total-g": 3.82
+          "g": 12,
+          "tackle-solo": 36,
+          "tackle-assist": 12,
+          "tackle-total": 48,
+          "tackle-total-g": 4
         },
         "tackles for loss": {
-          "g": 11,
-          "tfl": 5,
-          "tfl-yard": 34,
-          "tfl-g": 0.46
+          "g": 12,
+          "tfl": 6,
+          "tfl-yard": 35,
+          "tfl-g": 0.5
         },
         "sacks": {
-          "g": 11,
+          "g": 12,
           "sack": 2,
           "sack-yard": 26,
-          "sack-g": 0.18
+          "sack-g": 0.17
         },
         "misc. defense": {
-          "g": 11,
-          "pass-broken-up": 8,
+          "g": 12,
+          "pass-broken-up": 10,
           "qb-hurry": 1,
           "fumble-forced": 1,
           "blocked": 1
         }
       },
-      "games": 11
+      "games": 12
     },
     "sammy-omosigho": {
       "team": "ucla",
@@ -8960,46 +8960,52 @@
       "url": "https://cfbstats.com/2026/player/128/1175064/index.html",
       "stats": {
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 0,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
-          "all-purpose-int-ret": 2,
-          "all-purpose-plays": 1,
-          "all-purpose-total-yard": 2,
-          "all-purpose-yard-play": 2,
-          "all-purpose-yard-g": 0.2
+          "all-purpose-int-ret": 24,
+          "all-purpose-plays": 2,
+          "all-purpose-total-yard": 24,
+          "all-purpose-yard-play": 12,
+          "all-purpose-yard-g": 1.8
         },
         "interceptions": {
-          "g": 12,
-          "int-ret": 1,
-          "int-ret-yard": 2,
+          "g": 13,
+          "int-ret": 2,
+          "int-ret-yard": 24,
           "int-ret-td": 0,
-          "int-ret-g": 0.08
+          "int-ret-g": 0.15
         },
         "tackles": {
-          "g": 12,
-          "tackle-solo": 21,
-          "tackle-assist": 10,
-          "tackle-total": 31,
-          "tackle-total-g": 2.58
+          "g": 13,
+          "tackle-solo": 22,
+          "tackle-assist": 13,
+          "tackle-total": 35,
+          "tackle-total-g": 2.69
         },
         "tackles for loss": {
-          "g": 12,
-          "tfl": 2,
-          "tfl-yard": 7,
-          "tfl-g": 0.17
+          "g": 13,
+          "tfl": 3,
+          "tfl-yard": 14,
+          "tfl-g": 0.23
+        },
+        "sacks": {
+          "g": 13,
+          "sack": 1,
+          "sack-yard": 7,
+          "sack-g": 0.08
         },
         "misc. defense": {
-          "g": 12,
+          "g": 13,
           "pass-broken-up": 4,
           "qb-hurry": 0,
           "fumble-forced": 2,
           "blocked": 0
         }
       },
-      "games": 12
+      "games": 13
     },
     "xavier-scott": {
       "team": "illinois",
@@ -9243,70 +9249,70 @@
       "url": "https://cfbstats.com/2026/player/29/1173984/index.html",
       "stats": {
         "passing": {
-          "g": 12,
-          "pass-att": 410,
-          "pass-comp": 293,
-          "pass-pct": 71.5,
-          "pass-yard": 3705,
+          "g": 13,
+          "pass-att": 444,
+          "pass-comp": 321,
+          "pass-pct": 72.3,
+          "pass-yard": 4002,
           "pass-yard-att": 9,
-          "pass-td": 29,
+          "pass-td": 30,
           "pass-int": 6,
-          "pass-rating": 167.78,
+          "pass-rating": 167.62,
           "pass-att-g": 34.2,
-          "pass-yard-g": 308.8
+          "pass-yard-g": 307.8
         },
         "rushing": {
-          "g": 12,
-          "rush-att": 105,
-          "rush-yard": 190,
-          "rush-avg": 1.81,
+          "g": 13,
+          "rush-att": 120,
+          "rush-yard": 200,
+          "rush-avg": 1.67,
           "rush-td": 6,
-          "rush-att-g": 8.75,
-          "rush-yard-g": 15.83
+          "rush-att-g": 9.23,
+          "rush-yard-g": 15.38
         },
         "scoring": {
-          "g": 12,
+          "g": 13,
           "scoring-td": 6,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 2,
           "scoring-safety": 0,
           "scoring-pt": 40,
-          "scoring-pt-g": 3.3
+          "scoring-pt-g": 3.1
         },
         "total offense": {
-          "g": 12,
-          "total-off-rush": 190,
-          "total-off-pass": 3705,
-          "total-off-play": 515,
-          "total-off-yard": 3895,
-          "total-off-yard-play": 7.56,
-          "total-off-yard-g": 324.6
+          "g": 13,
+          "total-off-rush": 200,
+          "total-off-pass": 4002,
+          "total-off-play": 564,
+          "total-off-yard": 4202,
+          "total-off-yard-play": 7.45,
+          "total-off-yard-g": 323.2
         },
         "all-purpose running": {
-          "g": 12,
-          "all-purpose-rush": 190,
+          "g": 13,
+          "all-purpose-rush": 200,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 105,
-          "all-purpose-total-yard": 190,
-          "all-purpose-yard-play": 1.8,
-          "all-purpose-yard-g": 15.8
+          "all-purpose-plays": 120,
+          "all-purpose-total-yard": 200,
+          "all-purpose-yard-play": 1.7,
+          "all-purpose-yard-g": 15.4
         },
         "yards from scrimmage": {
-          "g": 12,
-          "yards-from-scrimmage-rush": 190,
+          "g": 13,
+          "yards-from-scrimmage-rush": 200,
           "yards-from-scrimmage-recv": 0,
           "yards-from-scrimmage-td": 6,
-          "yards-from-scrimmage-play": 105,
-          "yards-from-scrimmage-total-yard": 190,
-          "yards-from-scrimmage-yard-play": 1.8,
-          "yards-from-scrimmage-yard-g": 15.8
+          "yards-from-scrimmage-play": 120,
+          "yards-from-scrimmage-total-yard": 200,
+          "yards-from-scrimmage-yard-play": 1.7,
+          "yards-from-scrimmage-yard-g": 15.4
         }
       },
-      "games": 12
+      "games": 13
     },
     "beau-pribula": {
       "team": "virginia",
@@ -9320,78 +9326,78 @@
       "url": "https://cfbstats.com/2026/player/746/1175169/index.html",
       "stats": {
         "passing": {
-          "g": 12,
-          "pass-att": 282,
-          "pass-comp": 185,
-          "pass-pct": 65.6,
-          "pass-yard": 2135,
-          "pass-yard-att": 7.6,
-          "pass-td": 19,
-          "pass-int": 3,
-          "pass-rating": 149.31,
-          "pass-att-g": 23.5,
-          "pass-yard-g": 177.9
+          "g": 13,
+          "pass-att": 314,
+          "pass-comp": 205,
+          "pass-pct": 65.3,
+          "pass-yard": 2298,
+          "pass-yard-att": 7.3,
+          "pass-td": 20,
+          "pass-int": 4,
+          "pass-rating": 145.23,
+          "pass-att-g": 24.2,
+          "pass-yard-g": 176.8
         },
         "rushing": {
-          "g": 12,
-          "rush-att": 121,
-          "rush-yard": 329,
-          "rush-avg": 2.72,
+          "g": 13,
+          "rush-att": 139,
+          "rush-yard": 375,
+          "rush-avg": 2.7,
           "rush-td": 2,
-          "rush-att-g": 10.08,
-          "rush-yard-g": 27.42
+          "rush-att-g": 10.69,
+          "rush-yard-g": 28.85
         },
         "punting": {
-          "g": 12,
+          "g": 13,
           "punt": 1,
           "punt-yard": 39,
           "punt-avg": 39,
           "punt-g": 0.1,
-          "punt-yard-g": 3.3
+          "punt-yard-g": 3
         },
         "scoring": {
-          "g": 12,
+          "g": 13,
           "scoring-td": 2,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 0,
           "scoring-safety": 0,
           "scoring-pt": 12,
-          "scoring-pt-g": 1
+          "scoring-pt-g": 0.9
         },
         "total offense": {
-          "g": 12,
-          "total-off-rush": 329,
-          "total-off-pass": 2135,
-          "total-off-play": 403,
-          "total-off-yard": 2464,
-          "total-off-yard-play": 6.11,
-          "total-off-yard-g": 205.3
+          "g": 13,
+          "total-off-rush": 375,
+          "total-off-pass": 2298,
+          "total-off-play": 453,
+          "total-off-yard": 2673,
+          "total-off-yard-play": 5.9,
+          "total-off-yard-g": 205.6
         },
         "all-purpose running": {
-          "g": 12,
-          "all-purpose-rush": 329,
+          "g": 13,
+          "all-purpose-rush": 375,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 121,
-          "all-purpose-total-yard": 329,
+          "all-purpose-plays": 139,
+          "all-purpose-total-yard": 375,
           "all-purpose-yard-play": 2.7,
-          "all-purpose-yard-g": 27.4
+          "all-purpose-yard-g": 28.8
         },
         "yards from scrimmage": {
-          "g": 12,
-          "yards-from-scrimmage-rush": 329,
+          "g": 13,
+          "yards-from-scrimmage-rush": 375,
           "yards-from-scrimmage-recv": 0,
           "yards-from-scrimmage-td": 2,
-          "yards-from-scrimmage-play": 121,
-          "yards-from-scrimmage-total-yard": 329,
+          "yards-from-scrimmage-play": 139,
+          "yards-from-scrimmage-total-yard": 375,
           "yards-from-scrimmage-yard-play": 2.7,
-          "yards-from-scrimmage-yard-g": 27.4
+          "yards-from-scrimmage-yard-g": 28.8
         }
       },
-      "games": 12
+      "games": 13
     },
     "john-mateer": {
       "team": "oklahoma",
@@ -9820,66 +9826,66 @@
       "url": "https://cfbstats.com/2026/player/288/1180457/index.html",
       "stats": {
         "rushing": {
-          "g": 12,
-          "rush-att": 187,
-          "rush-yard": 963,
-          "rush-avg": 5.15,
-          "rush-td": 9,
-          "rush-att-g": 15.58,
-          "rush-yard-g": 80.25
+          "g": 13,
+          "rush-att": 206,
+          "rush-yard": 1070,
+          "rush-avg": 5.19,
+          "rush-td": 10,
+          "rush-att-g": 15.85,
+          "rush-yard-g": 82.31
         },
         "receiving": {
-          "g": 12,
-          "rec": 14,
-          "rec-yard": 124,
-          "rec-avg": 8.86,
+          "g": 13,
+          "rec": 16,
+          "rec-yard": 127,
+          "rec-avg": 7.94,
           "rec-td": 0,
           "rec-g": 1.2,
-          "rec-yard-g": 10.3
+          "rec-yard-g": 9.8
         },
         "scoring": {
-          "g": 12,
-          "scoring-td": 9,
+          "g": 13,
+          "scoring-td": 10,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 0,
           "scoring-safety": 0,
-          "scoring-pt": 54,
-          "scoring-pt-g": 4.5
+          "scoring-pt": 60,
+          "scoring-pt-g": 4.6
         },
         "total offense": {
-          "g": 12,
-          "total-off-rush": 963,
+          "g": 13,
+          "total-off-rush": 1070,
           "total-off-pass": 0,
-          "total-off-play": 187,
-          "total-off-yard": 963,
-          "total-off-yard-play": 5.15,
-          "total-off-yard-g": 80.3
+          "total-off-play": 206,
+          "total-off-yard": 1070,
+          "total-off-yard-play": 5.19,
+          "total-off-yard-g": 82.3
         },
         "all-purpose running": {
-          "g": 12,
-          "all-purpose-rush": 963,
-          "all-purpose-recv": 124,
+          "g": 13,
+          "all-purpose-rush": 1070,
+          "all-purpose-recv": 127,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 201,
-          "all-purpose-total-yard": 1087,
+          "all-purpose-plays": 222,
+          "all-purpose-total-yard": 1197,
           "all-purpose-yard-play": 5.4,
-          "all-purpose-yard-g": 90.6
+          "all-purpose-yard-g": 92.1
         },
         "yards from scrimmage": {
-          "g": 12,
-          "yards-from-scrimmage-rush": 963,
-          "yards-from-scrimmage-recv": 124,
-          "yards-from-scrimmage-td": 9,
-          "yards-from-scrimmage-play": 201,
-          "yards-from-scrimmage-total-yard": 1087,
+          "g": 13,
+          "yards-from-scrimmage-rush": 1070,
+          "yards-from-scrimmage-recv": 127,
+          "yards-from-scrimmage-td": 10,
+          "yards-from-scrimmage-play": 222,
+          "yards-from-scrimmage-total-yard": 1197,
           "yards-from-scrimmage-yard-play": 5.4,
-          "yards-from-scrimmage-yard-g": 90.6
+          "yards-from-scrimmage-yard-g": 92.1
         }
       },
-      "games": 12
+      "games": 13
     },
     "shadre-hurst": {
       "team": "houston",
@@ -10199,16 +10205,25 @@
       "url": "https://cfbstats.com/2026/player/193/1127903/index.html",
       "stats": {
         "receiving": {
-          "g": 12,
-          "rec": 34,
-          "rec-yard": 453,
-          "rec-avg": 13.32,
+          "g": 13,
+          "rec": 37,
+          "rec-yard": 502,
+          "rec-avg": 13.57,
           "rec-td": 1,
           "rec-g": 2.8,
-          "rec-yard-g": 37.8
+          "rec-yard-g": 38.6
+        },
+        "rushing": {
+          "g": 13,
+          "rush-att": 1,
+          "rush-yard": -20,
+          "rush-avg": -20,
+          "rush-td": 0,
+          "rush-att-g": 0.08,
+          "rush-yard-g": -1.54
         },
         "scoring": {
-          "g": 12,
+          "g": 13,
           "scoring-td": 1,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
@@ -10217,30 +10232,39 @@
           "scoring-pt": 6,
           "scoring-pt-g": 0.5
         },
+        "total offense": {
+          "g": 13,
+          "total-off-rush": -20,
+          "total-off-pass": 0,
+          "total-off-play": 1,
+          "total-off-yard": -20,
+          "total-off-yard-play": -20,
+          "total-off-yard-g": -1.5
+        },
         "all-purpose running": {
-          "g": 12,
-          "all-purpose-rush": 0,
-          "all-purpose-recv": 453,
+          "g": 13,
+          "all-purpose-rush": -20,
+          "all-purpose-recv": 502,
           "all-purpose-punt-ret": 0,
           "all-purpose-kick-ret": 0,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 34,
-          "all-purpose-total-yard": 453,
-          "all-purpose-yard-play": 13.3,
-          "all-purpose-yard-g": 37.8
+          "all-purpose-plays": 38,
+          "all-purpose-total-yard": 482,
+          "all-purpose-yard-play": 12.7,
+          "all-purpose-yard-g": 37.1
         },
         "yards from scrimmage": {
-          "g": 12,
-          "yards-from-scrimmage-rush": 0,
-          "yards-from-scrimmage-recv": 453,
+          "g": 13,
+          "yards-from-scrimmage-rush": -20,
+          "yards-from-scrimmage-recv": 502,
           "yards-from-scrimmage-td": 1,
-          "yards-from-scrimmage-play": 34,
-          "yards-from-scrimmage-total-yard": 453,
-          "yards-from-scrimmage-yard-play": 13.3,
-          "yards-from-scrimmage-yard-g": 37.8
+          "yards-from-scrimmage-play": 38,
+          "yards-from-scrimmage-total-yard": 482,
+          "yards-from-scrimmage-yard-play": 12.7,
+          "yards-from-scrimmage-yard-g": 37.1
         }
       },
-      "games": 12
+      "games": 13
     },
     "chris-johnson-jr": {
       "team": "clemson",
@@ -10254,75 +10278,75 @@
       "url": "https://cfbstats.com/2026/player/147/2000586/index.html",
       "stats": {
         "rushing": {
-          "g": 12,
+          "g": 13,
           "rush-att": 41,
           "rush-yard": 137,
           "rush-avg": 3.34,
           "rush-td": 2,
-          "rush-att-g": 3.42,
-          "rush-yard-g": 11.42
+          "rush-att-g": 3.15,
+          "rush-yard-g": 10.54
         },
         "receiving": {
-          "g": 12,
-          "rec": 4,
-          "rec-yard": 16,
-          "rec-avg": 4,
+          "g": 13,
+          "rec": 5,
+          "rec-yard": 37,
+          "rec-avg": 7.4,
           "rec-td": 0,
-          "rec-g": 0.3,
-          "rec-yard-g": 1.3
+          "rec-g": 0.4,
+          "rec-yard-g": 2.8
         },
         "kickoff returns": {
-          "g": 12,
-          "kick-ret": 20,
-          "kick-ret-yard": 444,
-          "kick-ret-avg": 22.2,
+          "g": 13,
+          "kick-ret": 26,
+          "kick-ret-yard": 587,
+          "kick-ret-avg": 22.58,
           "kick-ret-td": 0,
-          "kick-ret-g": 1.7,
-          "kick-ret-yard-g": 37
+          "kick-ret-g": 2,
+          "kick-ret-yard-g": 45.2
         },
         "scoring": {
-          "g": 12,
+          "g": 13,
           "scoring-td": 2,
           "scoring-fg": 0,
           "scoring-one-pt": 0,
           "scoring-two-pt": 0,
           "scoring-safety": 0,
           "scoring-pt": 12,
-          "scoring-pt-g": 1
+          "scoring-pt-g": 0.9
         },
         "total offense": {
-          "g": 12,
+          "g": 13,
           "total-off-rush": 137,
           "total-off-pass": 0,
           "total-off-play": 41,
           "total-off-yard": 137,
           "total-off-yard-play": 3.34,
-          "total-off-yard-g": 11.4
+          "total-off-yard-g": 10.5
         },
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 137,
-          "all-purpose-recv": 16,
+          "all-purpose-recv": 37,
           "all-purpose-punt-ret": 0,
-          "all-purpose-kick-ret": 444,
+          "all-purpose-kick-ret": 587,
           "all-purpose-int-ret": 0,
-          "all-purpose-plays": 65,
-          "all-purpose-total-yard": 597,
-          "all-purpose-yard-play": 9.2,
-          "all-purpose-yard-g": 49.8
+          "all-purpose-plays": 72,
+          "all-purpose-total-yard": 761,
+          "all-purpose-yard-play": 10.6,
+          "all-purpose-yard-g": 58.5
         },
         "yards from scrimmage": {
-          "g": 12,
+          "g": 13,
           "yards-from-scrimmage-rush": 137,
-          "yards-from-scrimmage-recv": 16,
+          "yards-from-scrimmage-recv": 37,
           "yards-from-scrimmage-td": 2,
-          "yards-from-scrimmage-play": 45,
-          "yards-from-scrimmage-total-yard": 153,
-          "yards-from-scrimmage-yard-play": 3.4,
-          "yards-from-scrimmage-yard-g": 12.8
+          "yards-from-scrimmage-play": 46,
+          "yards-from-scrimmage-total-yard": 174,
+          "yards-from-scrimmage-yard-play": 3.8,
+          "yards-from-scrimmage-yard-g": 13.4
         }
       },
-      "games": 12
+      "games": 13
     },
     "michael-bennett-iii": {
       "team": "oregon",
@@ -10844,7 +10868,7 @@
       "url": "https://cfbstats.com/2026/player/529/50312254/index.html",
       "stats": {
         "all-purpose running": {
-          "g": 12,
+          "g": 13,
           "all-purpose-rush": 0,
           "all-purpose-recv": 0,
           "all-purpose-punt-ret": 0,
@@ -10856,34 +10880,34 @@
           "all-purpose-yard-g": 0
         },
         "interceptions": {
-          "g": 12,
+          "g": 13,
           "int-ret": 1,
           "int-ret-yard": 0,
           "int-ret-td": 0,
           "int-ret-g": 0.08
         },
         "tackles": {
-          "g": 12,
-          "tackle-solo": 25,
-          "tackle-assist": 15,
-          "tackle-total": 40,
-          "tackle-total-g": 3.33
+          "g": 13,
+          "tackle-solo": 28,
+          "tackle-assist": 20,
+          "tackle-total": 48,
+          "tackle-total-g": 3.69
         },
         "tackles for loss": {
-          "g": 12,
-          "tfl": 2.5,
+          "g": 13,
+          "tfl": 3,
           "tfl-yard": 3,
-          "tfl-g": 0.21
+          "tfl-g": 0.23
         },
         "misc. defense": {
-          "g": 12,
+          "g": 13,
           "pass-broken-up": 10,
           "qb-hurry": 0,
           "fumble-forced": 0,
           "blocked": 0
         }
       },
-      "games": 12
+      "games": 13
     },
     "sebastian-cheeks": {
       "team": "wisconsin",
@@ -11277,6 +11301,212 @@
         }
       },
       "games": 10
+    },
+    "marquise-lightfoot": {
+      "team": "miami (fl)",
+      "roster_name": "Marquise Lightfoot",
+      "number": "8",
+      "pos": "DL",
+      "yr": "JR",
+      "ht": "6-5",
+      "wt": "235",
+      "hometown": "Chicago, IL",
+      "url": "https://cfbstats.com/2026/player/415/50312160/index.html",
+      "stats": {
+        "tackles": {
+          "g": 14,
+          "tackle-solo": 32,
+          "tackle-assist": 22,
+          "tackle-total": 54,
+          "tackle-total-g": 3.86
+        },
+        "tackles for loss": {
+          "g": 14,
+          "tfl": 13.5,
+          "tfl-yard": 83,
+          "tfl-g": 0.96
+        },
+        "sacks": {
+          "g": 14,
+          "sack": 11.5,
+          "sack-yard": 77,
+          "sack-g": 0.82
+        },
+        "misc. defense": {
+          "g": 14,
+          "pass-broken-up": 4,
+          "qb-hurry": 3,
+          "fumble-forced": 2,
+          "blocked": 0
+        }
+      },
+      "games": 14
+    },
+    "fred-johnson": {
+      "team": "south carolina",
+      "roster_name": "Fred \"JayR\" Johnson",
+      "number": "0",
+      "pos": "LB",
+      "yr": "JR",
+      "ht": "6-3",
+      "wt": "241",
+      "hometown": "Norfolk, VA",
+      "url": "https://cfbstats.com/2026/player/648/50310492/index.html",
+      "stats": {
+        "tackles": {
+          "g": 12,
+          "tackle-solo": 49,
+          "tackle-assist": 53,
+          "tackle-total": 102,
+          "tackle-total-g": 8.5
+        },
+        "tackles for loss": {
+          "g": 12,
+          "tfl": 7,
+          "tfl-yard": 15,
+          "tfl-g": 0.58
+        },
+        "sacks": {
+          "g": 12,
+          "sack": 3.5,
+          "sack-yard": 6,
+          "sack-g": 0.29
+        },
+        "misc. defense": {
+          "g": 12,
+          "pass-broken-up": 2,
+          "qb-hurry": 3,
+          "fumble-forced": 0,
+          "blocked": 0
+        }
+      },
+      "games": 12
+    },
+    "andrew-marshall": {
+      "team": "nebraska",
+      "roster_name": "Andrew Marshall",
+      "number": "7",
+      "pos": "DB",
+      "yr": "SR",
+      "ht": "6-0",
+      "wt": "195",
+      "hometown": "Eastvale, CA",
+      "url": "https://cfbstats.com/2026/player/463/2002080/index.html",
+      "stats": {
+        "all-purpose running": {
+          "g": 9,
+          "all-purpose-rush": 0,
+          "all-purpose-recv": 0,
+          "all-purpose-punt-ret": 0,
+          "all-purpose-kick-ret": 0,
+          "all-purpose-int-ret": 3,
+          "all-purpose-plays": 1,
+          "all-purpose-total-yard": 3,
+          "all-purpose-yard-play": 3,
+          "all-purpose-yard-g": 0.3
+        },
+        "interceptions": {
+          "g": 9,
+          "int-ret": 1,
+          "int-ret-yard": 3,
+          "int-ret-td": 0,
+          "int-ret-g": 0.11
+        },
+        "tackles": {
+          "g": 9,
+          "tackle-solo": 18,
+          "tackle-assist": 10,
+          "tackle-total": 28,
+          "tackle-total-g": 3.11
+        },
+        "tackles for loss": {
+          "g": 9,
+          "tfl": 1,
+          "tfl-yard": 2,
+          "tfl-g": 0.11
+        },
+        "misc. defense": {
+          "g": 9,
+          "pass-broken-up": 6,
+          "qb-hurry": 2,
+          "fumble-forced": 0,
+          "blocked": 0
+        }
+      },
+      "games": 9
+    },
+    "desean-bishop": {
+      "team": "tennessee",
+      "roster_name": "DeSean Bishop",
+      "number": "18",
+      "pos": "RB",
+      "yr": "SR",
+      "ht": "5-10",
+      "wt": "215",
+      "hometown": "Knoxville, TN",
+      "url": "https://cfbstats.com/2026/player/694/1203707/index.html",
+      "stats": {
+        "rushing": {
+          "g": 12,
+          "rush-att": 251,
+          "rush-yard": 1234,
+          "rush-avg": 4.92,
+          "rush-td": 13,
+          "rush-att-g": 20.92,
+          "rush-yard-g": 102.83
+        },
+        "receiving": {
+          "g": 12,
+          "rec": 13,
+          "rec-yard": 74,
+          "rec-avg": 5.69,
+          "rec-td": 0,
+          "rec-g": 1.1,
+          "rec-yard-g": 6.2
+        },
+        "scoring": {
+          "g": 12,
+          "scoring-td": 13,
+          "scoring-fg": 0,
+          "scoring-one-pt": 0,
+          "scoring-two-pt": 0,
+          "scoring-safety": 0,
+          "scoring-pt": 78,
+          "scoring-pt-g": 6.5
+        },
+        "total offense": {
+          "g": 12,
+          "total-off-rush": 1234,
+          "total-off-pass": 0,
+          "total-off-play": 251,
+          "total-off-yard": 1234,
+          "total-off-yard-play": 4.92,
+          "total-off-yard-g": 102.8
+        },
+        "all-purpose running": {
+          "g": 12,
+          "all-purpose-rush": 1234,
+          "all-purpose-recv": 74,
+          "all-purpose-punt-ret": 0,
+          "all-purpose-kick-ret": 0,
+          "all-purpose-int-ret": 0,
+          "all-purpose-plays": 264,
+          "all-purpose-total-yard": 1308,
+          "all-purpose-yard-play": 5,
+          "all-purpose-yard-g": 109
+        },
+        "yards from scrimmage": {
+          "g": 12,
+          "yards-from-scrimmage-rush": 1234,
+          "yards-from-scrimmage-recv": 74,
+          "yards-from-scrimmage-td": 13,
+          "yards-from-scrimmage-play": 264,
+          "yards-from-scrimmage-total-yard": 1308,
+          "yards-from-scrimmage-yard-play": 5,
+          "yards-from-scrimmage-yard-g": 109
+        }
+      },
+      "games": 12
     }
   },
   "extra": {}

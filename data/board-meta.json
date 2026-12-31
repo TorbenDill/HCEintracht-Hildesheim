@@ -2,7 +2,7 @@
   "draftYear": 2027,
   "siteUrl": "https://www.nfldraft-scouting.de",
   "siteName": "NFL Draft Board 2027 – Forstner Scouting",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "updateCycle": "Laufende Aktualisierung während der College-Saison",
   "sources": [
     {
@@ -10,19 +10,23 @@
       "url": "https://www.nflmockdraftdatabase.com/big-boards/2027/consensus-big-board-2027"
     },
     {
-      "name": "Pro Football Network – 2027 NFL Draft Big Board (Stand 14.12.2026)",
+      "name": "Pro Football Network – 2027 NFL Draft Big Board (Stand 30.12.2026)",
       "url": "https://www.profootballnetwork.com/nfl-draft-hq/big-board"
     },
     {
-      "name": "Tankathon – 2027 NFL Draft Big Board (Stand ca. 20.12.2026)",
+      "name": "Tankathon – 2027 NFL Draft Big Board (Stand ca. 28.12.2026)",
       "url": "https://www.tankathon.com/nfl/big_board"
     },
     {
-      "name": "Drafttek – 2027 NFL Draft Big Board (Stand 20.12.2026)",
+      "name": "Drafttek – 2027 NFL Draft Big Board (Stand 27.12.2026)",
       "url": "https://www.drafttek.com/2027-NFL-Draft-Big-Board/Top-NFL-Draft-Prospects-2027-Page-1.asp"
     },
     {
-      "name": "cfbstats.com – Saisonstatistiken und Roster 2026 (Stand 22.12.2026)",
+      "name": "Stick to the Model – 2027 Consensus Big Board aus 24 Boards (Stand 30.12.2026)",
+      "url": "https://sticktothemodel.com/draft/prospect-overview/big-board"
+    },
+    {
+      "name": "cfbstats.com – Saisonstatistiken und Roster 2026 (Stand 29.12.2026)",
       "url": "https://cfbstats.com/"
     }
   ],
